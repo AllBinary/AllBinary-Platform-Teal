@@ -1,0 +1,14 @@
+-- jpackage org.allbinary.media.graphics.geography.map.racetrack
+-- jinterface MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface extends RaceTrackGeographicMapInterfaceFactoryInterface
+-- jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface getFirstWaveWithTrack_1
+-- jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface getTotalTracks_0
+-- jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface getTotalLevels_0
+global MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit: integer = 0
+function MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__clinit(): integer
+	if (MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit ~= 0) then
+		return 0
+	end
+	MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface__sinit = 1
+	return 0
+end
+

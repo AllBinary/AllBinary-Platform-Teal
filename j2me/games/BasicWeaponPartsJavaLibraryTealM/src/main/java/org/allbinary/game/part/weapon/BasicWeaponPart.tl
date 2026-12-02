@@ -1,0 +1,169 @@
+-- jpackage org.allbinary.game.part.weapon
+-- jclass BasicWeaponPart extends Object implements PartInterface SalvoInterface
+-- jfield BasicWeaponPart animationInterface ownerLayerInterface weaponProperties scoreableInterface relativeRelationship
+global BasicWeaponPart__sinit: integer = 0
+global BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART: integer = 0
+function BasicWeaponPart__sget_NULL_BASIC_WEAPON_PART(): integer
+	BasicWeaponPart__clinit()
+	return BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART
+end
+function BasicWeaponPart__sset_NULL_BASIC_WEAPON_PART(v: integer): integer
+	BasicWeaponPart__clinit()
+	BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = v
+	return v
+end
+function BasicWeaponPart__clinit(): integer
+	if (BasicWeaponPart__sinit ~= 0) then
+		return 0
+	end
+	BasicWeaponPart__sinit = 1
+	Object__clinit()
+	BasicWeaponPart__sv_NULL_BASIC_WEAPON_PART = BasicWeaponPart__s_createBasicWeaponPart_1__hU(jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0))
+	return 0
+end
+function BasicWeaponPart__initFields(this: integer): integer
+	BasicWeaponPart__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0))
+	if (jexc ~= 0) then
+		return 0
+	end
+	BasicWeaponPart__uset_ownerLayerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
+	if (jexc ~= 0) then
+		return 0
+	end
+	BasicWeaponPart__uset_weaponProperties(this, WeaponProperties__sget_NULL_WEAPON_PROPERTIES())
+	if (jexc ~= 0) then
+		return 0
+	end
+	BasicWeaponPart__uset_scoreableInterface(this, NoScoreable__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	BasicWeaponPart__uset_relativeRelationship(this, RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function BasicWeaponPart__s_createBasicWeaponPart_1__pO(p_animationInterface: integer): integer
+	BasicWeaponPart__clinit()
+	local l_animationInterface: integer = p_animationInterface
+	return BasicWeaponPart__new_5(l_animationInterface, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(), WeaponProperties__sget_NULL_WEAPON_PROPERTIES(), NoScoreable__s_getInstance_0(), RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP())
+end
+function BasicWeaponPart__init_5(this: integer, p_animationInterface: integer, p_sourceLayerInterface: integer, p_weaponProperties: integer, p_scoreableInterface: integer, p_relativeRelationship: integer): integer
+	local l_animationInterface: integer = p_animationInterface
+	local l_sourceLayerInterface: integer = p_sourceLayerInterface
+	local l_weaponProperties: integer = p_weaponProperties
+	local l_scoreableInterface: integer = p_scoreableInterface
+	local l_relativeRelationship: integer = p_relativeRelationship
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	BasicWeaponPart__initFields(this)
+	jm_init_4__hOOOO(this, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_setAnimationInterface_1__hO(this, l_animationInterface)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function BasicWeaponPart__new_5(p_animationInterface: integer, p_sourceLayerInterface: integer, p_weaponProperties: integer, p_scoreableInterface: integer, p_relativeRelationship: integer): integer
+	BasicWeaponPart__clinit()
+	local this: integer = jnew(jcid_BasicWeaponPart, jsize_BasicWeaponPart)
+	BasicWeaponPart__init_5(this, p_animationInterface, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function BasicWeaponPart__m_init_4__pOOOO(this: integer, p_sourceLayerInterface: integer, p_weaponProperties: integer, p_scoreableInterface: integer, p_relativeRelationship: integer): integer
+	local l_sourceLayerInterface: integer = p_sourceLayerInterface
+	local l_weaponProperties: integer = p_weaponProperties
+	local l_scoreableInterface: integer = p_scoreableInterface
+	local l_relativeRelationship: integer = p_relativeRelationship
+	jm_setOwnerLayerInterface_1__hO(this, l_sourceLayerInterface)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_setWeaponProperties_1__hO(this, l_weaponProperties)
+	if (jexc ~= 0) then
+		return 0
+	end
+	BasicWeaponPart__uset_scoreableInterface(this, l_scoreableInterface)
+	BasicWeaponPart__uset_relativeRelationship(this, l_relativeRelationship)
+	return 0
+end
+function BasicWeaponPart__m_process_3__pOII(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer): integer
+	local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
+	local l_angle: integer = p_angle
+	local l_otherAngle: integer = p_otherAngle
+	jm_processScore_5__hOIIOO(this, l_allbinaryLayerManager, l_angle, l_otherAngle, jm_getWeaponProperties_0(this), BasicWeaponPart__uget_scoreableInterface(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function BasicWeaponPart__m_processScore_5__pOIIOO(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreableInterface: integer): integer
+	local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
+	local l_angle: integer = p_angle
+	local l_otherAngle: integer = p_otherAngle
+	local l_weaponProperties: integer = p_weaponProperties
+	local l_scoreableInterface: integer = p_scoreableInterface
+	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function BasicWeaponPart__m_getOwnerLayerInterface_0(this: integer): integer
+	return BasicWeaponPart__uget_ownerLayerInterface(this)
+end
+function BasicWeaponPart__m_setOwnerLayerInterface_1__pO(this: integer, p_ownerLayerInterface: integer): integer
+	local l_ownerLayerInterface: integer = p_ownerLayerInterface
+	BasicWeaponPart__uset_ownerLayerInterface(this, l_ownerLayerInterface)
+	return 0
+end
+function BasicWeaponPart__m_getAnimationInterface_0(this: integer): integer
+	return BasicWeaponPart__uget_animationInterface(this)
+end
+function BasicWeaponPart__m_setAnimationInterface_1__pO(this: integer, p_animationInterface: integer): integer
+	local l_animationInterface: integer = p_animationInterface
+	BasicWeaponPart__uset_animationInterface(this, l_animationInterface)
+	return 0
+end
+function BasicWeaponPart__m_paint_1__pO(this: integer, p_graphics: integer): integer
+	local l_graphics: integer = p_graphics
+	local l_viewPosition: integer = jm_getViewPosition_0(jm_getOwnerLayerInterface_0(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_viewX: integer = jm_getX_0(l_viewPosition)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_viewY: integer = jm_getY_0(l_viewPosition)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_paintXY_3__hOII(BasicWeaponPart__uget_animationInterface(this), l_graphics, l_viewX, l_viewY)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function BasicWeaponPart__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+	local l_graphics: integer = p_graphics
+	return 0
+end
+function BasicWeaponPart__m_getWeaponProperties_0(this: integer): integer
+	return BasicWeaponPart__uget_weaponProperties(this)
+end
+function BasicWeaponPart__m_setWeaponProperties_1__pO(this: integer, p_weaponProperties: integer): integer
+	local l_weaponProperties: integer = p_weaponProperties
+	BasicWeaponPart__uset_weaponProperties(this, l_weaponProperties)
+	return 0
+end
+

@@ -1,0 +1,72 @@
+-- jpackage org.allbinary.business.time.created
+-- jclass TimeCreatedView extends Object implements DomNodeInterface
+-- jfield TimeCreatedView timeCreated
+global TimeCreatedView__sinit: integer = 0
+function TimeCreatedView__clinit(): integer
+	if (TimeCreatedView__sinit ~= 0) then
+		return 0
+	end
+	TimeCreatedView__sinit = 1
+	Object__clinit()
+	return 0
+end
+function TimeCreatedView__initFields(this: integer): integer
+	return 0
+end
+function TimeCreatedView__init_1(this: integer, p_timeCreated: integer): integer
+	local l_timeCreated: integer = p_timeCreated
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	TimeCreatedView__initFields(this)
+	jm_setTimeCreated_1__hO(this, l_timeCreated)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TimeCreatedView__new_1(p_timeCreated: integer): integer
+	TimeCreatedView__clinit()
+	local this: integer = jnew(jcid_TimeCreatedView, jsize_TimeCreatedView)
+	TimeCreatedView__init_1(this, p_timeCreated)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function TimeCreatedView__init_b_1(this: integer, p_node: integer): integer
+	local l_node: integer = p_node
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	TimeCreatedView__initFields(this)
+	jm_setTimeCreated_1__hO(this, TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TimeCreatedView__new_b_1(p_node: integer): integer
+	TimeCreatedView__clinit()
+	local this: integer = jnew(jcid_TimeCreatedView, jsize_TimeCreatedView)
+	TimeCreatedView__init_b_1(this, p_node)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function TimeCreatedView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+	local l_document: integer = p_document
+	return ModDomHelper__s_createTextNode_3__hOSS(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this)))
+end
+function TimeCreatedView__m_getTimeCreated_0(this: integer): integer
+	return TimeCreatedView__uget_timeCreated(this)
+end
+function TimeCreatedView__m_setTimeCreated_1__pO(this: integer, p_timeCreated: integer): integer
+	local l_timeCreated: integer = p_timeCreated
+	TimeCreatedView__uset_timeCreated(this, l_timeCreated)
+	return 0
+end
+

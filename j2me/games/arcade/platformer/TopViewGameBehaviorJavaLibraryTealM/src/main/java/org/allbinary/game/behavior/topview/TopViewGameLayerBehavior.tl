@@ -1,0 +1,117 @@
+-- jpackage org.allbinary.game.behavior.topview
+-- jclass TopViewGameLayerBehavior extends GameLayerBehavior
+-- jfield TopViewGameLayerBehavior maxGravityActionIndex isJumpAction isJumpOver isFallingWithoutJumpAttempt gravityActionIndex
+global TopViewGameLayerBehavior__sinit: integer = 0
+function TopViewGameLayerBehavior__clinit(): integer
+	if (TopViewGameLayerBehavior__sinit ~= 0) then
+		return 0
+	end
+	TopViewGameLayerBehavior__sinit = 1
+	GameLayerBehavior__clinit()
+	return 0
+end
+function TopViewGameLayerBehavior__initFields(this: integer): integer
+	TopViewGameLayerBehavior__uset_isJumpAction(this, 1)
+	if (jexc ~= 0) then
+		return 0
+	end
+	TopViewGameLayerBehavior__uset_isJumpOver(this, 0)
+	if (jexc ~= 0) then
+		return 0
+	end
+	TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt(this, 0)
+	if (jexc ~= 0) then
+		return 0
+	end
+	TopViewGameLayerBehavior__uset_gravityActionIndex(this, 0)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TopViewGameLayerBehavior__init_1(this: integer, p_maxGravityActionIndex: integer): integer
+	local l_maxGravityActionIndex: integer = p_maxGravityActionIndex
+	GameLayerBehavior__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	TopViewGameLayerBehavior__initFields(this)
+	TopViewGameLayerBehavior__uset_maxGravityActionIndex(this, l_maxGravityActionIndex)
+	return 0
+end
+function TopViewGameLayerBehavior__new_1(p_maxGravityActionIndex: integer): integer
+	TopViewGameLayerBehavior__clinit()
+	local this: integer = jnew(jcid_TopViewGameLayerBehavior, jsize_TopViewGameLayerBehavior)
+	TopViewGameLayerBehavior__init_1(this, p_maxGravityActionIndex)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function TopViewGameLayerBehavior__m_gravity_0(this: integer): integer
+	if (TopViewGameLayerBehavior__uget_gravityActionIndex(this) == 0) then
+		TopViewGameLayerBehavior__uset_gravityActionIndex(this, ji((TopViewGameLayerBehavior__uget_gravityActionIndex(this) + 1)))
+		TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt(this, 1)
+	end
+	return 0
+end
+function TopViewGameLayerBehavior__m_land_1__pO(this: integer, p_velocityProperties: integer): integer
+	local l_velocityProperties: integer = p_velocityProperties
+	jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_landReset_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TopViewGameLayerBehavior__m_landReset_0(this: integer): integer
+	TopViewGameLayerBehavior__uset_gravityActionIndex(this, 0)
+	TopViewGameLayerBehavior__uset_isFallingWithoutJumpAttempt(this, 0)
+	TopViewGameLayerBehavior__uset_isJumpAction(this, 1)
+	TopViewGameLayerBehavior__uset_isJumpOver(this, 0)
+	return 0
+end
+function TopViewGameLayerBehavior__m_up_4__pOOOI(this: integer, p_velocityProperties: integer, p_acceleration: integer, p_jumpBehavior: integer, p_accelerationMultiplier: integer): integer
+	local l_velocityProperties: integer = p_velocityProperties
+	local l_acceleration: integer = p_acceleration
+	local l_jumpBehavior: integer = p_jumpBehavior
+	local l_accelerationMultiplier: integer = p_accelerationMultiplier
+	if jt(jnot(TopViewGameLayerBehavior__uget_isJumpOver(this))) then
+		if (TopViewGameLayerBehavior__uget_gravityActionIndex(this) < TopViewGameLayerBehavior__uget_maxGravityActionIndex(this)) then
+			local l_acceleration2: integer = ji((ji((0 - jm_getForward_0(l_acceleration))) * l_accelerationMultiplier))
+			if (jexc ~= 0) then
+				return 0
+			end
+			jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_acceleration2)
+			if (jexc ~= 0) then
+				return 0
+			end
+			jm_limitXYToForwardAndReverseMaxVelocity_0(l_velocityProperties)
+			if (jexc ~= 0) then
+				return 0
+			end
+			TopViewGameLayerBehavior__uset_gravityActionIndex(this, ji((TopViewGameLayerBehavior__uget_gravityActionIndex(this) + 1)))
+		else
+		end
+	else
+	end
+	if jt(TopViewGameLayerBehavior__uget_isJumpAction(this)) then
+		jm_process_0(l_jumpBehavior)
+		if (jexc ~= 0) then
+			return 0
+		end
+		TopViewGameLayerBehavior__uset_isJumpAction(this, 0)
+	end
+	return 0
+end
+function TopViewGameLayerBehavior__m_inputFrames_1__pO(this: integer, p_velocityProperties: integer): integer
+	local l_velocityProperties: integer = p_velocityProperties
+	if ((TopViewGameLayerBehavior__uget_gravityActionIndex(this) > 0) and (jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0)) then
+		TopViewGameLayerBehavior__uset_isJumpOver(this, 1)
+	end
+	return 0
+end
+

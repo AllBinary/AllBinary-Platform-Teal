@@ -1,0 +1,74 @@
+-- jpackage org.allbinary.game.ag.ai
+-- jclass LastKeyAIVisitor extends Visitor
+-- jfield LastKeyAIVisitor logUtil TRUE
+global LastKeyAIVisitor__sinit: integer = 0
+function LastKeyAIVisitor__clinit(): integer
+	if (LastKeyAIVisitor__sinit ~= 0) then
+		return 0
+	end
+	LastKeyAIVisitor__sinit = 1
+	Visitor__clinit()
+	return 0
+end
+function LastKeyAIVisitor__initFields(this: integer): integer
+	LastKeyAIVisitor__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	LastKeyAIVisitor__uset_TRUE(this, jgetf_TRUE(BooleanFactory__s_getInstance_0()))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function LastKeyAIVisitor__init_0(this: integer): integer
+	Visitor__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	LastKeyAIVisitor__initFields(this)
+	return 0
+end
+function LastKeyAIVisitor__new_0(): integer
+	LastKeyAIVisitor__clinit()
+	local this: integer = jnew(jcid_LastKeyAIVisitor, jsize_LastKeyAIVisitor)
+	LastKeyAIVisitor__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function LastKeyAIVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+	local l_anyType: integer = p_anyType
+	while true do
+		local l_basicAI: integer = l_anyType
+		local l_key: integer = jm_getLastKey_0(l_basicAI)
+		if (jexc ~= 0) then
+			break
+		end
+		if (l_key ~= (-1)) then
+			jm_processKeyAI_1__hI(l_basicAI, l_key)
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		break
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		local l_commonStrings: integer = CommonStrings__s_getInstance_0()
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_put_4__hSOSU(LastKeyAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return LastKeyAIVisitor__uget_TRUE(this)
+end
+

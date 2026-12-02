@@ -1,0 +1,68 @@
+-- jpackage org.allbinary.animation.special
+-- jclass SpecialAnimation extends IndexedAnimation implements SpecialAnimationInterface
+global SpecialAnimation__sinit: integer = 0
+global SpecialAnimation__sv_NULL_SPECIAL_ANIMATION: integer = 0
+function SpecialAnimation__sget_NULL_SPECIAL_ANIMATION(): integer
+	SpecialAnimation__clinit()
+	return SpecialAnimation__sv_NULL_SPECIAL_ANIMATION
+end
+function SpecialAnimation__sset_NULL_SPECIAL_ANIMATION(v: integer): integer
+	SpecialAnimation__clinit()
+	SpecialAnimation__sv_NULL_SPECIAL_ANIMATION = v
+	return v
+end
+function SpecialAnimation__clinit(): integer
+	if (SpecialAnimation__sinit ~= 0) then
+		return 0
+	end
+	SpecialAnimation__sinit = 1
+	IndexedAnimation__clinit()
+	SpecialAnimation__sv_NULL_SPECIAL_ANIMATION = SpecialAnimation__new_1(IndexedAnimationBehavior__new_2(1, 250))
+	return 0
+end
+function SpecialAnimation__initFields(this: integer): integer
+	return 0
+end
+function SpecialAnimation__s_getInstance_0(): integer
+	SpecialAnimation__clinit()
+	return SpecialAnimation__sget_NULL_SPECIAL_ANIMATION()
+end
+function SpecialAnimation__init_1(this: integer, p_animationBehavior: integer): integer
+	local l_animationBehavior: integer = p_animationBehavior
+	IndexedAnimation__init_1(this, l_animationBehavior)
+	if (jexc ~= 0) then
+		return 0
+	end
+	SpecialAnimation__initFields(this)
+	return 0
+end
+function SpecialAnimation__new_1(p_animationBehavior: integer): integer
+	SpecialAnimation__clinit()
+	local this: integer = jnew(jcid_SpecialAnimation, jsize_SpecialAnimation)
+	SpecialAnimation__init_1(this, p_animationBehavior)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function SpecialAnimation__m_nextFrame_0(this: integer): integer
+	local l_indexedAnimationBehavior: integer = (SpecialAnimation__uget_animationBehaviorP(this))
+	jsetf_loopIndex(l_indexedAnimationBehavior, ji((jgetf_loopIndex(l_indexedAnimationBehavior) + 1)))
+	return 0
+end
+function SpecialAnimation__m_setLastFrame_0(this: integer): integer
+	return 0
+end
+function SpecialAnimation__m_isComplete_0(this: integer): integer
+	return 0
+end
+function SpecialAnimation__m_open_0(this: integer): integer
+	return 0
+end
+function SpecialAnimation__m_close_0(this: integer): integer
+	return 0
+end
+function SpecialAnimation__m_process_0(this: integer): integer
+	return 0
+end
+

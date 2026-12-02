@@ -1,0 +1,53 @@
+-- jpackage org.allbinary.media.graphics.geography.map.racetrack
+-- jclass CloseLoopRaceTrackGeographicMapCellTypeFactory extends RaceTrackGeographicMapCellTypeFactory
+global CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit: integer = 0
+global CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC: integer = 0
+function CloseLoopRaceTrackGeographicMapCellTypeFactory__sget_instanceC(): integer
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit()
+	return CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC
+end
+function CloseLoopRaceTrackGeographicMapCellTypeFactory__sset_instanceC(v: integer): integer
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit()
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC = v
+	return v
+end
+function CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit(): integer
+	if (CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit ~= 0) then
+		return 0
+	end
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__sinit = 1
+	RaceTrackGeographicMapCellTypeFactory__clinit()
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__sv_instanceC = CloseLoopRaceTrackGeographicMapCellTypeFactory__new_0()
+	return 0
+end
+function CloseLoopRaceTrackGeographicMapCellTypeFactory__initFields(this: integer): integer
+	return 0
+end
+function CloseLoopRaceTrackGeographicMapCellTypeFactory__s_getInstance_0(): integer
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit()
+	return CloseLoopRaceTrackGeographicMapCellTypeFactory__sget_instanceC()
+end
+function CloseLoopRaceTrackGeographicMapCellTypeFactory__init_0(this: integer): integer
+	RaceTrackGeographicMapCellTypeFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__initFields(this)
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, jgetf_EMPTY_CELL_TYPE(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this, CloseLoopRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this))
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this, CloseLoopRaceTrackGeographicMapCellTypeFactory__uget_START_LINE_ROAD_CELL_TYPE(this))
+	return 0
+end
+function CloseLoopRaceTrackGeographicMapCellTypeFactory__new_0(): integer
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__clinit()
+	local this: integer = jnew(jcid_CloseLoopRaceTrackGeographicMapCellTypeFactory, jsize_CloseLoopRaceTrackGeographicMapCellTypeFactory)
+	CloseLoopRaceTrackGeographicMapCellTypeFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+

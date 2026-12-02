@@ -1,0 +1,134 @@
+-- jpackage org.allbinary.game.ag.ai
+-- jclass BasicProbabilityAIDataFactory extends Object
+global BasicProbabilityAIDataFactory__sinit: integer = 0
+function BasicProbabilityAIDataFactory__clinit(): integer
+	if (BasicProbabilityAIDataFactory__sinit ~= 0) then
+		return 0
+	end
+	BasicProbabilityAIDataFactory__sinit = 1
+	Object__clinit()
+	return 0
+end
+function BasicProbabilityAIDataFactory__initFields(this: integer): integer
+	return 0
+end
+function BasicProbabilityAIDataFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return BasicProbabilityAIDataFactory__initFields(this)
+end
+function BasicProbabilityAIDataFactory__new_0(): integer
+	BasicProbabilityAIDataFactory__clinit()
+	local this: integer = jnew(jcid_BasicProbabilityAIDataFactory, jsize_BasicProbabilityAIDataFactory)
+	BasicProbabilityAIDataFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function BasicProbabilityAIDataFactory__m_getInstance_0(this: integer): integer
+	local l_likelyhoodIntegerArray: integer = jr_newArray2(ji((Canvas__sget_KEY_NUM9() + 1)), 2)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_smallIntegerSingletonFactory: integer = SmallIntegerSingletonFactory__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_UP()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_UP()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_DOWN()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_DOWN()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 14))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_LEFT()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 14))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_LEFT()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 18))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_RIGHT()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 18))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_RIGHT()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 22))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM7()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 22))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM7()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 26))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM9()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 26))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM9()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 30))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM1()), 0, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 30))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(jr_aget(l_likelyhoodIntegerArray, Canvas__sget_KEY_NUM1()), 1, jm_getAt_1__hI(l_smallIntegerSingletonFactory, 40))
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_repeatLikelyhoodIntegerArray: integer = jr_newArray(ji((Canvas__sget_KEY_NUM9() + 1)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_UP(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_DOWN(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_LEFT(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_RIGHT(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM7(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM9(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 0))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jr_aset(l_repeatLikelyhoodIntegerArray, Canvas__sget_KEY_NUM1(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 10))
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_inputProbability: integer = InputProbability__new_4(l_likelyhoodIntegerArray, l_repeatLikelyhoodIntegerArray, 42, NoTimeDelayHelper__sget_SINGLETON())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return jm_toHashtable_0(l_inputProbability)
+end
+

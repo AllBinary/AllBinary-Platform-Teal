@@ -1,0 +1,67 @@
+-- jpackage org.allbinary.logic.math
+-- jclass MathData extends Object
+-- jfield MathData EQUALS PLUS GREATER_THAN MINUS DIVIDE MULTIPLY
+global MathData__sinit: integer = 0
+global MathData__sv_instance: integer = 0
+function MathData__sget_instance(): integer
+	MathData__clinit()
+	return MathData__sv_instance
+end
+function MathData__sset_instance(v: integer): integer
+	MathData__clinit()
+	MathData__sv_instance = v
+	return v
+end
+function MathData__clinit(): integer
+	if (MathData__sinit ~= 0) then
+		return 0
+	end
+	MathData__sinit = 1
+	Object__clinit()
+	MathData__sv_instance = MathData__new_0()
+	return 0
+end
+function MathData__initFields(this: integer): integer
+	MathData__uset_PLUS(this, jr_str("+"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	MathData__uset_GREATER_THAN(this, jr_str(">"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function MathData__s_getInstance_0(): integer
+	MathData__clinit()
+	return MathData__sget_instance()
+end
+function MathData__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	MathData__initFields(this)
+	local l_commonSeps: integer = CommonSeps__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	MathData__uset_EQUALS(this, jgetf_EQUALS(l_commonSeps))
+	MathData__uset_MINUS(this, jgetf_DASH(l_commonSeps))
+	MathData__uset_DIVIDE(this, jgetf_FORWARD_SLASH(l_commonSeps))
+	MathData__uset_MULTIPLY(this, jgetf_STAR(CommonPhoneStrings__s_getInstance_0()))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function MathData__new_0(): integer
+	MathData__clinit()
+	local this: integer = jnew(jcid_MathData, jsize_MathData)
+	MathData__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+

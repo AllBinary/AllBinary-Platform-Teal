@@ -1,0 +1,107 @@
+-- jpackage org.allbinary.string
+-- jclass CommonLabels extends Object
+-- jfield CommonLabels WIDTH_LABEL HEIGHT_LABEL END_LABEL TOTAL_LABEL INDEX_LABEL START_LABEL COMMAND_LABEL NAME_LABEL START ELAPSED CURRENT NEXT ITEM_LABEL RESULT_ COLON_SEP
+global CommonLabels__sinit: integer = 0
+global CommonLabels__sv_instance: integer = 0
+function CommonLabels__sget_instance(): integer
+	CommonLabels__clinit()
+	return CommonLabels__sv_instance
+end
+function CommonLabels__sset_instance(v: integer): integer
+	CommonLabels__clinit()
+	CommonLabels__sv_instance = v
+	return v
+end
+function CommonLabels__clinit(): integer
+	if (CommonLabels__sinit ~= 0) then
+		return 0
+	end
+	CommonLabels__sinit = 1
+	Object__clinit()
+	CommonLabels__sv_instance = CommonLabels__new_0()
+	return 0
+end
+function CommonLabels__initFields(this: integer): integer
+	CommonLabels__uset_WIDTH_LABEL(this, jr_str(" Width: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_HEIGHT_LABEL(this, jr_str(" Height: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_END_LABEL(this, jr_str("End: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_TOTAL_LABEL(this, jr_str("Total: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_INDEX_LABEL(this, jr_str("index: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_START_LABEL(this, jr_str("Start: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_COMMAND_LABEL(this, jr_str("Command: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_NAME_LABEL(this, jr_str("Name: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_START(this, CommonLabels__uget_START_LABEL(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_ELAPSED(this, jr_str(" Elapsed: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_CURRENT(this, jr_str(" Current: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_NEXT(this, jr_str("Next"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_ITEM_LABEL(this, jr_str("Item: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_RESULT_(this, jr_str("Result: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonLabels__uset_COLON_SEP(this, jr_str(": "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function CommonLabels__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return CommonLabels__initFields(this)
+end
+function CommonLabels__new_0(): integer
+	CommonLabels__clinit()
+	local this: integer = jnew(jcid_CommonLabels, jsize_CommonLabels)
+	CommonLabels__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function CommonLabels__s_getInstance_0(): integer
+	CommonLabels__clinit()
+	return CommonLabels__sget_instance()
+end
+

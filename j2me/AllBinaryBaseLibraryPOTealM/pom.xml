@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMTeal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMTeal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryTealM</module>
+        <module>../TempBaseJavaLibraryTealM</module>
+        
+        <module>../../allbinary_src/LogTealM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcTealM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryTealM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryTealM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryTealM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryTealM</module>
+
+        <module>../ExceptionHTMLJavaLibraryTealM</module>
+        <module>../J2MEExceptionLibraryTealM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryTealM</module>
+        <module>../J2MEUtilJavaLibraryTealM</module>
+        <module>../J2MEColorJavaLibraryTealM</module>
+        <module>../EventJ2MELibraryTealM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryTealM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryTealM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryTealM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryTealM</module>-->
+        <module>../logging/LoggingNoneTealM</module>
+        <module>../logging/LoggingJ2MEAllTealM</module>
+        <module>../logging/LoggingJ2MEExceptionTealM</module>
+        <!--<module>../logging/LoggingAndroidAllTealM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionTealM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryTealM</module>
+        
+        <module>../lib/BaseMathLibraryTealM</module>
+        <module>../lib/BasicMathLibraryTealM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryTealM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryTealM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryTealM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryTealM</module>
+        <module>../time/TimeJavaLibraryTealM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryTealM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryTealM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryTealM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryTealM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryTealM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOTealM</module>
+
+        <module>../lib/TrigBaseLibraryTealM</module>
+
+    </modules>
+
+</project>
+

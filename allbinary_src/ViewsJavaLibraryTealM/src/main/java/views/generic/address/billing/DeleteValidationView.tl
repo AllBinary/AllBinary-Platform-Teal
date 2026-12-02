@@ -1,0 +1,72 @@
+-- jpackage views.generic.address.billing
+-- jclass DeleteValidationView extends BillingAddressView implements ValidationComponentInterface
+-- jfield DeleteValidationView value
+global DeleteValidationView__sinit: integer = 0
+function DeleteValidationView__clinit(): integer
+	if (DeleteValidationView__sinit ~= 0) then
+		return 0
+	end
+	DeleteValidationView__sinit = 1
+	BillingAddressView__clinit()
+	return 0
+end
+function DeleteValidationView__initFields(this: integer): integer
+	return 0
+end
+function DeleteValidationView__init_1(this: integer, p_transformInfoInterface: integer): integer
+	local l_transformInfoInterface: integer = p_transformInfoInterface
+	BillingAddressView__init_1(this, l_transformInfoInterface)
+	if (jexc ~= 0) then
+		return 0
+	end
+	DeleteValidationView__initFields(this)
+	local l_httpTransformInfoInterface: integer = jm_getTransformInfoInterface_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	DeleteValidationView__uset_value(this, jm_getParameter_1__hS(jm_getRequest_0(jm_getPageContext_0(l_httpTransformInfoInterface)), StreetAddressData__sget_ID()))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function DeleteValidationView__new_1(p_transformInfoInterface: integer): integer
+	DeleteValidationView__clinit()
+	local this: integer = jnew(jcid_DeleteValidationView, jsize_DeleteValidationView)
+	DeleteValidationView__init_1(this, p_transformInfoInterface)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function DeleteValidationView__m_isValid_0(this: integer): integer
+	if (jm_getUserName_0(jm_getWeblisketSession_0(this)) ~= 0) then
+		return 0
+	end
+	local l_billingAddressesEntity: integer = BillingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	DeleteValidationView__uset_streetAddress(this, jm_get_1__hO(l_billingAddressesEntity, Integer__new_1(DeleteValidationView__uget_value(this))))
+	if (jexc ~= 0) then
+		return 0
+	end
+	if (DeleteValidationView__uget_streetAddress(this) == 0) then
+		return 0
+	end
+	return jm_isValid_0(DeleteValidationView__uget_streetAddress(this))
+end
+function DeleteValidationView__m_validationInfo_0(this: integer): integer
+	return jm_validationInfo_0(DeleteValidationView__uget_streetAddress(this))
+end
+function DeleteValidationView__m_toValidationInfoDoc_0(this: integer): integer
+	return 0
+end
+function DeleteValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+	local l_document: integer = p_document
+	return 0
+end
+function DeleteValidationView__m_getTransformInfoInterface_0(this: integer): integer
+	return BillingAddressView__m_getTransformInfoInterface_0(this)
+end
+

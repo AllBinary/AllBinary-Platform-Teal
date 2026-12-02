@@ -1,0 +1,32 @@
+-- jpackage org.allbinary.layer
+-- jclass SingleLayerLayerManager extends LayerManager
+global SingleLayerLayerManager__sinit: integer = 0
+function SingleLayerLayerManager__clinit(): integer
+	if (SingleLayerLayerManager__sinit ~= 0) then
+		return 0
+	end
+	SingleLayerLayerManager__sinit = 1
+	LayerManager__clinit()
+	return 0
+end
+function SingleLayerLayerManager__initFields(this: integer): integer
+	return 0
+end
+function SingleLayerLayerManager__init_0(this: integer): integer
+	LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	SingleLayerLayerManager__initFields(this)
+	return 0
+end
+function SingleLayerLayerManager__new_0(): integer
+	SingleLayerLayerManager__clinit()
+	local this: integer = jnew(jcid_SingleLayerLayerManager, jsize_SingleLayerLayerManager)
+	SingleLayerLayerManager__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+

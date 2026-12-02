@@ -1,0 +1,35 @@
+-- jpackage org.allbinary.game.layer.special
+-- jclass SpecialGameInputProcessor extends GameInputProcessor
+-- jfield SpecialGameInputProcessor collidableDestroyableDamageableLayer
+global SpecialGameInputProcessor__sinit: integer = 0
+function SpecialGameInputProcessor__clinit(): integer
+	if (SpecialGameInputProcessor__sinit ~= 0) then
+		return 0
+	end
+	SpecialGameInputProcessor__sinit = 1
+	GameInputProcessor__clinit()
+	return 0
+end
+function SpecialGameInputProcessor__initFields(this: integer): integer
+	return 0
+end
+function SpecialGameInputProcessor__init_1(this: integer, p_collidableDestroyableDamageableLayer: integer): integer
+	local l_collidableDestroyableDamageableLayer: integer = p_collidableDestroyableDamageableLayer
+	GameInputProcessor__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	SpecialGameInputProcessor__initFields(this)
+	SpecialGameInputProcessor__uset_collidableDestroyableDamageableLayer(this, l_collidableDestroyableDamageableLayer)
+	return 0
+end
+function SpecialGameInputProcessor__new_1(p_collidableDestroyableDamageableLayer: integer): integer
+	SpecialGameInputProcessor__clinit()
+	local this: integer = jnew(jcid_SpecialGameInputProcessor, jsize_SpecialGameInputProcessor)
+	SpecialGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+

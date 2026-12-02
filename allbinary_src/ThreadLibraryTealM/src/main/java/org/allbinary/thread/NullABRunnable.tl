@@ -1,0 +1,49 @@
+-- jpackage org.allbinary.thread
+-- jclass NullABRunnable extends ABRunnable
+global NullABRunnable__sinit: integer = 0
+global NullABRunnable__sv_instance: integer = 0
+function NullABRunnable__sget_instance(): integer
+	NullABRunnable__clinit()
+	return NullABRunnable__sv_instance
+end
+function NullABRunnable__sset_instance(v: integer): integer
+	NullABRunnable__clinit()
+	NullABRunnable__sv_instance = v
+	return v
+end
+function NullABRunnable__clinit(): integer
+	if (NullABRunnable__sinit ~= 0) then
+		return 0
+	end
+	NullABRunnable__sinit = 1
+	ABRunnable__clinit()
+	NullABRunnable__sv_instance = NullABRunnable__new_0()
+	return 0
+end
+function NullABRunnable__initFields(this: integer): integer
+	return 0
+end
+function NullABRunnable__init_0(this: integer): integer
+	ABRunnable__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return NullABRunnable__initFields(this)
+end
+function NullABRunnable__new_0(): integer
+	NullABRunnable__clinit()
+	local this: integer = jnew(jcid_NullABRunnable, jsize_NullABRunnable)
+	NullABRunnable__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function NullABRunnable__s_getInstance_0(): integer
+	NullABRunnable__clinit()
+	return NullABRunnable__sget_instance()
+end
+function NullABRunnable__m_isRunning_0(this: integer): integer
+	return 0
+end
+

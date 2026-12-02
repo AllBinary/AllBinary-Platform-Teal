@@ -1,0 +1,49 @@
+-- jpackage org.allbinary.game.health
+-- jclass HealthBarAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
+global HealthBarAnimationInterfaceFactory__sinit: integer = 0
+function HealthBarAnimationInterfaceFactory__clinit(): integer
+	if (HealthBarAnimationInterfaceFactory__sinit ~= 0) then
+		return 0
+	end
+	HealthBarAnimationInterfaceFactory__sinit = 1
+	Object__clinit()
+	return 0
+end
+function HealthBarAnimationInterfaceFactory__initFields(this: integer): integer
+	return 0
+end
+function HealthBarAnimationInterfaceFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	HealthBarAnimationInterfaceFactory__initFields(this)
+	return 0
+end
+function HealthBarAnimationInterfaceFactory__new_0(): integer
+	HealthBarAnimationInterfaceFactory__clinit()
+	local this: integer = jnew(jcid_HealthBarAnimationInterfaceFactory, jsize_HealthBarAnimationInterfaceFactory)
+	HealthBarAnimationInterfaceFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI(this: integer, p_layerInterface: integer, p_location: integer): integer
+	local l_layerInterface: integer = p_layerInterface
+	local l_location: integer = p_location
+	return HealthBarThreedAnimation__new_2(l_layerInterface, l_location)
+end
+function HealthBarAnimationInterfaceFactory__m_getInstance_1__pI(this: integer, p_instanceId: integer): integer
+	local l_instanceId: integer = p_instanceId
+	return 0
+end
+function HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(this: integer, p_animationInterface: integer): integer
+	local l_animationInterface: integer = p_animationInterface
+	return 0
+end
+function HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+	local l_scaleProperties: integer = p_scaleProperties
+	return 0
+end
+

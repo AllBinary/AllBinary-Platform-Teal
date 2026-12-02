@@ -1,0 +1,35 @@
+-- jpackage org.allbinary.logic.java.character
+-- jclass CharacterSet extends Object
+global CharacterSet__sinit: integer = 0
+function CharacterSet__clinit(): integer
+	if (CharacterSet__sinit ~= 0) then
+		return 0
+	end
+	CharacterSet__sinit = 1
+	Object__clinit()
+	return 0
+end
+function CharacterSet__initFields(this: integer): integer
+	return 0
+end
+function CharacterSet__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	CharacterSet__initFields(this)
+	return 0
+end
+function CharacterSet__new_0(): integer
+	CharacterSet__clinit()
+	local this: integer = jnew(jcid_CharacterSet, jsize_CharacterSet)
+	CharacterSet__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function CharacterSet__m_toString_0(this: integer): integer
+	return jr_str("Default Character Set: Empty Implementation")
+end
+

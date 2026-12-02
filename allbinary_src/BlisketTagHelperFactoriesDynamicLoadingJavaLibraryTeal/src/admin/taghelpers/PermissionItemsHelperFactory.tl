@@ -1,0 +1,59 @@
+-- jpackage admin.taghelpers
+-- jclass PermissionItemsHelperFactory extends Object implements TagHelperFactoryInterface
+global PermissionItemsHelperFactory__sinit: integer = 0
+global PermissionItemsHelperFactory__sv_CLASSNAME: integer = 0
+function PermissionItemsHelperFactory__sget_CLASSNAME(): integer
+	PermissionItemsHelperFactory__clinit()
+	return PermissionItemsHelperFactory__sv_CLASSNAME
+end
+function PermissionItemsHelperFactory__sset_CLASSNAME(v: integer): integer
+	PermissionItemsHelperFactory__clinit()
+	PermissionItemsHelperFactory__sv_CLASSNAME = v
+	return v
+end
+global PermissionItemsHelperFactory__sv_FACTORYNAME: integer = 0
+function PermissionItemsHelperFactory__sget_FACTORYNAME(): integer
+	PermissionItemsHelperFactory__clinit()
+	return PermissionItemsHelperFactory__sv_FACTORYNAME
+end
+function PermissionItemsHelperFactory__sset_FACTORYNAME(v: integer): integer
+	PermissionItemsHelperFactory__clinit()
+	PermissionItemsHelperFactory__sv_FACTORYNAME = v
+	return v
+end
+function PermissionItemsHelperFactory__clinit(): integer
+	if (PermissionItemsHelperFactory__sinit ~= 0) then
+		return 0
+	end
+	PermissionItemsHelperFactory__sinit = 1
+	Object__clinit()
+	PermissionItemsHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.PermissionItemsHelper")
+	PermissionItemsHelperFactory__sv_FACTORYNAME = jr_str("PermissionItemsHelperFactory")
+	return 0
+end
+function PermissionItemsHelperFactory__initFields(this: integer): integer
+	return 0
+end
+function PermissionItemsHelperFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	PermissionItemsHelperFactory__initFields(this)
+	return 0
+end
+function PermissionItemsHelperFactory__new_0(): integer
+	PermissionItemsHelperFactory__clinit()
+	local this: integer = jnew(jcid_PermissionItemsHelperFactory, jsize_PermissionItemsHelperFactory)
+	PermissionItemsHelperFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function PermissionItemsHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMap: integer, p_pageContext: integer): integer
+	local l_hashMap: integer = p_hashMap
+	local l_pageContext: integer = p_pageContext
+	return HelperFactory__s_getInstance_4__hSSOO(PermissionItemsHelperFactory__uget_FACTORYNAME(this), PermissionItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+end
+

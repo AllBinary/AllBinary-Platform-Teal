@@ -1,0 +1,64 @@
+-- jpackage org.allbinary.input.gyro
+-- jclass AllBinaryOrientationSensor extends AllBinarySensor
+-- jfield AllBinaryOrientationSensor sensorDataFloatArray listener
+global AllBinaryOrientationSensor__sinit: integer = 0
+global AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR: integer = 0
+function AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR(): integer
+	AllBinaryOrientationSensor__clinit()
+	return AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR
+end
+function AllBinaryOrientationSensor__sset_NULL_ALLBINARY_ORIENTATION_SENSOR(v: integer): integer
+	AllBinaryOrientationSensor__clinit()
+	AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = v
+	return v
+end
+function AllBinaryOrientationSensor__clinit(): integer
+	if (AllBinaryOrientationSensor__sinit ~= 0) then
+		return 0
+	end
+	AllBinaryOrientationSensor__sinit = 1
+	AllBinarySensor__clinit()
+	AllBinaryOrientationSensor__sv_NULL_ALLBINARY_ORIENTATION_SENSOR = AllBinaryOrientationSensor__new_0()
+	return 0
+end
+function AllBinaryOrientationSensor__initFields(this: integer): integer
+	AllBinaryOrientationSensor__uset_sensorDataFloatArray(this, PrimitiveFloatUtil__s_getArrayInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	AllBinaryOrientationSensor__uset_listener(this, NoCompleteMotionGestureInputEventListener__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO(this: integer, p_completeMotionGestureInputEventListenerInterface: integer): integer
+	local l_completeMotionGestureInputEventListenerInterface: integer = p_completeMotionGestureInputEventListenerInterface
+	AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface)
+	return 0
+end
+function AllBinaryOrientationSensor__init_0(this: integer): integer
+	AllBinarySensor__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	AllBinaryOrientationSensor__initFields(this)
+	return 0
+end
+function AllBinaryOrientationSensor__new_0(): integer
+	AllBinaryOrientationSensor__clinit()
+	local this: integer = jnew(jcid_AllBinaryOrientationSensor, jsize_AllBinaryOrientationSensor)
+	AllBinaryOrientationSensor__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function AllBinaryOrientationSensor__m_getOrientation_0(this: integer): integer
+	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryOrientationSensor__uget_commonStrings(this))))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

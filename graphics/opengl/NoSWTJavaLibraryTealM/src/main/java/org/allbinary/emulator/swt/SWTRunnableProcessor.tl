@@ -1,0 +1,50 @@
+-- jpackage org.allbinary.emulator.swt
+-- jclass SWTRunnableProcessor extends SWTProcessor
+global SWTRunnableProcessor__sinit: integer = 0
+global SWTRunnableProcessor__sv_instanceR: integer = 0
+function SWTRunnableProcessor__sget_instanceR(): integer
+	SWTRunnableProcessor__clinit()
+	return SWTRunnableProcessor__sv_instanceR
+end
+function SWTRunnableProcessor__sset_instanceR(v: integer): integer
+	SWTRunnableProcessor__clinit()
+	SWTRunnableProcessor__sv_instanceR = v
+	return v
+end
+function SWTRunnableProcessor__clinit(): integer
+	if (SWTRunnableProcessor__sinit ~= 0) then
+		return 0
+	end
+	SWTRunnableProcessor__sinit = 1
+	SWTProcessor__clinit()
+	SWTRunnableProcessor__sv_instanceR = SWTRunnableProcessor__new_0()
+	return 0
+end
+function SWTRunnableProcessor__initFields(this: integer): integer
+	return 0
+end
+function SWTRunnableProcessor__init_0(this: integer): integer
+	SWTProcessor__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return SWTRunnableProcessor__initFields(this)
+end
+function SWTRunnableProcessor__new_0(): integer
+	SWTRunnableProcessor__clinit()
+	local this: integer = jnew(jcid_SWTRunnableProcessor, jsize_SWTRunnableProcessor)
+	SWTRunnableProcessor__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function SWTRunnableProcessor__s_getInstance_0(): integer
+	SWTRunnableProcessor__clinit()
+	return SWTRunnableProcessor__sget_instanceR()
+end
+function SWTRunnableProcessor__m_process_1__pO(this: integer, p_display: integer): integer
+	local l_display: integer = p_display
+	return 0
+end
+

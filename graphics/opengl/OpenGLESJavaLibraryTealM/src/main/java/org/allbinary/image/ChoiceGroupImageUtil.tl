@@ -1,0 +1,186 @@
+-- jpackage org.allbinary.image
+-- jclass ChoiceGroupImageUtil extends Object
+global ChoiceGroupImageUtil__sinit: integer = 0
+global ChoiceGroupImageUtil__sv_instance: integer = 0
+function ChoiceGroupImageUtil__sget_instance(): integer
+	ChoiceGroupImageUtil__clinit()
+	return ChoiceGroupImageUtil__sv_instance
+end
+function ChoiceGroupImageUtil__sset_instance(v: integer): integer
+	ChoiceGroupImageUtil__clinit()
+	ChoiceGroupImageUtil__sv_instance = v
+	return v
+end
+function ChoiceGroupImageUtil__clinit(): integer
+	if (ChoiceGroupImageUtil__sinit ~= 0) then
+		return 0
+	end
+	ChoiceGroupImageUtil__sinit = 1
+	Object__clinit()
+	ChoiceGroupImageUtil__sv_instance = ChoiceGroupImageUtil__new_0()
+	return 0
+end
+function ChoiceGroupImageUtil__initFields(this: integer): integer
+	return 0
+end
+function ChoiceGroupImageUtil__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return ChoiceGroupImageUtil__initFields(this)
+end
+function ChoiceGroupImageUtil__new_0(): integer
+	ChoiceGroupImageUtil__clinit()
+	local this: integer = jnew(jcid_ChoiceGroupImageUtil, jsize_ChoiceGroupImageUtil)
+	ChoiceGroupImageUtil__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function ChoiceGroupImageUtil__s_getInstance_0(): integer
+	ChoiceGroupImageUtil__clinit()
+	return ChoiceGroupImageUtil__sget_instance()
+end
+function ChoiceGroupImageUtil__m_init_0(this: integer): integer
+	local l_features: integer = Features__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_choiceGroupFactory: integer = ChoiceGroupImageFactory__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_imageArray: integer = jm_getImageArray_0(l_choiceGroupFactory)
+	if (jexc ~= 0) then
+		return 0
+	end
+	if jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) then
+		local l_preResourceImageUtil: integer = PreResourceImageUtil__s_getInstance_0()
+		if (jexc ~= 0) then
+			return 0
+		end
+		local l_size: integer = jr_alen(l_imageArray)
+		do
+			local l_index: integer = 0
+			local jfirst_N71876: boolean = true
+			while true do
+				if (not jfirst_N71876) then
+					l_index = ji((l_index + 1))
+				end
+				jfirst_N71876 = false
+				if (not (l_index < l_size)) then
+					break
+				end
+				jr_aset(l_imageArray, l_index, jm_encapsulate_1__hO(l_preResourceImageUtil, jr_aget(l_imageArray, l_index)))
+				if (jexc ~= 0) then
+					break
+				end
+			end
+		end
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	return 0
+end
+function ChoiceGroupImageUtil__m_update_1__pO(this: integer, p_gl: integer): integer
+	local l_gl: integer = p_gl
+	local l_features: integer = Features__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_choiceGroupFactory: integer = ChoiceGroupImageFactory__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_imageArray: integer = jm_getImageArray_0(l_choiceGroupFactory)
+	if (jexc ~= 0) then
+		return 0
+	end
+	if jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) then
+		local l_preResourceImageUtil: integer = PreResourceImageUtil__s_getInstance_0()
+		if (jexc ~= 0) then
+			return 0
+		end
+		local l_size: integer = jr_alen(l_imageArray)
+		do
+			local l_index: integer = 0
+			local jfirst_N72379: boolean = true
+			while true do
+				if (not jfirst_N72379) then
+					l_index = ji((l_index + 1))
+				end
+				jfirst_N72379 = false
+				if (not (l_index < l_size)) then
+					break
+				end
+				jm_updateGL_2__hOO(l_preResourceImageUtil, l_gl, jr_aget(l_imageArray, l_index))
+				if (jexc ~= 0) then
+					break
+				end
+			end
+		end
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function ChoiceGroupImageUtil__m_update_1__pO(this: integer, p_graphics: integer): integer
+	local l_graphics: integer = p_graphics
+	local l_features: integer = Features__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_choiceGroupFactory: integer = ChoiceGroupImageFactory__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_imageArray: integer = jm_getImageArray_0(l_choiceGroupFactory)
+	if (jexc ~= 0) then
+		return 0
+	end
+	if jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) then
+		local l_preResourceImageUtil: integer = PreResourceImageUtil__s_getInstance_0()
+		if (jexc ~= 0) then
+			return 0
+		end
+		local l_size: integer = jr_alen(l_imageArray)
+		do
+			local l_index: integer = 0
+			local jfirst_N72885: boolean = true
+			while true do
+				if (not jfirst_N72885) then
+					l_index = ji((l_index + 1))
+				end
+				jfirst_N72885 = false
+				if (not (l_index < l_size)) then
+					break
+				end
+				jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(l_imageArray, l_index))
+				if (jexc ~= 0) then
+					break
+				end
+			end
+		end
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

@@ -1,0 +1,82 @@
+-- jpackage org.allbinary.graphics
+-- jclass CustomGPoint extends GPoint
+-- jfield CustomGPoint cx cy cz
+global CustomGPoint__sinit: integer = 0
+global CustomGPoint__sv_NULL_CUSTOM_POINT: integer = 0
+function CustomGPoint__sget_NULL_CUSTOM_POINT(): integer
+	CustomGPoint__clinit()
+	return CustomGPoint__sv_NULL_CUSTOM_POINT
+end
+function CustomGPoint__sset_NULL_CUSTOM_POINT(v: integer): integer
+	CustomGPoint__clinit()
+	CustomGPoint__sv_NULL_CUSTOM_POINT = v
+	return v
+end
+function CustomGPoint__clinit(): integer
+	if (CustomGPoint__sinit ~= 0) then
+		return 0
+	end
+	CustomGPoint__sinit = 1
+	GPoint__clinit()
+	CustomGPoint__sv_NULL_CUSTOM_POINT = CustomGPoint__new_3(0, 0, 0)
+	return 0
+end
+function CustomGPoint__initFields(this: integer): integer
+	return 0
+end
+function CustomGPoint__s_getInstance_1__pO(p_point: integer): integer
+	CustomGPoint__clinit()
+	local l_point: integer = p_point
+	return CustomGPoint__new_3(jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point))
+end
+function CustomGPoint__s_getInstance3_2__pII(p_x: integer, p_y: integer): integer
+	CustomGPoint__clinit()
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	return CustomGPoint__new_3(l_x, l_y, 3)
+end
+function CustomGPoint__init_3(this: integer, p_x: integer, p_y: integer, p_z: integer): integer
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	local l_z: integer = p_z
+	GPoint__init_3(this, l_x, l_y, l_z)
+	if (jexc ~= 0) then
+		return 0
+	end
+	CustomGPoint__initFields(this)
+	return 0
+end
+function CustomGPoint__new_3(p_x: integer, p_y: integer, p_z: integer): integer
+	CustomGPoint__clinit()
+	local this: integer = jnew(jcid_CustomGPoint, jsize_CustomGPoint)
+	CustomGPoint__init_3(this, p_x, p_y, p_z)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function CustomGPoint__m_setX_1__pI(this: integer, p_x: integer): integer
+	local l_x: integer = p_x
+	CustomGPoint__uset_cx(this, l_x)
+	return 0
+end
+function CustomGPoint__m_getX_0(this: integer): integer
+	return CustomGPoint__uget_cx(this)
+end
+function CustomGPoint__m_setY_1__pI(this: integer, p_y: integer): integer
+	local l_y: integer = p_y
+	CustomGPoint__uset_cy(this, l_y)
+	return 0
+end
+function CustomGPoint__m_getY_0(this: integer): integer
+	return CustomGPoint__uget_cy(this)
+end
+function CustomGPoint__m_setZ_1__pI(this: integer, p_z: integer): integer
+	local l_z: integer = p_z
+	CustomGPoint__uset_cz(this, l_z)
+	return 0
+end
+function CustomGPoint__m_getZ_0(this: integer): integer
+	return CustomGPoint__uget_cz(this)
+end
+

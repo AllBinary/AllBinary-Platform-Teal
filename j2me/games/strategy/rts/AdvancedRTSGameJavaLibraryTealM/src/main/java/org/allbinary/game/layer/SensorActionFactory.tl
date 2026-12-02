@@ -1,0 +1,56 @@
+-- jpackage org.allbinary.game.layer
+-- jclass SensorActionFactory extends Object
+-- jfield SensorActionFactory ATTACK EVADE
+global SensorActionFactory__sinit: integer = 0
+global SensorActionFactory__sv_instance: integer = 0
+function SensorActionFactory__sget_instance(): integer
+	SensorActionFactory__clinit()
+	return SensorActionFactory__sv_instance
+end
+function SensorActionFactory__sset_instance(v: integer): integer
+	SensorActionFactory__clinit()
+	SensorActionFactory__sv_instance = v
+	return v
+end
+function SensorActionFactory__clinit(): integer
+	if (SensorActionFactory__sinit ~= 0) then
+		return 0
+	end
+	SensorActionFactory__sinit = 1
+	Object__clinit()
+	SensorActionFactory__sv_instance = SensorActionFactory__new_0()
+	return 0
+end
+function SensorActionFactory__initFields(this: integer): integer
+	SensorActionFactory__uset_ATTACK(this, SensorAction__new_1(jr_str("Attack")))
+	if (jexc ~= 0) then
+		return 0
+	end
+	SensorActionFactory__uset_EVADE(this, SensorAction__new_1(jr_str("Evade")))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function SensorActionFactory__s_getInstance_0(): integer
+	SensorActionFactory__clinit()
+	return SensorActionFactory__sget_instance()
+end
+function SensorActionFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	SensorActionFactory__initFields(this)
+	return 0
+end
+function SensorActionFactory__new_0(): integer
+	SensorActionFactory__clinit()
+	local this: integer = jnew(jcid_SensorActionFactory, jsize_SensorActionFactory)
+	SensorActionFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+

@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPTeal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPTeal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryTealM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryTealM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryTealM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryTealM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryTealM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryTealM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryTealM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryTealM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryTealM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryTealM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryTealM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryTealM</module>-->
+        <module>../j2me/PCResourceLibraryTealM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryTealM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryTealM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryTealM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryTealM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryTealM</module>
+        -->
+    </modules>
+
+</project>
+

@@ -1,0 +1,63 @@
+-- jpackage org.allbinary.logic.util.event
+-- jclass EventStrings extends Object
+-- jfield EventStrings PERFORMANCE_MESSAGE TOTAL_LISTENERS LISTENER_LABEL FIRE_EVENT
+global EventStrings__sinit: integer = 0
+global EventStrings__sv_instance: integer = 0
+function EventStrings__sget_instance(): integer
+	EventStrings__clinit()
+	return EventStrings__sv_instance
+end
+function EventStrings__sset_instance(v: integer): integer
+	EventStrings__clinit()
+	EventStrings__sv_instance = v
+	return v
+end
+function EventStrings__clinit(): integer
+	if (EventStrings__sinit ~= 0) then
+		return 0
+	end
+	EventStrings__sinit = 1
+	Object__clinit()
+	EventStrings__sv_instance = EventStrings__new_0()
+	return 0
+end
+function EventStrings__initFields(this: integer): integer
+	EventStrings__uset_PERFORMANCE_MESSAGE(this, jr_str("Use Custom onEvent Methods for needed optimization"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	EventStrings__uset_TOTAL_LISTENERS(this, jr_str("Total Listeners: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	EventStrings__uset_LISTENER_LABEL(this, jr_str(" Listener: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	EventStrings__uset_FIRE_EVENT(this, jr_str("fireEvent"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function EventStrings__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return EventStrings__initFields(this)
+end
+function EventStrings__new_0(): integer
+	EventStrings__clinit()
+	local this: integer = jnew(jcid_EventStrings, jsize_EventStrings)
+	EventStrings__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function EventStrings__s_getInstance_0(): integer
+	EventStrings__clinit()
+	return EventStrings__sget_instance()
+end
+

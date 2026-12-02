@@ -1,0 +1,53 @@
+-- jpackage org.allbinary.logic.communication.log.config.type
+-- jclass LogConfigType extends Object
+-- jfield LogConfigType name description
+global LogConfigType__sinit: integer = 0
+function LogConfigType__clinit(): integer
+	if (LogConfigType__sinit ~= 0) then
+		return 0
+	end
+	LogConfigType__sinit = 1
+	Object__clinit()
+	return 0
+end
+function LogConfigType__initFields(this: integer): integer
+	return 0
+end
+function LogConfigType__init_2(this: integer, p_name: integer, p_description: integer): integer
+	local l_name: integer = p_name
+	local l_description: integer = p_description
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	LogConfigType__initFields(this)
+	LogConfigType__uset_name(this, l_name)
+	LogConfigType__uset_description(this, l_description)
+	return 0
+end
+function LogConfigType__new_2(p_name: integer, p_description: integer): integer
+	LogConfigType__clinit()
+	local this: integer = jnew(jcid_LogConfigType, jsize_LogConfigType)
+	LogConfigType__init_2(this, p_name, p_description)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function LogConfigType__m_getName_0(this: integer): integer
+	return LogConfigType__uget_name(this)
+end
+function LogConfigType__m_getDescription_0(this: integer): integer
+	return LogConfigType__uget_description(this)
+end
+function LogConfigType__m_setName_1__pS(this: integer, p_value: integer): integer
+	local l_value: integer = p_value
+	LogConfigType__uset_name(this, l_value)
+	return 0
+end
+function LogConfigType__m_setDescription_1__pS(this: integer, p_value: integer): integer
+	local l_value: integer = p_value
+	LogConfigType__uset_description(this, l_value)
+	return 0
+end
+

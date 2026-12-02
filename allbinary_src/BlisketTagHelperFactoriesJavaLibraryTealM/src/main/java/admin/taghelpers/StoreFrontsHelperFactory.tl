@@ -1,0 +1,59 @@
+-- jpackage admin.taghelpers
+-- jclass StoreFrontsHelperFactory extends TagHelperFactory
+-- jfield StoreFrontsHelperFactory logUtil
+global StoreFrontsHelperFactory__sinit: integer = 0
+function StoreFrontsHelperFactory__clinit(): integer
+	if (StoreFrontsHelperFactory__sinit ~= 0) then
+		return 0
+	end
+	StoreFrontsHelperFactory__sinit = 1
+	TagHelperFactory__clinit()
+	return 0
+end
+function StoreFrontsHelperFactory__initFields(this: integer): integer
+	StoreFrontsHelperFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function StoreFrontsHelperFactory__init_0(this: integer): integer
+	TagHelperFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	StoreFrontsHelperFactory__initFields(this)
+	return 0
+end
+function StoreFrontsHelperFactory__new_0(): integer
+	StoreFrontsHelperFactory__clinit()
+	local this: integer = jnew(jcid_StoreFrontsHelperFactory, jsize_StoreFrontsHelperFactory)
+	StoreFrontsHelperFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function StoreFrontsHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMap: integer, p_pageContext: integer): integer
+	local l_hashMap: integer = p_hashMap
+	local l_pageContext: integer = p_pageContext
+	while true do
+		return StoreFrontsHelper__new_2(l_hashMap, l_pageContext)
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_put_4__hSOSU(StoreFrontsHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(StoreFrontsHelperFactory__uget_commonStrings(this)), l_e)
+			if (jexc ~= 0) then
+				return 0
+			end
+		end
+		return 0
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

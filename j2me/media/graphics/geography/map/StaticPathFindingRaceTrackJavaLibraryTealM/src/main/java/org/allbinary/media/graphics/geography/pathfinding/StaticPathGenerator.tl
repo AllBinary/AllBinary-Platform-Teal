@@ -1,0 +1,194 @@
+-- jpackage org.allbinary.media.graphics.geography.pathfinding
+-- jclass StaticPathGenerator extends Object implements PathGeneratorInterface
+-- jfield StaticPathGenerator logUtil basicArrayListUtil
+global StaticPathGenerator__sinit: integer = 0
+function StaticPathGenerator__clinit(): integer
+	if (StaticPathGenerator__sinit ~= 0) then
+		return 0
+	end
+	StaticPathGenerator__sinit = 1
+	Object__clinit()
+	return 0
+end
+function StaticPathGenerator__initFields(this: integer): integer
+	StaticPathGenerator__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	StaticPathGenerator__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function StaticPathGenerator__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	StaticPathGenerator__initFields(this)
+	PreLogUtil__s_put_3__hSOS(jr_str("Using Static Path Finding"), this, jgetf_CONSTRUCTOR(CommonStrings__s_getInstance_0()))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function StaticPathGenerator__new_0(): integer
+	StaticPathGenerator__clinit()
+	local this: integer = jnew(jcid_StaticPathGenerator, jsize_StaticPathGenerator)
+	StaticPathGenerator__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function StaticPathGenerator__m_init_2__pOI(this: integer, p_geographicMapInterface: integer, p_totalPaths: integer): integer
+	local l_geographicMapInterface: integer = p_geographicMapInterface
+	local l_totalPaths: integer = p_totalPaths
+	return 0
+end
+function StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO(this: integer, p_geographicMapCellPositionFactory: integer, p_pathList: integer): integer
+	local l_geographicMapCellPositionFactory: integer = p_geographicMapCellPositionFactory
+	local l_pathList: integer = p_pathList
+	local l_list: integer = BasicArrayListD__new_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_size: integer = jm_size_0(l_pathList)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_basicGeographicMapCellPosition: integer = 0
+	local l_geographicMapCellPosition: integer = 0
+	do
+		local l_index: integer = 0
+		local jfirst_N71604: boolean = true
+		while true do
+			if (not jfirst_N71604) then
+				l_index = ji((l_index + 1))
+			end
+			jfirst_N71604 = false
+			if (not (l_index < l_size)) then
+				break
+			end
+			l_basicGeographicMapCellPosition = jm_get_1__hI(l_pathList, l_index)
+			if (jexc ~= 0) then
+				break
+			end
+			l_geographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition))
+			if (jexc ~= 0) then
+				break
+			end
+			jm_add_1__hO(l_list, l_geographicMapCellPosition)
+			if (jexc ~= 0) then
+				break
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_list
+end
+function StaticPathGenerator__m_createList_4__pOOOI(this: integer, p_geographicMapInterface: integer, p_geographicMapCellHistory: integer, p_pathFindingInfo: integer, p_totalPaths: integer): integer
+	local l_geographicMapInterface: integer = p_geographicMapInterface
+	local l_geographicMapCellHistory: integer = p_geographicMapCellHistory
+	local l_pathFindingInfo: integer = p_pathFindingInfo
+	local l_totalPaths: integer = p_totalPaths
+	local l_commonStrings: integer = CommonStrings__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	while true do
+		local l_pathCacheFactory: integer = PathCacheFactory__s_getInstance_0()
+		if (jexc ~= 0) then
+			break
+		end
+		local l_mapIdInteger: integer = jm_getDataId_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))
+		if (jexc ~= 0) then
+			break
+		end
+		local l_list: integer = jm_getOrCreate_1__hO(l_pathCacheFactory, l_mapIdInteger)
+		if (jexc ~= 0) then
+			break
+		end
+		if (l_list == jm_getImmutableInstance_0(StaticPathGenerator__uget_basicArrayListUtil(this))) then
+			l_list = BasicArrayListD__new_0()
+			if (jexc ~= 0) then
+				break
+			end
+			local l_smallIntegerSingletonFactory: integer = SmallIntegerSingletonFactory__s_getInstance_0()
+			if (jexc ~= 0) then
+				break
+			end
+			local l_geographicMapCellPositionFactory: integer = jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface)
+			if (jexc ~= 0) then
+				break
+			end
+			local l_id: integer = ji((jgetf_OFFSET(PathData__s_getInstance_0()) + jm_intValue_0(l_mapIdInteger)))
+			if (jexc ~= 0) then
+				break
+			end
+			local l_basicList: integer = jm_getOrCreate_1__hU(l_pathCacheFactory, jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
+			if (jexc ~= 0) then
+				break
+			end
+			local l_size: integer = jm_size_0(l_basicList)
+			if (jexc ~= 0) then
+				break
+			end
+			local l_pathList: integer = 0
+			do
+				local l_index: integer = 0
+				local jfirst_N72558: boolean = true
+				while true do
+					if (not jfirst_N72558) then
+						l_index = ji((l_index + 1))
+					end
+					jfirst_N72558 = false
+					if (not (l_index < l_size)) then
+						break
+					end
+					l_pathList = jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index))
+					if (jexc ~= 0) then
+						break
+					end
+					jm_add_1__hO(l_list, l_pathList)
+					if (jexc ~= 0) then
+						break
+					end
+				end
+			end
+			if (jexc ~= 0) then
+				break
+			end
+			jm_add_2__hOO(l_pathCacheFactory, l_mapIdInteger, l_list)
+			if (jexc ~= 0) then
+				break
+			end
+			jm_remove_1__hU(l_pathCacheFactory, jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Using Cached Path(s): ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings))
+		if (jexc ~= 0) then
+			break
+		end
+		return l_list
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		jm_put_4__hSOSU(StaticPathGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+		return BasicArrayListD__new_0()
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

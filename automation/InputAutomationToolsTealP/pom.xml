@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsTeal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsTeal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryTealM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryTealM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryTealM</module>
+
+        <module>../../graphics/ColorJavaLibraryTealM</module>
+        <module>../../graphics/ImageJavaLibraryTealM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryTealM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryTealM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryTealM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryTealM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryTealM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryTealM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryTealM</module>
+        <module>../InputAutomationJavaLibraryTealM</module>
+
+        <module>../InputAutomationJavaApplicationTealM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryTealM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryTealM</module>
+    </modules>
+
+</project>
+

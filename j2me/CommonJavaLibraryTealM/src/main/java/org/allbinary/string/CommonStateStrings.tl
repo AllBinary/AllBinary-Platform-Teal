@@ -1,0 +1,95 @@
+-- jpackage org.allbinary.string
+-- jclass CommonStateStrings extends Object
+-- jfield CommonStateStrings CONTEXT FINISH CREATE START RESTART RESUME PAUSE STOP DESTROY BIND ON_SAVE_INSTANCE_STATE ON_START_COMMAND
+global CommonStateStrings__sinit: integer = 0
+global CommonStateStrings__sv_instance: integer = 0
+function CommonStateStrings__sget_instance(): integer
+	CommonStateStrings__clinit()
+	return CommonStateStrings__sv_instance
+end
+function CommonStateStrings__sset_instance(v: integer): integer
+	CommonStateStrings__clinit()
+	CommonStateStrings__sv_instance = v
+	return v
+end
+function CommonStateStrings__clinit(): integer
+	if (CommonStateStrings__sinit ~= 0) then
+		return 0
+	end
+	CommonStateStrings__sinit = 1
+	Object__clinit()
+	CommonStateStrings__sv_instance = CommonStateStrings__new_0()
+	return 0
+end
+function CommonStateStrings__initFields(this: integer): integer
+	CommonStateStrings__uset_CONTEXT(this, jr_str("Context: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_FINISH(this, jr_str("finish"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_CREATE(this, jr_str("onCreate"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_START(this, jr_str("onStart"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_RESTART(this, jr_str("onRestart"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_RESUME(this, jr_str("onResume"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_PAUSE(this, jr_str("onPause"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_STOP(this, jr_str("onStop"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_DESTROY(this, jr_str("onDestroy"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_BIND(this, jr_str("onBind"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_ON_SAVE_INSTANCE_STATE(this, jr_str("onSaveInstanceState"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	CommonStateStrings__uset_ON_START_COMMAND(this, jr_str("onStartCommand"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function CommonStateStrings__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return CommonStateStrings__initFields(this)
+end
+function CommonStateStrings__new_0(): integer
+	CommonStateStrings__clinit()
+	local this: integer = jnew(jcid_CommonStateStrings, jsize_CommonStateStrings)
+	CommonStateStrings__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function CommonStateStrings__s_getInstance_0(): integer
+	CommonStateStrings__clinit()
+	return CommonStateStrings__sget_instance()
+end
+

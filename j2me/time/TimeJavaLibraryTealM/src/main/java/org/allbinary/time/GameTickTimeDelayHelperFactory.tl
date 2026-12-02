@@ -1,0 +1,47 @@
+-- jpackage org.allbinary.time
+-- jclass GameTickTimeDelayHelperFactory extends Object
+global GameTickTimeDelayHelperFactory__sinit: integer = 0
+global GameTickTimeDelayHelperFactory__sv_instance: integer = 0
+function GameTickTimeDelayHelperFactory__sget_instance(): integer
+	GameTickTimeDelayHelperFactory__clinit()
+	return GameTickTimeDelayHelperFactory__sv_instance
+end
+function GameTickTimeDelayHelperFactory__sset_instance(v: integer): integer
+	GameTickTimeDelayHelperFactory__clinit()
+	GameTickTimeDelayHelperFactory__sv_instance = v
+	return v
+end
+function GameTickTimeDelayHelperFactory__clinit(): integer
+	if (GameTickTimeDelayHelperFactory__sinit ~= 0) then
+		return 0
+	end
+	GameTickTimeDelayHelperFactory__sinit = 1
+	Object__clinit()
+	GameTickTimeDelayHelperFactory__sv_instance = GameTickTimeDelayHelper__new_1((-1))
+	return 0
+end
+function GameTickTimeDelayHelperFactory__initFields(this: integer): integer
+	return 0
+end
+function GameTickTimeDelayHelperFactory__s_getInstance_0(): integer
+	GameTickTimeDelayHelperFactory__clinit()
+	return GameTickTimeDelayHelperFactory__sget_instance()
+end
+function GameTickTimeDelayHelperFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	GameTickTimeDelayHelperFactory__initFields(this)
+	return 0
+end
+function GameTickTimeDelayHelperFactory__new_0(): integer
+	GameTickTimeDelayHelperFactory__clinit()
+	local this: integer = jnew(jcid_GameTickTimeDelayHelperFactory, jsize_GameTickTimeDelayHelperFactory)
+	GameTickTimeDelayHelperFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+

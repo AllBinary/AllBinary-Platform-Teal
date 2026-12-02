@@ -1,0 +1,78 @@
+-- jpackage org.allbinary.game.configuration
+-- jclass GameOptionsFormFactory extends Object
+-- jfield GameOptionsFormFactory logUtil
+global GameOptionsFormFactory__sinit: integer = 0
+global GameOptionsFormFactory__sv_instance: integer = 0
+function GameOptionsFormFactory__sget_instance(): integer
+	GameOptionsFormFactory__clinit()
+	return GameOptionsFormFactory__sv_instance
+end
+function GameOptionsFormFactory__sset_instance(v: integer): integer
+	GameOptionsFormFactory__clinit()
+	GameOptionsFormFactory__sv_instance = v
+	return v
+end
+function GameOptionsFormFactory__clinit(): integer
+	if (GameOptionsFormFactory__sinit ~= 0) then
+		return 0
+	end
+	GameOptionsFormFactory__sinit = 1
+	Object__clinit()
+	GameOptionsFormFactory__sv_instance = GameOptionsFormFactory__new_0()
+	return 0
+end
+function GameOptionsFormFactory__initFields(this: integer): integer
+	GameOptionsFormFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function GameOptionsFormFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	GameOptionsFormFactory__initFields(this)
+	return 0
+end
+function GameOptionsFormFactory__new_0(): integer
+	GameOptionsFormFactory__clinit()
+	local this: integer = jnew(jcid_GameOptionsFormFactory, jsize_GameOptionsFormFactory)
+	GameOptionsFormFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function GameOptionsFormFactory__s_getInstance_0(): integer
+	GameOptionsFormFactory__clinit()
+	return GameOptionsFormFactory__sget_instance()
+end
+function GameOptionsFormFactory__m_init_4__pOSOO(this: integer, p_commandListener: integer, p_title: integer, p_backgrounBasicColor: integer, p_foregroundBasicColor: integer): integer
+	local l_commandListener: integer = p_commandListener
+	local l_title: integer = p_title
+	local l_backgrounBasicColor: integer = p_backgrounBasicColor
+	local l_foregroundBasicColor: integer = p_foregroundBasicColor
+	while true do
+		return GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		local l_commonStrings: integer = CommonStrings__s_getInstance_0()
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_put_4__hSOSU(GameOptionsFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+		return CommandForm__s_getNullCommandForm_0()
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

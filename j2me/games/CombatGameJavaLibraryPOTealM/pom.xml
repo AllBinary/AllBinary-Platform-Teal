@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMTeal</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMTeal</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryTealM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryTealM</module>
+
+        <module>../../../physics/MovementJavaLibraryTealM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryTealM</module>
+        <module>../../games/PickupGameJavaLibraryTealM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryTealM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryTealM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryTealM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryTealM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryTealM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryTealM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryTealM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryTealM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryTealM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryTealM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryTealM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryTealM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryTealM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryTealM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryTealM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryTealM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryTealM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryTealM</module>
+        <module>../../games/CollisionLibraryTealM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryTealM</module>
+
+        <module>../../games/PickupLayerJavaLibraryTealM</module>
+
+        <module>../../games/DamageGameJavaLibraryTealM</module>
+        <module>../../games/DropJavaLibraryTealM</module>
+        <module>../../games/WeaponLayerJavaLibraryTealM</module>
+
+        <module>../../games/CombatGameJavaLibraryTealM</module>
+        <module>../../games/LifeJavaLibraryTealM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryTealM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryTealM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryTealM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryTealM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryTealM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryTealM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryTealM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryTealM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackTealP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workteal/j2me/games/strategy/rts/RTSGameJavaLibraryTealP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryTealP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryTealM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryTealM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryTealM</module>
+
+        <module>../../input/TrackingEventJavaLibraryTealM</module>
+        <module>../../../game/behavior/BehaviorLibraryTealP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryTealP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryTealM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryTealM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryTealM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryTealM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

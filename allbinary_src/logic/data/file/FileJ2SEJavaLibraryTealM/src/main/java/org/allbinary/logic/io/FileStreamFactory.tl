@@ -1,0 +1,106 @@
+-- jpackage org.allbinary.logic.io
+-- jclass FileStreamFactory extends Object
+global FileStreamFactory__sinit: integer = 0
+global FileStreamFactory__sv_SINGLETON: integer = 0
+function FileStreamFactory__sget_SINGLETON(): integer
+	FileStreamFactory__clinit()
+	return FileStreamFactory__sv_SINGLETON
+end
+function FileStreamFactory__sset_SINGLETON(v: integer): integer
+	FileStreamFactory__clinit()
+	FileStreamFactory__sv_SINGLETON = v
+	return v
+end
+function FileStreamFactory__clinit(): integer
+	if (FileStreamFactory__sinit ~= 0) then
+		return 0
+	end
+	FileStreamFactory__sinit = 1
+	Object__clinit()
+	FileStreamFactory__sv_SINGLETON = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+	return 0
+end
+function FileStreamFactory__initFields(this: integer): integer
+	return 0
+end
+function FileStreamFactory__s_getInstance_0(): integer
+	FileStreamFactory__clinit()
+	if (FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+		FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_0())
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	return FileStreamFactory__sget_SINGLETON()
+end
+function FileStreamFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	FileStreamFactory__initFields(this)
+	return 0
+end
+function FileStreamFactory__new_0(): integer
+	FileStreamFactory__clinit()
+	local this: integer = jnew(jcid_FileStreamFactory, jsize_FileStreamFactory)
+	FileStreamFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function FileStreamFactory__m_getFileInputStreamInstance_2__pSS(this: integer, p_path: integer, p_fileName: integer): integer
+	local l_path: integer = p_path
+	local l_fileName: integer = p_fileName
+	local l_FILEABPATH: integer = AbPath__new_2(l_path, l_fileName)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_file: integer = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+end
+function FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this: integer, p_path: integer, p_fileName: integer): integer
+	local l_path: integer = p_path
+	local l_fileName: integer = p_fileName
+	local l_FILEABPATH: integer = AbPath__new_2(l_path, l_fileName)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_file: integer = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+	if (jexc ~= 0) then
+		return 0
+	end
+	if jt(jm_exists_0(l_file)) then
+		jm_delete_0(l_file)
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_createNewFile_0(l_file)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+end
+function FileStreamFactory__m_delete_2__pSS(this: integer, p_path: integer, p_fileName: integer): integer
+	local l_path: integer = p_path
+	local l_fileName: integer = p_fileName
+	local l_FILEABPATH: integer = AbPath__new_2(l_path, l_fileName)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_file: integer = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_delete_0(l_file)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

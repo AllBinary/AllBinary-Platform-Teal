@@ -1,0 +1,73 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPlatformWithIntegrationPOMTeal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPlatformWithIntegrationPOMTeal</name>
+    <url>http://www.allbinary.com/</url>
+    
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../AllBinary-Platform-Integration</module>
+        
+<!--        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEBasePlatformJavaLibraryTealM</module>-->
+        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEPlatformJavaLibraryTealM</module>
+        
+        <module>../j2me/FullScreenJavaLibraryTealM</module>
+
+        <module>../j2me/SWTToJ2MELibraryTealM</module>
+        
+        <module>../j2me/media/graphics/ImageCacheOpenGLESJavaLibraryTealM</module>
+        <module>../graphics/opengl/Min3dForNullJavaLibraryTealM</module>
+        <module>../graphics/opengl/OpenGLESFileConfigurationJavaLibraryTealM</module>
+        <module>../graphics/opengl/OpenGLESJavaLibraryTealM</module>
+        <module>../j2me/media/graphics/animation/vector/SVGToAllBinaryJavaLibraryTealM</module>
+        <module>../j2me/media/graphics/animation/image/ImageSwtJ2SEJavaLibraryTealM</module>
+
+        <module>../j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryTealM</module>        
+        <module>../j2me/media/graphics/geography/map/GeographicMapLibraryTealM</module>
+        <module>../j2me/media/graphics/geography/GeographicPathFindingLibraryTealM</module>
+        <module>../j2me/media/graphics/geography/map/RaceTrackGeographicMapLibraryTealM</module>
+        <module>../j2me/media/graphics/geography/map/BasicTopViewGeographicMapJavaLibraryTealM</module>
+        <module>../j2me/games/arcade/platformer/TopViewGameBehaviorJavaLibraryTealM</module>
+
+        <module>../j2me/games/GameJ2MEOptionalLibraryPOTealM</module>
+
+        <module>../j2me/media/graphics/geography/map/GraphTealP</module>
+        <module>../j2me/games/strategy/rts/RTSGameJavaLibraryTealP</module>
+        
+        <!--<module>../j2me/android/AllBinaryPlatformAndroidLibraryPOTealM</module>-->
+
+    </modules>
+
+    <dependencies>
+        
+    </dependencies>
+
+</project>
+

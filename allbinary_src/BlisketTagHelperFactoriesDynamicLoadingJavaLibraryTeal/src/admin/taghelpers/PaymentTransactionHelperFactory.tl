@@ -1,0 +1,59 @@
+-- jpackage admin.taghelpers
+-- jclass PaymentTransactionHelperFactory extends Object implements TagHelperFactoryInterface
+global PaymentTransactionHelperFactory__sinit: integer = 0
+global PaymentTransactionHelperFactory__sv_CLASSNAME: integer = 0
+function PaymentTransactionHelperFactory__sget_CLASSNAME(): integer
+	PaymentTransactionHelperFactory__clinit()
+	return PaymentTransactionHelperFactory__sv_CLASSNAME
+end
+function PaymentTransactionHelperFactory__sset_CLASSNAME(v: integer): integer
+	PaymentTransactionHelperFactory__clinit()
+	PaymentTransactionHelperFactory__sv_CLASSNAME = v
+	return v
+end
+global PaymentTransactionHelperFactory__sv_FACTORYNAME: integer = 0
+function PaymentTransactionHelperFactory__sget_FACTORYNAME(): integer
+	PaymentTransactionHelperFactory__clinit()
+	return PaymentTransactionHelperFactory__sv_FACTORYNAME
+end
+function PaymentTransactionHelperFactory__sset_FACTORYNAME(v: integer): integer
+	PaymentTransactionHelperFactory__clinit()
+	PaymentTransactionHelperFactory__sv_FACTORYNAME = v
+	return v
+end
+function PaymentTransactionHelperFactory__clinit(): integer
+	if (PaymentTransactionHelperFactory__sinit ~= 0) then
+		return 0
+	end
+	PaymentTransactionHelperFactory__sinit = 1
+	Object__clinit()
+	PaymentTransactionHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.PaymentTransactionHelper")
+	PaymentTransactionHelperFactory__sv_FACTORYNAME = jr_str("PaymentTransactionFactory")
+	return 0
+end
+function PaymentTransactionHelperFactory__initFields(this: integer): integer
+	return 0
+end
+function PaymentTransactionHelperFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	PaymentTransactionHelperFactory__initFields(this)
+	return 0
+end
+function PaymentTransactionHelperFactory__new_0(): integer
+	PaymentTransactionHelperFactory__clinit()
+	local this: integer = jnew(jcid_PaymentTransactionHelperFactory, jsize_PaymentTransactionHelperFactory)
+	PaymentTransactionHelperFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function PaymentTransactionHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMap: integer, p_pageContext: integer): integer
+	local l_hashMap: integer = p_hashMap
+	local l_pageContext: integer = p_pageContext
+	return HelperFactory__s_getInstance_4__hSSOO(PaymentTransactionHelperFactory__uget_FACTORYNAME(this), PaymentTransactionHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+end
+

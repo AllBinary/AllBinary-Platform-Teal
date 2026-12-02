@@ -1,0 +1,59 @@
+-- jpackage admin.taghelpers
+-- jclass CategoryHelperFactory extends Object implements TagHelperFactoryInterface
+global CategoryHelperFactory__sinit: integer = 0
+global CategoryHelperFactory__sv_CLASSNAME: integer = 0
+function CategoryHelperFactory__sget_CLASSNAME(): integer
+	CategoryHelperFactory__clinit()
+	return CategoryHelperFactory__sv_CLASSNAME
+end
+function CategoryHelperFactory__sset_CLASSNAME(v: integer): integer
+	CategoryHelperFactory__clinit()
+	CategoryHelperFactory__sv_CLASSNAME = v
+	return v
+end
+global CategoryHelperFactory__sv_FACTORYNAME: integer = 0
+function CategoryHelperFactory__sget_FACTORYNAME(): integer
+	CategoryHelperFactory__clinit()
+	return CategoryHelperFactory__sv_FACTORYNAME
+end
+function CategoryHelperFactory__sset_FACTORYNAME(v: integer): integer
+	CategoryHelperFactory__clinit()
+	CategoryHelperFactory__sv_FACTORYNAME = v
+	return v
+end
+function CategoryHelperFactory__clinit(): integer
+	if (CategoryHelperFactory__sinit ~= 0) then
+		return 0
+	end
+	CategoryHelperFactory__sinit = 1
+	Object__clinit()
+	CategoryHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.CategoryHelper")
+	CategoryHelperFactory__sv_FACTORYNAME = jr_str("CategoryHelperFactory")
+	return 0
+end
+function CategoryHelperFactory__initFields(this: integer): integer
+	return 0
+end
+function CategoryHelperFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	CategoryHelperFactory__initFields(this)
+	return 0
+end
+function CategoryHelperFactory__new_0(): integer
+	CategoryHelperFactory__clinit()
+	local this: integer = jnew(jcid_CategoryHelperFactory, jsize_CategoryHelperFactory)
+	CategoryHelperFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function CategoryHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMap: integer, p_pageContext: integer): integer
+	local l_hashMap: integer = p_hashMap
+	local l_pageContext: integer = p_pageContext
+	return HelperFactory__s_getInstance_4__hSSOO(CategoryHelperFactory__uget_FACTORYNAME(this), CategoryHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+end
+

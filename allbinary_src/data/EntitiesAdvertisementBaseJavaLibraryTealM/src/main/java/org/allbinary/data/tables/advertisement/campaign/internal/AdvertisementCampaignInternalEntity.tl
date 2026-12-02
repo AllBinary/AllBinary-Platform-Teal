@@ -1,0 +1,208 @@
+-- jpackage org.allbinary.data.tables.advertisement.campaign.internal
+-- jclass AdvertisementCampaignInternalEntity extends AbSqlBean implements AdvertisementCampaignInternalEntityInterface
+-- jfield AdvertisementCampaignInternalEntity logUtil tableName
+global AdvertisementCampaignInternalEntity__sinit: integer = 0
+function AdvertisementCampaignInternalEntity__clinit(): integer
+	if (AdvertisementCampaignInternalEntity__sinit ~= 0) then
+		return 0
+	end
+	AdvertisementCampaignInternalEntity__sinit = 1
+	AbSqlBean__clinit()
+	return 0
+end
+function AdvertisementCampaignInternalEntity__initFields(this: integer): integer
+	AdvertisementCampaignInternalEntity__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	AdvertisementCampaignInternalEntity__uset_tableName(this, jr_str("adCampaignInternal"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function AdvertisementCampaignInternalEntity__init_0(this: integer): integer
+	AbSqlBean__init_1(this, UserDbInitInfo__new_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	AdvertisementCampaignInternalEntity__initFields(this)
+	jm_setTableName_1__hS(this, AdvertisementCampaignInternalEntity__uget_tableName(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function AdvertisementCampaignInternalEntity__new_0(): integer
+	AdvertisementCampaignInternalEntity__clinit()
+	local this: integer = jnew(jcid_AdvertisementCampaignInternalEntity, jsize_AdvertisementCampaignInternalEntity)
+	AdvertisementCampaignInternalEntity__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function AdvertisementCampaignInternalEntity__m_delete_1__pS(this: integer, p_value: integer): integer
+	local l_value: integer = p_value
+	while true do
+		AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
+		if (jexc ~= 0) then
+			break
+		end
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_putF_3__hSOS(AdvertisementCampaignInternalEntity__uget_logUtil(this), jgetf_SUCCESS(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementCampaignInternalEntity__uget_commonStrings(this)))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		break
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_put_4__hSOSU(AdvertisementCampaignInternalEntity__uget_logUtil(this), jgetf_FAILURE(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), l_e)
+			if (jexc ~= 0) then
+				return 0
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(this: integer, p_storeName: integer): integer
+	local l_storeName: integer = p_storeName
+	local l_keysAndValues: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_put_2__hSS(l_keysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), l_storeName)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_hashMapVector: integer = AbSqlBean__m_getRows_1__hO(this, l_keysAndValues)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_vector: integer = BasicArrayListD__new_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_size: integer = jm_size_0(l_hashMapVector)
+	if (jexc ~= 0) then
+		return 0
+	end
+	do
+		local l_index: integer = 0
+		local jfirst_N74279: boolean = true
+		while true do
+			if (not jfirst_N74279) then
+				l_index = ji((l_index + 1))
+			end
+			jfirst_N74279 = false
+			if (not (l_index < l_size)) then
+				break
+			end
+			local l_hashMap: integer = jm_get_1__hI(l_hashMapVector, l_index)
+			if (jexc ~= 0) then
+				break
+			end
+			if (l_hashMap ~= 0) then
+				jm_add_1__hO(l_vector, AdvertisementCampaign__new_1(l_hashMap))
+				if (jexc ~= 0) then
+					break
+				end
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return AdvertisementCampaigns__new_1(l_vector)
+end
+function AdvertisementCampaignInternalEntity__m_get_2__pSS(this: integer, p_storeName: integer, p_name: integer): integer
+	local l_storeName: integer = p_storeName
+	local l_name: integer = p_name
+	local l_keysAndValues: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_put_2__hSS(l_keysAndValues, jgetf_NAME(StoreFrontData__s_getInstance_0()), l_storeName)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_put_2__hSS(l_keysAndValues, jgetf_NAME(AdvertisementCampaignData__s_getInstance_0()), l_name)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_hashMap: integer = AbSqlBean__m_getRow_1__hO(this, l_keysAndValues)
+	if (jexc ~= 0) then
+		return 0
+	end
+	if (l_hashMap ~= 0) then
+		return AdvertisementCampaign__new_1(l_hashMap)
+	else
+		return 0
+	end
+	return 0
+end
+function AdvertisementCampaignInternalEntity__m_update_1__pO(this: integer, p_updatedValues: integer): integer
+	local l_updatedValues: integer = p_updatedValues
+	AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0())), jm_get_1__hS(l_updatedValues, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0()))), l_updatedValues)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function AdvertisementCampaignInternalEntity__m_createTableStatement_0(this: integer): integer
+	local l_entryData: integer = jm_getInstance_0(EntryData__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_advertisementCampaignData: integer = AdvertisementCampaignData__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_stringBuffer: integer = StringMaker__new_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(AdvertisementCampaignInternalEntity__uget_sqlStrings(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_append_1__hS(l_stringBuffer, jgetf_START(AdvertisementCampaignInternalEntity__uget_sqlStrings(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_ID(l_entryData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(AdvertisementCampaignInternalEntity__uget_sqlTypeStrings(this))), jgetf_NAME(StoreFrontData__s_getInstance_0())), jgetf_MAX_CHAR_COLUMN_NOT_NULL(AdvertisementCampaignInternalEntity__uget_sqlTypeStrings(this))), jgetf_NAME(l_advertisementCampaignData)), jgetf_MAX_CHAR_COLUMN_NOT_NULL(AdvertisementCampaignInternalEntity__uget_sqlTypeStrings(this))), jgetf_DESCRIPTION(l_advertisementCampaignData)), jgetf_MAX_CHAR_COLUMN_NOT_NULL(AdvertisementCampaignInternalEntity__uget_sqlTypeStrings(this))), jgetf_CONFIG(l_advertisementCampaignData)), jgetf_BLOB_NOT_NULL(AdvertisementCampaignInternalEntity__uget_sqlTypeStrings(this))), jgetf_START(TimeData__s_getInstance_0())), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(AdvertisementCampaignInternalEntity__uget_sqlTypeStrings(this))), jgetf_END(TimeData__s_getInstance_0())), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(AdvertisementCampaignInternalEntity__uget_sqlTypeStrings(this))), jgetf_TIMECREATED(l_entryData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(AdvertisementCampaignInternalEntity__uget_sqlTypeStrings(this))), jgetf_LASTMODIFIED(l_entryData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(AdvertisementCampaignInternalEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(AdvertisementCampaignInternalEntity__uget_sqlStrings(this))), jgetf_ID(l_entryData)), jgetf_END(AdvertisementCampaignInternalEntity__uget_sqlStrings(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return jm_toString_0(l_stringBuffer)
+end
+function AdvertisementCampaignInternalEntity__m_createTable_0(this: integer): integer
+	local l_returnStr: integer = AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_returnStr
+end
+function AdvertisementCampaignInternalEntity__m_dropTable_0(this: integer): integer
+	return AbSqlBean__m_dropTable_0(this)
+end
+function AdvertisementCampaignInternalEntity__m_insert_1__pO(this: integer, p_values: integer): integer
+	local l_values: integer = p_values
+	AbSqlBean__m_insert_1__hO(this, l_values)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

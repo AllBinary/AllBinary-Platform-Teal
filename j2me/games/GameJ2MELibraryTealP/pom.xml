@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMTeal</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMTeal</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryTealM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryTealM</module>
+        <!--
+        <module>../../../../working_thirdpartyteal/security/BouncyCastleDESJavaLibraryTealM</module>
+        <module>../../../../working_thirdpartyteal/communication/XmlRpc/XmlRpcJavaLibraryTealM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryTealM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryTealM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryTealM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryTealM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryTealM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryTealM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryTealM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryTealM</module>
+
+        <module>../../DebugJavaLibraryTealM</module>             
+        <module>../../ResourceLibraryTealM</module>
+        <module>../../ResourceJ2MEJavaLibraryTealM</module>
+        <!--<module>../../AndroidResourceLibraryTealM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryTealM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryTealM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryTealM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryTealM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryTealM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryTealM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryTealM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryTealM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryTealM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryTealM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryTealM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryTealM</module>
+
+        <module>../../games/GameInputLibraryTealM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryTealM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryTealM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryTealM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryTealM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryTealM</module>   
+        <module>../../games/GameConfigurationJavaLibraryTealM</module>
+
+        <module>../../games/GameIntermissionLibraryTealM</module>
+
+        <module>../../GroupLibraryTealM</module>
+
+        <module>../../input/NoSensorJavaLibraryTealM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryTealM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryTealM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryTealM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryTealM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryTealM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryTealM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryTealM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryTealM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryTealM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryTealM</module>
+        <module>../../input/MotionGestureJavaLibraryTealM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryTealM</module>
+
+        <module>../../games/GameInputPersistanceLibraryTealM</module>
+        <module>../../games/GameInputNoPersistanceLibraryTealM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryTealM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryTealM</module>
+        <module>../../input/NoGyroSensorJavaLibraryTealM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryTealM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryTealM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryTealM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryTealM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryTealM</module>
+        <module>../../media/sound/SoundJ2MELibraryTealM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryTealM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryTealM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryTealM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryTealM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryTealM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryTealM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryTealM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryTealM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryTealM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryTealM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryTealM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryTealM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryTealM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryTealM</module>
+        <module>../../games/GameResourceJavaLibraryTealM</module>
+        <module>../../games/GameSoundsJavaLibraryTealM</module>
+
+        <module>../../input/TouchInputLibraryTealP</module>
+
+        <module>../../media/MediaDataTealM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryTealM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryTealM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryTealM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryTealM</module>
+
+        <module>../../FullScreenNoneJavaLibraryTealM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryTealM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryTealM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryTealM</module>
+
+        <module>../../lib/TrigJ2MELibraryTealM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryTealM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryTealM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryTealM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryTealM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryTealM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryTealM</module>
+
+        <module>../GameNotificationJavaLibraryTealM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryTealM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryTealM</module>
+        <module>../SWTJavaLibraryTealM</module>
+        <module>../GameJ2MELibraryTealM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOTealM</module>
+        -->
+    
+    </modules>
+
+</project>
+

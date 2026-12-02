@@ -1,0 +1,239 @@
+-- jpackage org.allbinary.logic.visual.transform
+-- jclass TransformFactory extends Object
+-- jfield TransformFactory logUtil commonStrings
+global TransformFactory__sinit: integer = 0
+global TransformFactory__sv_instance: integer = 0
+function TransformFactory__sget_instance(): integer
+	TransformFactory__clinit()
+	return TransformFactory__sv_instance
+end
+function TransformFactory__sset_instance(v: integer): integer
+	TransformFactory__clinit()
+	TransformFactory__sv_instance = v
+	return v
+end
+function TransformFactory__clinit(): integer
+	if (TransformFactory__sinit ~= 0) then
+		return 0
+	end
+	TransformFactory__sinit = 1
+	Object__clinit()
+	TransformFactory__sv_instance = TransformFactory__new_0()
+	return 0
+end
+function TransformFactory__initFields(this: integer): integer
+	TransformFactory__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	TransformFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TransformFactory__s_getInstance_0(): integer
+	TransformFactory__clinit()
+	return TransformFactory__sget_instance()
+end
+function TransformFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	TransformFactory__initFields(this)
+	return 0
+end
+function TransformFactory__new_0(): integer
+	TransformFactory__clinit()
+	local this: integer = jnew(jcid_TransformFactory, jsize_TransformFactory)
+	TransformFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function TransformFactory__m_getInstance_3__pOSO(this: integer, p_abeClientInformation: integer, p_viewName: integer, p_ownerTransformInfoInterface: integer): integer
+	local l_abeClientInformation: integer = p_abeClientInformation
+	local l_viewName: integer = p_viewName
+	local l_ownerTransformInfoInterface: integer = p_ownerTransformInfoInterface
+	while true do
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Creating Transform: "), l_viewName), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		local l_ownerTransformInfoHttpInterface: integer = l_ownerTransformInfoInterface
+		local l_transformInfoEntity: integer = TransformInfoEntityBuilder__s_getInstance_0()
+		if (jexc ~= 0) then
+			break
+		end
+		local l_transformInfoInterface: integer = jm_get_3__hSUU(l_transformInfoEntity, l_viewName, jm_getPropertiesHashMap_0(l_ownerTransformInfoHttpInterface), jm_getPageContext_0(l_ownerTransformInfoHttpInterface))
+		if (jexc ~= 0) then
+			break
+		end
+		if (l_transformInfoInterface == 0) then
+			jthrow(Exception__new_1(jr_concat(jr_str("No Such View In DB: "), l_viewName)))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		jm_setChild_0(l_transformInfoInterface)
+		if (jexc ~= 0) then
+			break
+		end
+		local l_anyType: integer = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+		if (jexc ~= 0) then
+			break
+		end
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Created Transform: "), l_viewName), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		return l_anyType
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_put_4__hSOSU(TransformFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)), l_e)
+			if (jexc ~= 0) then
+				return 0
+			end
+		end
+		jthrow(l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TransformFactory__m_getInstance_3__pOOO(this: integer, p_abeClientInformation: integer, p_propertiesHashMap: integer, p_pageContext: integer): integer
+	local l_abeClientInformation: integer = p_abeClientInformation
+	local l_propertiesHashMap: integer = p_propertiesHashMap
+	local l_pageContext: integer = p_pageContext
+	while true do
+		local l_transformInfoData: integer = TransformInfoData__s_getInstance_0()
+		if (jexc ~= 0) then
+			break
+		end
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Creating Transform: "), jr_strOf(jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		local l_transformInfoEntity: integer = TransformInfoEntityBuilder__s_getInstance_0()
+		if (jexc ~= 0) then
+			break
+		end
+		local l_transformInfoInterface: integer = jm_get_3__hOOO(l_transformInfoEntity, jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)), l_propertiesHashMap, l_pageContext)
+		if (jexc ~= 0) then
+			break
+		end
+		if (l_transformInfoInterface ~= 0) then
+			jm_override_1__hO(l_transformInfoInterface, l_propertiesHashMap)
+			if (jexc ~= 0) then
+				break
+			end
+		else
+			l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext)
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		local l_anyType: integer = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+		if (jexc ~= 0) then
+			break
+		end
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Created Transform: "), jr_strOf(jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(l_transformInfoData)))), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		return l_anyType
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+			local l_stringBuffer: integer = StringMaker__new_0()
+			if (jexc ~= 0) then
+				return 0
+			end
+			jm_append_1__hS(l_stringBuffer, jr_str("Failed To Get Instance: "))
+			if (jexc ~= 0) then
+				return 0
+			end
+			jm_append_1(l_stringBuffer, jr_strOf(jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(TransformInfoData__s_getInstance_0()))))
+			if (jexc ~= 0) then
+				return 0
+			end
+			jm_append_1__hS(l_stringBuffer, jr_str("->TransformFactory"))
+			if (jexc ~= 0) then
+				return 0
+			end
+			jm_put_4__hSOSU(TransformFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(TransformFactory__uget_commonStrings(this)), l_e)
+			if (jexc ~= 0) then
+				return 0
+			end
+		end
+		jthrow(l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TransformFactory__m_getInstance_2__pOO(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer): integer
+	local l_abeClientInformation: integer = p_abeClientInformation
+	local l_transformInfoInterface: integer = p_transformInfoInterface
+	while true do
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Creating Transform: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getInstance(TransformInfoInterface)"))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		local l_anyType: integer = jm_getInstance_2__hOO(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+		if (jexc ~= 0) then
+			break
+		end
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_putF_3__hSOS(TransformFactory__uget_logUtil(this), jr_concat(jr_str("Created Transform: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getInstance(TransformInfoInterface)"))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+		return l_anyType
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_put_4__hSOSU(TransformFactory__uget_logUtil(this), jgetf_EXCEPTION(TransformFactory__uget_commonStrings(this)), this, jr_str("getInstance(TransformInfoInterface)"), l_e)
+			if (jexc ~= 0) then
+				return 0
+			end
+		end
+		jthrow(l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

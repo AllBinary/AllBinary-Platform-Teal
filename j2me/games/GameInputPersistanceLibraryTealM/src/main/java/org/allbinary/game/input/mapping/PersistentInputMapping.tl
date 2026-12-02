@@ -1,0 +1,282 @@
+-- jpackage org.allbinary.game.input.mapping
+-- jclass PersistentInputMapping extends Object
+-- jfield PersistentInputMapping logUtil commonStrings enumerationUtil inputMapping inputMappingEventListenerInterface inputPersistance inputMappingEvent
+global PersistentInputMapping__sinit: integer = 0
+global PersistentInputMapping__sv_instance: integer = 0
+function PersistentInputMapping__sget_instance(): integer
+	PersistentInputMapping__clinit()
+	return PersistentInputMapping__sv_instance
+end
+function PersistentInputMapping__sset_instance(v: integer): integer
+	PersistentInputMapping__clinit()
+	PersistentInputMapping__sv_instance = v
+	return v
+end
+function PersistentInputMapping__clinit(): integer
+	if (PersistentInputMapping__sinit ~= 0) then
+		return 0
+	end
+	PersistentInputMapping__sinit = 1
+	Object__clinit()
+	PersistentInputMapping__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+	return 0
+end
+function PersistentInputMapping__initFields(this: integer): integer
+	PersistentInputMapping__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	PersistentInputMapping__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	PersistentInputMapping__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	PersistentInputMapping__uset_inputMapping(this, InputToGameKeyMapping__new_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	PersistentInputMapping__uset_inputMappingEventListenerInterface(this, NullInputMappingEventListener__sget_NULL_INPUT_MAPPING_EVENT_LISTENER())
+	if (jexc ~= 0) then
+		return 0
+	end
+	PersistentInputMapping__uset_inputMappingEvent(this, InputMappingEvent__new_1(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function PersistentInputMapping__s_getNullInstance_0(): integer
+	PersistentInputMapping__clinit()
+	if (PersistentInputMapping__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+		PersistentInputMapping__sset_instance(PersistentInputMapping__new_1(jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0())))
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	return PersistentInputMapping__sget_instance()
+end
+function PersistentInputMapping__init_1(this: integer, p_name: integer): integer
+	local l_name: integer = p_name
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	PersistentInputMapping__initFields(this)
+	PersistentInputMapping__uset_inputPersistance(this, InputPersistance__new_1(l_name))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function PersistentInputMapping__new_1(p_name: integer): integer
+	PersistentInputMapping__clinit()
+	local this: integer = jnew(jcid_PersistentInputMapping, jsize_PersistentInputMapping)
+	PersistentInputMapping__init_1(this, p_name)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function PersistentInputMapping__m_getTotalMapped_0(this: integer): integer
+	return jm_size_0(jm_getHashtable_0(jm_getInputMapping_0(this)))
+end
+function PersistentInputMapping__m_isDefaultNew_0(this: integer): integer
+	return 0
+end
+function PersistentInputMapping__m_getDefault_0(this: integer): integer
+	return InputToGameKeyMapping__s_getNullInstance_0()
+end
+function PersistentInputMapping__m_setDefault_1__pO(this: integer, p_abeClientInformation: integer): integer
+	local l_abeClientInformation: integer = p_abeClientInformation
+	jm_removeAll_0(jm_getInputMapping_0(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_addMapping_1__hO(jm_getInputMapping_0(this), jm_getDefault_0(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_save_1__hO(this, l_abeClientInformation)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function PersistentInputMapping__m_update_1__pO(this: integer, p_abeClientInformation: integer): integer
+	local l_abeClientInformation: integer = p_abeClientInformation
+	jm_deleteAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_save_1__hO(this, l_abeClientInformation)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function PersistentInputMapping__m_save_1__pO(this: integer, p_abeClientInformation: integer): integer
+	local l_abeClientInformation: integer = p_abeClientInformation
+	jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_setInputToGameKeyMapping_1__hO(PersistentInputMapping__uget_inputMappingEvent(this), jm_getInputMapping_0(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	if (jm_getInputMappingEventListenerInterface_0(this) ~= 0) then
+		jm_onInputMappingEvent_1__hO(jm_getInputMappingEventListenerInterface_0(this), PersistentInputMapping__uget_inputMappingEvent(this))
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	return 0
+end
+function PersistentInputMapping__m_init_1__pO(this: integer, p_abeClientInformation: integer): integer
+	local l_abeClientInformation: integer = p_abeClientInformation
+	jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	while true do
+		jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+		if (jexc ~= 0) then
+			break
+		end
+		break
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)), l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_deleteRecoreStore_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_setDefault_1__hO(this, l_abeClientInformation)
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_loadAll_1__hO(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_list: integer = jm_getList_0(PersistentInputMapping__uget_inputPersistance(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_totalMappedTo: integer = 0
+	local l_size: integer = jm_size_0(l_list)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_hashtable: integer = 0
+	local l_enumeration: integer = 0
+	local l_mappedToInput: integer = 0
+	local l_gameActionInput: integer = 0
+	do
+		local l_index: integer = 0
+		local jfirst_N72051: boolean = true
+		while true do
+			if (not jfirst_N72051) then
+				l_index = ji((l_index + 1))
+			end
+			jfirst_N72051 = false
+			if (not (l_index < l_size)) then
+				break
+			end
+			l_hashtable = jr_aget(jgetf_objectArray(l_list), l_index)
+			if (jexc ~= 0) then
+				break
+			end
+			l_enumeration = jm_keys_0(l_hashtable)
+			if (jexc ~= 0) then
+				break
+			end
+			while jt(jm_hasMoreElements_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)) do
+				l_mappedToInput = jm_nextElement_1__hO(PersistentInputMapping__uget_enumerationUtil(this), l_enumeration)
+				if (jexc ~= 0) then
+					break
+				end
+				l_gameActionInput = jm_get_1__hO(l_hashtable, l_mappedToInput)
+				if (jexc ~= 0) then
+					break
+				end
+				l_totalMappedTo = ji((l_totalMappedTo + 1))
+				jm_add_2__hOO(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
+				if (jexc ~= 0) then
+					break
+				end
+			end
+			if (jexc ~= 0) then
+				break
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_stringBuffer: integer = StringMaker__new_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_append_1__hS(l_stringBuffer, jr_str("End - Total Loaded Keys Mapped: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_appendint_1__hI(l_stringBuffer, jm_getTotalMapped_0(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_append_1__hS(l_stringBuffer, jr_str(" to: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_appendint_1__hI(l_stringBuffer, l_totalMappedTo)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(this: integer, p_inputMappingEventListenerInterface: integer): integer
+	local l_inputMappingEventListenerInterface: integer = p_inputMappingEventListenerInterface
+	PersistentInputMapping__uset_inputMappingEventListenerInterface(this, l_inputMappingEventListenerInterface)
+	return 0
+end
+function PersistentInputMapping__m_getInputMappingEventListenerInterface_0(this: integer): integer
+	return PersistentInputMapping__uget_inputMappingEventListenerInterface(this)
+end
+function PersistentInputMapping__m_getInputMapping_0(this: integer): integer
+	return PersistentInputMapping__uget_inputMapping(this)
+end
+function PersistentInputMapping__m_isDelete_1__pO(this: integer, p_input: integer): integer
+	local l_input: integer = p_input
+	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function PersistentInputMapping__m_isSystemInput_1__pO(this: integer, p_input: integer): integer
+	local l_input: integer = p_input
+	jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

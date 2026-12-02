@@ -1,0 +1,96 @@
+-- jpackage views.business.context.modules.storefront.customizer.hedges.header
+-- jclass TopBarView extends HttpStoreComponentView implements DomNodeInterface
+-- jfield TopBarView logUtil heading
+global TopBarView__sinit: integer = 0
+function TopBarView__clinit(): integer
+	if (TopBarView__sinit ~= 0) then
+		return 0
+	end
+	TopBarView__sinit = 1
+	HttpStoreComponentView__clinit()
+	return 0
+end
+function TopBarView__initFields(this: integer): integer
+	TopBarView__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TopBarView__init_1(this: integer, p_transformInfoInterface: integer): integer
+	local l_transformInfoInterface: integer = p_transformInfoInterface
+	HttpStoreComponentView__init_1(this, l_transformInfoInterface)
+	if (jexc ~= 0) then
+		return 0
+	end
+	TopBarView__initFields(this)
+	return 0
+end
+function TopBarView__new_1(p_transformInfoInterface: integer): integer
+	TopBarView__clinit()
+	local this: integer = jnew(jcid_TopBarView, jsize_TopBarView)
+	TopBarView__init_1(this, p_transformInfoInterface)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function TopBarView__m_addDomNodeInterfaces_0(this: integer): integer
+	jm_addDomNodeInterface_1__hO(this, this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TopBarView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+	local l_document: integer = p_document
+	while true do
+		return jm_toXmlNode_1__hO(TopBarView__uget_heading(this), l_document)
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_put_4__hSOSU(TopBarView__uget_logUtil(this), jgetf_FAILURE(TopBarView__uget_commonStrings(this)), this, jr_str("toXmlNode"), l_e)
+			if (jexc ~= 0) then
+				return 0
+			end
+		end
+		jthrow(l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function TopBarView__m_view_0(this: integer): integer
+	while true do
+		jm_addDomNodeInterfaces_0(this)
+		if (jexc ~= 0) then
+			break
+		end
+		return HttpStoreComponentView__m_view_0(this)
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_put_4__hSOSU(TopBarView__uget_logUtil(this), jgetf_EXCEPTION(TopBarView__uget_commonStrings(this)), this, jr_str("view()"), l_e)
+			if (jexc ~= 0) then
+				return 0
+			end
+		end
+		jthrow(l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

@@ -1,0 +1,83 @@
+-- jpackage org.allbinary.input.motion
+-- jclass AllMotionRecognizer extends Object
+-- jfield AllMotionRecognizer id
+global AllMotionRecognizer__sinit: integer = 0
+global AllMotionRecognizer__sv_index: integer = 0
+function AllMotionRecognizer__sget_index(): integer
+	AllMotionRecognizer__clinit()
+	return AllMotionRecognizer__sv_index
+end
+function AllMotionRecognizer__sset_index(v: integer): integer
+	AllMotionRecognizer__clinit()
+	AllMotionRecognizer__sv_index = v
+	return v
+end
+function AllMotionRecognizer__clinit(): integer
+	if (AllMotionRecognizer__sinit ~= 0) then
+		return 0
+	end
+	AllMotionRecognizer__sinit = 1
+	Object__clinit()
+	AllMotionRecognizer__sv_index = 0
+	return 0
+end
+function AllMotionRecognizer__initFields(this: integer): integer
+	return 0
+end
+function AllMotionRecognizer__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	AllMotionRecognizer__initFields(this)
+	AllMotionRecognizer__uset_id(this, ji((AllMotionRecognizer__sset_index(ji((AllMotionRecognizer__sget_index() + 1))) - 1)))
+	return 0
+end
+function AllMotionRecognizer__new_0(): integer
+	AllMotionRecognizer__clinit()
+	local this: integer = jnew(jcid_AllMotionRecognizer, jsize_AllMotionRecognizer)
+	AllMotionRecognizer__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function AllMotionRecognizer__m_processStartMotionEvent_4__pIIII(this: integer, p_x: integer, p_y: integer, p_deviceId: integer, p_modifiers: integer): integer
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	local l_deviceId: integer = p_deviceId
+	local l_modifiers: integer = p_modifiers
+	return 0
+end
+function AllMotionRecognizer__m_processEndMotionEvent_4__pIIII(this: integer, p_x: integer, p_y: integer, p_deviceId: integer, p_modifiers: integer): integer
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	local l_deviceId: integer = p_deviceId
+	local l_modifiers: integer = p_modifiers
+	return 0
+end
+function AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII(this: integer, p_x: integer, p_y: integer, p_deviceId: integer, p_modifiers: integer): integer
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	local l_deviceId: integer = p_deviceId
+	local l_modifiers: integer = p_modifiers
+	return 0
+end
+function AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII(this: integer, p_x: integer, p_y: integer, p_deviceId: integer, p_modifiers: integer): integer
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	local l_deviceId: integer = p_deviceId
+	local l_modifiers: integer = p_modifiers
+	return 0
+end
+function AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII(this: integer, p_x: integer, p_y: integer, p_deviceId: integer, p_modifiers: integer): integer
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	local l_deviceId: integer = p_deviceId
+	local l_modifiers: integer = p_modifiers
+	return 0
+end
+function AllMotionRecognizer__m_getId_0(this: integer): integer
+	return AllMotionRecognizer__uget_id(this)
+end
+

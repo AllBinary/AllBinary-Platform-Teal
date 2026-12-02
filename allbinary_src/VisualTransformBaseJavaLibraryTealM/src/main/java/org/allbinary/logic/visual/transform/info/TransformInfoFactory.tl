@@ -1,0 +1,35 @@
+-- jpackage org.allbinary.logic.visual.transform.info
+-- jclass TransformInfoFactory extends Object
+global TransformInfoFactory__sinit: integer = 0
+function TransformInfoFactory__clinit(): integer
+	if (TransformInfoFactory__sinit ~= 0) then
+		return 0
+	end
+	TransformInfoFactory__sinit = 1
+	Object__clinit()
+	return 0
+end
+function TransformInfoFactory__initFields(this: integer): integer
+	return 0
+end
+function TransformInfoFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	TransformInfoFactory__initFields(this)
+	return 0
+end
+function TransformInfoFactory__new_0(): integer
+	TransformInfoFactory__clinit()
+	local this: integer = jnew(jcid_TransformInfoFactory, jsize_TransformInfoFactory)
+	TransformInfoFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function TransformInfoFactory__m_getInstance_0(this: integer): integer
+	return 0
+end
+

@@ -1,0 +1,61 @@
+-- jpackage org.allbinary.bounds
+-- jclass RectangleLayerBounds extends LayerBounds
+global RectangleLayerBounds__sinit: integer = 0
+function RectangleLayerBounds__clinit(): integer
+	if (RectangleLayerBounds__sinit ~= 0) then
+		return 0
+	end
+	RectangleLayerBounds__sinit = 1
+	LayerBounds__clinit()
+	return 0
+end
+function RectangleLayerBounds__initFields(this: integer): integer
+	return 0
+end
+function RectangleLayerBounds__init_1(this: integer, p_rectangle: integer): integer
+	local l_rectangle: integer = p_rectangle
+	LayerBounds__init_1(this, l_rectangle)
+	if (jexc ~= 0) then
+		return 0
+	end
+	RectangleLayerBounds__initFields(this)
+	return 0
+end
+function RectangleLayerBounds__new_1(p_rectangle: integer): integer
+	RectangleLayerBounds__clinit()
+	local this: integer = jnew(jcid_RectangleLayerBounds, jsize_RectangleLayerBounds)
+	RectangleLayerBounds__init_1(this, p_rectangle)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function RectangleLayerBounds__m_visit_1__pO(this: integer, p_boundsVisitorInterface: integer): integer
+	local l_boundsVisitorInterface: integer = p_boundsVisitorInterface
+	if (jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(RectangleLayerBounds__uget_rectangle(this))) then
+		jm_maxX_0(l_boundsVisitorInterface)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jm_getY_0(l_boundsVisitorInterface) > jm_getMaxY_0(RectangleLayerBounds__uget_rectangle(this))) then
+		jm_maxY_0(l_boundsVisitorInterface)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jm_getX_0(l_boundsVisitorInterface) < jm_getX_0(jm_getPoint_0(RectangleLayerBounds__uget_rectangle(this)))) then
+		jm_minX_0(l_boundsVisitorInterface)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jm_getY_0(l_boundsVisitorInterface) < jm_getY_0(jm_getPoint_0(RectangleLayerBounds__uget_rectangle(this)))) then
+		jm_minY_0(l_boundsVisitorInterface)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	return 0
+end
+

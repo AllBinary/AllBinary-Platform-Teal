@@ -1,0 +1,59 @@
+-- jpackage admin.taghelpers
+-- jclass UserHelperFactory extends Object implements TagHelperFactoryInterface
+global UserHelperFactory__sinit: integer = 0
+global UserHelperFactory__sv_CLASSNAME: integer = 0
+function UserHelperFactory__sget_CLASSNAME(): integer
+	UserHelperFactory__clinit()
+	return UserHelperFactory__sv_CLASSNAME
+end
+function UserHelperFactory__sset_CLASSNAME(v: integer): integer
+	UserHelperFactory__clinit()
+	UserHelperFactory__sv_CLASSNAME = v
+	return v
+end
+global UserHelperFactory__sv_FACTORYNAME: integer = 0
+function UserHelperFactory__sget_FACTORYNAME(): integer
+	UserHelperFactory__clinit()
+	return UserHelperFactory__sv_FACTORYNAME
+end
+function UserHelperFactory__sset_FACTORYNAME(v: integer): integer
+	UserHelperFactory__clinit()
+	UserHelperFactory__sv_FACTORYNAME = v
+	return v
+end
+function UserHelperFactory__clinit(): integer
+	if (UserHelperFactory__sinit ~= 0) then
+		return 0
+	end
+	UserHelperFactory__sinit = 1
+	Object__clinit()
+	UserHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.UserHelper")
+	UserHelperFactory__sv_FACTORYNAME = jr_str("UserHelperFactory")
+	return 0
+end
+function UserHelperFactory__initFields(this: integer): integer
+	return 0
+end
+function UserHelperFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	UserHelperFactory__initFields(this)
+	return 0
+end
+function UserHelperFactory__new_0(): integer
+	UserHelperFactory__clinit()
+	local this: integer = jnew(jcid_UserHelperFactory, jsize_UserHelperFactory)
+	UserHelperFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function UserHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMap: integer, p_pageContext: integer): integer
+	local l_hashMap: integer = p_hashMap
+	local l_pageContext: integer = p_pageContext
+	return HelperFactory__s_getInstance_4__hSSOO(UserHelperFactory__uget_FACTORYNAME(this), UserHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+end
+

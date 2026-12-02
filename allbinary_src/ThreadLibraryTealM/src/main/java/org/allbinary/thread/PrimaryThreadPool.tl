@@ -1,0 +1,78 @@
+-- jpackage org.allbinary.thread
+-- jclass PrimaryThreadPool extends ThreadPool
+global PrimaryThreadPool__sinit: integer = 0
+global PrimaryThreadPool__sv_THREAD_POOL: integer = 0
+function PrimaryThreadPool__sget_THREAD_POOL(): integer
+	PrimaryThreadPool__clinit()
+	return PrimaryThreadPool__sv_THREAD_POOL
+end
+function PrimaryThreadPool__sset_THREAD_POOL(v: integer): integer
+	PrimaryThreadPool__clinit()
+	PrimaryThreadPool__sv_THREAD_POOL = v
+	return v
+end
+function PrimaryThreadPool__clinit(): integer
+	if (PrimaryThreadPool__sinit ~= 0) then
+		return 0
+	end
+	PrimaryThreadPool__sinit = 1
+	ThreadPool__clinit()
+	PrimaryThreadPool__sv_THREAD_POOL = ThreadPool__new_3(jr_str("Primary"), 1, ThreadPool__sget_NORMAL_PRIORITY())
+	return 0
+end
+function PrimaryThreadPool__initFields(this: integer): integer
+	return 0
+end
+function PrimaryThreadPool__s_getInstance_0(): integer
+	PrimaryThreadPool__clinit()
+	return PrimaryThreadPool__sget_THREAD_POOL()
+end
+function PrimaryThreadPool__init_3(this: integer, p_poolName: integer, p_numThreads: integer, p_priority: integer): integer
+	local l_poolName: integer = p_poolName
+	local l_numThreads: integer = p_numThreads
+	local l_priority: integer = p_priority
+	ThreadPool__init_3(this, l_poolName, l_numThreads, l_priority)
+	if (jexc ~= 0) then
+		return 0
+	end
+	PrimaryThreadPool__initFields(this)
+	return 0
+end
+function PrimaryThreadPool__new_3(p_poolName: integer, p_numThreads: integer, p_priority: integer): integer
+	PrimaryThreadPool__clinit()
+	local this: integer = jnew(jcid_PrimaryThreadPool, jsize_PrimaryThreadPool)
+	PrimaryThreadPool__init_3(this, p_poolName, p_numThreads, p_priority)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function PrimaryThreadPool__m_runTask_1__pO(this: integer, p_task: integer): integer
+	local l_task: integer = p_task
+	jm_putF_3__hSOS(PrimaryThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_ADD_TASK(PrimaryThreadPool__uget_threadPoolStrings(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	ThreadPool__m_runTask_1__hO(this, l_task)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function PrimaryThreadPool__m_startTask_1__pO(this: integer, p_task: integer): integer
+	local l_task: integer = p_task
+	jm_putF_3__hSOS(PrimaryThreadPool__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(PrimaryThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task))), this, jgetf_RUN(PrimaryThreadPool__uget_commonStrings(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function PrimaryThreadPool__m_completedTask_1__pO(this: integer, p_task: integer): integer
+	local l_task: integer = p_task
+	jm_putF_3__hSOS(PrimaryThreadPool__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(PrimaryThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task))), this, jgetf_RUN(PrimaryThreadPool__uget_commonStrings(this)))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

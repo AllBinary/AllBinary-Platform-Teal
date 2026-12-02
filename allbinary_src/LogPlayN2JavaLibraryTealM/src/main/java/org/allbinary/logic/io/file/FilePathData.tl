@@ -1,0 +1,56 @@
+-- jpackage org.allbinary.logic.io.file
+-- jclass FilePathData extends Object
+-- jfield FilePathData SEPARATORCHAR PATH_START
+global FilePathData__sinit: integer = 0
+global FilePathData__sv_instance: integer = 0
+function FilePathData__sget_instance(): integer
+	FilePathData__clinit()
+	return FilePathData__sv_instance
+end
+function FilePathData__sset_instance(v: integer): integer
+	FilePathData__clinit()
+	FilePathData__sv_instance = v
+	return v
+end
+function FilePathData__clinit(): integer
+	if (FilePathData__sinit ~= 0) then
+		return 0
+	end
+	FilePathData__sinit = 1
+	Object__clinit()
+	FilePathData__sv_instance = FilePathData__new_0()
+	return 0
+end
+function FilePathData__initFields(this: integer): integer
+	FilePathData__uset_SEPARATORCHAR(this, 92)
+	if (jexc ~= 0) then
+		return 0
+	end
+	FilePathData__uset_PATH_START(this, jr_str("\\\\"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function FilePathData__s_getInstance_0(): integer
+	FilePathData__clinit()
+	return FilePathData__sget_instance()
+end
+function FilePathData__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	FilePathData__initFields(this)
+	return 0
+end
+function FilePathData__new_0(): integer
+	FilePathData__clinit()
+	local this: integer = jnew(jcid_FilePathData, jsize_FilePathData)
+	FilePathData__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+

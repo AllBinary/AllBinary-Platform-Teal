@@ -1,0 +1,349 @@
+-- jpackage org.allbinary.data.tree.dom
+-- jclass ModDomHelper extends Object
+global ModDomHelper__sinit: integer = 0
+function ModDomHelper__clinit(): integer
+	if (ModDomHelper__sinit ~= 0) then
+		return 0
+	end
+	ModDomHelper__sinit = 1
+	Object__clinit()
+	return 0
+end
+function ModDomHelper__initFields(this: integer): integer
+	return 0
+end
+function ModDomHelper__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	ModDomHelper__initFields(this)
+	return 0
+end
+function ModDomHelper__new_0(): integer
+	ModDomHelper__clinit()
+	local this: integer = jnew(jcid_ModDomHelper, jsize_ModDomHelper)
+	ModDomHelper__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function ModDomHelper__s_createTextNode_3__pOSS(p_document: integer, p_name: integer, p_text: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_name: integer = p_name
+	local l_text: integer = p_text
+	local l_newValueNode: integer = jm_createElement_1__hS(l_document, l_name)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_newValueTextNode: integer = jm_createTextNode_1__hS(l_document, l_text)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_appendChild_1__hO(l_newValueNode, l_newValueTextNode)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_newValueNode
+end
+function ModDomHelper__s_createValueNode_2__pOS(p_document: integer, p_text: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_text: integer = p_text
+	return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_VALUE(), l_text)
+end
+function ModDomHelper__s_createNameNode_2__pOS(p_document: integer, p_text: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_text: integer = p_text
+	return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_NAME(), l_text)
+end
+function ModDomHelper__s_createIndexNode_2__pOI(p_document: integer, p_index: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_index: integer = p_index
+	return ModDomHelper__s_createTextNode_3__hOSS(l_document, DomData__sget_INDEX(), jm_toString_0(Integer__new_1(l_index)))
+end
+function ModDomHelper__s_createNameValueNodes_4__pOSSS(p_document: integer, p_elementName: integer, p_nameText: integer, p_valueText: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_elementName: integer = p_elementName
+	local l_nameText: integer = p_nameText
+	local l_valueText: integer = p_valueText
+	local l_newNode: integer = jm_createElement_1__hS(l_document, l_elementName)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS(l_document, l_nameText))
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS(l_document, l_valueText))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_newNode
+end
+function ModDomHelper__s_createNameValueNodes_3__pOSS(p_document: integer, p_elementNameAndNameText: integer, p_valueText: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_elementNameAndNameText: integer = p_elementNameAndNameText
+	local l_valueText: integer = p_valueText
+	local l_newNode: integer = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, l_elementNameAndNameText, l_elementNameAndNameText, l_valueText)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_newNode
+end
+function ModDomHelper__s_createNameValueIndexNodes_4__pOSIS(p_document: integer, p_elementNameAndNameText: integer, p_index: integer, p_valueText: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_elementNameAndNameText: integer = p_elementNameAndNameText
+	local l_index: integer = p_index
+	local l_valueText: integer = p_valueText
+	local l_newNode: integer = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_elementNameAndNameText, l_valueText)
+	if (jexc ~= 0) then
+		return 0
+	end
+	jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI(l_document, l_index))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_newNode
+end
+function ModDomHelper__s_createNameValueNodes_3__pOSO(p_document: integer, p_rootNode: integer, p_hashMap: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_rootNode: integer = p_rootNode
+	local l_hashMap: integer = p_hashMap
+	local l_node: integer = jm_createElement_1__hS(l_document, l_rootNode)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return ModDomHelper__s_createNameValueNodes_3__hOOO(l_document, l_node, l_hashMap)
+end
+function ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: integer, p_node: integer, p_hashMap: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_node: integer = p_node
+	local l_hashMap: integer = p_hashMap
+	local l_stringUtil: integer = StringUtil__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_keySet: integer = jm_keySet_0(l_hashMap)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_keyArray: integer = jm_toArray_0(l_keySet)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_size: integer = jr_alen(l_keyArray)
+	do
+		local l_i: integer = 0
+		local jfirst_N69600: boolean = true
+		while true do
+			if (not jfirst_N69600) then
+				l_i = ji((l_i + 1))
+			end
+			jfirst_N69600 = false
+			if (not (l_i < l_size)) then
+				break
+			end
+			local l_objectKey: integer = jr_aget(l_keyArray, l_i)
+			if (jexc ~= 0) then
+				break
+			end
+			local l_name: integer = l_objectKey
+			local l_anyType: integer = jm_get_1__hO(l_hashMap, l_objectKey)
+			if (jexc ~= 0) then
+				break
+			end
+			if (l_anyType == 0) then
+				local l_value: integer = jgetf_EMPTY_STRING(l_stringUtil)
+				jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value))
+				if (jexc ~= 0) then
+					break
+				end
+			elseif jisa(jclass(l_anyType), jcid_String) then
+				local l_value_d1: integer = jm_getNonNull_1__hO(l_stringUtil, l_anyType)
+				if (jexc ~= 0) then
+					break
+				end
+				jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value_d1))
+				if (jexc ~= 0) then
+					break
+				end
+			elseif jisa(jclass(l_anyType), jcid_HashMap) then
+				jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, l_name, l_hashMap))
+				if (jexc ~= 0) then
+					break
+				end
+			else
+				jthrow(Exception__new_1(jr_concat(jr_str("HashMap value is the wrong instance and is: "), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
+				if (jexc ~= 0) then
+					break
+				end
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_node
+end
+function ModDomHelper__s_createNameValueNodes_4__pOSSO(p_document: integer, p_rootNodeName: integer, p_duplicateNodeName: integer, p_valueVector: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_rootNodeName: integer = p_rootNodeName
+	local l_duplicateNodeName: integer = p_duplicateNodeName
+	local l_valueVector: integer = p_valueVector
+	local l_stringUtil: integer = StringUtil__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_node: integer = jm_createElement_1__hS(l_document, l_rootNodeName)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_size: integer = jm_size_0(l_valueVector)
+	if (jexc ~= 0) then
+		return 0
+	end
+	do
+		local l_i: integer = 0
+		local jfirst_N70579: boolean = true
+		while true do
+			if (not jfirst_N70579) then
+				l_i = ji((l_i + 1))
+			end
+			jfirst_N70579 = false
+			if (not (l_i < l_size)) then
+				break
+			end
+			local l_value: integer = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_i))
+			if (jexc ~= 0) then
+				break
+			end
+			jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_duplicateNodeName, l_value))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_node
+end
+function ModDomHelper__s_createNameValueIndexNodes_4__pOSSO(p_document: integer, p_rootNodeName: integer, p_duplicateNodeName: integer, p_valueVector: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_rootNodeName: integer = p_rootNodeName
+	local l_duplicateNodeName: integer = p_duplicateNodeName
+	local l_valueVector: integer = p_valueVector
+	local l_stringUtil: integer = StringUtil__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_node: integer = jm_createElement_1__hS(l_document, l_rootNodeName)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_size: integer = jm_size_0(l_valueVector)
+	if (jexc ~= 0) then
+		return 0
+	end
+	do
+		local l_index: integer = 0
+		local jfirst_N71072: boolean = true
+		while true do
+			if (not jfirst_N71072) then
+				l_index = ji((l_index + 1))
+			end
+			jfirst_N71072 = false
+			if (not (l_index < l_size)) then
+				break
+			end
+			local l_value: integer = jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hI(l_valueVector, l_index))
+			if (jexc ~= 0) then
+				break
+			end
+			jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS(l_document, l_duplicateNodeName, l_index, l_value))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_node
+end
+function ModDomHelper__s_createNodeWithValueNodes_3__pOSO(p_document: integer, p_rootNode: integer, p_hashMap: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_rootNode: integer = p_rootNode
+	local l_hashMap: integer = p_hashMap
+	local l_node: integer = jm_createElement_1__hS(l_document, l_rootNode)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return ModDomHelper__s_createNodeWithValueNodes_3__hOOO(l_document, l_node, l_hashMap)
+end
+function ModDomHelper__s_createNodeWithValueNodes_3__pOOO(p_document: integer, p_node: integer, p_hashMap: integer): integer
+	ModDomHelper__clinit()
+	local l_document: integer = p_document
+	local l_node: integer = p_node
+	local l_hashMap: integer = p_hashMap
+	local l_stringUtil: integer = StringUtil__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_keySet: integer = jm_keySet_0(l_hashMap)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_keyArray: integer = jm_toArray_0(l_keySet)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_size: integer = jr_alen(l_keyArray)
+	do
+		local l_i: integer = 0
+		local jfirst_N71810: boolean = true
+		while true do
+			if (not jfirst_N71810) then
+				l_i = ji((l_i + 1))
+			end
+			jfirst_N71810 = false
+			if (not (l_i < l_size)) then
+				break
+			end
+			local l_name: integer = jr_aget(l_keyArray, l_i)
+			if (jexc ~= 0) then
+				break
+			end
+			local l_anyType: integer = jm_get_1__hS(l_hashMap, l_name)
+			if (jexc ~= 0) then
+				break
+			end
+			local l_value: integer = jm_getNonNull_1__hO(l_stringUtil, l_anyType)
+			if (jexc ~= 0) then
+				break
+			end
+			jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS(l_document, l_name, l_value))
+			if (jexc ~= 0) then
+				break
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return l_node
+end
+

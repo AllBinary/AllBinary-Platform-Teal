@@ -1,0 +1,59 @@
+-- jpackage admin.taghelpers
+-- jclass OrderHistoryHelperFactory extends Object implements TagHelperFactoryInterface
+global OrderHistoryHelperFactory__sinit: integer = 0
+global OrderHistoryHelperFactory__sv_CLASSNAME: integer = 0
+function OrderHistoryHelperFactory__sget_CLASSNAME(): integer
+	OrderHistoryHelperFactory__clinit()
+	return OrderHistoryHelperFactory__sv_CLASSNAME
+end
+function OrderHistoryHelperFactory__sset_CLASSNAME(v: integer): integer
+	OrderHistoryHelperFactory__clinit()
+	OrderHistoryHelperFactory__sv_CLASSNAME = v
+	return v
+end
+global OrderHistoryHelperFactory__sv_FACTORYNAME: integer = 0
+function OrderHistoryHelperFactory__sget_FACTORYNAME(): integer
+	OrderHistoryHelperFactory__clinit()
+	return OrderHistoryHelperFactory__sv_FACTORYNAME
+end
+function OrderHistoryHelperFactory__sset_FACTORYNAME(v: integer): integer
+	OrderHistoryHelperFactory__clinit()
+	OrderHistoryHelperFactory__sv_FACTORYNAME = v
+	return v
+end
+function OrderHistoryHelperFactory__clinit(): integer
+	if (OrderHistoryHelperFactory__sinit ~= 0) then
+		return 0
+	end
+	OrderHistoryHelperFactory__sinit = 1
+	Object__clinit()
+	OrderHistoryHelperFactory__sv_CLASSNAME = jr_str("admin.taghelpers.OrderHistoryHelper")
+	OrderHistoryHelperFactory__sv_FACTORYNAME = jr_str("OrderHistoryHelperFactory")
+	return 0
+end
+function OrderHistoryHelperFactory__initFields(this: integer): integer
+	return 0
+end
+function OrderHistoryHelperFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	OrderHistoryHelperFactory__initFields(this)
+	return 0
+end
+function OrderHistoryHelperFactory__new_0(): integer
+	OrderHistoryHelperFactory__clinit()
+	local this: integer = jnew(jcid_OrderHistoryHelperFactory, jsize_OrderHistoryHelperFactory)
+	OrderHistoryHelperFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function OrderHistoryHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMap: integer, p_pageContext: integer): integer
+	local l_hashMap: integer = p_hashMap
+	local l_pageContext: integer = p_pageContext
+	return HelperFactory__s_getInstance_4__hSSOO(OrderHistoryHelperFactory__uget_FACTORYNAME(this), OrderHistoryHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+end
+

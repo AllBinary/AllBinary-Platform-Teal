@@ -1,0 +1,59 @@
+-- jpackage org.allbinary.thread
+-- jclass ThreadPoolStrings extends Object
+-- jfield ThreadPoolStrings ADD_TASK START_TASK COMPLETE_TASK
+global ThreadPoolStrings__sinit: integer = 0
+global ThreadPoolStrings__sv_instance: integer = 0
+function ThreadPoolStrings__sget_instance(): integer
+	ThreadPoolStrings__clinit()
+	return ThreadPoolStrings__sv_instance
+end
+function ThreadPoolStrings__sset_instance(v: integer): integer
+	ThreadPoolStrings__clinit()
+	ThreadPoolStrings__sv_instance = v
+	return v
+end
+function ThreadPoolStrings__clinit(): integer
+	if (ThreadPoolStrings__sinit ~= 0) then
+		return 0
+	end
+	ThreadPoolStrings__sinit = 1
+	Object__clinit()
+	ThreadPoolStrings__sv_instance = ThreadPoolStrings__new_0()
+	return 0
+end
+function ThreadPoolStrings__initFields(this: integer): integer
+	ThreadPoolStrings__uset_ADD_TASK(this, jr_str("addTask"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	ThreadPoolStrings__uset_START_TASK(this, jr_str("Started Task: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	ThreadPoolStrings__uset_COMPLETE_TASK(this, jr_str("Completed Task: "))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function ThreadPoolStrings__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return ThreadPoolStrings__initFields(this)
+end
+function ThreadPoolStrings__new_0(): integer
+	ThreadPoolStrings__clinit()
+	local this: integer = jnew(jcid_ThreadPoolStrings, jsize_ThreadPoolStrings)
+	ThreadPoolStrings__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function ThreadPoolStrings__s_getInstance_0(): integer
+	ThreadPoolStrings__clinit()
+	return ThreadPoolStrings__sget_instance()
+end
+

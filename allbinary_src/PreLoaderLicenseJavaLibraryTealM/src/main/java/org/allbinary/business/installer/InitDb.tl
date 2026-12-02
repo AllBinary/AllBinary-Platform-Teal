@@ -1,0 +1,239 @@
+-- jpackage org.allbinary.business.installer
+-- jclass InitDb extends Object
+-- jfield InitDb anyType METHOD_CALL_GET_HOST_NAME METHOD_CALL_ADD_USERS METHOD_CALL_ADD_DATABASES METHOD_CALL_ADD_TABLES METHOD_CALL_TEMP_MAIN_PATH METHOD_CALL_MAIN_PATH
+global InitDb__sinit: integer = 0
+function InitDb__clinit(): integer
+	if (InitDb__sinit ~= 0) then
+		return 0
+	end
+	InitDb__sinit = 1
+	Object__clinit()
+	return 0
+end
+function InitDb__initFields(this: integer): integer
+	InitDb__uset_METHOD_CALL_GET_HOST_NAME(this, jr_str("getHostName"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	InitDb__uset_METHOD_CALL_ADD_USERS(this, jr_str("addUsers"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	InitDb__uset_METHOD_CALL_ADD_DATABASES(this, jr_str("addDatabases"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	InitDb__uset_METHOD_CALL_ADD_TABLES(this, jr_str("addTables"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	InitDb__uset_METHOD_CALL_TEMP_MAIN_PATH(this, jr_str("useTemporaryMainPath"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	InitDb__uset_METHOD_CALL_MAIN_PATH(this, jr_str("useNormalMainPath"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function InitDb__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	InitDb__initFields(this)
+	return 0
+end
+function InitDb__new_0(): integer
+	InitDb__clinit()
+	local this: integer = jnew(jcid_InitDb, jsize_InitDb)
+	InitDb__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function InitDb__init_1(this: integer, p_dbConnectionInfo: integer): integer
+	local l_dbConnectionInfo: integer = p_dbConnectionInfo
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	InitDb__initFields(this)
+	return 0
+end
+function InitDb__new_1(p_dbConnectionInfo: integer): integer
+	InitDb__clinit()
+	local this: integer = jnew(jcid_InitDb, jsize_InitDb)
+	InitDb__init_1(this, p_dbConnectionInfo)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function InitDb__m_setHelper_1__pO(this: integer, p_anyType: integer): integer
+	local l_anyType: integer = p_anyType
+	InitDb__uset_anyType(this, l_anyType)
+	return 0
+end
+function InitDb__m_getHelper_0(this: integer): integer
+	return InitDb__uget_anyType(this)
+end
+function InitDb__m_getHostName_0(this: integer): integer
+	while true do
+		local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
+		if (jexc ~= 0) then
+			break
+		end
+		local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_GET_HOST_NAME(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		return l_result
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		return 0
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function InitDb__m_addUsers_0(this: integer): integer
+	while true do
+		local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
+		if (jexc ~= 0) then
+			break
+		end
+		local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_ADD_USERS(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		return jm_booleanValue_0(l_result)
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		return 0
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function InitDb__m_addDatabases_0(this: integer): integer
+	while true do
+		local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
+		if (jexc ~= 0) then
+			break
+		end
+		local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_ADD_DATABASES(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		return jm_booleanValue_0(l_result)
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		return 0
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function InitDb__m_addTables_0(this: integer): integer
+	while true do
+		local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
+		if (jexc ~= 0) then
+			break
+		end
+		local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_ADD_TABLES(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		return jm_booleanValue_0(l_result)
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		return 0
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function InitDb__m_useTemporaryMainPath_0(this: integer): integer
+	while true do
+		local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
+		if (jexc ~= 0) then
+			break
+		end
+		local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_TEMP_MAIN_PATH(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		return jm_booleanValue_0(l_result)
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		return 0
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function InitDb__m_useNormalMainPath_0(this: integer): integer
+	while true do
+		local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
+		if (jexc ~= 0) then
+			break
+		end
+		local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_MAIN_PATH(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
+		if (jexc ~= 0) then
+			break
+		end
+		return jm_booleanValue_0(l_result)
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		return 0
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

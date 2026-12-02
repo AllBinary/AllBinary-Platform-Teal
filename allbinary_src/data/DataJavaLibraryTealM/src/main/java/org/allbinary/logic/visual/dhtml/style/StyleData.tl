@@ -1,0 +1,56 @@
+-- jpackage org.allbinary.logic.visual.dhtml.style
+-- jclass StyleData extends Object
+-- jfield StyleData NAME NAMEMAXLEN
+global StyleData__sinit: integer = 0
+global StyleData__sv_instance: integer = 0
+function StyleData__sget_instance(): integer
+	StyleData__clinit()
+	return StyleData__sv_instance
+end
+function StyleData__sset_instance(v: integer): integer
+	StyleData__clinit()
+	StyleData__sv_instance = v
+	return v
+end
+function StyleData__clinit(): integer
+	if (StyleData__sinit ~= 0) then
+		return 0
+	end
+	StyleData__sinit = 1
+	Object__clinit()
+	StyleData__sv_instance = StyleData__new_0()
+	return 0
+end
+function StyleData__initFields(this: integer): integer
+	StyleData__uset_NAME(this, jr_str("STYLE_NAME"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	StyleData__uset_NAMEMAXLEN(this, 255)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function StyleData__s_getInstance_0(): integer
+	StyleData__clinit()
+	return StyleData__sget_instance()
+end
+function StyleData__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	StyleData__initFields(this)
+	return 0
+end
+function StyleData__new_0(): integer
+	StyleData__clinit()
+	local this: integer = jnew(jcid_StyleData, jsize_StyleData)
+	StyleData__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+

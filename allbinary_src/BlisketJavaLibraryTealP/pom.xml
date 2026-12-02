@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPTeal</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPTeal</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryTealP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryTealM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryTealM</module>        
+
+        <module>../data/DataTableInterfacesTealM</module>
+        
+        <module>../QueueJavaLibraryTealM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryTealM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryTealM</module>
+
+        <module>../JavaUtilLibraryTealM</module>
+        <module>../NullInitInfoJavaLibraryTealM</module>        
+        <module>../InitInfoJavaLibraryTealM</module>
+        <module>../PreLoaderHttpJavaLibraryTealM</module>
+        
+        <module>../TagsBaseJavaLibraryTealM</module>
+        <module>../CustomLoaderJavaLibraryTealM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryTealM</module>
+        <module>../logic/data/file/FileJavaLibraryTealM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryTealM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryTealM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryTealM</module>
+
+        <module>../VisualStyleJavaLibraryTealM</module>
+
+        <module>../ConfigurationJavaLibraryTealM</module>
+
+        <module>../VisualTransformBaseJavaLibraryTealM</module>
+
+        <module>../CategoryBaseJavaLibraryTealM</module>
+        <module>../CategoryJavaLibraryTealM</module>
+
+        <module>../UserJavaLibraryTealM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryTealM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryTealM</module>
+        <module>../PaymentGatewayJavaLibraryTealM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryTealM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryTealM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryTealM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryTealM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryTealM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryTealM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryTealM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryTealM</module>
+        <module>../data/EntityVisualTransformJavaLibraryTealM</module>
+        <module>../data/EntityUserJavaLibraryTealM</module>
+        <module>../data/EntityWorkflowJavaLibraryTealM</module>
+
+        <module>../SMTPConfigurationJavaLibraryTealM</module>
+        <module>../SMTPBaseJavaLibraryTealM</module>
+
+        <module>../VisualTransformJavaLibraryTealM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryTealM</module>
+        <module>../GatewayJavaLibraryTealM</module>
+        
+        <module>../WorkflowBaseJavaLibraryTealM</module>
+        <module>../WorkflowJavaLibraryTealM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryTealM</module>
+        <module>../BlisketPreVOJavaLibraryTealM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryTealM</module>
+
+        <module>../UserCommerceJavaLibraryTealM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryTealM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryTealM</module>
+        <module>../BlisketBaseJavaLibraryTealM</module>
+
+        <module>../logging/LoggingGAEAllTealM</module>
+        <module>../BlisketJavaLibraryTealM</module>
+        
+    </modules>
+
+</project>
+

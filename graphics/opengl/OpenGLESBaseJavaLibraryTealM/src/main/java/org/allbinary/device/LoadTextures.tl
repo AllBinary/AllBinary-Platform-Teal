@@ -1,0 +1,35 @@
+-- jpackage org.allbinary.device
+-- jclass LoadTextures extends Object
+global LoadTextures__sinit: integer = 0
+function LoadTextures__clinit(): integer
+	if (LoadTextures__sinit ~= 0) then
+		return 0
+	end
+	LoadTextures__sinit = 1
+	Object__clinit()
+	return 0
+end
+function LoadTextures__initFields(this: integer): integer
+	return 0
+end
+function LoadTextures__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return LoadTextures__initFields(this)
+end
+function LoadTextures__new_0(): integer
+	LoadTextures__clinit()
+	local this: integer = jnew(jcid_LoadTextures, jsize_LoadTextures)
+	LoadTextures__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function LoadTextures__m_load_1__pO(this: integer, p_gl: integer): integer
+	local l_gl: integer = p_gl
+	return 0
+end
+

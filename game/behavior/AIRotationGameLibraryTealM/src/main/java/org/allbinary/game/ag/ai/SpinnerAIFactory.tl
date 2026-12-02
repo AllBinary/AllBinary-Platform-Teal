@@ -1,0 +1,38 @@
+-- jpackage org.allbinary.game.ag.ai
+-- jclass SpinnerAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+global SpinnerAIFactory__sinit: integer = 0
+function SpinnerAIFactory__clinit(): integer
+	if (SpinnerAIFactory__sinit ~= 0) then
+		return 0
+	end
+	SpinnerAIFactory__sinit = 1
+	Object__clinit()
+	return 0
+end
+function SpinnerAIFactory__initFields(this: integer): integer
+	return 0
+end
+function SpinnerAIFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return SpinnerAIFactory__initFields(this)
+end
+function SpinnerAIFactory__new_0(): integer
+	SpinnerAIFactory__clinit()
+	local this: integer = jnew(jcid_SpinnerAIFactory, jsize_SpinnerAIFactory)
+	SpinnerAIFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function SpinnerAIFactory__m_getInstance_3__pOOO(this: integer, p_hashtable: integer, p_ownerLayerInterface: integer, p_gameInput: integer): integer
+	local l_hashtable: integer = p_hashtable
+	local l_ownerLayerInterface: integer = p_ownerLayerInterface
+	local l_gameInput: integer = p_gameInput
+	local l_direction: integer = jr_arrayOfT({Canvas__sget_LEFT()})
+	return SpinnerAI__new_3(l_direction, l_ownerLayerInterface, l_gameInput)
+end
+

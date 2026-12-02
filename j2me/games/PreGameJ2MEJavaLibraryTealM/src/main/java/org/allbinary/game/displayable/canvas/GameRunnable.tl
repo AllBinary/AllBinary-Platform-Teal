@@ -1,0 +1,59 @@
+-- jpackage org.allbinary.game.displayable.canvas
+-- jclass GameRunnable extends Object implements Runnable
+-- jfield GameRunnable WAIT FAST waitInMillis
+global GameRunnable__sinit: integer = 0
+function GameRunnable__clinit(): integer
+	if (GameRunnable__sinit ~= 0) then
+		return 0
+	end
+	GameRunnable__sinit = 1
+	Object__clinit()
+	return 0
+end
+function GameRunnable__initFields(this: integer): integer
+	GameRunnable__uset_WAIT(this, 240)
+	if (jexc ~= 0) then
+		return 0
+	end
+	GameRunnable__uset_FAST(this, 60)
+	if (jexc ~= 0) then
+		return 0
+	end
+	GameRunnable__uset_waitInMillis(this, GameRunnable__uget_WAIT(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function GameRunnable__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	GameRunnable__initFields(this)
+	return 0
+end
+function GameRunnable__new_0(): integer
+	GameRunnable__clinit()
+	local this: integer = jnew(jcid_GameRunnable, jsize_GameRunnable)
+	GameRunnable__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function GameRunnable__m_run_0(this: integer): integer
+	jm_process_0(DisplayInfoSingleton__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function GameRunnable__m_processLoopSleep_0(this: integer): integer
+	Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(this))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

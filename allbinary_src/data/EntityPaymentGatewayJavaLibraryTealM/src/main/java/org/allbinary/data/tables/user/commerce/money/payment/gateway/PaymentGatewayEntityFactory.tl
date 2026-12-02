@@ -1,0 +1,64 @@
+-- jpackage org.allbinary.data.tables.user.commerce.money.payment.gateway
+-- jclass PaymentGatewayEntityFactory extends Object
+global PaymentGatewayEntityFactory__sinit: integer = 0
+function PaymentGatewayEntityFactory__clinit(): integer
+	if (PaymentGatewayEntityFactory__sinit ~= 0) then
+		return 0
+	end
+	PaymentGatewayEntityFactory__sinit = 1
+	Object__clinit()
+	return 0
+end
+function PaymentGatewayEntityFactory__initFields(this: integer): integer
+	return 0
+end
+function PaymentGatewayEntityFactory__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	PaymentGatewayEntityFactory__initFields(this)
+	return 0
+end
+function PaymentGatewayEntityFactory__new_0(): integer
+	PaymentGatewayEntityFactory__clinit()
+	local this: integer = jnew(jcid_PaymentGatewayEntityFactory, jsize_PaymentGatewayEntityFactory)
+	PaymentGatewayEntityFactory__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function PaymentGatewayEntityFactory__s_getInstance_0(): integer
+	PaymentGatewayEntityFactory__clinit()
+	local l_logUtil: integer = LogUtil__s_getInstance_0()
+	if (jexc ~= 0) then
+		return 0
+	end
+	while true do
+		return PaymentGatewayEntity__new_0()
+	end
+	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
+		local l_e: integer = jexc
+		jexc = 0
+		local l_commonStrings: integer = CommonStrings__s_getInstance_0()
+		if (jexc ~= 0) then
+			return 0
+		end
+		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+			jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("PaymentGatewayEntityFactory"), jgetf_GET_INSTANCE(l_commonStrings), l_e)
+			if (jexc ~= 0) then
+				return 0
+			end
+		end
+		jthrow(l_e)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

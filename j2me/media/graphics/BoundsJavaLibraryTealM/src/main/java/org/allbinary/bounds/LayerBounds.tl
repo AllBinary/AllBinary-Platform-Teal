@@ -1,0 +1,62 @@
+-- jpackage org.allbinary.bounds
+-- jclass LayerBounds extends Object implements BoundsChangeEventListener
+-- jfield LayerBounds logUtil rectangle
+global LayerBounds__sinit: integer = 0
+function LayerBounds__clinit(): integer
+	if (LayerBounds__sinit ~= 0) then
+		return 0
+	end
+	LayerBounds__sinit = 1
+	Object__clinit()
+	return 0
+end
+function LayerBounds__initFields(this: integer): integer
+	LayerBounds__uset_logUtil(this, LogUtil__s_getInstance_0())
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function LayerBounds__init_1(this: integer, p_rectangle: integer): integer
+	local l_rectangle: integer = p_rectangle
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	LayerBounds__initFields(this)
+	LayerBounds__uset_rectangle(this, l_rectangle)
+	return 0
+end
+function LayerBounds__new_1(p_rectangle: integer): integer
+	LayerBounds__clinit()
+	local this: integer = jnew(jcid_LayerBounds, jsize_LayerBounds)
+	LayerBounds__init_1(this, p_rectangle)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function LayerBounds__m_getRectangleP_0(this: integer): integer
+	return LayerBounds__uget_rectangle(this)
+end
+function LayerBounds__m_visit_1__pO(this: integer, p_boundsVisitorInterface: integer): integer
+	local l_boundsVisitorInterface: integer = p_boundsVisitorInterface
+	return 0
+end
+function LayerBounds__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+	local l_eventObject: integer = p_eventObject
+	ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function LayerBounds__m_onBoundsChangeEvent_1__pO(this: integer, p_boundsChangeEvent: integer): integer
+	local l_boundsChangeEvent: integer = p_boundsChangeEvent
+	LayerBounds__uset_rectangle(this, jm_getRectangle_0(l_boundsChangeEvent))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

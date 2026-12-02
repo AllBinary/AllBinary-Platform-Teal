@@ -1,0 +1,137 @@
+-- jpackage org.allbinary.game.ag.ai.tactical
+-- jclass LurchAI extends BasicAI
+-- jfield LurchAI currentRelativeAngle currentSpeed
+global LurchAI__sinit: integer = 0
+function LurchAI__clinit(): integer
+	if (LurchAI__sinit ~= 0) then
+		return 0
+	end
+	LurchAI__sinit = 1
+	BasicAI__clinit()
+	return 0
+end
+function LurchAI__initFields(this: integer): integer
+	LurchAI__uset_currentRelativeAngle(this, 0)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function LurchAI__init_2(this: integer, p_ownerLayerInterface: integer, p_gameInput: integer): integer
+	local l_ownerLayerInterface: integer = p_ownerLayerInterface
+	local l_gameInput: integer = p_gameInput
+	BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput)
+	if (jexc ~= 0) then
+		return 0
+	end
+	LurchAI__initFields(this)
+	return 0
+end
+function LurchAI__new_2(p_ownerLayerInterface: integer, p_gameInput: integer): integer
+	LurchAI__clinit()
+	local this: integer = jnew(jcid_LurchAI, jsize_LurchAI)
+	LurchAI__init_2(this, p_ownerLayerInterface, p_gameInput)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function LurchAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+	local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
+	if (LurchAI__uget_currentSpeed(this) == (-1)) then
+		LurchAI__uset_currentSpeed(this, 5)
+	else
+		LurchAI__uset_currentSpeed(this, (-1))
+	end
+	local l_ownerLayerInterface: integer = jm_getOwnerLayerInterface_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_x: integer = jm_getXP_0(l_ownerLayerInterface)
+	if (jexc ~= 0) then
+		return 0
+	end
+	if (ji((jm_getXP_0(l_ownerLayerInterface) - LurchAI__uget_currentSpeed(this))) <= 0) then
+		jm_reverse_0(this)
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_drop_0(this)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (ji((jm_getX2_0(l_ownerLayerInterface) + LurchAI__uget_currentSpeed(this))) > jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0())) then
+		jm_reverse_0(this)
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_accelerate_0(this)
+		if (jexc ~= 0) then
+			return 0
+		end
+		jm_drop_0(this)
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	if (LurchAI__uget_currentRelativeAngle(this) == 0) then
+		l_x = ji((l_x + LurchAI__uget_currentSpeed(this)))
+	elseif (LurchAI__uget_currentRelativeAngle(this) == 180) then
+		l_x = ji((l_x - LurchAI__uget_currentSpeed(this)))
+	end
+	jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, jm_getYP_0(l_ownerLayerInterface), jm_getZP_0(l_ownerLayerInterface))
+	if (jexc ~= 0) then
+		return 0
+	end
+	if (LurchAI__uget_currentRelativeAngle(this) == 0) then
+		BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM0())
+		if (jexc ~= 0) then
+			return 0
+		end
+	elseif (LurchAI__uget_currentRelativeAngle(this) == 180) then
+		BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_POUND())
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	return 0
+end
+function LurchAI__m_reverse_0(this: integer): integer
+	if (LurchAI__uget_currentRelativeAngle(this) == 180) then
+		LurchAI__uset_currentRelativeAngle(this, 0)
+	elseif (LurchAI__uget_currentRelativeAngle(this) == 0) then
+		LurchAI__uset_currentRelativeAngle(this, 180)
+	end
+	return 0
+end
+function LurchAI__m_accelerate_0(this: integer): integer
+	if (LurchAI__uget_currentSpeed(this) < 20) then
+		LurchAI__uset_currentSpeed(this, ji((LurchAI__uget_currentSpeed(this) + 1)))
+	end
+	return 0
+end
+function LurchAI__m_drop_0(this: integer): integer
+	local l_ownerLayerInterface: integer = jm_getOwnerLayerInterface_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	local l_y: integer = jm_getYP_0(l_ownerLayerInterface)
+	if (jexc ~= 0) then
+		return 0
+	end
+	if (ji((jm_getY2_0(l_ownerLayerInterface) + jm_getHeight_0(l_ownerLayerInterface))) > jm_getLastHeight_0(DisplayInfoSingleton__s_getInstance_0())) then
+		l_y = 0
+	else
+		l_y = ji((l_y + ji((jm_getHeight_0(l_ownerLayerInterface) + 1))))
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	jm_setPosition_3__hIII(l_ownerLayerInterface, jm_getXP_0(l_ownerLayerInterface), l_y, jm_getZP_0(l_ownerLayerInterface))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+

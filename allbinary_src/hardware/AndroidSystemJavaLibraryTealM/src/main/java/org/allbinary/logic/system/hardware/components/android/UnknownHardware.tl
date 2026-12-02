@@ -1,0 +1,42 @@
+-- jpackage org.allbinary.logic.system.hardware.components.android
+-- jclass UnknownHardware extends Object implements HardwareComponentInterface
+-- jfield UnknownHardware data
+global UnknownHardware__sinit: integer = 0
+function UnknownHardware__clinit(): integer
+	if (UnknownHardware__sinit ~= 0) then
+		return 0
+	end
+	UnknownHardware__sinit = 1
+	Object__clinit()
+	return 0
+end
+function UnknownHardware__initFields(this: integer): integer
+	return 0
+end
+function UnknownHardware__init_1(this: integer, p_data: integer): integer
+	local l_data: integer = p_data
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	UnknownHardware__initFields(this)
+	UnknownHardware__uset_data(this, l_data)
+	return 0
+end
+function UnknownHardware__new_1(p_data: integer): integer
+	UnknownHardware__clinit()
+	local this: integer = jnew(jcid_UnknownHardware, jsize_UnknownHardware)
+	UnknownHardware__init_1(this, p_data)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function UnknownHardware__m_compareTo_1__pO(this: integer, p_componentInterface: integer): integer
+	local l_componentInterface: integer = p_componentInterface
+	return 1
+end
+function UnknownHardware__m_toString_0(this: integer): integer
+	return UnknownHardware__uget_data(this)
+end
+

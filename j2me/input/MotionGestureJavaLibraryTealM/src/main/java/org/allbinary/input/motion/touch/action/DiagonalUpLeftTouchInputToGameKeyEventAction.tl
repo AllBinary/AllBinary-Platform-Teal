@@ -1,0 +1,53 @@
+-- jpackage org.allbinary.input.motion.touch.action
+-- jclass DiagonalUpLeftTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+global DiagonalUpLeftTouchInputToGameKeyEventAction__sinit: integer = 0
+global DiagonalUpLeftTouchInputToGameKeyEventAction__sv_instance: integer = 0
+function DiagonalUpLeftTouchInputToGameKeyEventAction__sget_instance(): integer
+	DiagonalUpLeftTouchInputToGameKeyEventAction__clinit()
+	return DiagonalUpLeftTouchInputToGameKeyEventAction__sv_instance
+end
+function DiagonalUpLeftTouchInputToGameKeyEventAction__sset_instance(v: integer): integer
+	DiagonalUpLeftTouchInputToGameKeyEventAction__clinit()
+	DiagonalUpLeftTouchInputToGameKeyEventAction__sv_instance = v
+	return v
+end
+function DiagonalUpLeftTouchInputToGameKeyEventAction__clinit(): integer
+	if (DiagonalUpLeftTouchInputToGameKeyEventAction__sinit ~= 0) then
+		return 0
+	end
+	DiagonalUpLeftTouchInputToGameKeyEventAction__sinit = 1
+	GameKeyCompleteMotionGestureInputEvent__clinit()
+	DiagonalUpLeftTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+	return 0
+end
+function DiagonalUpLeftTouchInputToGameKeyEventAction__initFields(this: integer): integer
+	return 0
+end
+function DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0(): integer
+	DiagonalUpLeftTouchInputToGameKeyEventAction__clinit()
+	if (DiagonalUpLeftTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+		DiagonalUpLeftTouchInputToGameKeyEventAction__sset_instance(DiagonalUpLeftTouchInputToGameKeyEventAction__new_0())
+		if (jexc ~= 0) then
+			return 0
+		end
+	end
+	return DiagonalUpLeftTouchInputToGameKeyEventAction__sget_instance()
+end
+function DiagonalUpLeftTouchInputToGameKeyEventAction__init_0(this: integer): integer
+	GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str("Diagonal Up Left Action"), jgetf_DIAGONAL_UP_LEFT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+	if (jexc ~= 0) then
+		return 0
+	end
+	DiagonalUpLeftTouchInputToGameKeyEventAction__initFields(this)
+	return 0
+end
+function DiagonalUpLeftTouchInputToGameKeyEventAction__new_0(): integer
+	DiagonalUpLeftTouchInputToGameKeyEventAction__clinit()
+	local this: integer = jnew(jcid_DiagonalUpLeftTouchInputToGameKeyEventAction, jsize_DiagonalUpLeftTouchInputToGameKeyEventAction)
+	DiagonalUpLeftTouchInputToGameKeyEventAction__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+

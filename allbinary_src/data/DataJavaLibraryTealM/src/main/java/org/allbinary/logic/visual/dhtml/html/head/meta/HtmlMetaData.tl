@@ -1,0 +1,60 @@
+-- jpackage org.allbinary.logic.visual.dhtml.html.head.meta
+-- jclass HtmlMetaData extends Object
+-- jfield HtmlMetaData NAME LABEL VALUE
+global HtmlMetaData__sinit: integer = 0
+global HtmlMetaData__sv_instance: integer = 0
+function HtmlMetaData__sget_instance(): integer
+	HtmlMetaData__clinit()
+	return HtmlMetaData__sv_instance
+end
+function HtmlMetaData__sset_instance(v: integer): integer
+	HtmlMetaData__clinit()
+	HtmlMetaData__sv_instance = v
+	return v
+end
+function HtmlMetaData__clinit(): integer
+	if (HtmlMetaData__sinit ~= 0) then
+		return 0
+	end
+	HtmlMetaData__sinit = 1
+	Object__clinit()
+	HtmlMetaData__sv_instance = HtmlMetaData__new_0()
+	return 0
+end
+function HtmlMetaData__initFields(this: integer): integer
+	HtmlMetaData__uset_NAME(this, jr_str("HTMLMETA_NAME"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	HtmlMetaData__uset_LABEL(this, jr_str("HTMLMETA_LABEL"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	HtmlMetaData__uset_VALUE(this, jr_str("meta"))
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function HtmlMetaData__init_0(this: integer): integer
+	Object__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	HtmlMetaData__initFields(this)
+	return 0
+end
+function HtmlMetaData__new_0(): integer
+	HtmlMetaData__clinit()
+	local this: integer = jnew(jcid_HtmlMetaData, jsize_HtmlMetaData)
+	HtmlMetaData__init_0(this)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function HtmlMetaData__s_getInstance_0(): integer
+	HtmlMetaData__clinit()
+	return HtmlMetaData__sget_instance()
+end
+

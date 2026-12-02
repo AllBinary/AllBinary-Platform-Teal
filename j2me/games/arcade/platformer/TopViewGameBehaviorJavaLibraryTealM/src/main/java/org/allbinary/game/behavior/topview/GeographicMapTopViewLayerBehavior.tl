@@ -1,0 +1,158 @@
+-- jpackage org.allbinary.game.behavior.topview
+-- jclass GeographicMapTopViewLayerBehavior extends TopViewGameLayerBehavior
+global GeographicMapTopViewLayerBehavior__sinit: integer = 0
+function GeographicMapTopViewLayerBehavior__clinit(): integer
+	if (GeographicMapTopViewLayerBehavior__sinit ~= 0) then
+		return 0
+	end
+	GeographicMapTopViewLayerBehavior__sinit = 1
+	TopViewGameLayerBehavior__clinit()
+	return 0
+end
+function GeographicMapTopViewLayerBehavior__initFields(this: integer): integer
+	return 0
+end
+function GeographicMapTopViewLayerBehavior__init_1(this: integer, p_maxGravityActionIndex: integer): integer
+	local l_maxGravityActionIndex: integer = p_maxGravityActionIndex
+	TopViewGameLayerBehavior__init_1(this, l_maxGravityActionIndex)
+	if (jexc ~= 0) then
+		return 0
+	end
+	GeographicMapTopViewLayerBehavior__initFields(this)
+	return 0
+end
+function GeographicMapTopViewLayerBehavior__new_1(p_maxGravityActionIndex: integer): integer
+	GeographicMapTopViewLayerBehavior__clinit()
+	local this: integer = jnew(jcid_GeographicMapTopViewLayerBehavior, jsize_GeographicMapTopViewLayerBehavior)
+	GeographicMapTopViewLayerBehavior__init_1(this, p_maxGravityActionIndex)
+	if (jexc ~= 0) then
+		return 0
+	end
+	return this
+end
+function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_velocityProperties: integer, p_layer: integer, p_x: integer, p_y: integer): integer
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_velocityProperties: integer = p_velocityProperties
+	local l_layer: integer = p_layer
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
+end
+function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_geographicMapCellPosition: integer, p_velocityProperties: integer, p_layer: integer): integer
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
+	local l_velocityProperties: integer = p_velocityProperties
+	local l_layer: integer = p_layer
+	return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
+end
+function GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_geographicMapCellPositionList: integer, p_velocityProperties: integer, p_layer: integer): integer
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_geographicMapCellPositionList: integer = p_geographicMapCellPositionList
+	local l_velocityProperties: integer = p_velocityProperties
+	local l_layer: integer = p_layer
+	return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
+end
+function GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO(this: integer, p_velocityProperties: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_geographicMapCellPosition: integer): integer
+	local l_velocityProperties: integer = p_velocityProperties
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
+	return 0
+end
+function GeographicMapTopViewLayerBehavior__m_left_4__pAAOO(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_velocityProperties: integer, p_layer: integer): integer
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_velocityProperties: integer = p_velocityProperties
+	local l_layer: integer = p_layer
+	return 0
+end
+function GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_velocityProperties: integer, p_layer: integer, p_x: integer, p_y: integer): integer
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_velocityProperties: integer = p_velocityProperties
+	local l_layer: integer = p_layer
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	return 0
+end
+function GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_geographicMapCellPosition: integer, p_velocityProperties: integer, p_layer: integer, p_x: integer, p_y: integer): integer
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
+	local l_velocityProperties: integer = p_velocityProperties
+	local l_layer: integer = p_layer
+	local l_x: integer = p_x
+	local l_y: integer = p_y
+	return 0
+end
+function GeographicMapTopViewLayerBehavior__m_right_4__pAAOO(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_velocityProperties: integer, p_layer: integer): integer
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_velocityProperties: integer = p_velocityProperties
+	local l_layer: integer = p_layer
+	return 0
+end
+function GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer): integer
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_size: integer = jr_alen(l_geographicMapInterfaceArray)
+	local l_basicTopViewGeographicMapCellTypeFactory: integer = 0
+	do
+		local l_index: integer = 0
+		local jfirst_N72557: boolean = true
+		while true do
+			if (not jfirst_N72557) then
+				l_index = ji((l_index + 1))
+			end
+			jfirst_N72557 = false
+			if (not (l_index < l_size)) then
+				break
+			end
+			l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+			if (jexc ~= 0) then
+				break
+			end
+			if jt(jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index))) then
+				return 1
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+function GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer): integer
+	local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
+	local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
+	local l_size: integer = jr_alen(l_geographicMapInterfaceArray)
+	local l_basicTopViewGeographicMapCellTypeFactory: integer = 0
+	do
+		local l_index: integer = 0
+		local jfirst_N72922: boolean = true
+		while true do
+			if (not jfirst_N72922) then
+				l_index = ji((l_index + 1))
+			end
+			jfirst_N72922 = false
+			if (not (l_index < l_size)) then
+				break
+			end
+			l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+			if (jexc ~= 0) then
+				break
+			end
+			if jt(jm_isType_1__hO(jgetf_OFF_MAP_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index))) then
+				return 1
+			end
+		end
+	end
+	if (jexc ~= 0) then
+		return 0
+	end
+	return 0
+end
+
