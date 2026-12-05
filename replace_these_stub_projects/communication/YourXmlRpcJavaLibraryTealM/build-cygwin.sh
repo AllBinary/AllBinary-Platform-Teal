@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
-# Checks and runs the Teal files the Teal converter generated. The Teal files are the Goose converter's output translated
-# to Teal (typed Lua), so a project is one program like Goose: the hand written runtime, the Teal sources of the
+# Checks and runs the Teal files the Teal converter generated (its own XSL, converter/teal/JavaAsXmlToTeal.xsl, since
+# 2026-12-05; before it was the Goose output translated). A project is one whole program: the hand written runtime, the Teal sources of the
 # dependencies (META-INF/teal/src of their jars) and this project are copied to one tree and TealProgramGenerator writes
 # jprogram.tl (class ids, a global declaration of every function, hoisted globals, the runtime, every file, method
 # dispatchers, field accessors, and a main that runs the static initializer of every class; classes of dependencies Maven
@@ -112,8 +112,39 @@ cp jprogram.tl "$object_dir/"
 
 # tl check: parse and type check of the whole program (every function, also the ones nothing calls). Any error fails the
 # project (tl exits 1 and lists them after "N errors:"); warnings (unused arguments ...) are not counted.
-output="$("$compiler" check jprogram.tl 2>&1)"
-status=$?
+# s3 (Nim SWT groups precedent): a program over TEAL_SPLIT_LINES lines (default 250000: SWT, 523k lines, needs more than
+# the 4 GB a process may use in one tl check) is checked in parts by TealProgramSplitter (header + runtime core + a group
+# of files each, the generated functions and main last: every line is checked in one part), each its own tl.exe.
+program_lines="$(wc -l < jprogram.tl)"
+split_lines="${TEAL_SPLIT_LINES:-250000}"
+splitter="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/teal/TealProgramSplitter.java"
+split=false
+if [ "$program_lines" -gt "$split_lines" ]; then
+    split=true
+    parts="$(java -Xmx2g "$splitter" jprogram.tl jpart "${TEAL_PART_LINES:-90000}")" || { echo "Teal split failed"; exit 1; }
+    echo "Teal split check: $program_lines lines in $parts parts"
+    output=""
+    status=0
+    for part in $(seq 1 "$parts"); do
+        part_output="$("$compiler" check "jpart$part.tl" 2>&1)"
+        part_status=$?
+        part_errors="$(echo "$part_output" | awk '/^[0-9]+ errors?:$/ {print $1}' | head -1)"
+        echo "Teal part $part of $parts: $(wc -l < "jpart$part.tl") lines, tl check exit $part_status, errors ${part_errors:-0}"
+        [ "$part_status" != "0" ] && status=$part_status
+        output="$output
+$part_output"
+    done
+    errors_total=0
+    for count in $(echo "$output" | awk '/^[0-9]+ errors?:$/ {print $1}'); do errors_total=$((errors_total + count)); done
+    if [ "$errors_total" != "0" ]; then
+        output="$errors_total errors:
+$(echo "$output" | grep -E '^jpart[0-9]+\.tl:[0-9]+:[0-9]+: ' | grep -v ': unused \|: variable .* is never\|warning')
+-----"
+    fi
+else
+    output="$("$compiler" check jprogram.tl 2>&1)"
+    status=$?
+fi
 errors="$(echo "$output" | sed -n -E 's/^([0-9]+) errors?:$/\1/p' | head -1)"
 [ -z "$errors" ] && errors=0
 if [ "$errors" != "0" ]; then
@@ -131,8 +162,15 @@ errors=$((errors + stubbed))
 run_status=0
 if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     # tl run: the runtime setup and the static initializer of every class (the last line says how many ran)
-    run="$(timeout "$run_timeout" "$compiler" -q --wdisable unused run jprogram.tl 2>&1)"
-    run_status=$?
+    if [ "$split" = "true" ]; then
+        # the parts type checked the program: tl gen (no -c) writes the Lua, which tl run runs
+        "$compiler" -q gen jprogram.tl -o jprogram.lua > /dev/null 2>&1
+        run="$(timeout "$run_timeout" "$compiler" -q --wdisable unused run jprogram.lua 2>&1)"
+        run_status=$?
+    else
+        run="$(timeout "$run_timeout" "$compiler" -q --wdisable unused run jprogram.tl 2>&1)"
+        run_status=$?
+    fi
     echo "$run" | grep -v '^jprogram.tl:[0-9]*:[0-9]*: unused\|^=*$\|^-*$\|warnings*:$' | tail -5
     if [ "$run_status" = "0" ] && ! echo "$run" | grep -q '^Teal static initializers run: '; then
         run_status=1
