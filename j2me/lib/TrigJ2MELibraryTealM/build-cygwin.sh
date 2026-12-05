@@ -122,20 +122,32 @@ split=false
 if [ "$program_lines" -gt "$split_lines" ]; then
     split=true
     parts="$(java -Xmx2g "$splitter" jprogram.tl jpart "${TEAL_PART_LINES:-90000}")" || { echo "Teal split failed"; exit 1; }
+    # s4: java on Windows ends the line with CR LF: without this seq failed ('5\r') and no part was checked
+    parts="$(echo "$parts" | tr -d '\r' | tail -1)"
+    case "$parts" in ''|*[!0-9]*) echo "Teal split failed: part count '$parts'"; exit 1;; esac
+    [ "$parts" -ge 1 ] || { echo "Teal split failed: no parts"; exit 1; }
     echo "Teal split check: $program_lines lines in $parts parts"
     output=""
     status=0
+    errors_total=0
+    parts_checked=0
     for part in $(seq 1 "$parts"); do
-        part_output="$("$compiler" check "jpart$part.tl" 2>&1)"
+        part_output="$("$compiler" check "jpart$part.tl" 2>&1 | tr -d '\r')"
         part_status=$?
-        part_errors="$(echo "$part_output" | awk '/^[0-9]+ errors?:$/ {print $1}' | head -1)"
-        echo "Teal part $part of $parts: $(wc -l < "jpart$part.tl") lines, tl check exit $part_status, errors ${part_errors:-0}"
+        parts_checked=$((parts_checked + 1))
+        # s5: tl prints "N errors:" before the list and "N errors" after it; stdout and stderr interleave, so the first
+        # line can be broken: take the first of either form (once per part)
+        part_errors="$(echo "$part_output" | awk '/^[0-9]+ errors?:?$/ {print $1; exit}')"
+        case "$part_errors" in ''|*[!0-9]*) part_errors=0;; esac
+        [ "$part_status" != "0" ] && [ "$part_errors" = "0" ] && part_errors=1
+        errors_total=$((errors_total + part_errors))
+        echo "Teal part $part of $parts: $(wc -l < "jpart$part.tl") lines, tl check exit $part_status, errors $part_errors"
         [ "$part_status" != "0" ] && status=$part_status
         output="$output
 $part_output"
     done
-    errors_total=0
-    for count in $(echo "$output" | awk '/^[0-9]+ errors?:$/ {print $1}'); do errors_total=$((errors_total + count)); done
+    echo "Teal split check: $parts_checked of $parts parts checked, errors $errors_total"
+    [ "$parts_checked" = "$parts" ] || { echo "Teal split failed: $parts_checked of $parts parts checked"; exit 1; }
     if [ "$errors_total" != "0" ]; then
         output="$errors_total errors:
 $(echo "$output" | grep -E '^jpart[0-9]+\.tl:[0-9]+:[0-9]+: ' | grep -v ': unused \|: variable .* is never\|warning')
