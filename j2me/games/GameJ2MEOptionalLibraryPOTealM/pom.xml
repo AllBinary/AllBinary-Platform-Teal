@@ -63,7 +63,7 @@
         <module>../../../../workteal/j2me/media/graphics/FormJSEJavaLibraryTealM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryTealM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryTealM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryTealM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryTealM</module>-->
 
