@@ -1,124 +1,126 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.input.event
 -- jclass GameKeyEvent extends AllBinaryEventObject
 -- jfield GameKeyEvent sourceId repeated key gameActionKey originalKey
 global GameKeyEvent__sinit: integer = 0
 global GameKeyEvent__sv_NONE: integer = 0
 function GameKeyEvent__sget_NONE(): integer
-	GameKeyEvent__clinit()
-	return GameKeyEvent__sv_NONE
+    GameKeyEvent__clinit()
+    return GameKeyEvent__sv_NONE
 end
 function GameKeyEvent__sset_NONE(v: integer): integer
-	GameKeyEvent__clinit()
-	GameKeyEvent__sv_NONE = v
-	return v
+    GameKeyEvent__clinit()
+    GameKeyEvent__sv_NONE = v
+    return v
 end
 function GameKeyEvent__clinit(): integer
-	if (GameKeyEvent__sinit ~= 0) then
-		return 0
-	end
-	GameKeyEvent__sinit = 1
-	AllBinaryEventObject__clinit()
-	GameKeyEvent__sv_NONE = GameKeyEvent__new_6(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), (-1), (-1), (-1), (-1), 0)
-	return 0
+    if GameKeyEvent__sinit ~= 0 then return 0 end
+    GameKeyEvent__sinit = 1
+    AllBinaryEventObject__clinit()
+    GameKeyEvent__sv_NONE = GameKeyEvent__new_6(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), (-1), (-1), (-1), (-1), 0)
+    return 0
 end
 function GameKeyEvent__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function GameKeyEvent__s_createEvent_3__pOII(p_anyType: integer, p_sourceId: integer, p_key: integer): integer
-	GameKeyEvent__clinit()
-	local l_anyType: integer = p_anyType
-	local l_sourceId: integer = p_sourceId
-	local l_key: integer = p_key
-	return GameKeyEvent__new_6(l_anyType, l_sourceId, 0, 0, l_key, 0)
+    GameKeyEvent__clinit()
+    local l_anyType: integer = p_anyType
+    local l_sourceId: integer = p_sourceId
+    local l_key: integer = p_key
+        do return GameKeyEvent__new_6(l_anyType, l_sourceId, 0, 0, l_key, 0) end
+    return 0
 end
 function GameKeyEvent__init_6(this: integer, p_anyType: integer, p_sourceId: integer, p_originalKey: integer, p_gameActionKey: integer, p_key: integer, p_repeated: integer): integer
-	local l_anyType: integer = p_anyType
-	local l_sourceId: integer = p_sourceId
-	local l_originalKey: integer = p_originalKey
-	local l_gameActionKey: integer = p_gameActionKey
-	local l_key: integer = p_key
-	local l_repeated: integer = p_repeated
-	AllBinaryEventObject__init_1(this, l_anyType)
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameKeyEvent__initFields(this)
-	GameKeyEvent__uset_sourceId(this, l_sourceId)
-	jm_setOriginalKey_1__hI(this, l_originalKey)
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameKeyEvent__uset_key(this, l_key)
-	jm_setGameActionKey_1__hI(this, l_gameActionKey)
-	if (jexc ~= 0) then
-		return 0
-	end
-	jm_setRepeatEvents_1__hZ(this, l_repeated)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_anyType: integer = p_anyType
+    local l_sourceId: integer = p_sourceId
+    local l_originalKey: integer = p_originalKey
+    local l_gameActionKey: integer = p_gameActionKey
+    local l_key: integer = p_key
+    local l_repeated: integer = p_repeated
+        AllBinaryEventObject__init_1(this, l_anyType)
+        if jexc ~= 0 then return 0 end
+        GameKeyEvent__initFields(this)
+        GameKeyEvent__uset_sourceId(this, l_sourceId)
+        jm_setOriginalKey_1__hI(this, l_originalKey)
+        if jexc ~= 0 then do return 0 end end
+        GameKeyEvent__uset_key(this, l_key)
+        jm_setGameActionKey_1__hI(this, l_gameActionKey)
+        if jexc ~= 0 then do return 0 end end
+        jm_setRepeatEvents_1__hZ(this, l_repeated)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function GameKeyEvent__new_6(p_anyType: integer, p_sourceId: integer, p_originalKey: integer, p_gameActionKey: integer, p_key: integer, p_repeated: integer): integer
-	GameKeyEvent__clinit()
-	local this: integer = jnew(jcid_GameKeyEvent, jsize_GameKeyEvent)
-	GameKeyEvent__init_6(this, p_anyType, p_sourceId, p_originalKey, p_gameActionKey, p_key, p_repeated)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    GameKeyEvent__clinit()
+    local this: integer = jnew(jcid_GameKeyEvent, jsize_GameKeyEvent)
+    GameKeyEvent__init_6(this, p_anyType, p_sourceId, p_originalKey, p_gameActionKey, p_key, p_repeated)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function GameKeyEvent__m_init_1__pO(this: integer, p_anyType: integer): integer
-	local l_anyType: integer = p_anyType
-	jm_setSource_1__hO(this, l_anyType)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_anyType: integer = p_anyType
+        jm_setSource_1__hO__xAny(this, l_anyType)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function GameKeyEvent__m_setRepeatEvents_1__pZ(this: integer, p_repeated: integer): integer
-	local l_repeated: integer = p_repeated
-	GameKeyEvent__uset_repeated(this, l_repeated)
-	return 0
+    local l_repeated: integer = p_repeated
+        GameKeyEvent__uset_repeated(this, l_repeated)
+    return 0
 end
 function GameKeyEvent__m_hasRepeatEvents_0(this: integer): integer
-	return GameKeyEvent__uget_repeated(this)
+        do return GameKeyEvent__uget_repeated(this) end
+    return 0
 end
 function GameKeyEvent__m_getKey_0(this: integer): integer
-	return GameKeyEvent__uget_key(this)
+        do return GameKeyEvent__uget_key(this) end
+    return 0
 end
 function GameKeyEvent__m_toString_0(this: integer): integer
-	local l_stringBuffer: integer = StringMaker__new_0()
-	if (jexc ~= 0) then
-		return 0
-	end
-	jm_append_1__hS(l_stringBuffer, jr_str("\x0aKey: "))
-	if (jexc ~= 0) then
-		return 0
-	end
-	jm_appendint_1__hI(l_stringBuffer, jm_getKey_0(this))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return jm_toString_0(l_stringBuffer)
+        local l_stringBuffer: integer = StringMaker__new_0()
+        if jexc ~= 0 then do return 0 end end
+        jm_append_1__hS(l_stringBuffer, jr_str("\nKey: "))
+        if jexc ~= 0 then do return 0 end end
+        jm_appendint_1__hI(l_stringBuffer, jm_getKey_0(this))
+        if jexc ~= 0 then do return 0 end end
+        do return jm_toString_0(l_stringBuffer) end
+    return 0
 end
 function GameKeyEvent__m_getOriginalKey_0(this: integer): integer
-	return GameKeyEvent__uget_originalKey(this)
+        do return GameKeyEvent__uget_originalKey(this) end
+    return 0
 end
 function GameKeyEvent__m_setOriginalKey_1__pI(this: integer, p_originalKey: integer): integer
-	local l_originalKey: integer = p_originalKey
-	GameKeyEvent__uset_originalKey(this, l_originalKey)
-	return 0
+    local l_originalKey: integer = p_originalKey
+        GameKeyEvent__uset_originalKey(this, l_originalKey)
+    return 0
 end
 function GameKeyEvent__m_getGameActionKey_0(this: integer): integer
-	return GameKeyEvent__uget_gameActionKey(this)
+        do return GameKeyEvent__uget_gameActionKey(this) end
+    return 0
 end
 function GameKeyEvent__m_setGameActionKey_1__pI(this: integer, p_gameActionKey: integer): integer
-	local l_gameActionKey: integer = p_gameActionKey
-	GameKeyEvent__uset_gameActionKey(this, l_gameActionKey)
-	return 0
+    local l_gameActionKey: integer = p_gameActionKey
+        GameKeyEvent__uset_gameActionKey(this, l_gameActionKey)
+    return 0
 end
 function GameKeyEvent__m_getSourceId_0(this: integer): integer
-	return GameKeyEvent__uget_sourceId(this)
+        do return GameKeyEvent__uget_sourceId(this) end
+    return 0
 end
 

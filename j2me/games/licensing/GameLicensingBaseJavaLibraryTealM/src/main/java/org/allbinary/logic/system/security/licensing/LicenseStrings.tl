@@ -1,51 +1,59 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.system.security.licensing
 -- jclass LicenseStrings extends Object
 -- jfield LicenseStrings LOCKED
 global LicenseStrings__sinit: integer = 0
 global LicenseStrings__sv_instance: integer = 0
 function LicenseStrings__sget_instance(): integer
-	LicenseStrings__clinit()
-	return LicenseStrings__sv_instance
+    LicenseStrings__clinit()
+    return LicenseStrings__sv_instance
 end
 function LicenseStrings__sset_instance(v: integer): integer
-	LicenseStrings__clinit()
-	LicenseStrings__sv_instance = v
-	return v
+    LicenseStrings__clinit()
+    LicenseStrings__sv_instance = v
+    return v
 end
 function LicenseStrings__clinit(): integer
-	if (LicenseStrings__sinit ~= 0) then
-		return 0
-	end
-	LicenseStrings__sinit = 1
-	Object__clinit()
-	LicenseStrings__sv_instance = LicenseStrings__new_0()
-	return 0
+    if LicenseStrings__sinit ~= 0 then return 0 end
+    LicenseStrings__sinit = 1
+    Object__clinit()
+    LicenseStrings__sv_instance = LicenseStrings__new_0()
+    return 0
 end
 function LicenseStrings__initFields(this: integer): integer
-	LicenseStrings__uset_LOCKED(this, jr_str("Demo Locked Feature"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    LicenseStrings__uset_LOCKED(this, jr_str("Demo Locked Feature"))
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function LicenseStrings__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return LicenseStrings__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return LicenseStrings__initFields(this)
 end
 function LicenseStrings__new_0(): integer
-	LicenseStrings__clinit()
-	local this: integer = jnew(jcid_LicenseStrings, jsize_LicenseStrings)
-	LicenseStrings__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    LicenseStrings__clinit()
+    local this: integer = jnew(jcid_LicenseStrings, jsize_LicenseStrings)
+    LicenseStrings__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function LicenseStrings__s_getInstance_0(): integer
-	LicenseStrings__clinit()
-	return LicenseStrings__sget_instance()
+    LicenseStrings__clinit()
+        do return LicenseStrings__sget_instance() end
+    return 0
 end
 

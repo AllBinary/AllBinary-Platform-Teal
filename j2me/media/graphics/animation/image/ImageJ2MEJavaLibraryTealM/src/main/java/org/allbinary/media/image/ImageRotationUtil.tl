@@ -1,57 +1,66 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.media.image
 -- jclass ImageRotationUtil extends Object
 -- jfield ImageRotationUtil anchor
 global ImageRotationUtil__sinit: integer = 0
 global ImageRotationUtil__sv_instance: integer = 0
 function ImageRotationUtil__sget_instance(): integer
-	ImageRotationUtil__clinit()
-	return ImageRotationUtil__sv_instance
+    ImageRotationUtil__clinit()
+    return ImageRotationUtil__sv_instance
 end
 function ImageRotationUtil__sset_instance(v: integer): integer
-	ImageRotationUtil__clinit()
-	ImageRotationUtil__sv_instance = v
-	return v
+    ImageRotationUtil__clinit()
+    ImageRotationUtil__sv_instance = v
+    return v
 end
 function ImageRotationUtil__clinit(): integer
-	if (ImageRotationUtil__sinit ~= 0) then
-		return 0
-	end
-	ImageRotationUtil__sinit = 1
-	Object__clinit()
-	ImageRotationUtil__sv_instance = ImageRotationUtil__new_0()
-	return 0
+    if ImageRotationUtil__sinit ~= 0 then return 0 end
+    ImageRotationUtil__sinit = 1
+    Object__clinit()
+    ImageRotationUtil__sv_instance = ImageRotationUtil__new_0()
+    return 0
 end
 function ImageRotationUtil__initFields(this: integer): integer
-	ImageRotationUtil__uset_anchor(this, Anchor__sget_TOP_LEFT())
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    ImageRotationUtil__uset_anchor(this, Anchor__sget_TOP_LEFT())
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function ImageRotationUtil__s_getInstance_0(): integer
-	ImageRotationUtil__clinit()
-	return ImageRotationUtil__sget_instance()
+    ImageRotationUtil__clinit()
+        do return ImageRotationUtil__sget_instance() end
+    return 0
 end
 function ImageRotationUtil__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageRotationUtil__initFields(this)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    ImageRotationUtil__initFields(this)
+    return 0
 end
 function ImageRotationUtil__new_0(): integer
-	ImageRotationUtil__clinit()
-	local this: integer = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil)
-	ImageRotationUtil__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    ImageRotationUtil__clinit()
+    local this: integer = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil)
+    ImageRotationUtil__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function ImageRotationUtil__m_createRotatedImage_2__pOI(this: integer, p_originalImage: integer, p_rotationInDegrees: integer): integer
-	local l_originalImage: integer = p_originalImage
-	local l_rotationInDegrees: integer = p_rotationInDegrees
-	return l_originalImage
+    local l_originalImage: integer = p_originalImage
+    local l_rotationInDegrees: integer = p_rotationInDegrees
+        do return l_originalImage end
+    return 0
 end
 

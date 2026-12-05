@@ -1,50 +1,53 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.physics.movement
 -- jclass BasicGravityConstantVelocityMovement extends BasicConstantVelocityMovement
 -- jfield BasicGravityConstantVelocityMovement gravityUtil
 global BasicGravityConstantVelocityMovement__sinit: integer = 0
 function BasicGravityConstantVelocityMovement__clinit(): integer
-	if (BasicGravityConstantVelocityMovement__sinit ~= 0) then
-		return 0
-	end
-	BasicGravityConstantVelocityMovement__sinit = 1
-	BasicConstantVelocityMovement__clinit()
-	return 0
+    if BasicGravityConstantVelocityMovement__sinit ~= 0 then return 0 end
+    BasicGravityConstantVelocityMovement__sinit = 1
+    BasicConstantVelocityMovement__clinit()
+    return 0
 end
 function BasicGravityConstantVelocityMovement__initFields(this: integer): integer
-	BasicGravityConstantVelocityMovement__uset_gravityUtil(this, GravityUtil__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    BasicGravityConstantVelocityMovement__uset_gravityUtil(this, GravityUtil__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function BasicGravityConstantVelocityMovement__init_1(this: integer, p_speedBasicDecimal: integer): integer
-	local l_speedBasicDecimal: integer = p_speedBasicDecimal
-	BasicConstantVelocityMovement__init_2(this, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicGravityConstantVelocityMovement__initFields(this)
-	return 0
+    local l_speedBasicDecimal: integer = p_speedBasicDecimal
+        BasicConstantVelocityMovement__init_2(this, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))))
+        if jexc ~= 0 then return 0 end
+        BasicGravityConstantVelocityMovement__initFields(this)
+    return 0
 end
 function BasicGravityConstantVelocityMovement__new_1(p_speedBasicDecimal: integer): integer
-	BasicGravityConstantVelocityMovement__clinit()
-	local this: integer = jnew(jcid_BasicGravityConstantVelocityMovement, jsize_BasicGravityConstantVelocityMovement)
-	BasicGravityConstantVelocityMovement__init_1(this, p_speedBasicDecimal)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    BasicGravityConstantVelocityMovement__clinit()
+    local this: integer = jnew(jcid_BasicGravityConstantVelocityMovement, jsize_BasicGravityConstantVelocityMovement)
+    BasicGravityConstantVelocityMovement__init_1(this, p_speedBasicDecimal)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function BasicGravityConstantVelocityMovement__m_process_1__pO(this: integer, p_layer: integer): integer
-	local l_layer: integer = p_layer
-	BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
-	if (jexc ~= 0) then
-		return 0
-	end
-	jm_process_2__hUI(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_layer: integer = p_layer
+        BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
+        if jexc ~= 0 then do return 0 end end
+        jm_process_2__hUI(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this)))
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 

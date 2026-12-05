@@ -1,158 +1,130 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage admin.tags
 -- jclass OrderItemsTag extends TableTag
 -- jfield OrderItemsTag logUtil status
 global OrderItemsTag__sinit: integer = 0
 function OrderItemsTag__clinit(): integer
-	if (OrderItemsTag__sinit ~= 0) then
-		return 0
-	end
-	OrderItemsTag__sinit = 1
-	TableTag__clinit()
-	return 0
+    if OrderItemsTag__sinit ~= 0 then return 0 end
+    OrderItemsTag__sinit = 1
+    TableTag__clinit()
+    return 0
 end
 function OrderItemsTag__initFields(this: integer): integer
-	OrderItemsTag__uset_logUtil(this, LogUtil__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    OrderItemsTag__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function OrderItemsTag__init_0(this: integer): integer
-	TableTag__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	OrderItemsTag__initFields(this)
-	jm_setTagHelperFactory_1__hO(this, OrderItemsHelperFactory__new_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	jm_setTagRequestHelperFactory_1__hO(this, OrderItemsRequestHelperFactory__new_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    TableTag__init_0(this)
+    if jexc ~= 0 then return 0 end
+    OrderItemsTag__initFields(this)
+        jm_setTagHelperFactory_1__hO__xOrderItemsHelperFactory(this, OrderItemsHelperFactory__new_0())
+        if jexc ~= 0 then do return 0 end end
+        jm_setTagRequestHelperFactory_1__hO__xOrderItemsRequestHelperFactory(this, OrderItemsRequestHelperFactory__new_0())
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function OrderItemsTag__new_0(): integer
-	OrderItemsTag__clinit()
-	local this: integer = jnew(jcid_OrderItemsTag, jsize_OrderItemsTag)
-	OrderItemsTag__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    OrderItemsTag__clinit()
+    local this: integer = jnew(jcid_OrderItemsTag, jsize_OrderItemsTag)
+    OrderItemsTag__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function OrderItemsTag__m_setStatus_1__pS(this: integer, p_value: integer): integer
-	local l_value: integer = p_value
-	OrderItemsTag__uset_status(this, l_value)
-	return 0
+    local l_value: integer = p_value
+        OrderItemsTag__uset_status(this, l_value)
+    return 0
 end
 function OrderItemsTag__m_setOrderStatus_0(this: integer): integer
-	while true do
-		local l_anyType: integer = jm_getInstance_2__hUU(OrderItemsRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), OrderItemsTag__uget_pageContext(this))
-		if (jexc ~= 0) then
-			break
-		end
-		if (OrderItemsTag__uget_status(this) == 0) then
-			local l_helperClass: integer = jr_classNameOf(l_anyType)
-			if (jexc ~= 0) then
-				break
-			end
-			local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("setOrderStatus"), 0)
-			if (jexc ~= 0) then
-				break
-			end
-			local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-			if (jexc ~= 0) then
-				break
-			end
-			return l_result
-		else
-			local l_helperClass_d1: integer = jr_classNameOf(l_anyType)
-			if (jexc ~= 0) then
-				break
-			end
-			local l_methodParams: integer = jr_arrayOfT({jr_classNameOf(OrderItemsTag__uget_status(this))})
-			if (jexc ~= 0) then
-				break
-			end
-			local l_method_d1: integer = jm_getMethod_2__hSA(l_helperClass_d1, jr_str("setOrderStatus"), l_methodParams)
-			if (jexc ~= 0) then
-				break
-			end
-			local l_methodArgs: integer = jr_arrayOfT({OrderItemsTag__uget_status(this)})
-			local l_result_d1: integer = jm_invoke_2__hOA(l_method_d1, l_anyType, l_methodArgs)
-			if (jexc ~= 0) then
-				break
-			end
-			return l_result_d1
-		end
-		break
-	end
-	if ((jexc ~= 0) and (jr_catch(jcid_LicensingException))) then
-		local l_e: integer = jexc
-		jexc = 0
-		jthrow(l_e)
-		if (jexc ~= 0) then
-			return 0
-		end
-	elseif ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
-		local l_e_d1: integer = jexc
-		jexc = 0
-		local l_error: integer = jr_concat(jr_str("Failed to set Order status to: "), OrderItemsTag__uget_status(this))
-		if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) then
-			jm_put_4__hSOSU(OrderItemsTag__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsTag__uget_commonStrings(this)), this, jr_str("setOrderStatus()"), l_e_d1)
-			if (jexc ~= 0) then
-				return 0
-			end
-		end
-		return l_error
-	end
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+        while true do
+            local l_anyType: integer = jm_getInstance_2__hUU(OrderItemsRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), OrderItemsTag__uget_pageContext(this))
+            if jexc ~= 0 then do break end end
+            if jt(jb(OrderItemsTag__uget_status(this) == 0)) then
+                local l_helperClass: integer = jr_classNameOf(l_anyType)
+                if jexc ~= 0 then do break end end
+                local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("setOrderStatus"), 0)
+                if jexc ~= 0 then do break end end
+                local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
+                if jexc ~= 0 then do break end end
+                do return l_result end
+            else
+                local l_helperClass: integer = jr_classNameOf(l_anyType)
+                if jexc ~= 0 then do break end end
+                local l_methodParams: integer = jr_arrayOfT({jr_classNameOf(OrderItemsTag__uget_status(this))})
+                if jexc ~= 0 then do break end end
+                local l_method: integer = jm_getMethod_2__hSA(l_helperClass, jr_str("setOrderStatus"), l_methodParams)
+                if jexc ~= 0 then do break end end
+                local l_methodArgs: integer = jr_arrayOfT({OrderItemsTag__uget_status(this)})
+                local l_result: integer = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
+                if jexc ~= 0 then do break end end
+                do return l_result end
+            end
+            break
+        end
+        if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
+            local l_e: integer = jexc
+            jexc = 0
+            jthrow(l_e)
+            if jexc ~= 0 then do return 0 end end
+        elseif jexc ~= 0 and (jr_catch(jcid_Exception)) then
+            local l_e: integer = jexc
+            jexc = 0
+            local l_error: integer = jr_concat(jr_str("Failed to set Order status to: "), OrderItemsTag__uget_status(this))
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+                jm_put_4__hSOSU(OrderItemsTag__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsTag__uget_commonStrings(this)), this, jr_str("setOrderStatus()"), l_e)
+                if jexc ~= 0 then do return 0 end end
+            end
+            do return l_error end
+        end
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function OrderItemsTag__m_doStartTag_0(this: integer): integer
-	while true do
-		if jt(jm_isEnabled_0(this)) then
-			if (jm_getCommand_0(this) ~= 0) then
-				jm_put_2__hSS(jm_getPropertiesHashMap_0(this), OrderHistoryData__sget_STATUS(), OrderItemsTag__uget_status(this))
-				if (jexc ~= 0) then
-					break
-				end
-				if (jm_compareTo_1__hS(jm_getCommand_0(this), OrderHistoryData__sget_SETSTATUS()) == 0) then
-					jm_print_1(jm_getOut_0(OrderItemsTag__uget_pageContext(this)), jr_strOf(jm_setOrderStatus_0(this)))
-					if (jexc ~= 0) then
-						break
-					end
-				else
-					return TableTag__m_doStartTag_0(this)
-				end
-			end
-		end
-		return OrderItemsTag__uget_SKIP_BODY(this)
-	end
-	if ((jexc ~= 0) and (jr_catch(jcid_LicensingException))) then
-		local l_e: integer = jexc
-		jexc = 0
-		AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(OrderItemsTag__uget_pageContext(this), l_e)
-		if (jexc ~= 0) then
-			return 0
-		end
-		return OrderItemsTag__uget_SKIP_BODY(this)
-	elseif ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
-		local l_e_d1: integer = jexc
-		jexc = 0
-		AbResponseHandler__s_sendJspTagRedirect_2__hUU(OrderItemsTag__uget_pageContext(this), l_e_d1)
-		if (jexc ~= 0) then
-			return 0
-		end
-		return OrderItemsTag__uget_SKIP_BODY(this)
-	end
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+        while true do
+            if jt(jm_isEnabled_0(this)) then
+                if jt(jb(jm_getCommand_0(this) ~= 0)) then
+                    jm_put_2__hSS(jm_getPropertiesHashMap_0(this), OrderHistoryData__sget_STATUS(), OrderItemsTag__uget_status(this))
+                    if jexc ~= 0 then do break end end
+                    if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), OrderHistoryData__sget_SETSTATUS()) == 0)) then
+                        jm_print_1(jm_getOut_0(OrderItemsTag__uget_pageContext(this)), jr_strOf(jm_setOrderStatus_0(this)))
+                        if jexc ~= 0 then do break end end
+                    else
+                        do return TableTag__m_doStartTag_0(this) end
+                    end
+                end
+            end
+            do return OrderItemsTag__uget_SKIP_BODY(this) end
+            break
+        end
+        if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
+            local l_e: integer = jexc
+            jexc = 0
+            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(OrderItemsTag__uget_pageContext(this), l_e)
+            if jexc ~= 0 then do return 0 end end
+            do return OrderItemsTag__uget_SKIP_BODY(this) end
+        elseif jexc ~= 0 and (jr_catch(jcid_Exception)) then
+            local l_e: integer = jexc
+            jexc = 0
+            AbResponseHandler__s_sendJspTagRedirect_2__hUU(OrderItemsTag__uget_pageContext(this), l_e)
+            if jexc ~= 0 then do return 0 end end
+            do return OrderItemsTag__uget_SKIP_BODY(this) end
+        end
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 

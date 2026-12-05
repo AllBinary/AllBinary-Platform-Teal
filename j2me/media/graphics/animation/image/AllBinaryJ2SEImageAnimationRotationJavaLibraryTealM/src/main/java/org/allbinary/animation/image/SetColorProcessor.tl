@@ -1,58 +1,66 @@
+--[==[
+ * 
+ * AllBinary Open License Version 1 
+ * Copyright (c) 2022 AllBinary 
+ *  
+ * By agreeing to this license you and any business entity you represent are 
+ * legally bound to the AllBinary Open License Version 1 legal agreement. 
+ *  
+ * You may obtain the AllBinary Open License Version 1 legal agreement from 
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+ *  
+ * Created By: Travis Berthelot 
+ *   
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.animation.image
 -- jclass SetColorProcessor extends ModifierBaseProcessor
 global SetColorProcessor__sinit: integer = 0
 global SetColorProcessor__sv_instanceC: integer = 0
 function SetColorProcessor__sget_instanceC(): integer
-	SetColorProcessor__clinit()
-	return SetColorProcessor__sv_instanceC
+    SetColorProcessor__clinit()
+    return SetColorProcessor__sv_instanceC
 end
 function SetColorProcessor__sset_instanceC(v: integer): integer
-	SetColorProcessor__clinit()
-	SetColorProcessor__sv_instanceC = v
-	return v
+    SetColorProcessor__clinit()
+    SetColorProcessor__sv_instanceC = v
+    return v
 end
 function SetColorProcessor__clinit(): integer
-	if (SetColorProcessor__sinit ~= 0) then
-		return 0
-	end
-	SetColorProcessor__sinit = 1
-	ModifierBaseProcessor__clinit()
-	SetColorProcessor__sv_instanceC = SetColorProcessor__new_0()
-	return 0
+    if SetColorProcessor__sinit ~= 0 then return 0 end
+    SetColorProcessor__sinit = 1
+    ModifierBaseProcessor__clinit()
+    SetColorProcessor__sv_instanceC = SetColorProcessor__new_0()
+    return 0
 end
 function SetColorProcessor__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function SetColorProcessor__init_0(this: integer): integer
-	ModifierBaseProcessor__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return SetColorProcessor__initFields(this)
+    ModifierBaseProcessor__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return SetColorProcessor__initFields(this)
 end
 function SetColorProcessor__new_0(): integer
-	SetColorProcessor__clinit()
-	local this: integer = jnew(jcid_SetColorProcessor, jsize_SetColorProcessor)
-	SetColorProcessor__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    SetColorProcessor__clinit()
+    local this: integer = jnew(jcid_SetColorProcessor, jsize_SetColorProcessor)
+    SetColorProcessor__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function SetColorProcessor__s_getInstance_0(): integer
-	SetColorProcessor__clinit()
-	return SetColorProcessor__sget_instanceC()
+    SetColorProcessor__clinit()
+        do return SetColorProcessor__sget_instanceC() end
+    return 0
 end
 function SetColorProcessor__m_updateColor_5__pOOOIO(this: integer, p_imageModifierUtil: integer, p_originalImage: integer, p_imageToShow: integer, p_index: integer, p_basicColor: integer): integer
-	local l_imageModifierUtil: integer = p_imageModifierUtil
-	local l_originalImage: integer = p_originalImage
-	local l_imageToShow: integer = p_imageToShow
-	local l_index: integer = p_index
-	local l_basicColor: integer = p_basicColor
-	jm_setColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_imageModifierUtil: integer = p_imageModifierUtil
+    local l_originalImage: integer = p_originalImage
+    local l_imageToShow: integer = p_imageToShow
+    local l_index: integer = p_index
+    local l_basicColor: integer = p_basicColor
+        jm_setColor_4__hOOIO__xImage_Image_int_BasicColor(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 

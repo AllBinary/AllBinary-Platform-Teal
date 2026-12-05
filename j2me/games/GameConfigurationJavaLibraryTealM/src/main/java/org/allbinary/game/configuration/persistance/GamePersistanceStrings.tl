@@ -1,63 +1,65 @@
+--[==[
+ * 
+ * AllBinary Open License Version 1 
+ * Copyright (c) 2025 AllBinary 
+ *  
+ * By agreeing to this license you and any business entity you represent are 
+ * legally bound to the AllBinary Open License Version 1 legal agreement. 
+ *  
+ * You may obtain the AllBinary Open License Version 1 legal agreement from 
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+ *  
+ * Created By: Travis Berthelot 
+ *   
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.configuration.persistance
 -- jclass GamePersistanceStrings extends Object
 -- jfield GamePersistanceStrings SAVED_GAME_RECORD_ID SAVED_GAME_CONFIGURATION_RECORD_ID DEFAULT_INPUT_MAPPING_RECORD_ID SAVED_INPUT_CONFIGURATION_RECORD_ID
 global GamePersistanceStrings__sinit: integer = 0
 global GamePersistanceStrings__sv_instance: integer = 0
 function GamePersistanceStrings__sget_instance(): integer
-	GamePersistanceStrings__clinit()
-	return GamePersistanceStrings__sv_instance
+    GamePersistanceStrings__clinit()
+    return GamePersistanceStrings__sv_instance
 end
 function GamePersistanceStrings__sset_instance(v: integer): integer
-	GamePersistanceStrings__clinit()
-	GamePersistanceStrings__sv_instance = v
-	return v
+    GamePersistanceStrings__clinit()
+    GamePersistanceStrings__sv_instance = v
+    return v
 end
 function GamePersistanceStrings__clinit(): integer
-	if (GamePersistanceStrings__sinit ~= 0) then
-		return 0
-	end
-	GamePersistanceStrings__sinit = 1
-	Object__clinit()
-	GamePersistanceStrings__sv_instance = GamePersistanceStrings__new_0()
-	return 0
+    if GamePersistanceStrings__sinit ~= 0 then return 0 end
+    GamePersistanceStrings__sinit = 1
+    Object__clinit()
+    GamePersistanceStrings__sv_instance = GamePersistanceStrings__new_0()
+    return 0
 end
 function GamePersistanceStrings__initFields(this: integer): integer
-	GamePersistanceStrings__uset_SAVED_GAME_RECORD_ID(this, jr_str("_SG"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GamePersistanceStrings__uset_SAVED_GAME_CONFIGURATION_RECORD_ID(this, jr_str("_SGC"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GamePersistanceStrings__uset_DEFAULT_INPUT_MAPPING_RECORD_ID(this, jr_str("_DIM"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GamePersistanceStrings__uset_SAVED_INPUT_CONFIGURATION_RECORD_ID(this, jr_str("_SIC"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    GamePersistanceStrings__uset_SAVED_GAME_RECORD_ID(this, jr_str("_SG"))
+    if jexc ~= 0 then return 0 end
+    GamePersistanceStrings__uset_SAVED_GAME_CONFIGURATION_RECORD_ID(this, jr_str("_SGC"))
+    if jexc ~= 0 then return 0 end
+    GamePersistanceStrings__uset_DEFAULT_INPUT_MAPPING_RECORD_ID(this, jr_str("_DIM"))
+    if jexc ~= 0 then return 0 end
+    GamePersistanceStrings__uset_SAVED_INPUT_CONFIGURATION_RECORD_ID(this, jr_str("_SIC"))
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function GamePersistanceStrings__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return GamePersistanceStrings__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return GamePersistanceStrings__initFields(this)
 end
 function GamePersistanceStrings__new_0(): integer
-	GamePersistanceStrings__clinit()
-	local this: integer = jnew(jcid_GamePersistanceStrings, jsize_GamePersistanceStrings)
-	GamePersistanceStrings__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    GamePersistanceStrings__clinit()
+    local this: integer = jnew(jcid_GamePersistanceStrings, jsize_GamePersistanceStrings)
+    GamePersistanceStrings__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function GamePersistanceStrings__s_getInstance_0(): integer
-	GamePersistanceStrings__clinit()
-	return GamePersistanceStrings__sget_instance()
+    GamePersistanceStrings__clinit()
+        do return GamePersistanceStrings__sget_instance() end
+    return 0
 end
 

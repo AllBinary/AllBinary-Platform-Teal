@@ -1,609 +1,456 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.media.image
 -- jclass ImageCopyUtil extends Object
 -- jfield ImageCopyUtil logUtil commonStrings gameFeatureFactory features openGLFeatureFactory openGLUtil openGLESImageExclusionUtil NO_COPY UNABLE INFORMATION LEADERBOARD
 global ImageCopyUtil__sinit: integer = 0
 global ImageCopyUtil__sv_instance: integer = 0
 function ImageCopyUtil__sget_instance(): integer
-	ImageCopyUtil__clinit()
-	return ImageCopyUtil__sv_instance
+    ImageCopyUtil__clinit()
+    return ImageCopyUtil__sv_instance
 end
 function ImageCopyUtil__sset_instance(v: integer): integer
-	ImageCopyUtil__clinit()
-	ImageCopyUtil__sv_instance = v
-	return v
+    ImageCopyUtil__clinit()
+    ImageCopyUtil__sv_instance = v
+    return v
 end
 function ImageCopyUtil__clinit(): integer
-	if (ImageCopyUtil__sinit ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__sinit = 1
-	Object__clinit()
-	ImageCopyUtil__sv_instance = ImageCopyUtil__new_0()
-	return 0
+    if ImageCopyUtil__sinit ~= 0 then return 0 end
+    ImageCopyUtil__sinit = 1
+    Object__clinit()
+    ImageCopyUtil__sv_instance = ImageCopyUtil__new_0()
+    return 0
 end
 function ImageCopyUtil__initFields(this: integer): integer
-	ImageCopyUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_gameFeatureFactory(this, GameFeatureFactory__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_features(this, Features__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_openGLFeatureFactory(this, OpenGLFeatureFactory__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_openGLUtil(this, OpenGLUtil__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_openGLESImageExclusionUtil(this, OpenGLESImageExclusionUtil__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_NO_COPY(this, jr_str("SWT should not copy images after initial loading as the alpha is not honored"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_UNABLE(this, jr_str("Unable to scale image without dimensions"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_INFORMATION(this, jr_str("about_"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__uset_LEADERBOARD(this, jr_str("leaderboard"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    ImageCopyUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_gameFeatureFactory(this, GameFeatureFactory__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_features(this, Features__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_openGLFeatureFactory(this, OpenGLFeatureFactory__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_openGLUtil(this, OpenGLUtil__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_openGLESImageExclusionUtil(this, OpenGLESImageExclusionUtil__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_NO_COPY(this, jr_str("SWT should not copy images after initial loading as the alpha is not honored"))
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_UNABLE(this, jr_str("Unable to scale image without dimensions"))
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_INFORMATION(this, jr_str("about_"))
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__uset_LEADERBOARD(this, jr_str("leaderboard"))
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function ImageCopyUtil__s_getInstance_0(): integer
-	ImageCopyUtil__clinit()
-	return ImageCopyUtil__sget_instance()
+    ImageCopyUtil__clinit()
+        do return ImageCopyUtil__sget_instance() end
+    return 0
 end
 function ImageCopyUtil__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	ImageCopyUtil__initFields(this)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    ImageCopyUtil__initFields(this)
+    return 0
 end
 function ImageCopyUtil__new_0(): integer
-	ImageCopyUtil__clinit()
-	local this: integer = jnew(jcid_ImageCopyUtil, jsize_ImageCopyUtil)
-	ImageCopyUtil__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    ImageCopyUtil__clinit()
+    local this: integer = jnew(jcid_ImageCopyUtil, jsize_ImageCopyUtil)
+    ImageCopyUtil__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function ImageCopyUtil__m_createImageForRotation_1__pO(this: integer, p_originalImage: integer): integer
-	local l_originalImage: integer = p_originalImage
-	if jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) then
-		local l_image: integer = l_originalImage
-		l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
-		if (jexc ~= 0) then
-			return 0
-		end
-		return l_image
-	else
-		return jm_createImage_1__hO(this, l_originalImage)
-	end
-	return 0
+    local l_originalImage: integer = p_originalImage
+        if jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) then
+            local l_image: integer = l_originalImage
+            l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
+            if jexc ~= 0 then do return 0 end end
+            do return l_image end
+        else
+            do return jm_createImage_1__hO__xImage(this, l_originalImage) end
+        end
+    return 0
 end
 function ImageCopyUtil__m_createImage_1__pO(this: integer, p_originalImage: integer): integer
-	local l_originalImage: integer = p_originalImage
-	if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) then
-		jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
-		if (jexc ~= 0) then
-			return 0
-		end
-		return l_originalImage
-	end
-	local l_originalImage2: integer = l_originalImage
-	if jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) then
-		if (jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) then
-			local l_openGLESImage: integer = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
-			if (jexc ~= 0) then
-				return 0
-			end
-			l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
-			if (jexc ~= 0) then
-				return 0
-			end
-		end
-	end
-	local l_image: integer = 0
-	if jt(jm_isMutable_0(l_originalImage2)) then
-		local l_originalMutableImage: integer = l_originalImage2
-		l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
-		if (jexc ~= 0) then
-			return 0
-		end
-	else
-		local l_originalImmutableImage: integer = l_originalImage2
-		l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return l_image
+    local l_originalImage: integer = p_originalImage
+        if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) then
+            jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
+            if jexc ~= 0 then do return 0 end end
+            do return l_originalImage end
+        end
+        local l_originalImage2: integer = l_originalImage
+        if jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) then
+            if jt(jb(jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE())) then
+                local l_openGLESImage: integer = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
+                if jexc ~= 0 then do return 0 end end
+                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
+                if jexc ~= 0 then do return 0 end end
+            end
+        end
+        local l_image: integer = 0
+        if jt(jm_isMutable_0(l_originalImage2)) then
+            local l_originalMutableImage: integer = l_originalImage2
+            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
+            if jexc ~= 0 then do return 0 end end
+        else
+            local l_originalImmutableImage: integer = l_originalImage2
+            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
+            if jexc ~= 0 then do return 0 end end
+        end
+        l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
+        if jexc ~= 0 then do return 0 end end
+        do return l_image end
+    return 0
 end
 function ImageCopyUtil__m_createImageWH_4__pOIIZ(this: integer, p_originalImage: integer, p_width: integer, p_height: integer, p_mutable: integer): integer
-	local l_originalImage: integer = p_originalImage
-	local l_width: integer = p_width
-	local l_height: integer = p_height
-	local l_mutable: integer = p_mutable
-	local l_originalImage2: integer = l_originalImage
-	if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) then
-		jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
-		if (jexc ~= 0) then
-			return 0
-		end
-		return l_originalImage
-	end
-	if jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) then
-		if jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage)) then
-			return jm_createImage2_4__hOIIZ(this, l_originalImage, l_width, l_height, l_mutable)
-		end
-		if (jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) then
-			local l_openGLESImage: integer = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
-			if (jexc ~= 0) then
-				return 0
-			end
-			l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage)
-			if (jexc ~= 0) then
-				return 0
-			end
-		end
-	end
-	local l_image: integer = 0
-	if (jt(jm_isMutable_0(l_originalImage2)) and jt(l_mutable)) then
-		local l_originalMutableImage: integer = l_originalImage2
-		if (jm_getImage_0(l_originalMutableImage) ~= 0) then
-			local l_imageData2: integer = jm_getImageData_0(jgetf_image(l_originalMutableImage))
-			if (jexc ~= 0) then
-				return 0
-			end
-			local l_imageData: integer = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
-			if (jexc ~= 0) then
-				return 0
-			end
-			l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
-			if (jexc ~= 0) then
-				return 0
-			end
-		else
-			l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage))
-			if (jexc ~= 0) then
-				return 0
-			end
-		end
-	else
-		local l_originalImmutableImage: integer = l_originalImage2
-		if (jm_getImage_0(l_originalImmutableImage) ~= 0) then
-			local l_imageData2_d1: integer = jm_getImageData_0(jgetf_image(l_originalImmutableImage))
-			if (jexc ~= 0) then
-				return 0
-			end
-			if ((l_width > 0) and (l_height > 0)) then
-				local l_imageData_d1: integer = jm_scaledTo_2__hII(l_imageData2_d1, l_width, l_height)
-				if (jexc ~= 0) then
-					return 0
-				end
-				l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData_d1))
-				if (jexc ~= 0) then
-					return 0
-				end
-			else
-				jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_UNABLE(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
-				if (jexc ~= 0) then
-					return 0
-				end
-				l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage))
-				if (jexc ~= 0) then
-					return 0
-				end
-			end
-		else
-			l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage))
-			if (jexc ~= 0) then
-				return 0
-			end
-		end
-	end
-	l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return l_image
+    local l_originalImage: integer = p_originalImage
+    local l_width: integer = p_width
+    local l_height: integer = p_height
+    local l_mutable: integer = p_mutable
+        local l_originalImage2: integer = l_originalImage
+        if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) then
+            jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
+            if jexc ~= 0 then do return 0 end end
+            do return l_originalImage end
+        end
+        if jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) then
+            if jt(SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage)) then
+                do return jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_width, l_height, l_mutable) end
+            end
+            if jt(jb(jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE())) then
+                local l_openGLESImage: integer = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
+                if jexc ~= 0 then do return 0 end end
+                l_originalImage2 = SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage)
+                if jexc ~= 0 then do return 0 end end
+            end
+        end
+        local l_image: integer = 0
+        if jt(jb(jt(jm_isMutable_0(l_originalImage2)) and jt(l_mutable))) then
+            local l_originalMutableImage: integer = l_originalImage2
+            if jt(jb(jm_getImage_0(l_originalMutableImage) ~= 0)) then
+                local l_imageData2: integer = jm_getImageData_0(jgetf_image(l_originalMutableImage))
+                if jexc ~= 0 then do return 0 end end
+                local l_imageData: integer = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
+                if jexc ~= 0 then do return 0 end end
+                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                if jexc ~= 0 then do return 0 end end
+            else
+                l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage))
+                if jexc ~= 0 then do return 0 end end
+            end
+        else
+            local l_originalImmutableImage: integer = l_originalImage2
+            if jt(jb(jm_getImage_0(l_originalImmutableImage) ~= 0)) then
+                local l_imageData2: integer = jm_getImageData_0(jgetf_image(l_originalImmutableImage))
+                if jexc ~= 0 then do return 0 end end
+                if jt(jb(jt(jb(l_width > 0)) and jt(jb(l_height > 0)))) then
+                    local l_imageData: integer = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
+                    if jexc ~= 0 then do return 0 end end
+                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    if jexc ~= 0 then do return 0 end end
+                else
+                    jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_UNABLE(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
+                    if jexc ~= 0 then do return 0 end end
+                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage))
+                    if jexc ~= 0 then do return 0 end end
+                end
+            else
+                l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage))
+                if jexc ~= 0 then do return 0 end end
+            end
+        end
+        l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
+        if jexc ~= 0 then do return 0 end end
+        do return l_image end
+    return 0
 end
 function ImageCopyUtil__m_createImage2_4__pOIIZ(this: integer, p_originalImage: integer, p_width: integer, p_height: integer, p_mutable: integer): integer
-	local l_originalImage: integer = p_originalImage
-	local l_width: integer = p_width
-	local l_height: integer = p_height
-	local l_mutable: integer = p_mutable
-	local l_originalImage2: integer = l_originalImage
-	if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) then
-		jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
-		if (jexc ~= 0) then
-			return 0
-		end
-		return l_originalImage
-	end
-	local l_image: integer = 0
-	if jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) then
-		local l_displayInfoSingleton: integer = DisplayInfoSingleton__s_getInstance_0()
-		if (jexc ~= 0) then
-			return 0
-		end
-		if (jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) then
-			local l_openGLESImage: integer = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage)
-			if (jexc ~= 0) then
-				return 0
-			end
-			local l_openGLESImageProperties: integer = jgetf_openGLESImageProperties(l_openGLESImage)
-			local l_openGLWidth: integer = jm_getWidth_0(jgetf_openGLBitmap(l_openGLESImage))
-			if (jexc ~= 0) then
-				return 0
-			end
-			local l_openGLHeight: integer = jm_getHeight_0(jgetf_openGLBitmap(l_openGLESImage))
-			if (jexc ~= 0) then
-				return 0
-			end
-			jsetf_scaleX2(l_openGLESImageProperties, (jd2f(jd((jf((jd2f(jl2d(l_width)))) / jf(jd2f(jl2d(l_openGLWidth))))))))
-			jsetf_scaleX(l_openGLESImageProperties, jgetf_scaleX2(l_openGLESImageProperties))
-			jsetf_scaleY2(l_openGLESImageProperties, (jd2f(jd((jf((jd2f(jl2d(l_height)))) / jf(jd2f(jl2d(l_openGLHeight))))))))
-			jsetf_scaleY(l_openGLESImageProperties, jgetf_scaleY2(l_openGLESImageProperties))
-			jsetf_scaleX(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleX(l_openGLESImageProperties)) * jf(jd(0.75))))))
-			jsetf_scaleY(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleY(l_openGLESImageProperties)) * jf(jd(0.75))))))
-			if (jirem(jm_getHeight_0(l_originalImage), 2) ~= 0) then
-				jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLWidth)))))))))))
-				jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd((jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd((jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLHeight)))))))))))
-			end
-			l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage)
-			if (jexc ~= 0) then
-				return 0
-			end
-		else
-			l_image = l_originalImage
-			local l_openGLESImage_d1: integer = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
-			if (jexc ~= 0) then
-				return 0
-			end
-			local l_openGLESImageProperties_d1: integer = jgetf_openGLESImageProperties(l_openGLESImage_d1)
-			jsetf_scaleX2(l_openGLESImageProperties_d1, (jd2f(jd((jf((jd2f(jl2d(l_width)))) / jf(jd2f(jl2d(jm_getWidth_0(l_openGLESImage_d1)))))))))
-			jsetf_scaleX(l_openGLESImageProperties_d1, jgetf_scaleX2(l_openGLESImageProperties_d1))
-			if (jexc ~= 0) then
-				return 0
-			end
-			jsetf_scaleY2(l_openGLESImageProperties_d1, (jd2f(jd((jf((jd2f(jl2d(l_height)))) / jf(jd2f(jl2d(jm_getHeight_0(l_openGLESImage_d1)))))))))
-			jsetf_scaleY(l_openGLESImageProperties_d1, jgetf_scaleY2(l_openGLESImageProperties_d1))
-			if (jexc ~= 0) then
-				return 0
-			end
-			if jt(jm_startsWith_1__hS(jm_getName_0(l_image), ImageCopyUtil__uget_INFORMATION(this))) then
-				jsetf_openGLESImageTranslate(l_openGLESImage_d1, OpenGLESDeviceImageTranslate__new_0())
-				if (jexc ~= 0) then
-					return 0
-				end
-				local l_openGLESDeviceImageTranslate: integer = jgetf_openGLESImageTranslate(l_openGLESImage_d1)
-				jsetf_translateX(l_openGLESDeviceImageTranslate, jd2f(jd((jf(jd2f(jd((jf(jd2f(jl2d(jm_getLastWidth_0(l_displayInfoSingleton)))) / jf(jd(1.4)))))) / jf(jgetf_scaleX(l_openGLESImageProperties_d1))))))
-				if (jexc ~= 0) then
-					return 0
-				end
-				jsetf_translateY(l_openGLESDeviceImageTranslate, jd2f(jd((jf(jd2f(jl2d(jidiv(jm_getLastHeight_0(l_displayInfoSingleton), 4)))) / jf(jgetf_scaleY(l_openGLESImageProperties_d1))))))
-				if (jexc ~= 0) then
-					return 0
-				end
-				jsetf_scaleX(l_openGLESImageProperties_d1, jd2f(jd((jf(jgetf_scaleX(l_openGLESImageProperties_d1)) * jf(jd(0.25))))))
-				jsetf_scaleY(l_openGLESImageProperties_d1, jd2f(jd((jf(jgetf_scaleY(l_openGLESImageProperties_d1)) * jf(jd(0.25))))))
-			else
-				jsetf_scaleX(l_openGLESImageProperties_d1, jd2f(jd((jf(jgetf_scaleX(l_openGLESImageProperties_d1)) * jf(jd(0.75))))))
-				jsetf_scaleY(l_openGLESImageProperties_d1, jd2f(jd((jf(jgetf_scaleY(l_openGLESImageProperties_d1)) * jf(jd(0.75))))))
-				if jt(jm_startsWith_1__hS(jm_getName_0(l_image), ImageCopyUtil__uget_LEADERBOARD(this))) then
-					jsetf_openGLESImageTranslate(l_openGLESImage_d1, OpenGLESDeviceImageTranslate__new_0())
-					if (jexc ~= 0) then
-						return 0
-					end
-					local l_openGLESDeviceImageTranslate_d1: integer = jgetf_openGLESImageTranslate(l_openGLESImage_d1)
-					jsetf_translateX(l_openGLESDeviceImageTranslate_d1, jd2f(jd((jf(jd2f(jl2d(jidiv(ji((0 - jm_getLastWidth_0(l_displayInfoSingleton))), 40)))) / jf(jgetf_scaleX(l_openGLESImageProperties_d1))))))
-					if (jexc ~= 0) then
-						return 0
-					end
-				end
-				if jt(jm_startsWith_1__hS(jm_getName_0(l_image), ImageCopyUtil__uget_LEADERBOARD(this))) then
-				else
-					jsetf_scaleX(l_openGLESImageProperties_d1, jd(1.0))
-					jsetf_scaleY(l_openGLESImageProperties_d1, jd(1.0))
-				end
-			end
-			l_image = SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage_d1)
-			if (jexc ~= 0) then
-				return 0
-			end
-		end
-	else
-		if (jt(jm_isMutable_0(l_originalImage2)) and jt(l_mutable)) then
-			local l_originalMutableImage: integer = l_originalImage2
-			if (jm_getImage_0(l_originalMutableImage) ~= 0) then
-				local l_imageData2: integer = jm_getImageData_0(jgetf_image(l_originalMutableImage))
-				if (jexc ~= 0) then
-					return 0
-				end
-				local l_imageData: integer = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
-				if (jexc ~= 0) then
-					return 0
-				end
-				l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO(l_imageData))
-				if (jexc ~= 0) then
-					return 0
-				end
-			else
-				l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage))
-				if (jexc ~= 0) then
-					return 0
-				end
-			end
-		else
-			local l_originalImmutableImage: integer = l_originalImage2
-			if (jm_getImage_0(l_originalImmutableImage) ~= 0) then
-				local l_imageData2_d1: integer = jm_getImageData_0(jgetf_image(l_originalImmutableImage))
-				if (jexc ~= 0) then
-					return 0
-				end
-				local l_imageData_d1: integer = jm_scaledTo_2__hII(l_imageData2_d1, l_width, l_height)
-				if (jexc ~= 0) then
-					return 0
-				end
-				l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO(l_imageData_d1))
-				if (jexc ~= 0) then
-					return 0
-				end
-			else
-				l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage))
-				if (jexc ~= 0) then
-					return 0
-				end
-			end
-		end
-		l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	return l_image
+    local l_originalImage: integer = p_originalImage
+    local l_width: integer = p_width
+    local l_height: integer = p_height
+    local l_mutable: integer = p_mutable
+        local l_originalImage2: integer = l_originalImage
+        if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) then
+            jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
+            if jexc ~= 0 then do return 0 end end
+            do return l_originalImage end
+        end
+        local l_image: integer = 0
+        if jt(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this)))) then
+            local l_displayInfoSingleton: integer = DisplayInfoSingleton__s_getInstance_0()
+            if jexc ~= 0 then do return 0 end end
+            if jt(jb(jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE())) then
+                local l_openGLESImage: integer = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
+                if jexc ~= 0 then do return 0 end end
+                local l_openGLESImageProperties: integer = jgetf_openGLESImageProperties(l_openGLESImage)
+                local l_openGLWidth: integer = jm_getWidth_0(jgetf_openGLBitmap(l_openGLESImage))
+                if jexc ~= 0 then do return 0 end end
+                local l_openGLHeight: integer = jm_getHeight_0(jgetf_openGLBitmap(l_openGLESImage))
+                if jexc ~= 0 then do return 0 end end
+                jsetf_scaleX2(l_openGLESImageProperties, (jd2f(jd(jf((jd2f(jl2d(l_width)))) / jf(jd2f(jl2d(l_openGLWidth)))))))
+                jsetf_scaleX(l_openGLESImageProperties, jgetf_scaleX2(l_openGLESImageProperties))
+                jsetf_scaleY2(l_openGLESImageProperties, (jd2f(jd(jf((jd2f(jl2d(l_height)))) / jf(jd2f(jl2d(l_openGLHeight)))))))
+                jsetf_scaleY(l_openGLESImageProperties, jgetf_scaleY2(l_openGLESImageProperties))
+                jsetf_scaleX(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleX(l_openGLESImageProperties)) * jf(jd(0.75)))))
+                jsetf_scaleY(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleY(l_openGLESImageProperties)) * jf(jd(0.75)))))
+                if jt(jb(jirem(jm_getHeight_0(l_originalImage), 2) ~= 0)) then
+                    jsetf_scaleX2(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleX2(l_openGLESImageProperties)) + jf(jd2f(jd(jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLWidth)))))))))
+                    jsetf_scaleY2(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleY2(l_openGLESImageProperties)) + jf(jd2f(jd(jf(jd(1.0)) / jf(jd2f(jl2d(l_openGLHeight)))))))))
+                end
+                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage)
+                if jexc ~= 0 then do return 0 end end
+            else
+                l_image = l_originalImage
+                local l_openGLESImage: integer = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
+                if jexc ~= 0 then do return 0 end end
+                local l_openGLESImageProperties: integer = jgetf_openGLESImageProperties(l_openGLESImage)
+                jsetf_scaleX2(l_openGLESImageProperties, (jd2f(jd(jf((jd2f(jl2d(l_width)))) / jf(jd2f(jl2d(jm_getWidth_0(l_openGLESImage))))))))
+                jsetf_scaleX(l_openGLESImageProperties, jgetf_scaleX2(l_openGLESImageProperties))
+                if jexc ~= 0 then do return 0 end end
+                jsetf_scaleY2(l_openGLESImageProperties, (jd2f(jd(jf((jd2f(jl2d(l_height)))) / jf(jd2f(jl2d(jm_getHeight_0(l_openGLESImage))))))))
+                jsetf_scaleY(l_openGLESImageProperties, jgetf_scaleY2(l_openGLESImageProperties))
+                if jexc ~= 0 then do return 0 end end
+                if jt(jm_startsWith_1__hS(jm_getName_0(l_image), ImageCopyUtil__uget_INFORMATION(this))) then
+                    jsetf_openGLESImageTranslate(l_openGLESImage, OpenGLESDeviceImageTranslate__new_0())
+                    if jexc ~= 0 then do return 0 end end
+                    local l_openGLESDeviceImageTranslate: integer = jgetf_openGLESImageTranslate(l_openGLESImage)
+                    jsetf_translateX(l_openGLESDeviceImageTranslate, jd2f(jd(jf(jd2f(jd(jf(jd2f(jl2d(jm_getLastWidth_0(l_displayInfoSingleton)))) / jf(jd(1.4))))) / jf(jgetf_scaleX(l_openGLESImageProperties)))))
+                    if jexc ~= 0 then do return 0 end end
+                    jsetf_translateY(l_openGLESDeviceImageTranslate, jd2f(jd(jf(jd2f(jl2d(jidiv(jm_getLastHeight_0(l_displayInfoSingleton), 4)))) / jf(jgetf_scaleY(l_openGLESImageProperties)))))
+                    if jexc ~= 0 then do return 0 end end
+                    jsetf_scaleX(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleX(l_openGLESImageProperties)) * jf(jd(0.25)))))
+                    jsetf_scaleY(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleY(l_openGLESImageProperties)) * jf(jd(0.25)))))
+                else
+                    jsetf_scaleX(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleX(l_openGLESImageProperties)) * jf(jd(0.75)))))
+                    jsetf_scaleY(l_openGLESImageProperties, jd2f(jd(jf(jgetf_scaleY(l_openGLESImageProperties)) * jf(jd(0.75)))))
+                    if jt(jm_startsWith_1__hS(jm_getName_0(l_image), ImageCopyUtil__uget_LEADERBOARD(this))) then
+                        jsetf_openGLESImageTranslate(l_openGLESImage, OpenGLESDeviceImageTranslate__new_0())
+                        if jexc ~= 0 then do return 0 end end
+                        local l_openGLESDeviceImageTranslate: integer = jgetf_openGLESImageTranslate(l_openGLESImage)
+                        jsetf_translateX(l_openGLESDeviceImageTranslate, jd2f(jd(jf(jd2f(jl2d(jidiv(ji(0 - jm_getLastWidth_0(l_displayInfoSingleton)), 40)))) / jf(jgetf_scaleX(l_openGLESImageProperties)))))
+                        if jexc ~= 0 then do return 0 end end
+                    end
+                    if jt(jm_startsWith_1__hS(jm_getName_0(l_image), ImageCopyUtil__uget_LEADERBOARD(this))) then
+                    else
+                        jsetf_scaleX(l_openGLESImageProperties, jd(1.0))
+                        jsetf_scaleY(l_openGLESImageProperties, jd(1.0))
+                    end
+                end
+                l_image = SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage)
+                if jexc ~= 0 then do return 0 end end
+            end
+        else
+            if jt(jb(jt(jm_isMutable_0(l_originalImage2)) and jt(l_mutable))) then
+                local l_originalMutableImage: integer = l_originalImage2
+                if jt(jb(jm_getImage_0(l_originalMutableImage) ~= 0)) then
+                    local l_imageData2: integer = jm_getImageData_0(jgetf_image(l_originalMutableImage))
+                    if jexc ~= 0 then do return 0 end end
+                    local l_imageData: integer = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
+                    if jexc ~= 0 then do return 0 end end
+                    l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    if jexc ~= 0 then do return 0 end end
+                else
+                    l_image = SwtMutableImage__new_2(jm_getName_0(l_originalMutableImage), PostLoadSwtMutableImageProcessor__new_1(l_originalMutableImage))
+                    if jexc ~= 0 then do return 0 end end
+                end
+            else
+                local l_originalImmutableImage: integer = l_originalImage2
+                if jt(jb(jm_getImage_0(l_originalImmutableImage) ~= 0)) then
+                    local l_imageData2: integer = jm_getImageData_0(jgetf_image(l_originalImmutableImage))
+                    if jexc ~= 0 then do return 0 end end
+                    local l_imageData: integer = jm_scaledTo_2__hII(l_imageData2, l_width, l_height)
+                    if jexc ~= 0 then do return 0 end end
+                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    if jexc ~= 0 then do return 0 end end
+                else
+                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImmutableImage), PostLoadSwtImmutableImageProcessor__new_1(l_originalImmutableImage))
+                    if jexc ~= 0 then do return 0 end end
+                end
+            end
+            l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
+            if jexc ~= 0 then do return 0 end end
+        end
+        do return l_image end
+    return 0
 end
 function ImageCopyUtil__m_createImageScale_3__pODZ(this: integer, p_originalImage: integer, p_canvasScale: integer, p_resize: integer): integer
-	local l_originalImage: integer = p_originalImage
-	local l_canvasScale: integer = p_canvasScale
-	local l_resize: integer = p_resize
-	if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) then
-		jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
-		if (jexc ~= 0) then
-			return 0
-		end
-		return l_originalImage
-	end
-	local l_newWidth: integer = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_canvasScale))))))
-	if (jexc ~= 0) then
-		return 0
-	end
-	local l_newHeight: integer = jr_d2i((jd2f(jd((jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_canvasScale))))))
-	if (jexc ~= 0) then
-		return 0
-	end
-	if jt(l_resize) then
-		if (l_newWidth < l_newHeight) then
-			l_newWidth = l_newHeight
-		end
-		if (l_newHeight < l_newWidth) then
-			l_newHeight = l_newWidth
-		end
-	end
-	local l_image: integer = jm_createImageWH_4__hOIIZ(this, l_originalImage, l_newWidth, l_newHeight, 1)
-	if (jexc ~= 0) then
-		return 0
-	end
-	if jt(jm_isMutable_0(l_image)) then
-		local l_originalImageData: integer = jm_getImageData_0((jm_getImage_0(l_originalImage)))
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_mutableImage2: integer = l_image
-		local l_halfWidthDelta: integer = jidiv((ji((l_newWidth - jm_getWidth_0(l_originalImage)))), 2)
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_halfHeightDelta: integer = jidiv((ji((l_newHeight - jm_getHeight_0(l_originalImage)))), 2)
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_originalPixelArray: integer = jr_newArray(ji((jm_getWidth_0(l_originalImage) * jm_getHeight_0(l_originalImage))))
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_newPixelArray: integer = jr_newArray(ji((jm_getWidth_0(l_image) * jm_getHeight_0(l_image))))
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_width: integer = jm_getWidth_0(l_originalImage)
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_height: integer = jm_getHeight_0(l_originalImage)
-		if (jexc ~= 0) then
-			return 0
-		end
-		do
-			local l_i: integer = 0
-			local jfirst_N91548: boolean = true
-			while true do
-				if (not jfirst_N91548) then
-					l_i = ji((l_i + 1))
-				end
-				jfirst_N91548 = false
-				if (not (l_i < l_height)) then
-					break
-				end
-				jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji((l_i * l_width))))
-				if (jexc ~= 0) then
-					break
-				end
-			end
-		end
-		if (jexc ~= 0) then
-			return 0
-		end
-		do
-			local l_index: integer = l_halfWidthDelta
-			local jfirst_N91698: boolean = true
-			while true do
-				if (not jfirst_N91698) then
-					l_index = ji((l_index + 1))
-				end
-				jfirst_N91698 = false
-				if (not (l_index < l_width)) then
-					break
-				end
-				do
-					local l_index2: integer = l_halfHeightDelta
-					local jfirst_N91706: boolean = true
-					while true do
-						if (not jfirst_N91706) then
-							l_index2 = ji((l_index2 + 1))
-						end
-						jfirst_N91706 = false
-						if (not (l_index2 < l_height)) then
-							break
-						end
-						jr_aset(l_newPixelArray, ji((l_index + (ji((l_index2 * l_width))))), jr_aget(l_originalPixelArray, ji(((ji((l_index - l_halfWidthDelta))) + (ji(((ji((l_index2 - l_halfHeightDelta))) * l_width)))))))
-						if (jexc ~= 0) then
-							break
-						end
-					end
-				end
-				if (jexc ~= 0) then
-					break
-				end
-			end
-		end
-		if (jexc ~= 0) then
-			return 0
-		end
-		jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
-		if (jexc ~= 0) then
-			return 0
-		end
-		return l_image
-	else
-		local l_originalImmutableImage: integer = l_image
-		local l_originalImageData_d1: integer = jm_getImageData_0((jm_getImage_0(l_originalImage)))
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_halfWidthDelta_d1: integer = jidiv((ji((l_newWidth - jm_getWidth_0(l_originalImage)))), 2)
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_halfHeightDelta_d1: integer = jidiv((ji((l_newHeight - jm_getHeight_0(l_originalImage)))), 2)
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_originalPixelArray_d1: integer = jr_newArray(ji((jm_getWidth_0(l_originalImage) * jm_getHeight_0(l_originalImage))))
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_newPixelArray_d1: integer = jr_newArray(ji((jm_getWidth_0(l_image) * jm_getHeight_0(l_image))))
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_width_d1: integer = jm_getWidth_0(l_originalImage)
-		if (jexc ~= 0) then
-			return 0
-		end
-		local l_height_d1: integer = jm_getHeight_0(l_originalImage)
-		if (jexc ~= 0) then
-			return 0
-		end
-		do
-			local l_i_d1: integer = 0
-			local jfirst_N90394: boolean = true
-			while true do
-				if (not jfirst_N90394) then
-					l_i_d1 = ji((l_i_d1 + 1))
-				end
-				jfirst_N90394 = false
-				if (not (l_i_d1 < l_height_d1)) then
-					break
-				end
-				jm_getPixels_5__hIIIAI(l_originalImageData_d1, 0, l_i_d1, l_width_d1, l_originalPixelArray_d1, (ji((l_i_d1 * l_width_d1))))
-				if (jexc ~= 0) then
-					break
-				end
-			end
-		end
-		if (jexc ~= 0) then
-			return 0
-		end
-		do
-			local l_index_d1: integer = l_halfWidthDelta_d1
-			local jfirst_N90544: boolean = true
-			while true do
-				if (not jfirst_N90544) then
-					l_index_d1 = ji((l_index_d1 + 1))
-				end
-				jfirst_N90544 = false
-				if (not (l_index_d1 < l_width_d1)) then
-					break
-				end
-				do
-					local l_index2_d1: integer = l_halfHeightDelta_d1
-					local jfirst_N90552: boolean = true
-					while true do
-						if (not jfirst_N90552) then
-							l_index2_d1 = ji((l_index2_d1 + 1))
-						end
-						jfirst_N90552 = false
-						if (not (l_index2_d1 < l_height_d1)) then
-							break
-						end
-						jr_aset(l_newPixelArray_d1, ji((l_index_d1 + (ji((l_index2_d1 * l_width_d1))))), jr_aget(l_originalPixelArray_d1, ji(((ji((l_index_d1 - l_halfWidthDelta_d1))) + (ji(((ji((l_index2_d1 - l_halfHeightDelta_d1))) * l_width_d1)))))))
-						if (jexc ~= 0) then
-							break
-						end
-					end
-				end
-				if (jexc ~= 0) then
-					break
-				end
-			end
-		end
-		if (jexc ~= 0) then
-			return 0
-		end
-		jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray_d1, 0)
-		if (jexc ~= 0) then
-			return 0
-		end
-		return l_image
-	end
-	return 0
+    local l_originalImage: integer = p_originalImage
+    local l_canvasScale: integer = p_canvasScale
+    local l_resize: integer = p_resize
+        if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) then
+            jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
+            if jexc ~= 0 then do return 0 end end
+            do return l_originalImage end
+        end
+        local l_newWidth: integer = jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getWidth_0(l_originalImage)))) * jf(l_canvasScale)))))
+        if jexc ~= 0 then do return 0 end end
+        local l_newHeight: integer = jr_d2i((jd2f(jd(jf(jd2f(jl2d(jm_getHeight_0(l_originalImage)))) * jf(l_canvasScale)))))
+        if jexc ~= 0 then do return 0 end end
+        if jt(l_resize) then
+            if jt(jb(l_newWidth < l_newHeight)) then
+                l_newWidth = l_newHeight
+            end
+            if jt(jb(l_newHeight < l_newWidth)) then
+                l_newHeight = l_newWidth
+            end
+        end
+        local l_image: integer = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_newWidth, l_newHeight, 1)
+        if jexc ~= 0 then do return 0 end end
+        if jt(jm_isMutable_0(l_image)) then
+            local l_originalImageData: integer = jm_getImageData_0((jm_getImage_0(l_originalImage)))
+            if jexc ~= 0 then do return 0 end end
+            local l_mutableImage2: integer = l_image
+            local l_halfWidthDelta: integer = jidiv((ji(l_newWidth - jm_getWidth_0(l_originalImage))), 2)
+            if jexc ~= 0 then do return 0 end end
+            local l_halfHeightDelta: integer = jidiv((ji(l_newHeight - jm_getHeight_0(l_originalImage))), 2)
+            if jexc ~= 0 then do return 0 end end
+            local l_originalPixelArray: integer = jr_newArray(ji(jm_getWidth_0(l_originalImage) * jm_getHeight_0(l_originalImage)))
+            if jexc ~= 0 then do return 0 end end
+            local l_newPixelArray: integer = jr_newArray(ji(jm_getWidth_0(l_image) * jm_getHeight_0(l_image)))
+            if jexc ~= 0 then do return 0 end end
+            local l_width: integer = jm_getWidth_0(l_originalImage)
+            if jexc ~= 0 then do return 0 end end
+            local l_height: integer = jm_getHeight_0(l_originalImage)
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_i: integer = 0
+                local jfirst_N91548: boolean = true
+                while true do
+                    if not jfirst_N91548 then
+                        l_i = ji(l_i + 1)
+                    end
+                    jfirst_N91548 = false
+                    if not jt(jb(l_i < l_height)) then break end
+                    do
+                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)))
+                if jexc ~= 0 then do break end end
+                    end
+                ::jcl_N91548::
+                end
+            end
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_index: integer = l_halfWidthDelta
+                local jfirst_N91698: boolean = true
+                while true do
+                    if not jfirst_N91698 then
+                        l_index = ji(l_index + 1)
+                    end
+                    jfirst_N91698 = false
+                    if not jt(jb(l_index < l_width)) then break end
+                    do
+                do
+                    local l_index2: integer = l_halfHeightDelta
+                    local jfirst_N91706: boolean = true
+                    while true do
+                        if not jfirst_N91706 then
+                            l_index2 = ji(l_index2 + 1)
+                        end
+                        jfirst_N91706 = false
+                        if not jt(jb(l_index2 < l_height)) then break end
+                        do
+                    jr_aset(l_newPixelArray, ji(l_index + (ji(l_index2 * l_width))), jr_aget(l_originalPixelArray, ji((ji(l_index - l_halfWidthDelta)) + (ji((ji(l_index2 - l_halfHeightDelta)) * l_width)))))
+                    if jexc ~= 0 then do break end end
+                        end
+                    ::jcl_N91706::
+                    end
+                end
+                if jexc ~= 0 then do break end end
+                    end
+                ::jcl_N91698::
+                end
+            end
+            if jexc ~= 0 then do return 0 end end
+            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+            if jexc ~= 0 then do return 0 end end
+            do return l_image end
+        else
+            local l_originalImmutableImage: integer = l_image
+            local l_originalImageData: integer = jm_getImageData_0((jm_getImage_0(l_originalImage)))
+            if jexc ~= 0 then do return 0 end end
+            local l_halfWidthDelta: integer = jidiv((ji(l_newWidth - jm_getWidth_0(l_originalImage))), 2)
+            if jexc ~= 0 then do return 0 end end
+            local l_halfHeightDelta: integer = jidiv((ji(l_newHeight - jm_getHeight_0(l_originalImage))), 2)
+            if jexc ~= 0 then do return 0 end end
+            local l_originalPixelArray: integer = jr_newArray(ji(jm_getWidth_0(l_originalImage) * jm_getHeight_0(l_originalImage)))
+            if jexc ~= 0 then do return 0 end end
+            local l_newPixelArray: integer = jr_newArray(ji(jm_getWidth_0(l_image) * jm_getHeight_0(l_image)))
+            if jexc ~= 0 then do return 0 end end
+            local l_width: integer = jm_getWidth_0(l_originalImage)
+            if jexc ~= 0 then do return 0 end end
+            local l_height: integer = jm_getHeight_0(l_originalImage)
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_i: integer = 0
+                local jfirst_N90394: boolean = true
+                while true do
+                    if not jfirst_N90394 then
+                        l_i = ji(l_i + 1)
+                    end
+                    jfirst_N90394 = false
+                    if not jt(jb(l_i < l_height)) then break end
+                    do
+                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(l_i * l_width)))
+                if jexc ~= 0 then do break end end
+                    end
+                ::jcl_N90394::
+                end
+            end
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_index: integer = l_halfWidthDelta
+                local jfirst_N90544: boolean = true
+                while true do
+                    if not jfirst_N90544 then
+                        l_index = ji(l_index + 1)
+                    end
+                    jfirst_N90544 = false
+                    if not jt(jb(l_index < l_width)) then break end
+                    do
+                do
+                    local l_index2: integer = l_halfHeightDelta
+                    local jfirst_N90552: boolean = true
+                    while true do
+                        if not jfirst_N90552 then
+                            l_index2 = ji(l_index2 + 1)
+                        end
+                        jfirst_N90552 = false
+                        if not jt(jb(l_index2 < l_height)) then break end
+                        do
+                    jr_aset(l_newPixelArray, ji(l_index + (ji(l_index2 * l_width))), jr_aget(l_originalPixelArray, ji((ji(l_index - l_halfWidthDelta)) + (ji((ji(l_index2 - l_halfHeightDelta)) * l_width)))))
+                    if jexc ~= 0 then do break end end
+                        end
+                    ::jcl_N90552::
+                    end
+                end
+                if jexc ~= 0 then do break end end
+                    end
+                ::jcl_N90544::
+                end
+            end
+            if jexc ~= 0 then do return 0 end end
+            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+            if jexc ~= 0 then do return 0 end end
+            do return l_image end
+        end
+    return 0
 end
 

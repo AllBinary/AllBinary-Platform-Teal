@@ -1,138 +1,123 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.combat.destroy.event
 -- jclass DestroyedEventHandler extends BasicEventHandler
 -- jfield DestroyedEventHandler list
 global DestroyedEventHandler__sinit: integer = 0
 global DestroyedEventHandler__sv_instance: integer = 0
 function DestroyedEventHandler__sget_instance(): integer
-	DestroyedEventHandler__clinit()
-	return DestroyedEventHandler__sv_instance
+    DestroyedEventHandler__clinit()
+    return DestroyedEventHandler__sv_instance
 end
 function DestroyedEventHandler__sset_instance(v: integer): integer
-	DestroyedEventHandler__clinit()
-	DestroyedEventHandler__sv_instance = v
-	return v
+    DestroyedEventHandler__clinit()
+    DestroyedEventHandler__sv_instance = v
+    return v
 end
 function DestroyedEventHandler__clinit(): integer
-	if (DestroyedEventHandler__sinit ~= 0) then
-		return 0
-	end
-	DestroyedEventHandler__sinit = 1
-	BasicEventHandler__clinit()
-	DestroyedEventHandler__sv_instance = DestroyedEventHandler__new_0()
-	return 0
+    if DestroyedEventHandler__sinit ~= 0 then return 0 end
+    DestroyedEventHandler__sinit = 1
+    BasicEventHandler__clinit()
+    DestroyedEventHandler__sv_instance = DestroyedEventHandler__new_0()
+    return 0
 end
 function DestroyedEventHandler__initFields(this: integer): integer
-	DestroyedEventHandler__uset_list(this, BasicArrayListD__new_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    DestroyedEventHandler__uset_list(this, BasicArrayListD__new_0())
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function DestroyedEventHandler__s_getInstance_0(): integer
-	DestroyedEventHandler__clinit()
-	return DestroyedEventHandler__sget_instance()
+    DestroyedEventHandler__clinit()
+        do return DestroyedEventHandler__sget_instance() end
+    return 0
 end
 function DestroyedEventHandler__init_0(this: integer): integer
-	BasicEventHandler__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	DestroyedEventHandler__initFields(this)
-	return 0
+    BasicEventHandler__init_0(this)
+    if jexc ~= 0 then return 0 end
+    DestroyedEventHandler__initFields(this)
+    return 0
 end
 function DestroyedEventHandler__new_0(): integer
-	DestroyedEventHandler__clinit()
-	local this: integer = jnew(jcid_DestroyedEventHandler, jsize_DestroyedEventHandler)
-	DestroyedEventHandler__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    DestroyedEventHandler__clinit()
+    local this: integer = jnew(jcid_DestroyedEventHandler, jsize_DestroyedEventHandler)
+    DestroyedEventHandler__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function DestroyedEventHandler__m_addListener_1__pO(this: integer, p_collidableDestroyableDamageableLayer: integer): integer
-	local l_collidableDestroyableDamageableLayer: integer = p_collidableDestroyableDamageableLayer
-	if jt(jnot(jm_contains_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))) then
-		jm_add_1__hO(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	return 0
+    local l_collidableDestroyableDamageableLayer: integer = p_collidableDestroyableDamageableLayer
+        if jt(jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer))) then
+            jm_add_1__hO__xCollidableDestroyableDamageableLayer(DestroyedEventHandler__uget_list(this), l_collidableDestroyableDamageableLayer)
+            if jexc ~= 0 then do return 0 end end
+        end
+    return 0
 end
 function DestroyedEventHandler__m_removeAllListeners_0(this: integer): integer
-	jm_clear_0(DestroyedEventHandler__uget_list(this))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicEventHandler__m_removeAllListeners_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+        jm_clear_0(DestroyedEventHandler__uget_list(this))
+        if jexc ~= 0 then do return 0 end end
+        BasicEventHandler__m_removeAllListeners_0(this)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function DestroyedEventHandler__m_removeListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
-	local l_eventListenerInterface: integer = p_eventListenerInterface
-	jm_remove_1__hO(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_eventListenerInterface: integer = p_eventListenerInterface
+        jm_remove_1__hO__xEventListenerInterface(DestroyedEventHandler__uget_list(this), l_eventListenerInterface)
+        if jexc ~= 0 then do return 0 end end
+        BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function DestroyedEventHandler__m_fireEvent_1__pO(this: integer, p_eventObject: integer): integer
-	local l_eventObject: integer = p_eventObject
-	do
-		local l_index: integer = jm_size_0(DestroyedEventHandler__uget_list(this))
-		local jfirst_N74330: boolean = true
-		while true do
-			jfirst_N74330 = false
-			if (not ((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then
-				break
-			end
-			while true do
-				local l_collidableDestroyableDamageableLayer: integer = jr_aget(jgetf_objectArray(DestroyedEventHandler__uget_list(this)), l_index)
-				if (jexc ~= 0) then
-					break
-				end
-				jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer, l_eventObject)
-				if (jexc ~= 0) then
-					break
-				end
-				break
-			end
-			if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
-				local l_e: integer = jexc
-				jexc = 0
-				jm_put_4__hSOSU(DestroyedEventHandler__uget_logUtil(this), jgetf_EXCEPTION(DestroyedEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
-				if (jexc ~= 0) then
-					break
-				end
-			end
-			if (jexc ~= 0) then
-				break
-			end
-		end
-	end
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_eventObject: integer = p_eventObject
+        do
+            local l_index: integer = jm_size_0(DestroyedEventHandler__uget_list(this))
+            local jfirst_N74330: boolean = true
+            while true do
+                jfirst_N74330 = false
+                if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
+                do
+            while true do
+                local l_collidableDestroyableDamageableLayer: integer = jr_aget(jgetf_objectArray(DestroyedEventHandler__uget_list(this)), l_index)
+                if jexc ~= 0 then do break end end
+                jm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer, l_eventObject)
+                if jexc ~= 0 then do break end end
+                break
+            end
+            if jexc ~= 0 and (jr_catch(jcid_Exception)) then
+                local l_e: integer = jexc
+                jexc = 0
+                jm_put_4__hSOSU(DestroyedEventHandler__uget_logUtil(this), jgetf_EXCEPTION(DestroyedEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+                if jexc ~= 0 then do break end end
+            end
+            if jexc ~= 0 then do break end end
+                end
+            ::jcl_N74330::
+            end
+        end
+        if jexc ~= 0 then do return 0 end end
+        BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function DestroyedEventHandler__m_process_2__pOO(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
-	local l_eventObject: integer = p_eventObject
-	local l_eventListenerInterface: integer = p_eventListenerInterface
-	local l_destroyedEventListenerInterface: integer = l_eventListenerInterface
-	jm_onDestroyed_1__hO(l_destroyedEventListenerInterface, l_eventObject)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_eventObject: integer = p_eventObject
+    local l_eventListenerInterface: integer = p_eventListenerInterface
+        local l_destroyedEventListenerInterface: integer = l_eventListenerInterface
+        jm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface, l_eventObject)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 

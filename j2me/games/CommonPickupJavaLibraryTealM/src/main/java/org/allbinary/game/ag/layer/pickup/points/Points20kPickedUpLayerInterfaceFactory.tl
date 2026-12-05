@@ -1,71 +1,76 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.ag.layer.pickup.points
 -- jclass Points20kPickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactory implements PickupProcessorInterface
 -- jfield Points20kPickedUpLayerInterfaceFactory pool
 global Points20kPickedUpLayerInterfaceFactory__sinit: integer = 0
 global Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface: integer = 0
 function Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface(): integer
-	Points20kPickedUpLayerInterfaceFactory__clinit()
-	return Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface
+    Points20kPickedUpLayerInterfaceFactory__clinit()
+    return Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface
 end
 function Points20kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(v: integer): integer
-	Points20kPickedUpLayerInterfaceFactory__clinit()
-	Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v
-	return v
+    Points20kPickedUpLayerInterfaceFactory__clinit()
+    Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v
+    return v
 end
 function Points20kPickedUpLayerInterfaceFactory__clinit(): integer
-	if (Points20kPickedUpLayerInterfaceFactory__sinit ~= 0) then
-		return 0
-	end
-	Points20kPickedUpLayerInterfaceFactory__sinit = 1
-	PickedUpLayerInterfaceFactory__clinit()
-	Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY()
-	return 0
+    if Points20kPickedUpLayerInterfaceFactory__sinit ~= 0 then return 0 end
+    Points20kPickedUpLayerInterfaceFactory__sinit = 1
+    PickedUpLayerInterfaceFactory__clinit()
+    Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY()
+    return 0
 end
 function Points20kPickedUpLayerInterfaceFactory__initFields(this: integer): integer
-	Points20kPickedUpLayerInterfaceFactory__uset_pool(this, PointsLayerCircularStaticPool__new_2(PointsLayerFactory__new_1(ji((jm_getCompetitionValue_0(GameConfigurationUtil__s_getInstance_0()) * 20000))), 1))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    Points20kPickedUpLayerInterfaceFactory__uset_pool(this, PointsLayerCircularStaticPool__new_2(PointsLayerFactory__new_1(ji(jm_getCompetitionValue_0(GameConfigurationUtil__s_getInstance_0()) * 20000)), 1))
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function Points20kPickedUpLayerInterfaceFactory__s_init_0(): integer
-	Points20kPickedUpLayerInterfaceFactory__clinit()
-	Points20kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(Points20kPickedUpLayerInterfaceFactory__new_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    Points20kPickedUpLayerInterfaceFactory__clinit()
+        Points20kPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(Points20kPickedUpLayerInterfaceFactory__new_0())
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function Points20kPickedUpLayerInterfaceFactory__init_0(this: integer): integer
-	PickedUpLayerInterfaceFactory__init_3(this, jgetf_POINTS(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0))
-	if (jexc ~= 0) then
-		return 0
-	end
-	Points20kPickedUpLayerInterfaceFactory__initFields(this)
-	return 0
+        PickedUpLayerInterfaceFactory__init_3(this, jgetf_POINTS(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE_2(PointsResources__s_getInstance_0())), 0))
+        if jexc ~= 0 then return 0 end
+        Points20kPickedUpLayerInterfaceFactory__initFields(this)
+    return 0
 end
 function Points20kPickedUpLayerInterfaceFactory__new_0(): integer
-	Points20kPickedUpLayerInterfaceFactory__clinit()
-	local this: integer = jnew(jcid_Points20kPickedUpLayerInterfaceFactory, jsize_Points20kPickedUpLayerInterfaceFactory)
-	Points20kPickedUpLayerInterfaceFactory__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    Points20kPickedUpLayerInterfaceFactory__clinit()
+    local this: integer = jnew(jcid_Points20kPickedUpLayerInterfaceFactory, jsize_Points20kPickedUpLayerInterfaceFactory)
+    Points20kPickedUpLayerInterfaceFactory__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function Points20kPickedUpLayerInterfaceFactory__m_getTotal_0(this: integer): integer
-	return 1
+        do return 1 end
+    return 0
 end
 function Points20kPickedUpLayerInterfaceFactory__s_getInstance_0(): integer
-	Points20kPickedUpLayerInterfaceFactory__clinit()
-	return Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
+    Points20kPickedUpLayerInterfaceFactory__clinit()
+        do return Points20kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface() end
+    return 0
 end
 function Points20kPickedUpLayerInterfaceFactory__m_process_1__pO(this: integer, p_sourceLayerInterface: integer): integer
-	local l_sourceLayerInterface: integer = p_sourceLayerInterface
-	jm_visit_1__hO(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_sourceLayerInterface: integer = p_sourceLayerInterface
+        jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 

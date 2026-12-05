@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.data.tables.context.module.storefronts
 -- jinterface StoreFrontsEntityInterface extends BasicDataTableInterface
 -- jabstract StoreFrontsEntityInterface getStoreFrontInterface_1
@@ -7,10 +22,8 @@
 -- jabstract StoreFrontsEntityInterface update_1
 global StoreFrontsEntityInterface__sinit: integer = 0
 function StoreFrontsEntityInterface__clinit(): integer
-	if (StoreFrontsEntityInterface__sinit ~= 0) then
-		return 0
-	end
-	StoreFrontsEntityInterface__sinit = 1
-	return 0
+    if StoreFrontsEntityInterface__sinit ~= 0 then return 0 end
+    StoreFrontsEntityInterface__sinit = 1
+    return 0
 end
 

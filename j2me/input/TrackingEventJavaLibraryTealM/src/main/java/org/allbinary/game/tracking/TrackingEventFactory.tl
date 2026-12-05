@@ -1,35 +1,45 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.tracking
 -- jclass TrackingEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
 global TrackingEventFactory__sinit: integer = 0
 function TrackingEventFactory__clinit(): integer
-	if (TrackingEventFactory__sinit ~= 0) then
-		return 0
-	end
-	TrackingEventFactory__sinit = 1
-	Object__clinit()
-	return 0
+    if TrackingEventFactory__sinit ~= 0 then return 0 end
+    TrackingEventFactory__sinit = 1
+    Object__clinit()
+    return 0
 end
 function TrackingEventFactory__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function TrackingEventFactory__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	TrackingEventFactory__initFields(this)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    TrackingEventFactory__initFields(this)
+    return 0
 end
 function TrackingEventFactory__new_0(): integer
-	TrackingEventFactory__clinit()
-	local this: integer = jnew(jcid_TrackingEventFactory, jsize_TrackingEventFactory)
-	TrackingEventFactory__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    TrackingEventFactory__clinit()
+    local this: integer = jnew(jcid_TrackingEventFactory, jsize_TrackingEventFactory)
+    TrackingEventFactory__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function TrackingEventFactory__m_getInstance_0(this: integer): integer
-	return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0())
+        do return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0()) end
+    return 0
 end
 

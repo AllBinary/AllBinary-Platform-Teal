@@ -1,112 +1,90 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.configuration.feature
 -- jclass GameFeatureFactory extends Object
 -- jfield GameFeatureFactory SOUND MUSIC SCREEN_SHAKE POST_IMAGE_LOADING_MODIFICATION HEALTH_BARS DAMAGE_FLOATERS GAME_INPUT_LAYER_PROCESSOR ARTIFICIAL_INTELLEGENCE_PROCESSOR COLLIDABLE_INTERFACE_LAYER_PROCESSOR TICKABLE_LAYER_PROCESSOR CHEATING DROPPED_ITEMS DROPPED_ITEMS_FROM_DEATH TEST_DESTROYED_LAYER_PROCESSOR COLLISIONS_WITH_SOURCE COLLISIONS_FORCED_TWO_DIMENSIONAL
 global GameFeatureFactory__sinit: integer = 0
 global GameFeatureFactory__sv_instance: integer = 0
 function GameFeatureFactory__sget_instance(): integer
-	GameFeatureFactory__clinit()
-	return GameFeatureFactory__sv_instance
+    GameFeatureFactory__clinit()
+    return GameFeatureFactory__sv_instance
 end
 function GameFeatureFactory__sset_instance(v: integer): integer
-	GameFeatureFactory__clinit()
-	GameFeatureFactory__sv_instance = v
-	return v
+    GameFeatureFactory__clinit()
+    GameFeatureFactory__sv_instance = v
+    return v
 end
 function GameFeatureFactory__clinit(): integer
-	if (GameFeatureFactory__sinit ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__sinit = 1
-	Object__clinit()
-	GameFeatureFactory__sv_instance = GameFeatureFactory__new_0()
-	return 0
+    if GameFeatureFactory__sinit ~= 0 then return 0 end
+    GameFeatureFactory__sinit = 1
+    Object__clinit()
+    GameFeatureFactory__sv_instance = GameFeatureFactory__new_0()
+    return 0
 end
 function GameFeatureFactory__initFields(this: integer): integer
-	GameFeatureFactory__uset_SOUND(this, GameFeature__new_1(jr_str("Sound")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_MUSIC(this, GameFeature__new_1(jr_str("Music")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_SCREEN_SHAKE(this, Feature__new_1(jr_str("Screen Shake")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_POST_IMAGE_LOADING_MODIFICATION(this, Feature__new_1(jr_str("Post Image Loading Modification (Scaling, Rotation, or Other)")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_HEALTH_BARS(this, GameFeature__new_1(jr_str("Health Bars")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_DAMAGE_FLOATERS(this, GameFeature__new_1(jr_str("Damage Floaters")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_GAME_INPUT_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Game Input Layer Processor")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_ARTIFICIAL_INTELLEGENCE_PROCESSOR(this, GameFeature__new_1(jr_str("Artificial Intelligence Layer Processor")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Collidable Interface Layer Processor")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_TICKABLE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Tickable Layer Processor")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_CHEATING(this, GameFeature__new_1(jr_str("Cheating")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_DROPPED_ITEMS(this, GameFeature__new_1(jr_str("Drops")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_DROPPED_ITEMS_FROM_DEATH(this, GameFeature__new_1(jr_str("Drops from Dead")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_TEST_DESTROYED_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Destroyed Layer Processor")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_COLLISIONS_WITH_SOURCE(this, GameFeature__new_1(jr_str("Allow Collisions With Source")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__uset_COLLISIONS_FORCED_TWO_DIMENSIONAL(this, GameFeature__new_1(jr_str("Collisions Forced Two Dimensional")))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    GameFeatureFactory__uset_SOUND(this, GameFeature__new_1(jr_str("Sound")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_MUSIC(this, GameFeature__new_1(jr_str("Music")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_SCREEN_SHAKE(this, Feature__new_1(jr_str("Screen Shake")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_POST_IMAGE_LOADING_MODIFICATION(this, Feature__new_1(jr_str("Post Image Loading Modification (Scaling, Rotation, or Other)")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_HEALTH_BARS(this, GameFeature__new_1(jr_str("Health Bars")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_DAMAGE_FLOATERS(this, GameFeature__new_1(jr_str("Damage Floaters")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_GAME_INPUT_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Game Input Layer Processor")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_ARTIFICIAL_INTELLEGENCE_PROCESSOR(this, GameFeature__new_1(jr_str("Artificial Intelligence Layer Processor")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Collidable Interface Layer Processor")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_TICKABLE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Tickable Layer Processor")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_CHEATING(this, GameFeature__new_1(jr_str("Cheating")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_DROPPED_ITEMS(this, GameFeature__new_1(jr_str("Drops")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_DROPPED_ITEMS_FROM_DEATH(this, GameFeature__new_1(jr_str("Drops from Dead")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_TEST_DESTROYED_LAYER_PROCESSOR(this, GameFeature__new_1(jr_str("Destroyed Layer Processor")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_COLLISIONS_WITH_SOURCE(this, GameFeature__new_1(jr_str("Allow Collisions With Source")))
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__uset_COLLISIONS_FORCED_TWO_DIMENSIONAL(this, GameFeature__new_1(jr_str("Collisions Forced Two Dimensional")))
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function GameFeatureFactory__s_getInstance_0(): integer
-	GameFeatureFactory__clinit()
-	return GameFeatureFactory__sget_instance()
+    GameFeatureFactory__clinit()
+        do return GameFeatureFactory__sget_instance() end
+    return 0
 end
 function GameFeatureFactory__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureFactory__initFields(this)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    GameFeatureFactory__initFields(this)
+    return 0
 end
 function GameFeatureFactory__new_0(): integer
-	GameFeatureFactory__clinit()
-	local this: integer = jnew(jcid_GameFeatureFactory, jsize_GameFeatureFactory)
-	GameFeatureFactory__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    GameFeatureFactory__clinit()
+    local this: integer = jnew(jcid_GameFeatureFactory, jsize_GameFeatureFactory)
+    GameFeatureFactory__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 

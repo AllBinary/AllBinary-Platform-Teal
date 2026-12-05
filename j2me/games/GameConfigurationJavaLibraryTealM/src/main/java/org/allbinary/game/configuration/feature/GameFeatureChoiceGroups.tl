@@ -1,79 +1,87 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.configuration.feature
 -- jclass GameFeatureChoiceGroups extends Object
 -- jfield GameFeatureChoiceGroups hashtable
 global GameFeatureChoiceGroups__sinit: integer = 0
 global GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive: integer = 0
 function GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive(): integer
-	GameFeatureChoiceGroups__clinit()
-	return GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive
+    GameFeatureChoiceGroups__clinit()
+    return GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive
 end
 function GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive(v: integer): integer
-	GameFeatureChoiceGroups__clinit()
-	GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = v
-	return v
+    GameFeatureChoiceGroups__clinit()
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = v
+    return v
 end
 global GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple: integer = 0
 function GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple(): integer
-	GameFeatureChoiceGroups__clinit()
-	return GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple
+    GameFeatureChoiceGroups__clinit()
+    return GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple
 end
 function GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple(v: integer): integer
-	GameFeatureChoiceGroups__clinit()
-	GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = v
-	return v
+    GameFeatureChoiceGroups__clinit()
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = v
+    return v
 end
 function GameFeatureChoiceGroups__clinit(): integer
-	if (GameFeatureChoiceGroups__sinit ~= 0) then
-		return 0
-	end
-	GameFeatureChoiceGroups__sinit = 1
-	Object__clinit()
-	GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = GameFeatureChoiceGroups__new_0()
-	GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = GameFeatureChoiceGroups__new_0()
-	return 0
+    if GameFeatureChoiceGroups__sinit ~= 0 then return 0 end
+    GameFeatureChoiceGroups__sinit = 1
+    Object__clinit()
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = GameFeatureChoiceGroups__new_0()
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = GameFeatureChoiceGroups__new_0()
+    return 0
 end
 function GameFeatureChoiceGroups__initFields(this: integer): integer
-	GameFeatureChoiceGroups__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    GameFeatureChoiceGroups__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()))
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function GameFeatureChoiceGroups__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameFeatureChoiceGroups__initFields(this)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    GameFeatureChoiceGroups__initFields(this)
+    return 0
 end
 function GameFeatureChoiceGroups__new_0(): integer
-	GameFeatureChoiceGroups__clinit()
-	local this: integer = jnew(jcid_GameFeatureChoiceGroups, jsize_GameFeatureChoiceGroups)
-	GameFeatureChoiceGroups__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    GameFeatureChoiceGroups__clinit()
+    local this: integer = jnew(jcid_GameFeatureChoiceGroups, jsize_GameFeatureChoiceGroups)
+    GameFeatureChoiceGroups__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function GameFeatureChoiceGroups__s_getExclusiveInstance_0(): integer
-	GameFeatureChoiceGroups__clinit()
-	return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive()
+    GameFeatureChoiceGroups__clinit()
+        do return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive() end
+    return 0
 end
 function GameFeatureChoiceGroups__s_getMultipleInstance_0(): integer
-	GameFeatureChoiceGroups__clinit()
-	return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple()
+    GameFeatureChoiceGroups__clinit()
+        do return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple() end
+    return 0
 end
 function GameFeatureChoiceGroups__m_get_0(this: integer): integer
-	return GameFeatureChoiceGroups__uget_hashtable(this)
+        do return GameFeatureChoiceGroups__uget_hashtable(this) end
+    return 0
 end
 function GameFeatureChoiceGroups__m_add_2__pSO(this: integer, p_name: integer, p_list: integer): integer
-	local l_name: integer = p_name
-	local l_list: integer = p_list
-	jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_name: integer = p_name
+    local l_list: integer = p_list
+        jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 

@@ -1,36 +1,46 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.system.os.linux
 -- jclass LinuxOS extends GenericOperatingSystem
 global LinuxOS__sinit: integer = 0
 function LinuxOS__clinit(): integer
-	if (LinuxOS__sinit ~= 0) then
-		return 0
-	end
-	LinuxOS__sinit = 1
-	GenericOperatingSystem__clinit()
-	return 0
+    if LinuxOS__sinit ~= 0 then return 0 end
+    LinuxOS__sinit = 1
+    GenericOperatingSystem__clinit()
+    return 0
 end
 function LinuxOS__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function LinuxOS__init_0(this: integer): integer
-	GenericOperatingSystem__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	LinuxOS__initFields(this)
-	LinuxOS__uset_scalable(this, 1)
-	return 0
+    GenericOperatingSystem__init_0(this)
+    if jexc ~= 0 then return 0 end
+    LinuxOS__initFields(this)
+        LinuxOS__uset_scalable(this, 1)
+    return 0
 end
 function LinuxOS__new_0(): integer
-	LinuxOS__clinit()
-	local this: integer = jnew(jcid_LinuxOS, jsize_LinuxOS)
-	LinuxOS__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    LinuxOS__clinit()
+    local this: integer = jnew(jcid_LinuxOS, jsize_LinuxOS)
+    LinuxOS__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function LinuxOS__m_isAutoHide_0(this: integer): integer
-	return 1
+        do return 1 end
+    return 0
 end
 

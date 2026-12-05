@@ -1,47 +1,57 @@
+--[==[
+ * 
+ * AllBinary Open License Version 1 
+ * Copyright (c) 2025 AllBinary 
+ *  
+ * By agreeing to this license you and any business entity you represent are 
+ * legally bound to the AllBinary Open License Version 1 legal agreement. 
+ *  
+ * You may obtain the AllBinary Open License Version 1 legal agreement from 
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+ *  
+ * Created By: Travis Berthelot 
+ *   
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.configuration.persistance
 -- jclass NullRecordComparator extends Object implements RecordComparator
 global NullRecordComparator__sinit: integer = 0
 global NullRecordComparator__sv_NULL_RECORD_COMPARATOR: integer = 0
 function NullRecordComparator__sget_NULL_RECORD_COMPARATOR(): integer
-	NullRecordComparator__clinit()
-	return NullRecordComparator__sv_NULL_RECORD_COMPARATOR
+    NullRecordComparator__clinit()
+    return NullRecordComparator__sv_NULL_RECORD_COMPARATOR
 end
 function NullRecordComparator__sset_NULL_RECORD_COMPARATOR(v: integer): integer
-	NullRecordComparator__clinit()
-	NullRecordComparator__sv_NULL_RECORD_COMPARATOR = v
-	return v
+    NullRecordComparator__clinit()
+    NullRecordComparator__sv_NULL_RECORD_COMPARATOR = v
+    return v
 end
 function NullRecordComparator__clinit(): integer
-	if (NullRecordComparator__sinit ~= 0) then
-		return 0
-	end
-	NullRecordComparator__sinit = 1
-	Object__clinit()
-	NullRecordComparator__sv_NULL_RECORD_COMPARATOR = NullRecordComparator__new_0()
-	return 0
+    if NullRecordComparator__sinit ~= 0 then return 0 end
+    NullRecordComparator__sinit = 1
+    Object__clinit()
+    NullRecordComparator__sv_NULL_RECORD_COMPARATOR = NullRecordComparator__new_0()
+    return 0
 end
 function NullRecordComparator__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function NullRecordComparator__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return NullRecordComparator__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return NullRecordComparator__initFields(this)
 end
 function NullRecordComparator__new_0(): integer
-	NullRecordComparator__clinit()
-	local this: integer = jnew(jcid_NullRecordComparator, jsize_NullRecordComparator)
-	NullRecordComparator__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    NullRecordComparator__clinit()
+    local this: integer = jnew(jcid_NullRecordComparator, jsize_NullRecordComparator)
+    NullRecordComparator__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function NullRecordComparator__m_compare_2__pAA(this: integer, p_rec1: integer, p_rec2: integer): integer
-	local l_rec1: integer = p_rec1
-	local l_rec2: integer = p_rec2
-	return 0
+    local l_rec1: integer = p_rec1
+    local l_rec2: integer = p_rec2
+        do return 0 end
+    return 0
 end
 

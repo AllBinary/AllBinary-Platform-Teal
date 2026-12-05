@@ -1,47 +1,57 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.thread
 -- jclass NullRunnable extends ARunnable
 global NullRunnable__sinit: integer = 0
 global NullRunnable__sv_instance: integer = 0
 function NullRunnable__sget_instance(): integer
-	NullRunnable__clinit()
-	return NullRunnable__sv_instance
+    NullRunnable__clinit()
+    return NullRunnable__sv_instance
 end
 function NullRunnable__sset_instance(v: integer): integer
-	NullRunnable__clinit()
-	NullRunnable__sv_instance = v
-	return v
+    NullRunnable__clinit()
+    NullRunnable__sv_instance = v
+    return v
 end
 function NullRunnable__clinit(): integer
-	if (NullRunnable__sinit ~= 0) then
-		return 0
-	end
-	NullRunnable__sinit = 1
-	ARunnable__clinit()
-	NullRunnable__sv_instance = NullRunnable__new_0()
-	return 0
+    if NullRunnable__sinit ~= 0 then return 0 end
+    NullRunnable__sinit = 1
+    ARunnable__clinit()
+    NullRunnable__sv_instance = NullRunnable__new_0()
+    return 0
 end
 function NullRunnable__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function NullRunnable__s_getInstance_0(): integer
-	NullRunnable__clinit()
-	return NullRunnable__sget_instance()
+    NullRunnable__clinit()
+        do return NullRunnable__sget_instance() end
+    return 0
 end
 function NullRunnable__init_0(this: integer): integer
-	ARunnable__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	NullRunnable__initFields(this)
-	return 0
+    ARunnable__init_0(this)
+    if jexc ~= 0 then return 0 end
+    NullRunnable__initFields(this)
+    return 0
 end
 function NullRunnable__new_0(): integer
-	NullRunnable__clinit()
-	local this: integer = jnew(jcid_NullRunnable, jsize_NullRunnable)
-	NullRunnable__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    NullRunnable__clinit()
+    local this: integer = jnew(jcid_NullRunnable, jsize_NullRunnable)
+    NullRunnable__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 

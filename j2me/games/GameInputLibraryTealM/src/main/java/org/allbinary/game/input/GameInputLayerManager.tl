@@ -1,32 +1,41 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ * 
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.input
 -- jclass GameInputLayerManager extends LayerManager
 global GameInputLayerManager__sinit: integer = 0
 function GameInputLayerManager__clinit(): integer
-	if (GameInputLayerManager__sinit ~= 0) then
-		return 0
-	end
-	GameInputLayerManager__sinit = 1
-	LayerManager__clinit()
-	return 0
+    if GameInputLayerManager__sinit ~= 0 then return 0 end
+    GameInputLayerManager__sinit = 1
+    LayerManager__clinit()
+    return 0
 end
 function GameInputLayerManager__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function GameInputLayerManager__init_0(this: integer): integer
-	LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	GameInputLayerManager__initFields(this)
-	return 0
+        LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0())
+        if jexc ~= 0 then return 0 end
+        GameInputLayerManager__initFields(this)
+    return 0
 end
 function GameInputLayerManager__new_0(): integer
-	GameInputLayerManager__clinit()
-	local this: integer = jnew(jcid_GameInputLayerManager, jsize_GameInputLayerManager)
-	GameInputLayerManager__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    GameInputLayerManager__clinit()
+    local this: integer = jnew(jcid_GameInputLayerManager, jsize_GameInputLayerManager)
+    GameInputLayerManager__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 

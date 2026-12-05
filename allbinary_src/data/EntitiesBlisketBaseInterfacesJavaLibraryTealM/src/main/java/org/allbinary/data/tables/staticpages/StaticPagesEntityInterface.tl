@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.data.tables.staticpages
 -- jinterface StaticPagesEntityInterface extends BasicDataTableInterface
 -- jabstract StaticPagesEntityInterface getFile_2
@@ -6,10 +21,8 @@
 -- jabstract StaticPagesEntityInterface update_1
 global StaticPagesEntityInterface__sinit: integer = 0
 function StaticPagesEntityInterface__clinit(): integer
-	if (StaticPagesEntityInterface__sinit ~= 0) then
-		return 0
-	end
-	StaticPagesEntityInterface__sinit = 1
-	return 0
+    if StaticPagesEntityInterface__sinit ~= 0 then return 0 end
+    StaticPagesEntityInterface__sinit = 1
+    return 0
 end
 

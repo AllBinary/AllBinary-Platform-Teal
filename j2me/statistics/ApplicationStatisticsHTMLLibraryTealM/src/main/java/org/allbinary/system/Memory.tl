@@ -1,35 +1,45 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.system
 -- jclass Memory extends Object
 global Memory__sinit: integer = 0
 function Memory__clinit(): integer
-	if (Memory__sinit ~= 0) then
-		return 0
-	end
-	Memory__sinit = 1
-	Object__clinit()
-	return 0
+    if Memory__sinit ~= 0 then return 0 end
+    Memory__sinit = 1
+    Object__clinit()
+    return 0
 end
 function Memory__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function Memory__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return Memory__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return Memory__initFields(this)
 end
 function Memory__new_0(): integer
-	Memory__clinit()
-	local this: integer = jnew(jcid_Memory, jsize_Memory)
-	Memory__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    Memory__clinit()
+    local this: integer = jnew(jcid_Memory, jsize_Memory)
+    Memory__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function Memory__s_getInfo_0(): integer
-	Memory__clinit()
-	return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+    Memory__clinit()
+        do return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) end
+    return 0
 end
 

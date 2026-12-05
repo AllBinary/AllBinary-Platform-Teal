@@ -1,47 +1,57 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.media.audio
 -- jclass ErrorSound extends CompositeSound
 global ErrorSound__sinit: integer = 0
 global ErrorSound__sv_soundInterface: integer = 0
 function ErrorSound__sget_soundInterface(): integer
-	ErrorSound__clinit()
-	return ErrorSound__sv_soundInterface
+    ErrorSound__clinit()
+    return ErrorSound__sv_soundInterface
 end
 function ErrorSound__sset_soundInterface(v: integer): integer
-	ErrorSound__clinit()
-	ErrorSound__sv_soundInterface = v
-	return v
+    ErrorSound__clinit()
+    ErrorSound__sv_soundInterface = v
+    return v
 end
 function ErrorSound__clinit(): integer
-	if (ErrorSound__sinit ~= 0) then
-		return 0
-	end
-	ErrorSound__sinit = 1
-	CompositeSound__clinit()
-	ErrorSound__sv_soundInterface = ErrorSound__new_0()
-	return 0
+    if ErrorSound__sinit ~= 0 then return 0 end
+    ErrorSound__sinit = 1
+    CompositeSound__clinit()
+    ErrorSound__sv_soundInterface = ErrorSound__new_0()
+    return 0
 end
 function ErrorSound__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function ErrorSound__init_0(this: integer): integer
-	CompositeSound__init_1(this, jr_str("resource:/wav/error.wav"))
-	if (jexc ~= 0) then
-		return 0
-	end
-	ErrorSound__initFields(this)
-	return 0
+        CompositeSound__init_1(this, jr_str("resource:/wav/error.wav"))
+        if jexc ~= 0 then return 0 end
+        ErrorSound__initFields(this)
+    return 0
 end
 function ErrorSound__new_0(): integer
-	ErrorSound__clinit()
-	local this: integer = jnew(jcid_ErrorSound, jsize_ErrorSound)
-	ErrorSound__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    ErrorSound__clinit()
+    local this: integer = jnew(jcid_ErrorSound, jsize_ErrorSound)
+    ErrorSound__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function ErrorSound__s_getInstance_0(): integer
-	ErrorSound__clinit()
-	return ErrorSound__sget_soundInterface()
+    ErrorSound__clinit()
+        do return ErrorSound__sget_soundInterface() end
+    return 0
 end
 

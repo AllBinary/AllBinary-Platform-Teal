@@ -1,333 +1,288 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.business.context.modules.storefronts
 -- jclass BasicStoreFront extends Object implements BasicStoreFrontInterface
 -- jfield BasicStoreFront name userName basketName homeHostName homeHostNamePath hostName hostNamePath testHomeHostName testHomeHostNamePath testHostName testHostNamePath imagePath staticPath categoryPath inventoryControl subStores tagLocation packageLocation ftp ftpPath ftpUserName ftpPassword testFtp testFtpPath testFtpUserName testFtpPassword timeCreated lastModified
 global BasicStoreFront__sinit: integer = 0
 function BasicStoreFront__clinit(): integer
-	if (BasicStoreFront__sinit ~= 0) then
-		return 0
-	end
-	BasicStoreFront__sinit = 1
-	Object__clinit()
-	return 0
+    if BasicStoreFront__sinit ~= 0 then return 0 end
+    BasicStoreFront__sinit = 1
+    Object__clinit()
+    return 0
 end
 function BasicStoreFront__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function BasicStoreFront__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__initFields(this)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    BasicStoreFront__initFields(this)
+    return 0
 end
 function BasicStoreFront__new_0(): integer
-	BasicStoreFront__clinit()
-	local this: integer = jnew(jcid_BasicStoreFront, jsize_BasicStoreFront)
-	BasicStoreFront__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    BasicStoreFront__clinit()
+    local this: integer = jnew(jcid_BasicStoreFront, jsize_BasicStoreFront)
+    BasicStoreFront__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function BasicStoreFront__init_1(this: integer, p_storeHashMap: integer): integer
-	local l_storeHashMap: integer = p_storeHashMap
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__initFields(this)
-	local l_storeFrontData: integer = StoreFrontData__s_getInstance_0()
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_name(this, jm_get_1__hS(l_storeHashMap, jgetf_NAME(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_userName(this, jm_get_1__hS(l_storeHashMap, UserData__sget_USERNAME()))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_basketName(this, jm_get_1__hS(l_storeHashMap, jgetf_NAME(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_homeHostName(this, jm_get_1__hS(l_storeHashMap, jgetf_HOMEHOSTNAME(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_homeHostNamePath(this, jm_get_1__hS(l_storeHashMap, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_hostName(this, jm_get_1__hS(l_storeHashMap, jgetf_HOSTNAME(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_hostNamePath(this, jm_get_1__hS(l_storeHashMap, jgetf_HOSTNAMEPATH(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_testHomeHostName(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTHOMEHOSTNAME(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_testHomeHostNamePath(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_testHostName(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTHOSTNAME(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_testHostNamePath(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTHOSTNAMEPATH(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_imagePath(this, jm_get_1__hS(l_storeHashMap, jgetf_IMAGEPATH(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_staticPath(this, jm_get_1__hS(l_storeHashMap, jgetf_STATICPATH(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_categoryPath(this, jm_get_1__hS(l_storeHashMap, jgetf_CATEGORYPATH(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_inventoryControl(this, jm_get_1__hS(l_storeHashMap, jgetf_INVENTORYCONTROL(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_subStores(this, jm_get_1__hS(l_storeHashMap, jgetf_SUBSTORES(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_tagLocation(this, jm_get_1__hS(l_storeHashMap, jgetf_TAGLOCATION(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_packageLocation(this, jm_get_1__hS(l_storeHashMap, jgetf_PACKAGELOCATION(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_ftp(this, jm_get_1__hS(l_storeHashMap, jgetf_FTP(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_ftpPath(this, jm_get_1__hS(l_storeHashMap, jgetf_FTPPATH(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_ftpUserName(this, jm_get_1__hS(l_storeHashMap, jgetf_FTPUSERNAME(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_ftpPassword(this, jm_get_1__hS(l_storeHashMap, jgetf_FTPPASSWORD(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_testFtp(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTFTP(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_testFtpPath(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTFTPPATH(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_testFtpUserName(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTFTPUSERNAME(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_testFtpPassword(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTFTPPASSWORD(l_storeFrontData)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_timeCreated(this, jm_get_1__hS(l_storeHashMap, jgetf_TIMECREATED(EntryData__s_getInstance_0())))
-	if (jexc ~= 0) then
-		return 0
-	end
-	BasicStoreFront__uset_lastModified(this, jm_get_1__hS(l_storeHashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0())))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_storeHashMap: integer = p_storeHashMap
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    BasicStoreFront__initFields(this)
+        local l_storeFrontData: integer = StoreFrontData__s_getInstance_0()
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_name(this, jm_get_1__hS(l_storeHashMap, jgetf_NAME(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_userName(this, jm_get_1__hS(l_storeHashMap, UserData__sget_USERNAME()))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_basketName(this, jm_get_1__hS(l_storeHashMap, jgetf_NAME(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_homeHostName(this, jm_get_1__hS(l_storeHashMap, jgetf_HOMEHOSTNAME(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_homeHostNamePath(this, jm_get_1__hS(l_storeHashMap, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_hostName(this, jm_get_1__hS(l_storeHashMap, jgetf_HOSTNAME(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_hostNamePath(this, jm_get_1__hS(l_storeHashMap, jgetf_HOSTNAMEPATH(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_testHomeHostName(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTHOMEHOSTNAME(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_testHomeHostNamePath(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_testHostName(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTHOSTNAME(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_testHostNamePath(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTHOSTNAMEPATH(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_imagePath(this, jm_get_1__hS(l_storeHashMap, jgetf_IMAGEPATH(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_staticPath(this, jm_get_1__hS(l_storeHashMap, jgetf_STATICPATH(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_categoryPath(this, jm_get_1__hS(l_storeHashMap, jgetf_CATEGORYPATH(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_inventoryControl(this, jm_get_1__hS(l_storeHashMap, jgetf_INVENTORYCONTROL(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_subStores(this, jm_get_1__hS(l_storeHashMap, jgetf_SUBSTORES(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_tagLocation(this, jm_get_1__hS(l_storeHashMap, jgetf_TAGLOCATION(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_packageLocation(this, jm_get_1__hS(l_storeHashMap, jgetf_PACKAGELOCATION(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_ftp(this, jm_get_1__hS(l_storeHashMap, jgetf_FTP(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_ftpPath(this, jm_get_1__hS(l_storeHashMap, jgetf_FTPPATH(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_ftpUserName(this, jm_get_1__hS(l_storeHashMap, jgetf_FTPUSERNAME(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_ftpPassword(this, jm_get_1__hS(l_storeHashMap, jgetf_FTPPASSWORD(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_testFtp(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTFTP(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_testFtpPath(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTFTPPATH(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_testFtpUserName(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTFTPUSERNAME(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_testFtpPassword(this, jm_get_1__hS(l_storeHashMap, jgetf_TESTFTPPASSWORD(l_storeFrontData)))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_timeCreated(this, jm_get_1__hS(l_storeHashMap, jgetf_TIMECREATED(EntryData__s_getInstance_0())))
+        if jexc ~= 0 then do return 0 end end
+        BasicStoreFront__uset_lastModified(this, jm_get_1__hS(l_storeHashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0())))
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function BasicStoreFront__new_1(p_storeHashMap: integer): integer
-	BasicStoreFront__clinit()
-	local this: integer = jnew(jcid_BasicStoreFront, jsize_BasicStoreFront)
-	BasicStoreFront__init_1(this, p_storeHashMap)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    BasicStoreFront__clinit()
+    local this: integer = jnew(jcid_BasicStoreFront, jsize_BasicStoreFront)
+    BasicStoreFront__init_1(this, p_storeHashMap)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function BasicStoreFront__m_getTestHtmlPath_0(this: integer): integer
-	return jladd(URLGLOBALS__s_getTestHtmlPath_0(), jm_getCurrentHostNamePath_0(this))
+        do return jladd(URLGLOBALS__s_getTestHtmlPath_0(), jm_getCurrentHostNamePath_0(this)) end
+    return 0
 end
 function BasicStoreFront__m_getCurrentHostName_0(this: integer): integer
-	local l_location: integer = 0
-	if jt(URLGLOBALS__s_isTestingMode_0()) then
-		l_location = jm_getTestHostName_0(this)
-		if (jexc ~= 0) then
-			return 0
-		end
-	else
-		l_location = jm_getHostName_0(this)
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	return l_location
+        local l_location: integer = 0
+        if jt(URLGLOBALS__s_isTestingMode_0()) then
+            l_location = jm_getTestHostName_0(this)
+            if jexc ~= 0 then do return 0 end end
+        else
+            l_location = jm_getHostName_0(this)
+            if jexc ~= 0 then do return 0 end end
+        end
+        do return l_location end
+    return 0
 end
 function BasicStoreFront__m_getCurrentHostNamePath_0(this: integer): integer
-	local l_location: integer = 0
-	if jt(URLGLOBALS__s_isTestingMode_0()) then
-		l_location = jm_getTestHostNamePath_0(this)
-		if (jexc ~= 0) then
-			return 0
-		end
-	else
-		l_location = jm_getHostNamePath_0(this)
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	return l_location
+        local l_location: integer = 0
+        if jt(URLGLOBALS__s_isTestingMode_0()) then
+            l_location = jm_getTestHostNamePath_0(this)
+            if jexc ~= 0 then do return 0 end end
+        else
+            l_location = jm_getHostNamePath_0(this)
+            if jexc ~= 0 then do return 0 end end
+        end
+        do return l_location end
+    return 0
 end
 function BasicStoreFront__m_getCurrentHomeHostName_0(this: integer): integer
-	local l_location: integer = 0
-	if jt(URLGLOBALS__s_isTestingMode_0()) then
-		l_location = jm_getTestHomeHostName_0(this)
-		if (jexc ~= 0) then
-			return 0
-		end
-	else
-		l_location = jm_getHomeHostName_0(this)
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	return l_location
+        local l_location: integer = 0
+        if jt(URLGLOBALS__s_isTestingMode_0()) then
+            l_location = jm_getTestHomeHostName_0(this)
+            if jexc ~= 0 then do return 0 end end
+        else
+            l_location = jm_getHomeHostName_0(this)
+            if jexc ~= 0 then do return 0 end end
+        end
+        do return l_location end
+    return 0
 end
 function BasicStoreFront__m_getCurrentHomeHostNamePath_0(this: integer): integer
-	local l_location: integer = 0
-	if jt(URLGLOBALS__s_isTestingMode_0()) then
-		l_location = jm_getTestHomeHostNamePath_0(this)
-		if (jexc ~= 0) then
-			return 0
-		end
-	else
-		l_location = jm_getHomeHostNamePath_0(this)
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	return l_location
+        local l_location: integer = 0
+        if jt(URLGLOBALS__s_isTestingMode_0()) then
+            l_location = jm_getTestHomeHostNamePath_0(this)
+            if jexc ~= 0 then do return 0 end end
+        else
+            l_location = jm_getHomeHostNamePath_0(this)
+            if jexc ~= 0 then do return 0 end end
+        end
+        do return l_location end
+    return 0
 end
 function BasicStoreFront__m_getName_0(this: integer): integer
-	return BasicStoreFront__uget_name(this)
+        do return BasicStoreFront__uget_name(this) end
+    return 0
 end
 function BasicStoreFront__m_getUserName_0(this: integer): integer
-	return BasicStoreFront__uget_userName(this)
+        do return BasicStoreFront__uget_userName(this) end
+    return 0
 end
 function BasicStoreFront__m_getBasketName_0(this: integer): integer
-	return BasicStoreFront__uget_basketName(this)
+        do return BasicStoreFront__uget_basketName(this) end
+    return 0
 end
 function BasicStoreFront__m_getHomeHostName_0(this: integer): integer
-	return BasicStoreFront__uget_homeHostName(this)
+        do return BasicStoreFront__uget_homeHostName(this) end
+    return 0
 end
 function BasicStoreFront__m_getHomeHostNamePath_0(this: integer): integer
-	return BasicStoreFront__uget_homeHostNamePath(this)
+        do return BasicStoreFront__uget_homeHostNamePath(this) end
+    return 0
 end
 function BasicStoreFront__m_getHostName_0(this: integer): integer
-	return BasicStoreFront__uget_hostName(this)
+        do return BasicStoreFront__uget_hostName(this) end
+    return 0
 end
 function BasicStoreFront__m_getHostNamePath_0(this: integer): integer
-	return BasicStoreFront__uget_hostNamePath(this)
+        do return BasicStoreFront__uget_hostNamePath(this) end
+    return 0
 end
 function BasicStoreFront__m_getTestHomeHostName_0(this: integer): integer
-	return BasicStoreFront__uget_testHomeHostName(this)
+        do return BasicStoreFront__uget_testHomeHostName(this) end
+    return 0
 end
 function BasicStoreFront__m_getTestHomeHostNamePath_0(this: integer): integer
-	return BasicStoreFront__uget_testHomeHostNamePath(this)
+        do return BasicStoreFront__uget_testHomeHostNamePath(this) end
+    return 0
 end
 function BasicStoreFront__m_getTestHostName_0(this: integer): integer
-	return BasicStoreFront__uget_testHostName(this)
+        do return BasicStoreFront__uget_testHostName(this) end
+    return 0
 end
 function BasicStoreFront__m_getTestHostNamePath_0(this: integer): integer
-	return BasicStoreFront__uget_testHostNamePath(this)
+        do return BasicStoreFront__uget_testHostNamePath(this) end
+    return 0
 end
 function BasicStoreFront__m_getStaticPath_0(this: integer): integer
-	return BasicStoreFront__uget_staticPath(this)
+        do return BasicStoreFront__uget_staticPath(this) end
+    return 0
 end
 function BasicStoreFront__m_getCategoryPath_0(this: integer): integer
-	return BasicStoreFront__uget_categoryPath(this)
+        do return BasicStoreFront__uget_categoryPath(this) end
+    return 0
 end
 function BasicStoreFront__m_getInventoryControl_0(this: integer): integer
-	return BasicStoreFront__uget_inventoryControl(this)
+        do return BasicStoreFront__uget_inventoryControl(this) end
+    return 0
 end
 function BasicStoreFront__m_getSubStores_0(this: integer): integer
-	while true do
-		local l_tokenizer: integer = Tokenizer__new_1(jgetf_SEMICOLON(CommonSeps__s_getInstance_0()))
-		if (jexc ~= 0) then
-			break
-		end
-		local l_subStoreVector: integer = jm_getTokensFromString_2__hSO(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0())
-		if (jexc ~= 0) then
-			break
-		end
-		return l_subStoreVector
-	end
-	if ((jexc ~= 0) and (jr_catch(jcid_Exception))) then
-		local l_e: integer = jexc
-		jexc = 0
-		jthrow(l_e)
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+        while true do
+            local l_tokenizer: integer = Tokenizer__new_1(jgetf_SEMICOLON(CommonSeps__s_getInstance_0()))
+            if jexc ~= 0 then do break end end
+            local l_subStoreVector: integer = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0())
+            if jexc ~= 0 then do break end end
+            do return l_subStoreVector end
+            break
+        end
+        if jexc ~= 0 and (jr_catch(jcid_Exception)) then
+            local l_e: integer = jexc
+            jexc = 0
+            jthrow(l_e)
+            if jexc ~= 0 then do return 0 end end
+        end
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function BasicStoreFront__m_getTagLocation_0(this: integer): integer
-	return BasicStoreFront__uget_tagLocation(this)
+        do return BasicStoreFront__uget_tagLocation(this) end
+    return 0
 end
 function BasicStoreFront__m_getPackageLocation_0(this: integer): integer
-	return BasicStoreFront__uget_packageLocation(this)
+        do return BasicStoreFront__uget_packageLocation(this) end
+    return 0
 end
 function BasicStoreFront__m_getFtp_0(this: integer): integer
-	return BasicStoreFront__uget_ftp(this)
+        do return BasicStoreFront__uget_ftp(this) end
+    return 0
 end
 function BasicStoreFront__m_getFtpUserName_0(this: integer): integer
-	return BasicStoreFront__uget_ftpUserName(this)
+        do return BasicStoreFront__uget_ftpUserName(this) end
+    return 0
 end
 function BasicStoreFront__m_getFtpPassword_0(this: integer): integer
-	return BasicStoreFront__uget_ftpPassword(this)
+        do return BasicStoreFront__uget_ftpPassword(this) end
+    return 0
 end
 function BasicStoreFront__m_getTestFtp_0(this: integer): integer
-	return BasicStoreFront__uget_testFtp(this)
+        do return BasicStoreFront__uget_testFtp(this) end
+    return 0
 end
 function BasicStoreFront__m_getTestFtpUserName_0(this: integer): integer
-	return BasicStoreFront__uget_testFtpUserName(this)
+        do return BasicStoreFront__uget_testFtpUserName(this) end
+    return 0
 end
 function BasicStoreFront__m_getTestFtpPassword_0(this: integer): integer
-	return BasicStoreFront__uget_testFtpPassword(this)
+        do return BasicStoreFront__uget_testFtpPassword(this) end
+    return 0
 end
 function BasicStoreFront__m_getFtpPath_0(this: integer): integer
-	return BasicStoreFront__uget_ftpPath(this)
+        do return BasicStoreFront__uget_ftpPath(this) end
+    return 0
 end
 function BasicStoreFront__m_getTestFtpPath_0(this: integer): integer
-	return BasicStoreFront__uget_testFtpPath(this)
+        do return BasicStoreFront__uget_testFtpPath(this) end
+    return 0
 end
 function BasicStoreFront__m_getTimeCreated_0(this: integer): integer
-	return BasicStoreFront__uget_timeCreated(this)
+        do return BasicStoreFront__uget_timeCreated(this) end
+    return 0
 end
 function BasicStoreFront__m_getLastModified_0(this: integer): integer
-	return BasicStoreFront__uget_lastModified(this)
+        do return BasicStoreFront__uget_lastModified(this) end
+    return 0
 end
 

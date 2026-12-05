@@ -1,58 +1,53 @@
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics
 -- jclass OpenGLBitmap extends PlatformBitmapBase
 -- jfield OpenGLBitmap bitmap
 global OpenGLBitmap__sinit: integer = 0
 function OpenGLBitmap__clinit(): integer
-	if (OpenGLBitmap__sinit ~= 0) then
-		return 0
-	end
-	OpenGLBitmap__sinit = 1
-	PlatformBitmapBase__clinit()
-	return 0
+    if OpenGLBitmap__sinit ~= 0 then return 0 end
+    OpenGLBitmap__sinit = 1
+    PlatformBitmapBase__clinit()
+    return 0
 end
 function OpenGLBitmap__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function OpenGLBitmap__init_1(this: integer, p_bitmap: integer): integer
-	local l_bitmap: integer = p_bitmap
-	PlatformBitmapBase__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	OpenGLBitmap__initFields(this)
-	OpenGLBitmap__uset_bitmap(this, l_bitmap)
-	return 0
+    local l_bitmap: integer = p_bitmap
+    PlatformBitmapBase__init_0(this)
+    if jexc ~= 0 then return 0 end
+    OpenGLBitmap__initFields(this)
+        OpenGLBitmap__uset_bitmap(this, l_bitmap)
+    return 0
 end
 function OpenGLBitmap__new_1(p_bitmap: integer): integer
-	OpenGLBitmap__clinit()
-	local this: integer = jnew(jcid_OpenGLBitmap, jsize_OpenGLBitmap)
-	OpenGLBitmap__init_1(this, p_bitmap)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    OpenGLBitmap__clinit()
+    local this: integer = jnew(jcid_OpenGLBitmap, jsize_OpenGLBitmap)
+    OpenGLBitmap__init_1(this, p_bitmap)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function OpenGLBitmap__m_getPixels_7__pAIIIIII(this: integer, p_pixels: integer, p_offset: integer, p_stride: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer): integer
-	local l_pixels: integer = p_pixels
-	local l_offset: integer = p_offset
-	local l_stride: integer = p_stride
-	local l_x: integer = p_x
-	local l_y: integer = p_y
-	local l_width: integer = p_width
-	local l_height: integer = p_height
-	return 0
+    local l_pixels: integer = p_pixels
+    local l_offset: integer = p_offset
+    local l_stride: integer = p_stride
+    local l_x: integer = p_x
+    local l_y: integer = p_y
+    local l_width: integer = p_width
+    local l_height: integer = p_height
+    return 0
 end
 function OpenGLBitmap__m_setPixels_7__pAIIIIII(this: integer, p_pixels: integer, p_offset: integer, p_stride: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer): integer
-	local l_pixels: integer = p_pixels
-	local l_offset: integer = p_offset
-	local l_stride: integer = p_stride
-	local l_x: integer = p_x
-	local l_y: integer = p_y
-	local l_width: integer = p_width
-	local l_height: integer = p_height
-	return 0
+    local l_pixels: integer = p_pixels
+    local l_offset: integer = p_offset
+    local l_stride: integer = p_stride
+    local l_x: integer = p_x
+    local l_y: integer = p_y
+    local l_width: integer = p_width
+    local l_height: integer = p_height
+    return 0
 end
 function OpenGLBitmap__m_recycle_0(this: integer): integer
-	return 0
+    return 0
 end
 

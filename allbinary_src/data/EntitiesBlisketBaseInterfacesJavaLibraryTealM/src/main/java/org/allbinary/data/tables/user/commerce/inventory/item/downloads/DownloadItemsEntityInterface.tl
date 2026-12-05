@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.data.tables.user.commerce.inventory.item.downloads
 -- jinterface DownloadItemsEntityInterface extends BasicDataTableInterface
 -- jabstract DownloadItemsEntityInterface delete_1
@@ -5,10 +20,8 @@
 -- jabstract DownloadItemsEntityInterface update_1
 global DownloadItemsEntityInterface__sinit: integer = 0
 function DownloadItemsEntityInterface__clinit(): integer
-	if (DownloadItemsEntityInterface__sinit ~= 0) then
-		return 0
-	end
-	DownloadItemsEntityInterface__sinit = 1
-	return 0
+    if DownloadItemsEntityInterface__sinit ~= 0 then return 0 end
+    DownloadItemsEntityInterface__sinit = 1
+    return 0
 end
 

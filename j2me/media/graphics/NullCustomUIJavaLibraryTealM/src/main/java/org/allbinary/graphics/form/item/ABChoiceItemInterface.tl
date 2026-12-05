@@ -1,11 +1,10 @@
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics.form.item
 -- jinterface ABChoiceItemInterface
 global ABChoiceItemInterface__sinit: integer = 0
 function ABChoiceItemInterface__clinit(): integer
-	if (ABChoiceItemInterface__sinit ~= 0) then
-		return 0
-	end
-	ABChoiceItemInterface__sinit = 1
-	return 0
+    if ABChoiceItemInterface__sinit ~= 0 then return 0 end
+    ABChoiceItemInterface__sinit = 1
+    return 0
 end
 

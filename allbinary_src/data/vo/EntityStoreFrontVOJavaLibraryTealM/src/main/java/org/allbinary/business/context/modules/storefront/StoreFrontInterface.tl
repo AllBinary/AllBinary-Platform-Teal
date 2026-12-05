@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.business.context.modules.storefront
 -- jinterface StoreFrontInterface extends TableMappingInterface
 -- jabstract StoreFrontInterface isNameValid_0
@@ -65,10 +80,8 @@
 -- jabstract StoreFrontInterface install_2
 global StoreFrontInterface__sinit: integer = 0
 function StoreFrontInterface__clinit(): integer
-	if (StoreFrontInterface__sinit ~= 0) then
-		return 0
-	end
-	StoreFrontInterface__sinit = 1
-	return 0
+    if StoreFrontInterface__sinit ~= 0 then return 0 end
+    StoreFrontInterface__sinit = 1
+    return 0
 end
 

@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.data.tables.user.commerce.money.payment
 -- jinterface PaymentEntityInterface extends BasicDataTableInterface
 -- jabstract PaymentEntityInterface getLastId_1
@@ -9,10 +24,8 @@
 -- jabstract PaymentEntityInterface insert_1
 global PaymentEntityInterface__sinit: integer = 0
 function PaymentEntityInterface__clinit(): integer
-	if (PaymentEntityInterface__sinit ~= 0) then
-		return 0
-	end
-	PaymentEntityInterface__sinit = 1
-	return 0
+    if PaymentEntityInterface__sinit ~= 0 then return 0 end
+    PaymentEntityInterface__sinit = 1
+    return 0
 end
 

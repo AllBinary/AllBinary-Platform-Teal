@@ -1,42 +1,51 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.business.user.commerce.inventory.item.custom
 -- jclass CustomItemData extends Object
 global CustomItemData__sinit: integer = 0
 global CustomItemData__sv_PACKAGE: integer = 0
 function CustomItemData__sget_PACKAGE(): integer
-	CustomItemData__clinit()
-	return CustomItemData__sv_PACKAGE
+    CustomItemData__clinit()
+    return CustomItemData__sv_PACKAGE
 end
 function CustomItemData__sset_PACKAGE(v: integer): integer
-	CustomItemData__clinit()
-	CustomItemData__sv_PACKAGE = v
-	return v
+    CustomItemData__clinit()
+    CustomItemData__sv_PACKAGE = v
+    return v
 end
 function CustomItemData__clinit(): integer
-	if (CustomItemData__sinit ~= 0) then
-		return 0
-	end
-	CustomItemData__sinit = 1
-	Object__clinit()
-	CustomItemData__sv_PACKAGE = jr_str("CUSTOMITEM_PACKAGE")
-	return 0
+    if CustomItemData__sinit ~= 0 then return 0 end
+    CustomItemData__sinit = 1
+    Object__clinit()
+    CustomItemData__sv_PACKAGE = jr_str("CUSTOMITEM_PACKAGE")
+    return 0
 end
 function CustomItemData__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function CustomItemData__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return CustomItemData__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return CustomItemData__initFields(this)
 end
 function CustomItemData__new_0(): integer
-	CustomItemData__clinit()
-	local this: integer = jnew(jcid_CustomItemData, jsize_CustomItemData)
-	CustomItemData__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    CustomItemData__clinit()
+    local this: integer = jnew(jcid_CustomItemData, jsize_CustomItemData)
+    CustomItemData__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 

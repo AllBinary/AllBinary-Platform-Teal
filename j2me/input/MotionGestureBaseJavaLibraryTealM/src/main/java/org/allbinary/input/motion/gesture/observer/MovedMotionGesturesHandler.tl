@@ -1,57 +1,65 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.input.motion.gesture.observer
 -- jclass MovedMotionGesturesHandler extends BasicEventHandler
 global MovedMotionGesturesHandler__sinit: integer = 0
 global MovedMotionGesturesHandler__sv_SINGLETON: integer = 0
 function MovedMotionGesturesHandler__sget_SINGLETON(): integer
-	MovedMotionGesturesHandler__clinit()
-	return MovedMotionGesturesHandler__sv_SINGLETON
+    MovedMotionGesturesHandler__clinit()
+    return MovedMotionGesturesHandler__sv_SINGLETON
 end
 function MovedMotionGesturesHandler__sset_SINGLETON(v: integer): integer
-	MovedMotionGesturesHandler__clinit()
-	MovedMotionGesturesHandler__sv_SINGLETON = v
-	return v
+    MovedMotionGesturesHandler__clinit()
+    MovedMotionGesturesHandler__sv_SINGLETON = v
+    return v
 end
 function MovedMotionGesturesHandler__clinit(): integer
-	if (MovedMotionGesturesHandler__sinit ~= 0) then
-		return 0
-	end
-	MovedMotionGesturesHandler__sinit = 1
-	BasicEventHandler__clinit()
-	MovedMotionGesturesHandler__sv_SINGLETON = MovedMotionGesturesHandler__new_0()
-	return 0
+    if MovedMotionGesturesHandler__sinit ~= 0 then return 0 end
+    MovedMotionGesturesHandler__sinit = 1
+    BasicEventHandler__clinit()
+    MovedMotionGesturesHandler__sv_SINGLETON = MovedMotionGesturesHandler__new_0()
+    return 0
 end
 function MovedMotionGesturesHandler__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function MovedMotionGesturesHandler__s_getInstance_0(): integer
-	MovedMotionGesturesHandler__clinit()
-	return MovedMotionGesturesHandler__sget_SINGLETON()
+    MovedMotionGesturesHandler__clinit()
+        do return MovedMotionGesturesHandler__sget_SINGLETON() end
+    return 0
 end
 function MovedMotionGesturesHandler__init_0(this: integer): integer
-	BasicEventHandler__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	MovedMotionGesturesHandler__initFields(this)
-	return 0
+    BasicEventHandler__init_0(this)
+    if jexc ~= 0 then return 0 end
+    MovedMotionGesturesHandler__initFields(this)
+    return 0
 end
 function MovedMotionGesturesHandler__new_0(): integer
-	MovedMotionGesturesHandler__clinit()
-	local this: integer = jnew(jcid_MovedMotionGesturesHandler, jsize_MovedMotionGesturesHandler)
-	MovedMotionGesturesHandler__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    MovedMotionGesturesHandler__clinit()
+    local this: integer = jnew(jcid_MovedMotionGesturesHandler, jsize_MovedMotionGesturesHandler)
+    MovedMotionGesturesHandler__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function MovedMotionGesturesHandler__m_process_2__pOO(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
-	local l_eventObject: integer = p_eventObject
-	local l_eventListenerInterface: integer = p_eventListenerInterface
-	local l_baseMotionGestureEventListener: integer = l_eventListenerInterface
-	jm_onMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_eventObject: integer = p_eventObject
+    local l_eventListenerInterface: integer = p_eventListenerInterface
+        local l_baseMotionGestureEventListener: integer = l_eventListenerInterface
+        jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 

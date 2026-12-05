@@ -1,34 +1,44 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.midlet
 -- jclass MidletFactoryInterface extends Object
 global MidletFactoryInterface__sinit: integer = 0
 function MidletFactoryInterface__clinit(): integer
-	if (MidletFactoryInterface__sinit ~= 0) then
-		return 0
-	end
-	MidletFactoryInterface__sinit = 1
-	Object__clinit()
-	return 0
+    if MidletFactoryInterface__sinit ~= 0 then return 0 end
+    MidletFactoryInterface__sinit = 1
+    Object__clinit()
+    return 0
 end
 function MidletFactoryInterface__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function MidletFactoryInterface__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return MidletFactoryInterface__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return MidletFactoryInterface__initFields(this)
 end
 function MidletFactoryInterface__new_0(): integer
-	MidletFactoryInterface__clinit()
-	local this: integer = jnew(jcid_MidletFactoryInterface, jsize_MidletFactoryInterface)
-	MidletFactoryInterface__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    MidletFactoryInterface__clinit()
+    local this: integer = jnew(jcid_MidletFactoryInterface, jsize_MidletFactoryInterface)
+    MidletFactoryInterface__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function MidletFactoryInterface__m_getInstance_0(this: integer): integer
-	return AllBinaryMidlet__s_getNullInstance_0()
+        do return AllBinaryMidlet__s_getNullInstance_0() end
+    return 0
 end
 

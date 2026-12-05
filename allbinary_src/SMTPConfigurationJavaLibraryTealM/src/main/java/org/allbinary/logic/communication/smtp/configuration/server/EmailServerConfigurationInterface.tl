@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.communication.smtp.configuration.server
 -- jinterface EmailServerConfigurationInterface
 -- jabstract EmailServerConfigurationInterface setSmtpServer_1
@@ -10,10 +25,8 @@
 -- jabstract EmailServerConfigurationInterface toString_0
 global EmailServerConfigurationInterface__sinit: integer = 0
 function EmailServerConfigurationInterface__clinit(): integer
-	if (EmailServerConfigurationInterface__sinit ~= 0) then
-		return 0
-	end
-	EmailServerConfigurationInterface__sinit = 1
-	return 0
+    if EmailServerConfigurationInterface__sinit ~= 0 then return 0 end
+    EmailServerConfigurationInterface__sinit = 1
+    return 0
 end
 

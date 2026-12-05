@@ -1,42 +1,49 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics.form
 -- jclass FormPlayerGameInputProcessor extends Processor
 -- jfield FormPlayerGameInputProcessor playerGameInputCompositeInterface
 global FormPlayerGameInputProcessor__sinit: integer = 0
 function FormPlayerGameInputProcessor__clinit(): integer
-	if (FormPlayerGameInputProcessor__sinit ~= 0) then
-		return 0
-	end
-	FormPlayerGameInputProcessor__sinit = 1
-	Processor__clinit()
-	return 0
+    if FormPlayerGameInputProcessor__sinit ~= 0 then return 0 end
+    FormPlayerGameInputProcessor__sinit = 1
+    Processor__clinit()
+    return 0
 end
 function FormPlayerGameInputProcessor__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function FormPlayerGameInputProcessor__init_1(this: integer, p_playerGameInputCompositeInterface: integer): integer
-	local l_playerGameInputCompositeInterface: integer = p_playerGameInputCompositeInterface
-	Processor__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	FormPlayerGameInputProcessor__initFields(this)
-	FormPlayerGameInputProcessor__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface)
-	return 0
+    local l_playerGameInputCompositeInterface: integer = p_playerGameInputCompositeInterface
+    Processor__init_0(this)
+    if jexc ~= 0 then return 0 end
+    FormPlayerGameInputProcessor__initFields(this)
+        FormPlayerGameInputProcessor__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface)
+    return 0
 end
 function FormPlayerGameInputProcessor__new_1(p_playerGameInputCompositeInterface: integer): integer
-	FormPlayerGameInputProcessor__clinit()
-	local this: integer = jnew(jcid_FormPlayerGameInputProcessor, jsize_FormPlayerGameInputProcessor)
-	FormPlayerGameInputProcessor__init_1(this, p_playerGameInputCompositeInterface)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    FormPlayerGameInputProcessor__clinit()
+    local this: integer = jnew(jcid_FormPlayerGameInputProcessor, jsize_FormPlayerGameInputProcessor)
+    FormPlayerGameInputProcessor__init_1(this, p_playerGameInputCompositeInterface)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function FormPlayerGameInputProcessor__m_process_0(this: integer): integer
-	jm_update_0(jm_getPlayerGameInput_0(FormPlayerGameInputProcessor__uget_playerGameInputCompositeInterface(this)))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+        jm_update_0(jm_getPlayerGameInput_0(FormPlayerGameInputProcessor__uget_playerGameInputCompositeInterface(this)))
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 

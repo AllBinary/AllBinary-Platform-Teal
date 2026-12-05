@@ -1,70 +1,80 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *   
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.communication.log
 -- jclass LogUtil extends Object
 global LogUtil__sinit: integer = 0
 global LogUtil__sv_instance: integer = 0
 function LogUtil__sget_instance(): integer
-	LogUtil__clinit()
-	return LogUtil__sv_instance
+    LogUtil__clinit()
+    return LogUtil__sv_instance
 end
 function LogUtil__sset_instance(v: integer): integer
-	LogUtil__clinit()
-	LogUtil__sv_instance = v
-	return v
+    LogUtil__clinit()
+    LogUtil__sv_instance = v
+    return v
 end
 function LogUtil__clinit(): integer
-	if (LogUtil__sinit ~= 0) then
-		return 0
-	end
-	LogUtil__sinit = 1
-	Object__clinit()
-	LogUtil__sv_instance = LogUtil__new_0()
-	return 0
+    if LogUtil__sinit ~= 0 then return 0 end
+    LogUtil__sinit = 1
+    Object__clinit()
+    LogUtil__sv_instance = LogUtil__new_0()
+    return 0
 end
 function LogUtil__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function LogUtil__s_getInstance_0(): integer
-	LogUtil__clinit()
-	return LogUtil__sget_instance()
+    LogUtil__clinit()
+        do return LogUtil__sget_instance() end
+    return 0
 end
 function LogUtil__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	LogUtil__initFields(this)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    LogUtil__initFields(this)
+    return 0
 end
 function LogUtil__new_0(): integer
-	LogUtil__clinit()
-	local this: integer = jnew(jcid_LogUtil, jsize_LogUtil)
-	LogUtil__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    LogUtil__clinit()
+    local this: integer = jnew(jcid_LogUtil, jsize_LogUtil)
+    LogUtil__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function LogUtil__m_putP_1__pO(this: integer, p_log: integer): integer
-	local l_log: integer = p_log
-	return 0
+    local l_log: integer = p_log
+    return 0
 end
 function LogUtil__m_putF_3__pSOS(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer): integer
-	local l_specialMessage: integer = p_specialMessage
-	local l_anyType: integer = p_anyType
-	local l_functionName: integer = p_functionName
-	return 0
+    local l_specialMessage: integer = p_specialMessage
+    local l_anyType: integer = p_anyType
+    local l_functionName: integer = p_functionName
+    return 0
 end
 function LogUtil__m_putFS_3__pSSS(this: integer, p_specialMessage: integer, p_className: integer, p_functionName: integer): integer
-	local l_specialMessage: integer = p_specialMessage
-	local l_className: integer = p_className
-	local l_functionName: integer = p_functionName
-	return 0
+    local l_specialMessage: integer = p_specialMessage
+    local l_className: integer = p_className
+    local l_functionName: integer = p_functionName
+    return 0
 end
 function LogUtil__m_put_4__pSOSO(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer, p_exception: integer): integer
-	local l_specialMessage: integer = p_specialMessage
-	local l_anyType: integer = p_anyType
-	local l_functionName: integer = p_functionName
-	local l_exception: integer = p_exception
-	return 0
+    local l_specialMessage: integer = p_specialMessage
+    local l_anyType: integer = p_anyType
+    local l_functionName: integer = p_functionName
+    local l_exception: integer = p_exception
+    return 0
 end
 

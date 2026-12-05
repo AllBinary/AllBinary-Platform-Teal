@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.data.tables.user.commerce.inventory.item.groups
 -- jinterface BasicGroupItemsEntityInterface extends BasicDataTableInterface
 -- jabstract BasicGroupItemsEntityInterface delete_1
@@ -5,10 +20,8 @@
 -- jabstract BasicGroupItemsEntityInterface update_1
 global BasicGroupItemsEntityInterface__sinit: integer = 0
 function BasicGroupItemsEntityInterface__clinit(): integer
-	if (BasicGroupItemsEntityInterface__sinit ~= 0) then
-		return 0
-	end
-	BasicGroupItemsEntityInterface__sinit = 1
-	return 0
+    if BasicGroupItemsEntityInterface__sinit ~= 0 then return 0 end
+    BasicGroupItemsEntityInterface__sinit = 1
+    return 0
 end
 

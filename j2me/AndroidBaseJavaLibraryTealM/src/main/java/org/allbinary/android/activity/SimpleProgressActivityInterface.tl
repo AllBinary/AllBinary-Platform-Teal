@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.android.activity
 -- jinterface SimpleProgressActivityInterface
 -- jabstract SimpleProgressActivityInterface runOnUiThread_1
@@ -6,10 +21,8 @@
 -- jabstract SimpleProgressActivityInterface onShowProgress_2
 global SimpleProgressActivityInterface__sinit: integer = 0
 function SimpleProgressActivityInterface__clinit(): integer
-	if (SimpleProgressActivityInterface__sinit ~= 0) then
-		return 0
-	end
-	SimpleProgressActivityInterface__sinit = 1
-	return 0
+    if SimpleProgressActivityInterface__sinit ~= 0 then return 0 end
+    SimpleProgressActivityInterface__sinit = 1
+    return 0
 end
 

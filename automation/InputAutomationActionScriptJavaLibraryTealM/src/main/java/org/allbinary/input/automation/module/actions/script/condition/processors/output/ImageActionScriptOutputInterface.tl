@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
 -- jinterface ImageActionScriptOutputInterface extends ProfileActionScriptOutputInterface
 -- jabstract ImageActionScriptOutputInterface getImageTypes_0
@@ -9,10 +24,8 @@
 -- jabstract ImageActionScriptOutputInterface log_0
 global ImageActionScriptOutputInterface__sinit: integer = 0
 function ImageActionScriptOutputInterface__clinit(): integer
-	if (ImageActionScriptOutputInterface__sinit ~= 0) then
-		return 0
-	end
-	ImageActionScriptOutputInterface__sinit = 1
-	return 0
+    if ImageActionScriptOutputInterface__sinit ~= 0 then return 0 end
+    ImageActionScriptOutputInterface__sinit = 1
+    return 0
 end
 

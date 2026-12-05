@@ -1,3 +1,4 @@
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics.form.item
 -- jinterface ABCustomItemInterface
 -- jabstract ABCustomItemInterface getMinimumWidth_0
@@ -7,10 +8,8 @@
 -- jabstract ABCustomItemInterface paintUnselected_3
 global ABCustomItemInterface__sinit: integer = 0
 function ABCustomItemInterface__clinit(): integer
-	if (ABCustomItemInterface__sinit ~= 0) then
-		return 0
-	end
-	ABCustomItemInterface__sinit = 1
-	return 0
+    if ABCustomItemInterface__sinit ~= 0 then return 0 end
+    ABCustomItemInterface__sinit = 1
+    return 0
 end
 

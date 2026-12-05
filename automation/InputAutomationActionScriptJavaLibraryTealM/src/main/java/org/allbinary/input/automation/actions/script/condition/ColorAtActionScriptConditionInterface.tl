@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.input.automation.actions.script.condition
 -- jinterface ColorAtActionScriptConditionInterface
 -- jabstract ColorAtActionScriptConditionInterface getPoint_0
@@ -7,10 +22,8 @@
 -- jabstract ColorAtActionScriptConditionInterface log_0
 global ColorAtActionScriptConditionInterface__sinit: integer = 0
 function ColorAtActionScriptConditionInterface__clinit(): integer
-	if (ColorAtActionScriptConditionInterface__sinit ~= 0) then
-		return 0
-	end
-	ColorAtActionScriptConditionInterface__sinit = 1
-	return 0
+    if ColorAtActionScriptConditionInterface__sinit ~= 0 then return 0 end
+    ColorAtActionScriptConditionInterface__sinit = 1
+    return 0
 end
 

@@ -1,133 +1,155 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.business.advertisement
 -- jclass Advertisement extends Object implements AdvertisementInterface
 -- jfield Advertisement artist artistLink title dateAdded directory framedLink rank listPrice ourPrice image product thumbnail displayInBrowserContraintsInterface
 global Advertisement__sinit: integer = 0
 function Advertisement__clinit(): integer
-	if (Advertisement__sinit ~= 0) then
-		return 0
-	end
-	Advertisement__sinit = 1
-	Object__clinit()
-	return 0
+    if Advertisement__sinit ~= 0 then return 0 end
+    Advertisement__sinit = 1
+    Object__clinit()
+    return 0
 end
 function Advertisement__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function Advertisement__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	Advertisement__initFields(this)
-	Advertisement__uset_displayInBrowserContraintsInterface(this, 0)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    Advertisement__initFields(this)
+        Advertisement__uset_displayInBrowserContraintsInterface(this, 0)
+    return 0
 end
 function Advertisement__new_0(): integer
-	Advertisement__clinit()
-	local this: integer = jnew(jcid_Advertisement, jsize_Advertisement)
-	Advertisement__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    Advertisement__clinit()
+    local this: integer = jnew(jcid_Advertisement, jsize_Advertisement)
+    Advertisement__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function Advertisement__m_getArtist_0(this: integer): integer
-	return Advertisement__uget_artist(this)
+        do return Advertisement__uget_artist(this) end
+    return 0
 end
 function Advertisement__m_setArtist_1__pS(this: integer, p_artist: integer): integer
-	local l_artist: integer = p_artist
-	Advertisement__uset_artist(this, l_artist)
-	return 0
+    local l_artist: integer = p_artist
+        Advertisement__uset_artist(this, l_artist)
+    return 0
 end
 function Advertisement__m_getArtistLink_0(this: integer): integer
-	return Advertisement__uget_artistLink(this)
+        do return Advertisement__uget_artistLink(this) end
+    return 0
 end
 function Advertisement__m_setArtistLink_1__pS(this: integer, p_artistLink: integer): integer
-	local l_artistLink: integer = p_artistLink
-	Advertisement__uset_artistLink(this, l_artistLink)
-	return 0
+    local l_artistLink: integer = p_artistLink
+        Advertisement__uset_artistLink(this, l_artistLink)
+    return 0
 end
 function Advertisement__m_getTitle_0(this: integer): integer
-	return Advertisement__uget_title(this)
+        do return Advertisement__uget_title(this) end
+    return 0
 end
 function Advertisement__m_setTitle_1__pS(this: integer, p_title: integer): integer
-	local l_title: integer = p_title
-	Advertisement__uset_title(this, l_title)
-	return 0
+    local l_title: integer = p_title
+        Advertisement__uset_title(this, l_title)
+    return 0
 end
 function Advertisement__m_getDateAdded_0(this: integer): integer
-	return Advertisement__uget_dateAdded(this)
+        do return Advertisement__uget_dateAdded(this) end
+    return 0
 end
 function Advertisement__m_setDateAdded_1__pS(this: integer, p_dateAdded: integer): integer
-	local l_dateAdded: integer = p_dateAdded
-	Advertisement__uset_dateAdded(this, l_dateAdded)
-	return 0
+    local l_dateAdded: integer = p_dateAdded
+        Advertisement__uset_dateAdded(this, l_dateAdded)
+    return 0
 end
 function Advertisement__m_getDirectory_0(this: integer): integer
-	return Advertisement__uget_directory(this)
+        do return Advertisement__uget_directory(this) end
+    return 0
 end
 function Advertisement__m_setDirectory_1__pS(this: integer, p_directory: integer): integer
-	local l_directory: integer = p_directory
-	Advertisement__uset_directory(this, l_directory)
-	return 0
+    local l_directory: integer = p_directory
+        Advertisement__uset_directory(this, l_directory)
+    return 0
 end
 function Advertisement__m_getFramedLink_0(this: integer): integer
-	return Advertisement__uget_framedLink(this)
+        do return Advertisement__uget_framedLink(this) end
+    return 0
 end
 function Advertisement__m_setFramedLink_1__pS(this: integer, p_framedLink: integer): integer
-	local l_framedLink: integer = p_framedLink
-	Advertisement__uset_framedLink(this, l_framedLink)
-	return 0
+    local l_framedLink: integer = p_framedLink
+        Advertisement__uset_framedLink(this, l_framedLink)
+    return 0
 end
 function Advertisement__m_getListPrice_0(this: integer): integer
-	return Advertisement__uget_listPrice(this)
+        do return Advertisement__uget_listPrice(this) end
+    return 0
 end
 function Advertisement__m_setListPrice_1__pO(this: integer, p_listPrice: integer): integer
-	local l_listPrice: integer = p_listPrice
-	Advertisement__uset_listPrice(this, l_listPrice)
-	return 0
+    local l_listPrice: integer = p_listPrice
+        Advertisement__uset_listPrice(this, l_listPrice)
+    return 0
 end
 function Advertisement__m_getOurPrice_0(this: integer): integer
-	return Advertisement__uget_ourPrice(this)
+        do return Advertisement__uget_ourPrice(this) end
+    return 0
 end
 function Advertisement__m_setOurPrice_1__pO(this: integer, p_ourPrice: integer): integer
-	local l_ourPrice: integer = p_ourPrice
-	Advertisement__uset_ourPrice(this, l_ourPrice)
-	return 0
+    local l_ourPrice: integer = p_ourPrice
+        Advertisement__uset_ourPrice(this, l_ourPrice)
+    return 0
 end
 function Advertisement__m_getRank_0(this: integer): integer
-	return Advertisement__uget_rank(this)
+        do return Advertisement__uget_rank(this) end
+    return 0
 end
 function Advertisement__m_setRank_1__pI(this: integer, p_rank: integer): integer
-	local l_rank: integer = p_rank
-	Advertisement__uset_rank(this, l_rank)
-	return 0
+    local l_rank: integer = p_rank
+        Advertisement__uset_rank(this, l_rank)
+    return 0
 end
 function Advertisement__m_getImage_0(this: integer): integer
-	return Advertisement__uget_image(this)
+        do return Advertisement__uget_image(this) end
+    return 0
 end
 function Advertisement__m_setImage_1__pO(this: integer, p_image: integer): integer
-	local l_image: integer = p_image
-	Advertisement__uset_image(this, l_image)
-	return 0
+    local l_image: integer = p_image
+        Advertisement__uset_image(this, l_image)
+    return 0
 end
 function Advertisement__m_getProduct_0(this: integer): integer
-	return Advertisement__uget_product(this)
+        do return Advertisement__uget_product(this) end
+    return 0
 end
 function Advertisement__m_setProduct_1__pO(this: integer, p_product: integer): integer
-	local l_product: integer = p_product
-	Advertisement__uset_product(this, l_product)
-	return 0
+    local l_product: integer = p_product
+        Advertisement__uset_product(this, l_product)
+    return 0
 end
 function Advertisement__m_getThumbnail_0(this: integer): integer
-	return Advertisement__uget_thumbnail(this)
+        do return Advertisement__uget_thumbnail(this) end
+    return 0
 end
 function Advertisement__m_setThumbnail_1__pO(this: integer, p_thumbnail: integer): integer
-	local l_thumbnail: integer = p_thumbnail
-	Advertisement__uset_thumbnail(this, l_thumbnail)
-	return 0
+    local l_thumbnail: integer = p_thumbnail
+        Advertisement__uset_thumbnail(this, l_thumbnail)
+    return 0
 end
 function Advertisement__m_getDisplayInBrowserContraintsInterface_0(this: integer): integer
-	return Advertisement__uget_displayInBrowserContraintsInterface(this)
+        do return Advertisement__uget_displayInBrowserContraintsInterface(this) end
+    return 0
 end
 

@@ -1,153 +1,127 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *   
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.communication.log
 -- jclass LogUtil extends Object
 -- jfield LogUtil logFormatUtil LOG_SUCCESS
 global LogUtil__sinit: integer = 0
 global LogUtil__sv_instance: integer = 0
 function LogUtil__sget_instance(): integer
-	LogUtil__clinit()
-	return LogUtil__sv_instance
+    LogUtil__clinit()
+    return LogUtil__sv_instance
 end
 function LogUtil__sset_instance(v: integer): integer
-	LogUtil__clinit()
-	LogUtil__sv_instance = v
-	return v
+    LogUtil__clinit()
+    LogUtil__sv_instance = v
+    return v
 end
 function LogUtil__clinit(): integer
-	if (LogUtil__sinit ~= 0) then
-		return 0
-	end
-	LogUtil__sinit = 1
-	Object__clinit()
-	LogUtil__sv_instance = LogUtil__new_0()
-	return 0
+    if LogUtil__sinit ~= 0 then return 0 end
+    LogUtil__sinit = 1
+    Object__clinit()
+    LogUtil__sv_instance = LogUtil__new_0()
+    return 0
 end
 function LogUtil__initFields(this: integer): integer
-	LogUtil__uset_logFormatUtil(this, LogFormatUtil__s_getInstance_0())
-	if (jexc ~= 0) then
-		return 0
-	end
-	LogUtil__uset_LOG_SUCCESS(this, jr_str("org.allbinary: "))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    LogUtil__uset_logFormatUtil(this, LogFormatUtil__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
+    LogUtil__uset_LOG_SUCCESS(this, jr_str("org.allbinary: "))
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function LogUtil__s_getInstance_0(): integer
-	LogUtil__clinit()
-	return LogUtil__sget_instance()
+    LogUtil__clinit()
+        do return LogUtil__sget_instance() end
+    return 0
 end
 function LogUtil__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	LogUtil__initFields(this)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    LogUtil__initFields(this)
+    return 0
 end
 function LogUtil__new_0(): integer
-	LogUtil__clinit()
-	local this: integer = jnew(jcid_LogUtil, jsize_LogUtil)
-	LogUtil__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    LogUtil__clinit()
+    local this: integer = jnew(jcid_LogUtil, jsize_LogUtil)
+    LogUtil__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function LogUtil__m_putL_1__pO(this: integer, p_log: integer): integer
-	local l_log: integer = p_log
-	if (l_log == 0) then
-		return 0
-	end
-	local l_specialMessage: integer = jm_getSpecialMessage_0(l_log)
-	if (jexc ~= 0) then
-		return 0
-	end
-	local l_anyType: integer = jm_getObject_0(l_log)
-	if (jexc ~= 0) then
-		return 0
-	end
-	local l_functionName: integer = jm_getFunctionName_0(l_log)
-	if (jexc ~= 0) then
-		return 0
-	end
-	local l_exception: integer = jm_getThrowable_0(l_log)
-	if (jexc ~= 0) then
-		return 0
-	end
-	jm_put_4__hSOSO(this, l_specialMessage, l_anyType, l_functionName, l_exception)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_log: integer = p_log
+        if jt(jb(l_log == 0)) then
+            do return 0 end
+        end
+        local l_specialMessage: integer = jm_getSpecialMessage_0(l_log)
+        if jexc ~= 0 then do return 0 end end
+        local l_anyType: integer = jm_getObject_0(l_log)
+        if jexc ~= 0 then do return 0 end end
+        local l_functionName: integer = jm_getFunctionName_0(l_log)
+        if jexc ~= 0 then do return 0 end end
+        local l_exception: integer = jm_getThrowable_0(l_log)
+        if jexc ~= 0 then do return 0 end end
+        jm_put_4__hSOSO__xString_Any_String_Any(this, l_specialMessage, l_anyType, l_functionName, l_exception)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function LogUtil__m_putF_3__pSOS(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer): integer
-	local l_specialMessage: integer = p_specialMessage
-	local l_anyType: integer = p_anyType
-	local l_functionName: integer = p_functionName
-	local l_className: integer = PreLogUtil__s_getClassName_1__hO(l_anyType)
-	if (jexc ~= 0) then
-		return 0
-	end
-	if (l_className == 0) then
-		l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	local l_message: integer = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
-	if (jexc ~= 0) then
-		return 0
-	end
-	jm_debug_1__hS(PlayN__s_log_0(), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_specialMessage: integer = p_specialMessage
+    local l_anyType: integer = p_anyType
+    local l_functionName: integer = p_functionName
+        local l_className: integer = PreLogUtil__s_getClassName_1__hO__xAny(l_anyType)
+        if jexc ~= 0 then do return 0 end end
+        if jt(jb(l_className == 0)) then
+            l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
+            if jexc ~= 0 then do return 0 end end
+        end
+        local l_message: integer = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
+        if jexc ~= 0 then do return 0 end end
+        jm_debug_1__hS(PlayN__s_log_0(), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message))
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function LogUtil__m_putFS_3__pSSS(this: integer, p_specialMessage: integer, p_className: integer, p_functionName: integer): integer
-	local l_specialMessage: integer = p_specialMessage
-	local l_className: integer = p_className
-	local l_functionName: integer = p_functionName
-	local l_message: integer = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
-	if (jexc ~= 0) then
-		return 0
-	end
-	jm_debug_1__hS(PlayN__s_log_0(), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_specialMessage: integer = p_specialMessage
+    local l_className: integer = p_className
+    local l_functionName: integer = p_functionName
+        local l_message: integer = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
+        if jexc ~= 0 then do return 0 end end
+        jm_debug_1__hS(PlayN__s_log_0(), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message))
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function LogUtil__m_put_4__pSOSO(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer, p_exception: integer): integer
-	local l_specialMessage: integer = p_specialMessage
-	local l_anyType: integer = p_anyType
-	local l_functionName: integer = p_functionName
-	local l_exception: integer = p_exception
-	local l_className: integer = PreLogUtil__s_getClassName_1__hO(l_anyType)
-	if (jexc ~= 0) then
-		return 0
-	end
-	if (l_className == 0) then
-		l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	local l_message: integer = jm_get_4__hSSSO(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)
-	if (jexc ~= 0) then
-		return 0
-	end
-	if (l_exception ~= 0) then
-		jm_error_2__hSO(PlayN__s_log_0(), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message), l_exception)
-		if (jexc ~= 0) then
-			return 0
-		end
-	else
-		jm_debug_1__hS(PlayN__s_log_0(), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message))
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	return 0
+    local l_specialMessage: integer = p_specialMessage
+    local l_anyType: integer = p_anyType
+    local l_functionName: integer = p_functionName
+    local l_exception: integer = p_exception
+        local l_className: integer = PreLogUtil__s_getClassName_1__hO__xAny(l_anyType)
+        if jexc ~= 0 then do return 0 end end
+        if jt(jb(l_className == 0)) then
+            l_className = jgetf_EMPTY(CommonStrings__s_getInstance_0())
+            if jexc ~= 0 then do return 0 end end
+        end
+        local l_message: integer = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)
+        if jexc ~= 0 then do return 0 end end
+        if jt(jb(l_exception ~= 0)) then
+            jm_error_2__hSO__xString_Throwable(PlayN__s_log_0(), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message), l_exception)
+            if jexc ~= 0 then do return 0 end end
+        else
+            jm_debug_1__hS(PlayN__s_log_0(), jr_concat(LogUtil__uget_LOG_SUCCESS(this), l_message))
+            if jexc ~= 0 then do return 0 end end
+        end
+    return 0
 end
 

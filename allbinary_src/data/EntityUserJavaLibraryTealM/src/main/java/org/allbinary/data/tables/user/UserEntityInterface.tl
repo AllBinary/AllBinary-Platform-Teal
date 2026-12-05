@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.data.tables.user
 -- jinterface UserEntityInterface extends BasicDataTableInterface
 -- jabstract UserEntityInterface getAdministrators_0
@@ -12,10 +27,8 @@
 -- jabstract UserEntityInterface update_2
 global UserEntityInterface__sinit: integer = 0
 function UserEntityInterface__clinit(): integer
-	if (UserEntityInterface__sinit ~= 0) then
-		return 0
-	end
-	UserEntityInterface__sinit = 1
-	return 0
+    if UserEntityInterface__sinit ~= 0 then return 0 end
+    UserEntityInterface__sinit = 1
+    return 0
 end
 

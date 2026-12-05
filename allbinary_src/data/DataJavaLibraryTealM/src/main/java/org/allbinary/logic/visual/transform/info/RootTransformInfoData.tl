@@ -1,43 +1,52 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.visual.transform.info
 -- jclass RootTransformInfoData extends Object
 global RootTransformInfoData__sinit: integer = 0
 global RootTransformInfoData__sv_NAME: integer = 0
 function RootTransformInfoData__sget_NAME(): integer
-	RootTransformInfoData__clinit()
-	return RootTransformInfoData__sv_NAME
+    RootTransformInfoData__clinit()
+    return RootTransformInfoData__sv_NAME
 end
 function RootTransformInfoData__sset_NAME(v: integer): integer
-	RootTransformInfoData__clinit()
-	RootTransformInfoData__sv_NAME = v
-	return v
+    RootTransformInfoData__clinit()
+    RootTransformInfoData__sv_NAME = v
+    return v
 end
 function RootTransformInfoData__clinit(): integer
-	if (RootTransformInfoData__sinit ~= 0) then
-		return 0
-	end
-	RootTransformInfoData__sinit = 1
-	Object__clinit()
-	RootTransformInfoData__sv_NAME = jr_str("ROOT_TRANSFORM_INFO_NAME")
-	return 0
+    if RootTransformInfoData__sinit ~= 0 then return 0 end
+    RootTransformInfoData__sinit = 1
+    Object__clinit()
+    RootTransformInfoData__sv_NAME = jr_str("ROOT_TRANSFORM_INFO_NAME")
+    return 0
 end
 function RootTransformInfoData__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function RootTransformInfoData__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	RootTransformInfoData__initFields(this)
-	return 0
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    RootTransformInfoData__initFields(this)
+    return 0
 end
 function RootTransformInfoData__new_0(): integer
-	RootTransformInfoData__clinit()
-	local this: integer = jnew(jcid_RootTransformInfoData, jsize_RootTransformInfoData)
-	RootTransformInfoData__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    RootTransformInfoData__clinit()
+    local this: integer = jnew(jcid_RootTransformInfoData, jsize_RootTransformInfoData)
+    RootTransformInfoData__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 

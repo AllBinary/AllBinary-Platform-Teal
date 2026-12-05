@@ -1,59 +1,63 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game
 -- jclass PlayerTypesFactory extends Object
 -- jfield PlayerTypesFactory PLAYER_TYPE_ONE PLAYER_TYPE_TWO PLAYER_TYPE_THREE
 global PlayerTypesFactory__sinit: integer = 0
 global PlayerTypesFactory__sv_SINGLETON: integer = 0
 function PlayerTypesFactory__sget_SINGLETON(): integer
-	PlayerTypesFactory__clinit()
-	return PlayerTypesFactory__sv_SINGLETON
+    PlayerTypesFactory__clinit()
+    return PlayerTypesFactory__sv_SINGLETON
 end
 function PlayerTypesFactory__sset_SINGLETON(v: integer): integer
-	PlayerTypesFactory__clinit()
-	PlayerTypesFactory__sv_SINGLETON = v
-	return v
+    PlayerTypesFactory__clinit()
+    PlayerTypesFactory__sv_SINGLETON = v
+    return v
 end
 function PlayerTypesFactory__clinit(): integer
-	if (PlayerTypesFactory__sinit ~= 0) then
-		return 0
-	end
-	PlayerTypesFactory__sinit = 1
-	Object__clinit()
-	PlayerTypesFactory__sv_SINGLETON = PlayerTypesFactory__new_0()
-	return 0
+    if PlayerTypesFactory__sinit ~= 0 then return 0 end
+    PlayerTypesFactory__sinit = 1
+    Object__clinit()
+    PlayerTypesFactory__sv_SINGLETON = PlayerTypesFactory__new_0()
+    return 0
 end
 function PlayerTypesFactory__initFields(this: integer): integer
-	PlayerTypesFactory__uset_PLAYER_TYPE_ONE(this, PlayerType__new_2(jr_str("Player Type One"), 0))
-	if (jexc ~= 0) then
-		return 0
-	end
-	PlayerTypesFactory__uset_PLAYER_TYPE_TWO(this, PlayerType__new_2(jr_str("Player Type Two"), 1))
-	if (jexc ~= 0) then
-		return 0
-	end
-	PlayerTypesFactory__uset_PLAYER_TYPE_THREE(this, PlayerType__new_2(jr_str("Player Type Three"), 2))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    PlayerTypesFactory__uset_PLAYER_TYPE_ONE(this, PlayerType__new_2(jr_str("Player Type One"), 0))
+    if jexc ~= 0 then return 0 end
+    PlayerTypesFactory__uset_PLAYER_TYPE_TWO(this, PlayerType__new_2(jr_str("Player Type Two"), 1))
+    if jexc ~= 0 then return 0 end
+    PlayerTypesFactory__uset_PLAYER_TYPE_THREE(this, PlayerType__new_2(jr_str("Player Type Three"), 2))
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function PlayerTypesFactory__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return PlayerTypesFactory__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return PlayerTypesFactory__initFields(this)
 end
 function PlayerTypesFactory__new_0(): integer
-	PlayerTypesFactory__clinit()
-	local this: integer = jnew(jcid_PlayerTypesFactory, jsize_PlayerTypesFactory)
-	PlayerTypesFactory__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    PlayerTypesFactory__clinit()
+    local this: integer = jnew(jcid_PlayerTypesFactory, jsize_PlayerTypesFactory)
+    PlayerTypesFactory__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function PlayerTypesFactory__s_getInstance_0(): integer
-	PlayerTypesFactory__clinit()
-	return PlayerTypesFactory__sget_SINGLETON()
+    PlayerTypesFactory__clinit()
+        do return PlayerTypesFactory__sget_SINGLETON() end
+    return 0
 end
 

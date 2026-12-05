@@ -1,34 +1,43 @@
+--[==[
+ * 
+ * AllBinary Open License Version 1 
+ * Copyright (c) 2022 AllBinary 
+ *  
+ * By agreeing to this license you and any business entity you represent are 
+ * legally bound to the AllBinary Open License Version 1 legal agreement. 
+ *  
+ * You may obtain the AllBinary Open License Version 1 legal agreement from 
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+ *  
+ * Created By: Travis Berthelot 
+ *   
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.behavior.topview
 -- jclass InitialJumpBehavior extends Object
 global InitialJumpBehavior__sinit: integer = 0
 function InitialJumpBehavior__clinit(): integer
-	if (InitialJumpBehavior__sinit ~= 0) then
-		return 0
-	end
-	InitialJumpBehavior__sinit = 1
-	Object__clinit()
-	return 0
+    if InitialJumpBehavior__sinit ~= 0 then return 0 end
+    InitialJumpBehavior__sinit = 1
+    Object__clinit()
+    return 0
 end
 function InitialJumpBehavior__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function InitialJumpBehavior__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return InitialJumpBehavior__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return InitialJumpBehavior__initFields(this)
 end
 function InitialJumpBehavior__new_0(): integer
-	InitialJumpBehavior__clinit()
-	local this: integer = jnew(jcid_InitialJumpBehavior, jsize_InitialJumpBehavior)
-	InitialJumpBehavior__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    InitialJumpBehavior__clinit()
+    local this: integer = jnew(jcid_InitialJumpBehavior, jsize_InitialJumpBehavior)
+    InitialJumpBehavior__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function InitialJumpBehavior__m_process_0(this: integer): integer
-	return 0
+    return 0
 end
 

@@ -1,53 +1,62 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics
 -- jclass RectangleFactory extends Object
 global RectangleFactory__sinit: integer = 0
 global RectangleFactory__sv_SINGLETON: integer = 0
 function RectangleFactory__sget_SINGLETON(): integer
-	RectangleFactory__clinit()
-	return RectangleFactory__sv_SINGLETON
+    RectangleFactory__clinit()
+    return RectangleFactory__sv_SINGLETON
 end
 function RectangleFactory__sset_SINGLETON(v: integer): integer
-	RectangleFactory__clinit()
-	RectangleFactory__sv_SINGLETON = v
-	return v
+    RectangleFactory__clinit()
+    RectangleFactory__sv_SINGLETON = v
+    return v
 end
 global RectangleFactory__sv_ARRAY_OF_ARRAYS: integer = 0
 function RectangleFactory__sget_ARRAY_OF_ARRAYS(): integer
-	RectangleFactory__clinit()
-	return RectangleFactory__sv_ARRAY_OF_ARRAYS
+    RectangleFactory__clinit()
+    return RectangleFactory__sv_ARRAY_OF_ARRAYS
 end
 function RectangleFactory__sset_ARRAY_OF_ARRAYS(v: integer): integer
-	RectangleFactory__clinit()
-	RectangleFactory__sv_ARRAY_OF_ARRAYS = v
-	return v
+    RectangleFactory__clinit()
+    RectangleFactory__sv_ARRAY_OF_ARRAYS = v
+    return v
 end
 function RectangleFactory__clinit(): integer
-	if (RectangleFactory__sinit ~= 0) then
-		return 0
-	end
-	RectangleFactory__sinit = 1
-	Object__clinit()
-	RectangleFactory__sv_SINGLETON = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0)
-	RectangleFactory__sv_ARRAY_OF_ARRAYS = jr_newArray2(0, 0)
-	return 0
+    if RectangleFactory__sinit ~= 0 then return 0 end
+    RectangleFactory__sinit = 1
+    Object__clinit()
+    RectangleFactory__sv_SINGLETON = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0)
+    RectangleFactory__sv_ARRAY_OF_ARRAYS = jr_newArray2(0, 0)
+    return 0
 end
 function RectangleFactory__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function RectangleFactory__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return RectangleFactory__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return RectangleFactory__initFields(this)
 end
 function RectangleFactory__new_0(): integer
-	RectangleFactory__clinit()
-	local this: integer = jnew(jcid_RectangleFactory, jsize_RectangleFactory)
-	RectangleFactory__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    RectangleFactory__clinit()
+    local this: integer = jnew(jcid_RectangleFactory, jsize_RectangleFactory)
+    RectangleFactory__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 

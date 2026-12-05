@@ -1,55 +1,56 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.ag.layer.pickup.life
 -- jclass LifeLayerCircularStaticPool extends AllBinaryLayerCircularPool
 global LifeLayerCircularStaticPool__sinit: integer = 0
 function LifeLayerCircularStaticPool__clinit(): integer
-	if (LifeLayerCircularStaticPool__sinit ~= 0) then
-		return 0
-	end
-	LifeLayerCircularStaticPool__sinit = 1
-	AllBinaryLayerCircularPool__clinit()
-	return 0
+    if LifeLayerCircularStaticPool__sinit ~= 0 then return 0 end
+    LifeLayerCircularStaticPool__sinit = 1
+    AllBinaryLayerCircularPool__clinit()
+    return 0
 end
 function LifeLayerCircularStaticPool__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function LifeLayerCircularStaticPool__init_2(this: integer, p_allbinaryLayerFactoryInterface: integer, p_total: integer): integer
-	local l_allbinaryLayerFactoryInterface: integer = p_allbinaryLayerFactoryInterface
-	local l_total: integer = p_total
-	AllBinaryLayerCircularPool__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	LifeLayerCircularStaticPool__initFields(this)
-	AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_allbinaryLayerFactoryInterface: integer = p_allbinaryLayerFactoryInterface
+    local l_total: integer = p_total
+    AllBinaryLayerCircularPool__init_0(this)
+    if jexc ~= 0 then return 0 end
+    LifeLayerCircularStaticPool__initFields(this)
+        AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 function LifeLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface: integer, p_total: integer): integer
-	LifeLayerCircularStaticPool__clinit()
-	local this: integer = jnew(jcid_LifeLayerCircularStaticPool, jsize_LifeLayerCircularStaticPool)
-	LifeLayerCircularStaticPool__init_2(this, p_allbinaryLayerFactoryInterface, p_total)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    LifeLayerCircularStaticPool__clinit()
+    local this: integer = jnew(jcid_LifeLayerCircularStaticPool, jsize_LifeLayerCircularStaticPool)
+    LifeLayerCircularStaticPool__init_2(this, p_allbinaryLayerFactoryInterface, p_total)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function LifeLayerCircularStaticPool__m_visit_1__pO(this: integer, p_sourceLayerInterface: integer): integer
-	local l_sourceLayerInterface: integer = p_sourceLayerInterface
-	local l_lifeLayer: integer = jm_getNextInstance_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	local l_lifeInterfaceCompositeInterface: integer = l_sourceLayerInterface
-	local l_lifeInterface: integer = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface)
-	if (jexc ~= 0) then
-		return 0
-	end
-	jm_visit_1__hO(l_lifeLayer, l_lifeInterface)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    local l_sourceLayerInterface: integer = p_sourceLayerInterface
+        local l_lifeLayer: integer = jm_getNextInstance_0(this)
+        if jexc ~= 0 then do return 0 end end
+        local l_lifeInterfaceCompositeInterface: integer = l_sourceLayerInterface
+        local l_lifeInterface: integer = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface)
+        if jexc ~= 0 then do return 0 end end
+        jm_visit_1__hO__xLife(l_lifeLayer, l_lifeInterface)
+        if jexc ~= 0 then do return 0 end end
+    return 0
 end
 

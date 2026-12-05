@@ -1,71 +1,79 @@
+--[==[
+ * 
+ * AllBinary Open License Version 1 
+ * Copyright (c) 2025 AllBinary 
+ *  
+ * By agreeing to this license you and any business entity you represent are 
+ * legally bound to the AllBinary Open License Version 1 legal agreement. 
+ *  
+ * You may obtain the AllBinary Open License Version 1 legal agreement from 
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+ *  
+ * Created By: Travis Berthelot 
+ *   
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic
 -- jclass StdUtil extends Object
 -- jfield StdUtil EMPTY_VECTOR NULL_TABLE NULL_MAP
 global StdUtil__sinit: integer = 0
 global StdUtil__sv_instance: integer = 0
 function StdUtil__sget_instance(): integer
-	StdUtil__clinit()
-	return StdUtil__sv_instance
+    StdUtil__clinit()
+    return StdUtil__sv_instance
 end
 function StdUtil__sset_instance(v: integer): integer
-	StdUtil__clinit()
-	StdUtil__sv_instance = v
-	return v
+    StdUtil__clinit()
+    StdUtil__sv_instance = v
+    return v
 end
 function StdUtil__clinit(): integer
-	if (StdUtil__sinit ~= 0) then
-		return 0
-	end
-	StdUtil__sinit = 1
-	Object__clinit()
-	StdUtil__sv_instance = StdUtil__new_0()
-	return 0
+    if StdUtil__sinit ~= 0 then return 0 end
+    StdUtil__sinit = 1
+    Object__clinit()
+    StdUtil__sv_instance = StdUtil__new_0()
+    return 0
 end
 function StdUtil__initFields(this: integer): integer
-	StdUtil__uset_EMPTY_VECTOR(this, jm_createVector_0(this))
-	if (jexc ~= 0) then
-		return 0
-	end
-	StdUtil__uset_NULL_TABLE(this, jm_createHashtable_0(this))
-	if (jexc ~= 0) then
-		return 0
-	end
-	StdUtil__uset_NULL_MAP(this, jm_createHashMap_0(this))
-	if (jexc ~= 0) then
-		return 0
-	end
-	return 0
+    StdUtil__uset_EMPTY_VECTOR(this, jm_createVector_0(this))
+    if jexc ~= 0 then return 0 end
+    StdUtil__uset_NULL_TABLE(this, jm_createHashtable_0(this))
+    if jexc ~= 0 then return 0 end
+    StdUtil__uset_NULL_MAP(this, jm_createHashMap_0(this))
+    if jexc ~= 0 then return 0 end
+    return 0
 end
 function StdUtil__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return StdUtil__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return StdUtil__initFields(this)
 end
 function StdUtil__new_0(): integer
-	StdUtil__clinit()
-	local this: integer = jnew(jcid_StdUtil, jsize_StdUtil)
-	StdUtil__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    StdUtil__clinit()
+    local this: integer = jnew(jcid_StdUtil, jsize_StdUtil)
+    StdUtil__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function StdUtil__s_getInstance_0(): integer
-	StdUtil__clinit()
-	return StdUtil__sget_instance()
+    StdUtil__clinit()
+        do return StdUtil__sget_instance() end
+    return 0
 end
 function StdUtil__m_createStack_0(this: integer): integer
-	return ABStack__new_0()
+        do return ABStack__new_0() end
+    return 0
 end
 function StdUtil__m_createVector_0(this: integer): integer
-	return ABVector__new_0()
+        do return ABVector__new_0() end
+    return 0
 end
 function StdUtil__m_createHashtable_0(this: integer): integer
-	return ABHashtable__new_0()
+        do return ABHashtable__new_0() end
+    return 0
 end
 function StdUtil__m_createHashMap_0(this: integer): integer
-	return ABHashMap__new_0()
+        do return ABHashMap__new_0() end
+    return 0
 end
 

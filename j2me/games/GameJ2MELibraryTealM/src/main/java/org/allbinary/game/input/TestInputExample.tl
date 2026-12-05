@@ -1,60 +1,69 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.input
 -- jclass TestInputExample extends Object implements TestInputInterface
 -- jfield TestInputExample testValue
 global TestInputExample__sinit: integer = 0
 function TestInputExample__clinit(): integer
-	if (TestInputExample__sinit ~= 0) then
-		return 0
-	end
-	TestInputExample__sinit = 1
-	Object__clinit()
-	return 0
+    if TestInputExample__sinit ~= 0 then return 0 end
+    TestInputExample__sinit = 1
+    Object__clinit()
+    return 0
 end
 function TestInputExample__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function TestInputExample__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return TestInputExample__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return TestInputExample__initFields(this)
 end
 function TestInputExample__new_0(): integer
-	TestInputExample__clinit()
-	local this: integer = jnew(jcid_TestInputExample, jsize_TestInputExample)
-	TestInputExample__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    TestInputExample__clinit()
+    local this: integer = jnew(jcid_TestInputExample, jsize_TestInputExample)
+    TestInputExample__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function TestInputExample__m_up_0(this: integer): integer
-	return 0
+    return 0
 end
 function TestInputExample__m_down_0(this: integer): integer
-	return 0
+    return 0
 end
 function TestInputExample__m_left_0(this: integer): integer
-	TestInputExample__uset_testValue(this, ji((TestInputExample__uget_testValue(this) + 1)))
-	return 0
+        TestInputExample__uset_testValue(this, ji(TestInputExample__uget_testValue(this) + 1))
+    return 0
 end
 function TestInputExample__m_right_0(this: integer): integer
-	TestInputExample__uset_testValue(this, ji((TestInputExample__uget_testValue(this) - 1)))
-	return 0
+        TestInputExample__uset_testValue(this, ji(TestInputExample__uget_testValue(this) - 1))
+    return 0
 end
 function TestInputExample__m_strafeLeft_0(this: integer): integer
-	return 0
+    return 0
 end
 function TestInputExample__m_strafeRight_0(this: integer): integer
-	return 0
+    return 0
 end
 function TestInputExample__m_paint_1__pO(this: integer, p_graphics: integer): integer
-	local l_graphics: integer = p_graphics
-	return 0
+    local l_graphics: integer = p_graphics
+    return 0
 end
 function TestInputExample__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
-	local l_graphics: integer = p_graphics
-	return 0
+    local l_graphics: integer = p_graphics
+    return 0
 end
 

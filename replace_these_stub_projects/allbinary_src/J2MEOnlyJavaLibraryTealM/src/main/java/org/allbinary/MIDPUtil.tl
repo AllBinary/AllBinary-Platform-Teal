@@ -1,71 +1,86 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2026 AllBinary
+ *
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ *
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ *
+ * Created By: Travis Berthelot
+ * 
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary
 -- jclass MIDPUtil extends Object
 global MIDPUtil__sinit: integer = 0
 global MIDPUtil__sv_instance: integer = 0
 function MIDPUtil__sget_instance(): integer
-	MIDPUtil__clinit()
-	return MIDPUtil__sv_instance
+    MIDPUtil__clinit()
+    return MIDPUtil__sv_instance
 end
 function MIDPUtil__sset_instance(v: integer): integer
-	MIDPUtil__clinit()
-	MIDPUtil__sv_instance = v
-	return v
+    MIDPUtil__clinit()
+    MIDPUtil__sv_instance = v
+    return v
 end
 function MIDPUtil__clinit(): integer
-	if (MIDPUtil__sinit ~= 0) then
-		return 0
-	end
-	MIDPUtil__sinit = 1
-	Object__clinit()
-	MIDPUtil__sv_instance = MIDPUtil__new_0()
-	return 0
+    if MIDPUtil__sinit ~= 0 then return 0 end
+    MIDPUtil__sinit = 1
+    Object__clinit()
+    MIDPUtil__sv_instance = MIDPUtil__new_0()
+    return 0
 end
 function MIDPUtil__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function MIDPUtil__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return MIDPUtil__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return MIDPUtil__initFields(this)
 end
 function MIDPUtil__new_0(): integer
-	MIDPUtil__clinit()
-	local this: integer = jnew(jcid_MIDPUtil, jsize_MIDPUtil)
-	MIDPUtil__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    MIDPUtil__clinit()
+    local this: integer = jnew(jcid_MIDPUtil, jsize_MIDPUtil)
+    MIDPUtil__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function MIDPUtil__s_getInstance_0(): integer
-	MIDPUtil__clinit()
-	return MIDPUtil__sget_instance()
+    MIDPUtil__clinit()
+        do return MIDPUtil__sget_instance() end
+    return 0
 end
 function MIDPUtil__m_createImageWH_2__pII(this: integer, p_width: integer, p_height: integer): integer
-	local l_width: integer = p_width
-	local l_height: integer = p_height
-	return Image__s_createImageWH_2(l_width, l_height)
+    local l_width: integer = p_width
+    local l_height: integer = p_height
+        do return Image__s_createImageWH_2(l_width, l_height) end
+    return 0
 end
 function MIDPUtil__m_createImageFromByteArray_3__pAII(this: integer, p_imageData: integer, p_imageOffset: integer, p_imageLength: integer): integer
-	local l_imageData: integer = p_imageData
-	local l_imageOffset: integer = p_imageOffset
-	local l_imageLength: integer = p_imageLength
-	return Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength)
+    local l_imageData: integer = p_imageData
+    local l_imageOffset: integer = p_imageOffset
+    local l_imageLength: integer = p_imageLength
+        do return Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength) end
+    return 0
 end
 function MIDPUtil__m_createImageFromInputStream_1__pO(this: integer, p_inputStream: integer): integer
-	local l_inputStream: integer = p_inputStream
-	return Image__s_createImageFromInputStream_1(l_inputStream)
+    local l_inputStream: integer = p_inputStream
+        do return Image__s_createImageFromInputStream_1(l_inputStream) end
+    return 0
 end
 function MIDPUtil__m_createPlayerFromInputStream_2__pOS(this: integer, p_inputStream: integer, p_type: integer): integer
-	local l_inputStream: integer = p_inputStream
-	local l_type: integer = p_type
-	return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type)
+    local l_inputStream: integer = p_inputStream
+    local l_type: integer = p_type
+        do return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type) end
+    return 0
 end
 function MIDPUtil__m_appendItem_2__pOO(this: integer, p_form: integer, p_item: integer): integer
-	local l_form: integer = p_form
-	local l_item: integer = p_item
-	return jm_appendItem_1(l_form, l_item)
+    local l_form: integer = p_form
+    local l_item: integer = p_item
+        do return jm_appendItem_1(l_form, l_item) end
+    return 0
 end
 

@@ -1,79 +1,77 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.input.accelerometer
 -- jclass AccelerometerSensorFactory extends Object
 global AccelerometerSensorFactory__sinit: integer = 0
 global AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor: integer = 0
 function AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor(): integer
-	AccelerometerSensorFactory__clinit()
-	return AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor
+    AccelerometerSensorFactory__clinit()
+    return AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor
 end
 function AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(v: integer): integer
-	AccelerometerSensorFactory__clinit()
-	AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = v
-	return v
+    AccelerometerSensorFactory__clinit()
+    AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = v
+    return v
 end
 function AccelerometerSensorFactory__clinit(): integer
-	if (AccelerometerSensorFactory__sinit ~= 0) then
-		return 0
-	end
-	AccelerometerSensorFactory__sinit = 1
-	Object__clinit()
-	AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR()
-	return 0
+    if AccelerometerSensorFactory__sinit ~= 0 then return 0 end
+    AccelerometerSensorFactory__sinit = 1
+    Object__clinit()
+    AccelerometerSensorFactory__sv_allBinaryAccelerometerSensor = AllBinaryOrientationSensor__sget_NULL_ALLBINARY_ORIENTATION_SENSOR()
+    return 0
 end
 function AccelerometerSensorFactory__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function AccelerometerSensorFactory__init_0(this: integer): integer
-	Object__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return AccelerometerSensorFactory__initFields(this)
+    Object__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return AccelerometerSensorFactory__initFields(this)
 end
 function AccelerometerSensorFactory__new_0(): integer
-	AccelerometerSensorFactory__clinit()
-	local this: integer = jnew(jcid_AccelerometerSensorFactory, jsize_AccelerometerSensorFactory)
-	AccelerometerSensorFactory__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    AccelerometerSensorFactory__clinit()
+    local this: integer = jnew(jcid_AccelerometerSensorFactory, jsize_AccelerometerSensorFactory)
+    AccelerometerSensorFactory__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 function AccelerometerSensorFactory__s_init_0(): integer
-	AccelerometerSensorFactory__clinit()
-	local l_features: integer = Features__s_getInstance_0()
-	if (jexc ~= 0) then
-		return 0
-	end
-	local l_sensorFeatureFactory: integer = SensorFeatureFactory__s_getInstance_0()
-	if (jexc ~= 0) then
-		return 0
-	end
-	if jt(jm_isFeature_1__hU(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) then
-		jthrow(Exception__new_1(jr_str("No Orientation Sensors")))
-		if (jexc ~= 0) then
-			return 0
-		end
-	elseif jt(jm_isFeature_1__hU(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))) then
-		jthrow(Exception__new_1(jr_str("No Simulation Sensors")))
-		if (jexc ~= 0) then
-			return 0
-		end
-	elseif jt(jm_isFeature_1__hU(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))) then
-		AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(NoAccelerometerSensor__new_0())
-		if (jexc ~= 0) then
-			return 0
-		end
-	else
-		jthrow(Exception__new_1(jr_str("Not Such SensorFeature")))
-		if (jexc ~= 0) then
-			return 0
-		end
-	end
-	return 0
+    AccelerometerSensorFactory__clinit()
+        local l_features: integer = Features__s_getInstance_0()
+        if jexc ~= 0 then do return 0 end end
+        local l_sensorFeatureFactory: integer = SensorFeatureFactory__s_getInstance_0()
+        if jexc ~= 0 then do return 0 end end
+        if jt(jm_isFeature_1__hU(l_features, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) then
+            jthrow(Exception__new_1(jr_str("No Orientation Sensors")))
+            if jexc ~= 0 then do return 0 end end
+        elseif jt(jm_isFeature_1__hU(l_features, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))) then
+            jthrow(Exception__new_1(jr_str("No Simulation Sensors")))
+            if jexc ~= 0 then do return 0 end end
+        elseif jt(jm_isFeature_1__hU(l_features, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))) then
+            AccelerometerSensorFactory__sset_allBinaryAccelerometerSensor(NoAccelerometerSensor__new_0())
+            if jexc ~= 0 then do return 0 end end
+        else
+            jthrow(Exception__new_1(jr_str("Not Such SensorFeature")))
+            if jexc ~= 0 then do return 0 end end
+        end
+    return 0
 end
 function AccelerometerSensorFactory__s_getInstance_0(): integer
-	AccelerometerSensorFactory__clinit()
-	return AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor()
+    AccelerometerSensorFactory__clinit()
+        do return AccelerometerSensorFactory__sget_allBinaryAccelerometerSensor() end
+    return 0
 end
 

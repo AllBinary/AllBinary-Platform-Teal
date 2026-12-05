@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.data.tables.user.commerce.inventory.item.permissions
 -- jinterface PermissionItemsEntityInterface extends BasicDataTableInterface
 -- jabstract PermissionItemsEntityInterface delete_1
@@ -5,10 +20,8 @@
 -- jabstract PermissionItemsEntityInterface update_1
 global PermissionItemsEntityInterface__sinit: integer = 0
 function PermissionItemsEntityInterface__clinit(): integer
-	if (PermissionItemsEntityInterface__sinit ~= 0) then
-		return 0
-	end
-	PermissionItemsEntityInterface__sinit = 1
-	return 0
+    if PermissionItemsEntityInterface__sinit ~= 0 then return 0 end
+    PermissionItemsEntityInterface__sinit = 1
+    return 0
 end
 

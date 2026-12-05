@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.business.init.db
 -- jinterface DatabaseConnectionInfoInterface
 -- jabstract DatabaseConnectionInfoInterface getUrl_0
@@ -20,10 +35,8 @@
 -- jabstract DatabaseConnectionInfoInterface getPasswordKey_0
 global DatabaseConnectionInfoInterface__sinit: integer = 0
 function DatabaseConnectionInfoInterface__clinit(): integer
-	if (DatabaseConnectionInfoInterface__sinit ~= 0) then
-		return 0
-	end
-	DatabaseConnectionInfoInterface__sinit = 1
-	return 0
+    if DatabaseConnectionInfoInterface__sinit ~= 0 then return 0 end
+    DatabaseConnectionInfoInterface__sinit = 1
+    return 0
 end
 

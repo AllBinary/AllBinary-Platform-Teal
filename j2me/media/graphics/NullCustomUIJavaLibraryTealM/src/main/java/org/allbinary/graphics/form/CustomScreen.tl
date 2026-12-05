@@ -1,31 +1,26 @@
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics.form
 -- jclass CustomScreen extends CustomDisplayable
 global CustomScreen__sinit: integer = 0
 function CustomScreen__clinit(): integer
-	if (CustomScreen__sinit ~= 0) then
-		return 0
-	end
-	CustomScreen__sinit = 1
-	CustomDisplayable__clinit()
-	return 0
+    if CustomScreen__sinit ~= 0 then return 0 end
+    CustomScreen__sinit = 1
+    CustomDisplayable__clinit()
+    return 0
 end
 function CustomScreen__initFields(this: integer): integer
-	return 0
+    return 0
 end
 function CustomScreen__init_0(this: integer): integer
-	CustomDisplayable__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return CustomScreen__initFields(this)
+    CustomDisplayable__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return CustomScreen__initFields(this)
 end
 function CustomScreen__new_0(): integer
-	CustomScreen__clinit()
-	local this: integer = jnew(jcid_CustomScreen, jsize_CustomScreen)
-	CustomScreen__init_0(this)
-	if (jexc ~= 0) then
-		return 0
-	end
-	return this
+    CustomScreen__clinit()
+    local this: integer = jnew(jcid_CustomScreen, jsize_CustomScreen)
+    CustomScreen__init_0(this)
+    if jexc ~= 0 then return 0 end
+    return this
 end
 

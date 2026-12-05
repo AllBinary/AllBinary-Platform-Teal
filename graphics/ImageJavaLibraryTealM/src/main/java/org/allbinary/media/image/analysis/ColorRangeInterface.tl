@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.media.image.analysis
 -- jinterface ColorRangeInterface
 -- jabstract ColorRangeInterface getMinRed_0
@@ -15,10 +30,8 @@
 -- jabstract ColorRangeInterface isInRange_1
 global ColorRangeInterface__sinit: integer = 0
 function ColorRangeInterface__clinit(): integer
-	if (ColorRangeInterface__sinit ~= 0) then
-		return 0
-	end
-	ColorRangeInterface__sinit = 1
-	return 0
+    if ColorRangeInterface__sinit ~= 0 then return 0 end
+    ColorRangeInterface__sinit = 1
+    return 0
 end
 

@@ -1,3 +1,18 @@
+--[==[
+ *
+ * AllBinary Open License Version 1
+ * Copyright (c) 2011 AllBinary
+ * 
+ * By agreeing to this license you and any business entity you represent are
+ * legally bound to the AllBinary Open License Version 1 legal agreement.
+ * 
+ * You may obtain the AllBinary Open License Version 1 legal agreement from
+ * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+ * 
+ * Created By: Travis Berthelot
+ *  
+ ]==]
+-- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.communication.ftp.configuration
 -- jinterface FtpConfigurationInterface
 -- jabstract FtpConfigurationInterface getServer_0
@@ -10,10 +25,8 @@
 -- jabstract FtpConfigurationInterface setPassword_1
 global FtpConfigurationInterface__sinit: integer = 0
 function FtpConfigurationInterface__clinit(): integer
-	if (FtpConfigurationInterface__sinit ~= 0) then
-		return 0
-	end
-	FtpConfigurationInterface__sinit = 1
-	return 0
+    if FtpConfigurationInterface__sinit ~= 0 then return 0 end
+    FtpConfigurationInterface__sinit = 1
+    return 0
 end
 
