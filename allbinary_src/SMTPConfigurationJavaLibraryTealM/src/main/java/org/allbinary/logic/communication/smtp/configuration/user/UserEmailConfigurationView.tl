@@ -89,7 +89,7 @@ function UserEmailConfigurationView__m_toXmlNode_1__pO(this: integer, p_document
         if jexc ~= 0 then do return 0 end end
         local l_userEmailEventsConfigurationInterface: integer = jm_getUserEmailEventsConfigurationInterface_0(l_userEmailConfigurationInterface)
         if jexc ~= 0 then do return 0 end end
-        local l_userEmailEventsConfigurationView: integer = UserEmailEventsConfigurationView__new_1(l_userEmailEventsConfigurationInterface)
+        local l_userEmailEventsConfigurationView: integer = UserEmailEventsConfigurationView__new_b_1(l_userEmailEventsConfigurationInterface)
         if jexc ~= 0 then do return 0 end end
         jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventsConfigurationView, l_document))
         if jexc ~= 0 then do return 0 end end

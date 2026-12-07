@@ -118,7 +118,7 @@ function OrderTag__m_doStartTag_0(this: integer): integer
             if jt(jb(OrderTag__uget_command(this) ~= 0)) then
                 OrderTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
                 if jexc ~= 0 then do break end end
-                jm_put_2__hUS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this))
+                jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this))
                 if jexc ~= 0 then do break end end
                 if jt(jb(jm_compareTo_1__hS(OrderTag__uget_command(this), GLOBALS2__sget_PROCESS()) == 0)) then
                     jm_process_0(this)

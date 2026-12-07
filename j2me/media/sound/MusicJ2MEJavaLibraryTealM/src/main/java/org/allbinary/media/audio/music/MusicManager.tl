@@ -219,8 +219,8 @@ function MusicManager__m_stop_0(this: integer): integer
             jexc = 0
             local l_resource: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
-            if jt(jb(l_currentSongSound ~= NoSound__s_getInstance_0())) then
-                l_resource = jm_getResource_0(l_currentSongSound)
+            if jt(jb(MusicManager__uget_currentSongSound(this) ~= NoSound__s_getInstance_0())) then
+                l_resource = jm_getResource_0(MusicManager__uget_currentSongSound(this))
                 if jexc ~= 0 then do return 0 end end
             end
             PreLogUtil__s_putOE_4__hSOSU(jr_concat(jgetf_EXCEPTION_LABEL(MusicManager__uget_commonStrings(this)), l_resource), this, jgetf_END(MusicManager__uget_commonStrings(this)), l_e)

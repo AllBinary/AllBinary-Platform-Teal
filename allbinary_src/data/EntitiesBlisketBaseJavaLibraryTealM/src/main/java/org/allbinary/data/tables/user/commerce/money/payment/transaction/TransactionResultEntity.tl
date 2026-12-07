@@ -126,7 +126,7 @@ function TransactionResultEntity__m_getTransactionResultInterface_1__pS(this: in
             l_resultHashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_updateKeyAndValue)
             if jexc ~= 0 then do break end end
             if jt(jb(l_resultHashMap ~= 0)) then
-                local l_transactionResult: integer = TransactionResult__new_1(l_resultHashMap)
+                local l_transactionResult: integer = TransactionResult__new_b_1(l_resultHashMap)
                 if jexc ~= 0 then do break end end
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(TransactionResultEntity__uget_logUtil(this), jgetf_SUCCESS(TransactionResultEntity__uget_commonStrings(this)), this, jr_str("getTransactionResultInterface"))

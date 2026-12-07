@@ -155,12 +155,12 @@ function GameConfigurationUtil__m_updateChallange_2__pOO(this: integer, p_gameOp
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N79827: boolean = true
+                local jfirst_N80197: boolean = true
                 while true do
-                    if not jfirst_N79827 then
+                    if not jfirst_N80197 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N79827 = false
+                    jfirst_N80197 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_item: integer = jm_get_1__hI(l_gameOptionsForm, l_index)
@@ -186,7 +186,7 @@ function GameConfigurationUtil__m_updateChallange_2__pOO(this: integer, p_gameOp
                     end
                 end
                     end
-                ::jcl_N79827::
+                ::jcl_N80197::
                 end
             end
             if jexc ~= 0 then do return 0 end end

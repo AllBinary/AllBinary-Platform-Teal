@@ -93,13 +93,13 @@ end
 function StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO(this: integer, p_node: integer): integer
     local l_node: integer = p_node
         while true do
-            local l_categoryPropertiesFactoryInterface: integer = RootStoreThemeCategoryPropertiesFactory__new_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node)
+            local l_categoryPropertiesFactoryInterface: integer = RootStoreThemeCategoryPropertiesFactory__new_b_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node)
             if jexc ~= 0 then do break end end
             local l_categoryPath: integer = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
             if jexc ~= 0 then do break end end
             local l_level: integer = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath)
             if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level) end
+            do return StoreThemeCategory__new_b_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level) end
             break
         end
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
@@ -161,7 +161,7 @@ function StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int(this: intege
     local l_node: integer = p_node
     local l_level: integer = p_level
         while true do
-            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_node)
+            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_b_1(l_node)
             if jexc ~= 0 then do break end end
             do return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) end
             break
@@ -183,7 +183,7 @@ function StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_Ca
     local l_parentCategoryInterface: integer = p_parentCategoryInterface
     local l_node: integer = p_node
         while true do
-            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_node)
+            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_b_1(l_node)
             if jexc ~= 0 then do break end end
             do return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
             break
@@ -204,7 +204,7 @@ function StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int(this: int
     local l_categoryPropertiesHashMap: integer = p_categoryPropertiesHashMap
     local l_level: integer = p_level
         while true do
-            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap)
+            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap)
             if jexc ~= 0 then do break end end
             do return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) end
             break
@@ -226,7 +226,7 @@ function StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_Ca
     local l_parentCategoryInterface: integer = p_parentCategoryInterface
     local l_categoryPropertiesHashMap: integer = p_categoryPropertiesHashMap
         while true do
-            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap)
+            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap)
             if jexc ~= 0 then do break end end
             do return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
             break

@@ -87,7 +87,7 @@ function Item__m_setData_1__pO(this: integer, p_itemHashMap: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_put_2__hSU(l_itemHashMap, StreetAddressData__sget_COUNTRY(), jm_get_1__hS(l_itemHashMap, ShippingAddressData__sget_COUNTRY()))
         if jexc ~= 0 then do return 0 end end
-        Item__uset_shippingAddress(this, StreetAddress__new_1(l_itemHashMap))
+        Item__uset_shippingAddress(this, StreetAddress__new_d_1(l_itemHashMap))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

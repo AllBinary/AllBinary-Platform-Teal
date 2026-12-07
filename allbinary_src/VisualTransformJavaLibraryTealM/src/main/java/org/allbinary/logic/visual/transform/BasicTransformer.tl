@@ -57,7 +57,7 @@ function BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(this: i
             if jexc ~= 0 then do break end end
             l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
             if jexc ~= 0 then do break end end
-            l_outputStream = jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384))
+            l_outputStream = jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384))
             if jexc ~= 0 then do break end end
             local l_abCrypt: integer = AbCrypt__new_2(KeySpecFactory__sget_DESEDE(), jm_getKey_2__hOS(AbKeys__s_getInstance_0(), BasicTransformer__uget_abeClientInformation(this), jm_getAbsolutePath_0(l_file)))
             if jexc ~= 0 then do break end end
@@ -113,7 +113,7 @@ function BasicTransformer__m_setEncryptedTemplateAsInputStream_0(this: integer):
             if jexc ~= 0 then do break end end
             l_inputStream = ByteArrayInputStream__new_1(jm_getBytes_0(jm_getTemplate_0(jm_getTransformInfoInterface_0(this))))
             if jexc ~= 0 then do break end end
-            l_outputStream = jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384))
+            l_outputStream = jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384))
             if jexc ~= 0 then do break end end
             local l_abCrypt: integer = AbCrypt__new_2(KeySpecFactory__sget_DESEDE(), jm_getKey_2__hOS(AbKeys__s_getInstance_0(), BasicTransformer__uget_abeClientInformation(this), jm_getName_0(jm_getTransformInfoInterface_0(this))))
             if jexc ~= 0 then do break end end
@@ -221,7 +221,7 @@ function BasicTransformer__m_setTemplateAsInputStream_0(this: integer): integer
                             if jexc ~= 0 then do break end end
                             l_outputStream = ByteArrayOutputStream__new_0()
                             if jexc ~= 0 then do break end end
-                            l_outputStream = jm_get_3__hOOA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384))
+                            l_outputStream = jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(BasicTransformer__uget_streamUtil(this), l_inputStream, l_outputStream, jr_newArray(16384))
                             if jexc ~= 0 then do break end end
                             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) then
                                 jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str("Template: "), jm_toString_0(l_outputStream)), this, jr_str("getTemplateAsInputStream()"))

@@ -82,7 +82,7 @@ function FileItemUtil__m_getBytes_1__pO(this: integer, p_fileItem: integer): int
                 jm_putF_3__hSOS(FileItemUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("write()"))
                 if jexc ~= 0 then do break end end
             end
-            l_outputStream = jm_get_3__hOOA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384))
+            l_outputStream = jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384))
             if jexc ~= 0 then do break end end
             do return jm_toByteArray_0(l_outputStream) end
             break

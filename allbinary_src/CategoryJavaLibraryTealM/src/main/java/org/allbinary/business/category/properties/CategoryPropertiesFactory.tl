@@ -49,7 +49,7 @@ function CategoryPropertiesFactory__init_b_1(this: integer, p_node: integer): in
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     CategoryPropertiesFactory__initFields(this)
-        CategoryPropertiesFactory__uset_categoryPropertiesInterface(this, CategoryProperties__new_1(l_node))
+        CategoryPropertiesFactory__uset_categoryPropertiesInterface(this, CategoryProperties__new_b_1(l_node))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -65,7 +65,7 @@ function CategoryPropertiesFactory__init_c_1(this: integer, p_categoryProperties
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     CategoryPropertiesFactory__initFields(this)
-        CategoryPropertiesFactory__uset_categoryPropertiesInterface(this, CategoryProperties__new_1(l_categoryPropertiesHashMap))
+        CategoryPropertiesFactory__uset_categoryPropertiesInterface(this, CategoryProperties__new_c_1(l_categoryPropertiesHashMap))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

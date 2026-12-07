@@ -124,7 +124,7 @@ function MetasValidation__m_toValidationInfoNode_1__pO(this: integer, p_document
 end
 function MetasValidation__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        local l_node: integer = jm_createElement_1__hU(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()))
+        local l_node: integer = jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
         local l_metaArray: integer = jm_toArrayType_1__hA(MetasValidation__uget_metaValidationVector(this), jr_newArray(jm_size_0(MetasValidation__uget_metaValidationVector(this))))
         if jexc ~= 0 then do return 0 end end

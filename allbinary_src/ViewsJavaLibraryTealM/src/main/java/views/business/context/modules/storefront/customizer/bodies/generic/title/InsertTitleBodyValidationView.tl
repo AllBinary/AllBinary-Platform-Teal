@@ -35,7 +35,7 @@ function InsertTitleBodyValidationView__init_1(this: integer, p_transformInfoInt
         InsertTitleBodyValidationView__initFields(this)
         local l_requestHashMap: integer = jm_toHashMap_0(RequestParams__new_1(jm_getPageContext_0(this)))
         if jexc ~= 0 then do return 0 end end
-        InsertTitleBodyValidationView__uset_titleBody(this, TitleBodyValidation__new_1(l_requestHashMap))
+        InsertTitleBodyValidationView__uset_titleBody(this, TitleBodyValidation__new_b_1(l_requestHashMap))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

@@ -27,7 +27,7 @@ function AbFileLocalInputStream__initFields(this: integer): integer
 end
 function AbFileLocalInputStream__init_1(this: integer, p_file: integer): integer
     local l_file: integer = p_file
-        AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
+        AbFileInputStream__init_b_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)))
         if jexc ~= 0 then return 0 end
         AbFileLocalInputStream__initFields(this)
     return 0

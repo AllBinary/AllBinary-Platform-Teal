@@ -117,7 +117,7 @@ function CategoryAbstractFactory__m_getInstance_1__pO(this: integer, p_node: int
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(Node)"))
                 if jexc ~= 0 then do break end end
             end
-            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_node)
+            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_b_1(l_node)
             if jexc ~= 0 then do break end end
             do return Category__new_1(l_categoryPropertiesFactoryInterface) end
             break
@@ -143,7 +143,7 @@ function CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_Cate
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(CategoryInterface, CategoryInterface, Node)"))
                 if jexc ~= 0 then do break end end
             end
-            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_node)
+            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_b_1(l_node)
             if jexc ~= 0 then do break end end
             do return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
             break
@@ -169,7 +169,7 @@ function CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_Cate
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(CategoryInterface, CategoryInterface, HashMap)"))
                 if jexc ~= 0 then do break end end
             end
-            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap)
+            local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap)
             if jexc ~= 0 then do break end end
             do return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
             break

@@ -26,7 +26,7 @@ function FontFamilyView__initFields(this: integer): integer
     return 0
 end
 function FontFamilyView__init_0(this: integer): integer
-        CssPropertyView__init_1(this, CssProperty__new_1(jgetf_VALUE(FontFamilyData__s_getInstance_0())))
+        CssPropertyView__init_c_1(this, CssProperty__new_1(jgetf_VALUE(FontFamilyData__s_getInstance_0())))
         if jexc ~= 0 then return 0 end
         FontFamilyView__initFields(this)
     return 0
@@ -40,7 +40,7 @@ function FontFamilyView__new_0(): integer
 end
 function FontFamilyView__init_1(this: integer, p_node: integer): integer
     local l_node: integer = p_node
-        CssPropertyView__init_1(this, CssProperty__new_1(l_node))
+        CssPropertyView__init_c_1(this, CssProperty__new_b_1(l_node))
         if jexc ~= 0 then return 0 end
         FontFamilyView__initFields(this)
     return 0

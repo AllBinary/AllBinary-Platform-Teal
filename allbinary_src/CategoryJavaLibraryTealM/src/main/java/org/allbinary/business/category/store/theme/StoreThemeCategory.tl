@@ -133,7 +133,7 @@ function StoreThemeCategory__m_addThemes_1__pO(this: integer, p_node: integer): 
             local l_themeNode: integer = jm_item_1__hI(l_nodeList, l_index)
             if jexc ~= 0 then do break end end
             if jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) == 0)) then
-                jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_2(this, l_themeNode))
+                jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_b_2(this, l_themeNode))
                 if jexc ~= 0 then do break end end
             end
                 end

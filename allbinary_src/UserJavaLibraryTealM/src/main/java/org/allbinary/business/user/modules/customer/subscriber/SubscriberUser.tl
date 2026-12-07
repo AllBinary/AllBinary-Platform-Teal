@@ -43,7 +43,7 @@ function SubscriberUser__new_0(): integer
 end
 function SubscriberUser__init_1(this: integer, p_userHashMap: integer): integer
     local l_userHashMap: integer = p_userHashMap
-        User__init_1(this, l_userHashMap)
+        User__init_b_1(this, l_userHashMap)
         if jexc ~= 0 then return 0 end
         SubscriberUser__initFields(this)
         SubscriberUser__uset_subscription(this, Subscription__new_0())

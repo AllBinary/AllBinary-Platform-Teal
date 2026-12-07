@@ -57,7 +57,7 @@ function TitleNotRequiredValidation__new_1(p_node: integer): integer
 end
 function TitleNotRequiredValidation__init_b_1(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
-        TitleView__init_1(this, l_hashMap)
+        TitleView__init_b_1(this, l_hashMap)
         if jexc ~= 0 then return 0 end
         TitleNotRequiredValidation__initFields(this)
     return 0

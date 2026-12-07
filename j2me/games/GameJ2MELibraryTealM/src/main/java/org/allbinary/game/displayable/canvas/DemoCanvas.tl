@@ -269,18 +269,18 @@ function DemoCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer)
         local l_size: integer = jr_alen(l_commandArray)
         do
             local l_index: integer = 0
-            local jfirst_N106225: boolean = true
+            local jfirst_N106595: boolean = true
             while true do
-                if not jfirst_N106225 then
+                if not jfirst_N106595 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N106225 = false
+                jfirst_N106595 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N106225::
+            ::jcl_N106595::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -800,7 +800,7 @@ function DemoCanvas__m_run_0(this: integer): integer
                     jm_processLoopSleep_0(this)
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N116084::
+                    ::jcl_N116454::
                 end
                 if jexc ~= 0 then do break end end
                 local l_demoGameRunnable: integer = DemoGameRunnable__new_1(this)
@@ -829,7 +829,7 @@ function DemoCanvas__m_run_0(this: integer): integer
                     jm_run3_0(this)
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N116483::
+                    ::jcl_N116853::
                 end
                 if jexc ~= 0 then do break end end
                 jm_end_0(this)

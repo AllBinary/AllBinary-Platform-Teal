@@ -65,12 +65,12 @@ function CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: integer, p_vec
         local l_command: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N73682: boolean = true
+            local jfirst_N73813: boolean = true
             while true do
-                if not jfirst_N73682 then
+                if not jfirst_N73813 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73682 = false
+                jfirst_N73813 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index)
@@ -86,7 +86,7 @@ function CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: integer, p_vec
                 end
             end
                 end
-            ::jcl_N73682::
+            ::jcl_N73813::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -95,18 +95,18 @@ function CommandTextItemArrayFactory__m_getInstance_3__pOOO(this: integer, p_vec
         local l_size2: integer = jr_alen(l_textItemArray)
         do
             local l_index: integer = 0
-            local jfirst_N74217: boolean = true
+            local jfirst_N74348: boolean = true
             while true do
-                if not jfirst_N74217 then
+                if not jfirst_N74348 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74217 = false
+                jfirst_N74348 = false
                 if not jt(jb(l_index < l_size2)) then break end
                 do
             jr_aset(l_textItemArray, l_index, jr_aget(jgetf_objectArray(CommandTextItemArrayFactory__uget_list(this)), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74217::
+            ::jcl_N74348::
             end
         end
         if jexc ~= 0 then do return 0 end end

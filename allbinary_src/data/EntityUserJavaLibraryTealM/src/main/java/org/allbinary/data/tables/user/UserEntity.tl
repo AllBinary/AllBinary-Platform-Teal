@@ -112,7 +112,7 @@ function UserEntity__m_getStoreManagers_1__pO(this: integer, p_storeFrontInterfa
             local l_userHashMap: integer = jm_get_1__hI(l_usersHashMapVector, l_i)
             if jexc ~= 0 then do break end end
             if jt(jb(l_userHashMap ~= 0)) then
-                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_b_1(l_userHashMap))
             if jexc ~= 0 then do break end end
             end
                 end
@@ -152,7 +152,7 @@ function UserEntity__m_getUsersWithRole_1__pO(this: integer, p_userRole: integer
             local l_userHashMap: integer = jm_get_1__hI(l_usersHashMapVector, l_index)
             if jexc ~= 0 then do break end end
             if jt(jb(l_userHashMap ~= 0)) then
-                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_b_1(l_userHashMap))
             if jexc ~= 0 then do break end end
             end
                 end
@@ -188,7 +188,7 @@ function UserEntity__m_getUsers_1__pO(this: integer, p_storeFrontInterface: inte
             local l_userHashMap: integer = jm_get_1__hI(l_usersHashMapVector, l_index)
             if jexc ~= 0 then do break end end
             if jt(jb(l_userHashMap ~= 0)) then
-                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_b_1(l_userHashMap))
             if jexc ~= 0 then do break end end
             end
                 end

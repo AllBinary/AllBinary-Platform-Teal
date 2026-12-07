@@ -123,7 +123,7 @@ function UserEmailEventsConfigurationView__m_toXmlNode_1__pO(this: integer, p_do
             if jexc ~= 0 then do break end end
             local l_userEmailEventsConfigurationInterface: integer = jm_get_1__hS(l_emailEventHashMap, l_eventName)
             if jexc ~= 0 then do break end end
-            local l_userEmailEventConfigurationView: integer = UserEmailEventConfigurationView__new_1(l_userEmailEventsConfigurationInterface)
+            local l_userEmailEventConfigurationView: integer = UserEmailEventConfigurationView__new_b_1(l_userEmailEventsConfigurationInterface)
             if jexc ~= 0 then do break end end
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventConfigurationView, l_document))
             if jexc ~= 0 then do break end end

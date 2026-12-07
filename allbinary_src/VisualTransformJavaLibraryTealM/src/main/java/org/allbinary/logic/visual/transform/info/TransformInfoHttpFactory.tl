@@ -51,7 +51,7 @@ function TransformInfoHttpFactory__s_getInstance_2__pOO(p_propertiesHashMap: int
                 local l_storeFrontInterface: integer = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_weblisketSession))
                 if jexc ~= 0 then do break end end
                 if jt(jb(l_storeFrontInterface ~= 0)) then
-                    do return TransformInfoHttpStore__new_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext) end
+                    do return TransformInfoHttpStore__new_b_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext) end
                 else
                     jthrow(Exception__new_1(jr_concat(jr_str("No StoreFront with: "), jm_getStoreName_0(l_weblisketSession))))
                     if jexc ~= 0 then do break end end

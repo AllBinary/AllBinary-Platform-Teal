@@ -54,7 +54,7 @@ function EditCssStyleValidation__new_1(p_document: integer): integer
 end
 function EditCssStyleValidation__init_b_1(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
-        CssStyleValidation__init_1(this, l_hashMap)
+        CssStyleValidation__init_b_1(this, l_hashMap)
         if jexc ~= 0 then return 0 end
         EditCssStyleValidation__initFields(this)
     return 0

@@ -55,7 +55,7 @@ end
 function GenericViewTag__m_setFile_1__pS(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         GenericViewTag__uset_file(this, l_value)
-        jm_put_2__hUS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this))
+        jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

@@ -47,7 +47,7 @@ function AuthenticationHelper__init_b_2(this: integer, p_hashMap: integer, p_htt
     TagHelper__init_0(this)
     if jexc ~= 0 then return 0 end
     AuthenticationHelper__initFields(this)
-        AuthenticationHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_httpServletRequest))
+        AuthenticationHelper__uset_weblisketSession(this, WeblisketSession__new_b_2(l_hashMap, l_httpServletRequest))
         if jexc ~= 0 then do return 0 end end
         jm_getFormData_0(this)
         if jexc ~= 0 then do return 0 end end

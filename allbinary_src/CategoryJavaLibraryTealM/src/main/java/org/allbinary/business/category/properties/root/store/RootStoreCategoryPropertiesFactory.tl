@@ -67,7 +67,7 @@ function RootStoreCategoryPropertiesFactory__init_b_2(this: integer, p_transform
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     RootStoreCategoryPropertiesFactory__initFields(this)
-        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_2(l_transformInfoInterface, l_node))
+        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_b_2(l_transformInfoInterface, l_node))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -84,7 +84,7 @@ function RootStoreCategoryPropertiesFactory__init_c_2(this: integer, p_transform
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     RootStoreCategoryPropertiesFactory__initFields(this)
-        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_2(l_transformInfoInterface, l_categoryPropertiesHashMap))
+        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_c_2(l_transformInfoInterface, l_categoryPropertiesHashMap))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

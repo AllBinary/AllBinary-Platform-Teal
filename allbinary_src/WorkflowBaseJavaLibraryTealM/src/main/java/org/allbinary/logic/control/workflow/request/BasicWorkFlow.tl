@@ -38,7 +38,7 @@ function BasicWorkFlow__init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         BasicWorkFlow__uset_workFlowDoc(this, DomDocumentHelper__s_create_0())
         if jexc ~= 0 then do return 0 end end
-        local l_workFlowNode: integer = jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
+        local l_workFlowNode: integer = jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
         jm_appendChild_1__hO__xNode(BasicWorkFlow__uget_workFlowDoc(this), l_workFlowNode)
         if jexc ~= 0 then do return 0 end end
@@ -61,7 +61,7 @@ function BasicWorkFlow__init_2(this: integer, p_hashMap: integer, p_pageContext:
         if jexc ~= 0 then do return 0 end end
         BasicWorkFlow__uset_storeName(this, jm_getStoreName_0(l_weblisketSession))
         if jexc ~= 0 then do return 0 end end
-        local l_requestHashMap: integer = jm_toHashMap_0(RequestParams__new_1(l_pageContext))
+        local l_requestHashMap: integer = jm_toHashMap_0(RequestParams__new_b_1(l_pageContext))
         if jexc ~= 0 then do return 0 end end
         BasicWorkFlow__uset_workFlowName(this, jm_get_1__hS(l_requestHashMap, jgetf_NAME(WorkFlowData__s_getInstance_0())))
         if jexc ~= 0 then do return 0 end end
@@ -153,7 +153,7 @@ function BasicWorkFlow__m_toXmlNode_1__pO(this: integer, p_document: integer): i
             if jexc ~= 0 then do break end end
             local l_keySet: integer = jm_keySet_0(l_hashMap)
             if jexc ~= 0 then do break end end
-            local l_node: integer = jm_createElement_1__hU(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
+            local l_node: integer = jm_createElement_1__hS(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
             if jexc ~= 0 then do break end end
             local l_nameArray: integer = jm_toArray_0(l_keySet)
             if jexc ~= 0 then do break end end

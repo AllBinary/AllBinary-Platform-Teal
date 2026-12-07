@@ -182,7 +182,7 @@ function UpdateFileValidationView__m_isValid_0(this: integer): integer
                 jm_put_2__hUS(l_hashMap, DownloadItemData__sget_FILE(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
                 if jexc ~= 0 then do break end end
             end
-            UpdateFileValidationView__uset_downloadableItem(this, DownloadableItem__new_1(l_hashMap))
+            UpdateFileValidationView__uset_downloadableItem(this, DownloadableItem__new_b_1(l_hashMap))
             if jexc ~= 0 then do break end end
             local l_downloadableItemValidation: integer = DownloadableItemValidation__new_1(UpdateFileValidationView__uget_downloadableItem(this))
             if jexc ~= 0 then do break end end

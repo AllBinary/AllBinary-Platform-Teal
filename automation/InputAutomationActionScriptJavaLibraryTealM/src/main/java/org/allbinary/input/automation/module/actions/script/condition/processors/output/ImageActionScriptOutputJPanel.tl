@@ -317,12 +317,12 @@ function ImageActionScriptOutputJPanel_3__new_1(p_jouter: integer): integer
     return this
 end
 function ImageActionScriptOutputJPanel_3__m_getSize_0(this: integer): integer
-                do return jr_alen(l_strings) end
+                do return jr_alen(ImageActionScriptOutputJPanel_3__uget_strings(this)) end
     return 0
 end
 function ImageActionScriptOutputJPanel_3__m_getElementAt_1__pI(this: integer, p_i: integer): integer
     local l_i: integer = p_i
-                do return jr_aget(l_strings, l_i) end
+                do return jr_aget(ImageActionScriptOutputJPanel_3__uget_strings(this), l_i) end
     return 0
 end
 -- jclass ImageActionScriptOutputJPanel_4 extends ActionListener

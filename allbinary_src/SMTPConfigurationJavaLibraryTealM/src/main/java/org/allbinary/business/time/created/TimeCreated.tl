@@ -27,7 +27,7 @@ function TimeCreated__initFields(this: integer): integer
 end
 function TimeCreated__init_1(this: integer, p_time: integer): integer
     local l_time: integer = p_time
-        Time__init_1(this, Long__s_parseLong_1__hS(l_time))
+        Time__init_b_1(this, Long__s_parseLong_1__hS(l_time))
         if jexc ~= 0 then return 0 end
         TimeCreated__initFields(this)
     return 0
@@ -41,7 +41,7 @@ function TimeCreated__new_1(p_time: integer): integer
 end
 function TimeCreated__init_b_1(this: integer, p_time: integer): integer
     local l_time: integer = p_time
-        Time__init_1(this, l_time)
+        Time__init_b_1(this, l_time)
         if jexc ~= 0 then return 0 end
         TimeCreated__initFields(this)
     return 0

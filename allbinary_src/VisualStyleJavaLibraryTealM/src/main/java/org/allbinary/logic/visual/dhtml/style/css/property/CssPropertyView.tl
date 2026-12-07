@@ -49,7 +49,7 @@ function CssPropertyView__init_b_1(this: integer, p_node: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     CssPropertyView__initFields(this)
-        CssPropertyView__uset_cssProperty(this, CssProperty__new_1(l_node))
+        CssPropertyView__uset_cssProperty(this, CssProperty__new_b_1(l_node))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

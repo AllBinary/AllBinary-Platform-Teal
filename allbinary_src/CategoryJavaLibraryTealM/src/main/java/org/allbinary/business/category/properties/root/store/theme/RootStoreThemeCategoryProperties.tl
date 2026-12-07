@@ -57,7 +57,7 @@ end
 function RootStoreThemeCategoryProperties__init_b_2(this: integer, p_transformInfoInterface: integer, p_node: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
     local l_node: integer = p_node
-        RootStoreCategoryProperties__init_2(this, l_transformInfoInterface, l_node)
+        RootStoreCategoryProperties__init_b_2(this, l_transformInfoInterface, l_node)
         if jexc ~= 0 then return 0 end
         RootStoreThemeCategoryProperties__initFields(this)
     return 0
@@ -72,7 +72,7 @@ end
 function RootStoreThemeCategoryProperties__init_c_2(this: integer, p_transformInfoInterface: integer, p_categoryPropertiesHashMap: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
     local l_categoryPropertiesHashMap: integer = p_categoryPropertiesHashMap
-        RootStoreCategoryProperties__init_2(this, l_transformInfoInterface, l_categoryPropertiesHashMap)
+        RootStoreCategoryProperties__init_c_2(this, l_transformInfoInterface, l_categoryPropertiesHashMap)
         if jexc ~= 0 then return 0 end
         RootStoreThemeCategoryProperties__initFields(this)
     return 0

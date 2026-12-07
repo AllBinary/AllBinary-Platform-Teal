@@ -58,7 +58,7 @@ function CssProperty__init_b_1(this: integer, p_node: integer): integer
             jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_concat(jr_str("Name: "), jm_getName_0(this)), this, jr_str("CssProperty()"))
             if jexc ~= 0 then do return 0 end end
         end
-        local l_propertyValuesNode: integer = DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
+        local l_propertyValuesNode: integer = DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node))
         if jexc ~= 0 then do return 0 end end
         CssProperty__uset_cssPropertyValues(this, CssPropertyValues__new_1(l_propertyValuesNode))
         if jexc ~= 0 then do return 0 end end

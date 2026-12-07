@@ -442,7 +442,7 @@ function TransformInfoObjectConfig__m_getInputOutputTypeName_0(this: integer): i
     return 0
 end
 function TransformInfoObjectConfig__m_getInputOutputTypeFile_0(this: integer): integer
-        local l_node: integer = DomSearchHelper__s_getNode_2__hUU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this)))
+        local l_node: integer = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this)))
         if jexc ~= 0 then do return 0 end end
         do return DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node) end
     return 0

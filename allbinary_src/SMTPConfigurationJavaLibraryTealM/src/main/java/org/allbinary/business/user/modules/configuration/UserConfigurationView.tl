@@ -45,13 +45,13 @@ function UserConfigurationView__init_1(this: integer, p_node: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_timeCreatedNode: integer = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_TIMECREATED(EntryData__s_getInstance_0()), l_childNodeList)
         if jexc ~= 0 then do return 0 end end
-        local l_timeCreatedView: integer = TimeCreatedView__new_1(l_timeCreatedNode)
+        local l_timeCreatedView: integer = TimeCreatedView__new_b_1(l_timeCreatedNode)
         if jexc ~= 0 then do return 0 end end
         jm_setTimeCreated_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeCreated_0(l_timeCreatedView))
         if jexc ~= 0 then do return 0 end end
         local l_timeLastModifiedNode: integer = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_childNodeList)
         if jexc ~= 0 then do return 0 end end
-        local l_timeLastModifiedView: integer = TimeLastModifiedView__new_1(l_timeLastModifiedNode)
+        local l_timeLastModifiedView: integer = TimeLastModifiedView__new_b_1(l_timeLastModifiedNode)
         if jexc ~= 0 then do return 0 end end
         jm_setTimeLastModified_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeLastModified_0(l_timeLastModifiedView))
         if jexc ~= 0 then do return 0 end end

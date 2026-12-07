@@ -32,9 +32,9 @@ function UserConfiguration__init_0(this: integer): integer
     UserConfiguration__initFields(this)
         UserConfiguration__uset_userEmailConfigurationInterface(this, UserEmailConfiguration__new_0())
         if jexc ~= 0 then do return 0 end end
-        UserConfiguration__uset_timeCreated(this, TimeCreated__new_1(0))
+        UserConfiguration__uset_timeCreated(this, TimeCreated__new_b_1(0))
         if jexc ~= 0 then do return 0 end end
-        UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_1(0))
+        UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_b_1(0))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

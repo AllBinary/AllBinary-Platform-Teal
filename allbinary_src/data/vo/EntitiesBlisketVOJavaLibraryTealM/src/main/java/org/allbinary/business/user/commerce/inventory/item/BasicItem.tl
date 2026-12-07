@@ -83,7 +83,7 @@ function BasicItem__init_1(this: integer, p_itemHashMap: integer): integer
         if jexc ~= 0 then do return 0 end end
         BasicItem__uset_lastModified(this, jm_get_1__hS(l_itemHashMap, jgetf_LASTMODIFIED(EntryData__s_getInstance_0())))
         if jexc ~= 0 then do return 0 end end
-        BasicItem__uset_price(this, Money__new_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)))))
+        BasicItem__uset_price(this, Money__new_b_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)))))
         if jexc ~= 0 then do return 0 end end
         BasicItem__uset_comment(this, jm_get_1__hS(l_itemHashMap, jgetf_COMMENT(BasicItem__uget_basicItemData(this))))
         if jexc ~= 0 then do return 0 end end

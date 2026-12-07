@@ -40,7 +40,7 @@ function UserFactory__new_0(): integer
 end
 function UserFactory__m_getInstance_1__pO(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
-        do return User__new_1(l_hashMap) end
+        do return User__new_b_1(l_hashMap) end
     return 0
 end
 

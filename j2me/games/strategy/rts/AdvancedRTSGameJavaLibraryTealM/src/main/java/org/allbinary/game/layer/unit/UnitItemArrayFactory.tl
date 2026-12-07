@@ -94,19 +94,19 @@ function UnitItemArrayFactory__m_indexOf_1__pO(this: integer, p_basicGameResourc
     local l_basicGameResources: integer = p_basicGameResources
         do
             local l_index: integer = ji(jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)
-            local jfirst_N78789: boolean = true
+            local jfirst_N78920: boolean = true
             while true do
-                if not jfirst_N78789 then
+                if not jfirst_N78920 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N78789 = false
+                jfirst_N78920 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             if jt(jb(jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources)) then
                 do return l_index end
             end
                 end
-            ::jcl_N78789::
+            ::jcl_N78920::
             end
         end
         if jexc ~= 0 then do return 0 end end

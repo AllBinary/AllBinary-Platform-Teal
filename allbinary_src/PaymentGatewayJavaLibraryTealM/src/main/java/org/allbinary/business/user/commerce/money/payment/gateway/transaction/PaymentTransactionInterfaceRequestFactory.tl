@@ -218,7 +218,7 @@ function PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO
                 if jexc ~= 0 then do break end end
                 local l_amount: integer = jm_getParameter_1__hS(l_httpServletRequest, jr_str("amount"))
                 if jexc ~= 0 then do break end end
-                jm_setTotal_1__hO__xMoney(l_orderReview, Money__new_1(l_amount))
+                jm_setTotal_1__hO__xMoney(l_orderReview, Money__new_b_1(l_amount))
                 if jexc ~= 0 then do break end end
                 jm_setBillingAddress_1__hO__xStreetAddress(l_orderReview, l_streetAddress)
                 if jexc ~= 0 then do break end end

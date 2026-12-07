@@ -245,18 +245,18 @@ function StartCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer
         local l_size: integer = jr_alen(l_commandArray)
         do
             local l_index: integer = 0
-            local jfirst_N100178: boolean = true
+            local jfirst_N100582: boolean = true
             while true do
-                if not jfirst_N100178 then
+                if not jfirst_N100582 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N100178 = false
+                jfirst_N100582 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N100178::
+            ::jcl_N100582::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -629,7 +629,7 @@ function StartCanvas__m_run_0(this: integer): integer
                     jm_processLoopSleep_0(this)
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N106490::
+                    ::jcl_N106894::
                 end
                 if jexc ~= 0 then do break end end
                 jm_end_0(this)

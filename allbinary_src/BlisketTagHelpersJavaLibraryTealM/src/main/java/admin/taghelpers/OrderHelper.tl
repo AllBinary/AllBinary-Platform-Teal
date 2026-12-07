@@ -38,7 +38,7 @@ function OrderHelper__init_2(this: integer, p_propertiesHashMap: integer, p_page
         OrderHelper__uset_pageContext(this, l_pageContext)
         OrderHelper__uset_request(this, jm_getRequest_0(l_pageContext))
         if jexc ~= 0 then do return 0 end end
-        local l_storeName: integer = jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
+        local l_storeName: integer = jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
         if jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_storeName))) then
             OrderHelper__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName))

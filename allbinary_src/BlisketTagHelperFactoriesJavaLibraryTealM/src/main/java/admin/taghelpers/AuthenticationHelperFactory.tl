@@ -64,7 +64,7 @@ function AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServlet
     local l_hashMap: integer = p_hashMap
     local l_httpServletRequest: integer = p_httpServletRequest
         while true do
-            do return AuthenticationHelper__new_2(l_hashMap, l_httpServletRequest) end
+            do return AuthenticationHelper__new_b_2(l_hashMap, l_httpServletRequest) end
             break
         end
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then

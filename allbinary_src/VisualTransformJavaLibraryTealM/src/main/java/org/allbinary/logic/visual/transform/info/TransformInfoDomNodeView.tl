@@ -42,7 +42,7 @@ function TransformInfoDomNodeView__new_2(p_transformInfoInterface: integer, p_ma
 end
 function TransformInfoDomNodeView__init_1(this: integer, p_transformInfoInterface: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
-        TransformInfoDomNode__init_1(this, l_transformInfoInterface)
+        TransformInfoDomNode__init_b_1(this, l_transformInfoInterface)
         if jexc ~= 0 then return 0 end
         TransformInfoDomNodeView__initFields(this)
     return 0
@@ -57,7 +57,7 @@ end
 function TransformInfoDomNodeView__init_b_2(this: integer, p_name: integer, p_mappedName: integer): integer
     local l_name: integer = p_name
     local l_mappedName: integer = p_mappedName
-        TransformInfoDomNode__init_2(this, l_name, l_mappedName)
+        TransformInfoDomNode__init_b_2(this, l_name, l_mappedName)
         if jexc ~= 0 then return 0 end
         TransformInfoDomNodeView__initFields(this)
     return 0
@@ -71,7 +71,7 @@ function TransformInfoDomNodeView__new_b_2(p_name: integer, p_mappedName: intege
 end
 function TransformInfoDomNodeView__init_b_1(this: integer, p_name: integer): integer
     local l_name: integer = p_name
-        TransformInfoDomNode__init_2(this, l_name, 0)
+        TransformInfoDomNode__init_b_2(this, l_name, 0)
         if jexc ~= 0 then return 0 end
         TransformInfoDomNodeView__initFields(this)
     return 0

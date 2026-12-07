@@ -125,7 +125,7 @@ function TitleBodyValidation__m_getFormData_1__pO(this: integer, p_hashMap: inte
     local l_hashMap: integer = p_hashMap
         TitleBodyValidation__uset_body(this, jm_get_1__hS(l_hashMap, jgetf_NAME(BodyData__s_getInstance_0())))
         if jexc ~= 0 then do return 0 end end
-        TitleBodyValidation__uset_titleValidation(this, TitleNotRequiredValidation__new_1(l_hashMap))
+        TitleBodyValidation__uset_titleValidation(this, TitleNotRequiredValidation__new_b_1(l_hashMap))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

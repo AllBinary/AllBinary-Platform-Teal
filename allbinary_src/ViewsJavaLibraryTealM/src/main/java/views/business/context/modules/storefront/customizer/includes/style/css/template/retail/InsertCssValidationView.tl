@@ -35,7 +35,7 @@ function InsertCssValidationView__init_1(this: integer, p_transformInfoInterface
         InsertCssValidationView__initFields(this)
         local l_requestHashMap: integer = jm_toHashMap_0(NameSpaceRequestParams__new_1(jm_getPageContext_0(this)))
         if jexc ~= 0 then do return 0 end end
-        InsertCssValidationView__uset_styleValidationInterface(this, CssStyleValidation__new_1(l_requestHashMap))
+        InsertCssValidationView__uset_styleValidationInterface(this, CssStyleValidation__new_b_1(l_requestHashMap))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

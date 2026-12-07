@@ -41,7 +41,7 @@ function LineReader__init_1(this: integer, p_fileName: integer): integer
             local l_bytes: integer = jr_newArray(100000)
             if jexc ~= 0 then do break end end
             LineReader__uset_fileName(this, l_fileName)
-            LineReader__uset_idFile(this, AbFileInputStream__new_1(l_fileName))
+            LineReader__uset_idFile(this, AbFileInputStream__new_b_1(l_fileName))
             if jexc ~= 0 then do break end end
             jm_read_1__hA(LineReader__uget_idFile(this), l_bytes)
             if jexc ~= 0 then do break end end

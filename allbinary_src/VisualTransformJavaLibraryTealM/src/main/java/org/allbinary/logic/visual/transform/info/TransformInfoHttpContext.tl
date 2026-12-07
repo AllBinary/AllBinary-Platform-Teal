@@ -32,7 +32,7 @@ function TransformInfoHttpContext__init_3(this: integer, p_databaseHashMap: inte
     local l_databaseHashMap: integer = p_databaseHashMap
     local l_propertiesHashMap: integer = p_propertiesHashMap
     local l_pageContext: integer = p_pageContext
-        TransformInfoHttp__init_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext)
+        TransformInfoHttp__init_c_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext)
         if jexc ~= 0 then return 0 end
         TransformInfoHttpContext__initFields(this)
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then

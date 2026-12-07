@@ -191,6 +191,445 @@
             <optional>true</optional>
         </dependency>
 
+        <!-- Teal: ABHashSet of LogJ2SEJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: AllBinaryMediaManager of NotDeviceSpecificNoMediaMIDP1LibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NotDeviceSpecificNoMediaMIDP1LibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NotDeviceSpecificNoMediaMIDP1LibraryTeal) of NullCustomUIPreJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NotDeviceSpecificNoMediaMIDP1LibraryTeal) of J2MEForJ2MEJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NotDeviceSpecificNoMediaMIDP1LibraryTeal) of GameConfigurationJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NotDeviceSpecificNoMediaMIDP1LibraryTeal) of NoHardwareJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NotDeviceSpecificNoMediaMIDP1LibraryTeal) of ApplicationStatisticsJ2MELibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NotDeviceSpecificNoMediaMIDP1LibraryTeal) of NoSystemJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NotDeviceSpecificNoMediaMIDP1LibraryTeal) of GameConfigurationJ2MEJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NotDeviceSpecificNoMediaMIDP1LibraryTeal) of TempJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NotDeviceSpecificNoMediaMIDP1LibraryTeal) of TouchJ2MENoneJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NullCustomUIPreJavaLibraryTeal) of OpenGLESBaseJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NullCustomUIPreJavaLibraryTeal) of J2MEOnlyJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NullCustomUIPreJavaLibraryTeal) of OpenGLNoneJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameConfigurationJavaLibraryTeal) of TempBaseJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to ApplicationStatisticsJ2MELibraryTeal) of BaseMathLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BaseMathLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: AllBinarySensorManager of NoSensorJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSensorJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NoSensorJavaLibraryTeal) of GameResourceNoneJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NoSensorJavaLibraryTeal) of PCResourceLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to PCResourceLibraryTeal) of J2MEUtilJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEUtilJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: CommandForm of FormJMEJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FormJMEJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to FormJMEJavaLibraryTeal) of NullCustomUIJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to FormJMEJavaLibraryTeal) of MotionGestureBaseJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>MotionGestureBaseJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to FormJMEJavaLibraryTeal) of AnimationLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>AnimationLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to FormJMEJavaLibraryTeal) of GameInputPCMotionJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPCMotionJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to FormJMEJavaLibraryTeal) of ProgressJ2MEJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ProgressJ2MEJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to FormJMEJavaLibraryTeal) of NoSWTJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSWTJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to FormJMEJavaLibraryTeal) of GameInputPCJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPCJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to FormJMEJavaLibraryTeal) of GameInputPersistanceLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPersistanceLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: CompleteMotionGestureInputToGameMotionGestureInput of NoTouchButtonJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoTouchButtonJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: DisposalUtil of ImageJ2MEJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.media.image</groupId>
+            <artifactId>ImageJ2MEJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: EndGameInfo of GameLicensingOnlyDemoJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameLicensingOnlyDemoJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameLicensingOnlyDemoJavaLibraryTeal) of FileLicenseInitInfoJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FileLicenseInitInfoJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameLicensingOnlyDemoJavaLibraryTeal) of YourSecurityJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>YourSecurityJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameLicensingOnlyDemoJavaLibraryTeal) of FileJ2SEJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FileJ2SEJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameLicensingOnlyDemoJavaLibraryTeal) of DebugJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>DebugJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameLicensingOnlyDemoJavaLibraryTeal) of BasePreloaderFileJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BasePreloaderFileJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to FileJ2SEJavaLibraryTeal) of GameInputNoPersistanceLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputNoPersistanceLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: FullScreenUtil of FullScreenNoneJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FullScreenNoneJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: GameAdStateFactory of AdvertisementClientNoneJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>AdvertisementClientNoneJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to AdvertisementClientNoneJavaLibraryTeal) of GameLicensingNullJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameLicensingNullJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: HighScore of GameScoresBaseJ2MELibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameScoresBaseJ2MELibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: ItemColorFactory of J2MEWindowingJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEWindowingJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: LockablePaintable of GameLicensingBaseJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameLicensingBaseJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameLicensingBaseJavaLibraryTeal) of NoGyroSensorJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoGyroSensorJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameLicensingBaseJavaLibraryTeal) of J2MEExceptionLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEExceptionLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameLicensingBaseJavaLibraryTeal) of ScreenCaptureNoneJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ScreenCaptureNoneJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: OpenGLESImage of OpenGLESNullImageJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESNullImageJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: Player (javax.microedition.media) and ConnectorImpl (through microemu-javase-nullTeal) of microemu-jsr-135-no-javaxTeal are used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies; s11: not the multiplayer AllBinaryGameClientBase Player the closure adder picked) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-jsr-135-no-javaxTeal</artifactId>
+            <version>3.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

@@ -118,14 +118,14 @@ function CategoryTag__m_doStartTag_0(this: integer): integer
                 if jt(jb(jm_getCommand_0(this) ~= 0)) then
                     jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_TEMPLATEFILENAME(TransformInfoData__s_getInstance_0()), CategoryTag__uget_xsl(this))
                     if jexc ~= 0 then do break end end
-                    if jt(jb(jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) then
+                    if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) then
                         local l_output: integer = jm_viewCategory_0(this)
                         if jexc ~= 0 then do break end end
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) then
                             jm_print_1__hS(jm_getOut_0(CategoryTag__uget_pageContext(this)), l_output)
                             if jexc ~= 0 then do break end end
                         end
-                    elseif jt(jb(jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) then
+                    elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) then
                         local l_output: integer = jm_viewCategories_0(this)
                         if jexc ~= 0 then do break end end
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) then

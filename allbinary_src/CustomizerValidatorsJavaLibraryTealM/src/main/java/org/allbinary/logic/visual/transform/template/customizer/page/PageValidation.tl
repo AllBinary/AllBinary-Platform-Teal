@@ -79,7 +79,7 @@ function PageValidation__new_b_1(p_hashMap: integer): integer
 end
 function PageValidation__m_getFormData_1__pO(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
-        PageValidation__uset_title(this, TitleValidation__new_1(l_hashMap))
+        PageValidation__uset_title(this, TitleValidation__new_b_1(l_hashMap))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

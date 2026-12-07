@@ -98,7 +98,7 @@ function StoreFrontsEntity__m_getStoreFrontInterface_1__pS(this: integer, p_name
         local l_storeHashMap: integer = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keysAndValues)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_storeHashMap ~= 0)) then
-            do return StoreFront__new_1(l_storeHashMap) end
+            do return StoreFront__new_b_1(l_storeHashMap) end
         else
             do return StoreFront__new_0() end
         end

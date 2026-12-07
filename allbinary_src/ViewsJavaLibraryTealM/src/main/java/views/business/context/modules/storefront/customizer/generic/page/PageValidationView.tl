@@ -118,7 +118,7 @@ function PageValidationView__m_isValid_0(this: integer): integer
                     jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_str(" -")), l_title))
                     if jexc ~= 0 then do break end end
                 end
-                local l_pageValidation: integer = PageValidation__new_1(l_hashMap)
+                local l_pageValidation: integer = PageValidation__new_b_1(l_hashMap)
                 if jexc ~= 0 then do break end end
                 if jt(jb(jm_isValid_0(l_pageValidation) == 0)) then
                     l_isValid = 0
@@ -210,7 +210,7 @@ function PageValidationView__m_validationInfo_0(this: integer): integer
                     jm_put_2__hSS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jr_concat(jr_concat(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), jr_str(" -")), l_title))
                     if jexc ~= 0 then do break end end
                 end
-                local l_pageValidation: integer = PageValidation__new_1(l_hashMap)
+                local l_pageValidation: integer = PageValidation__new_b_1(l_hashMap)
                 if jexc ~= 0 then do break end end
                 if jt(jb(jm_isValid_0(l_pageValidation) == 0)) then
                     jm_append_1__hS(l_stringBuffer, jr_concat(jr_str("TransformInfo Name for PageValidation:"), jm_getName_0(l_specifiedTransformInfoInterface)))

@@ -98,7 +98,7 @@ function InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(this: in
                 jm_removeChild_1__hO__xNode(l_document, l_componentNode)
                 if jexc ~= 0 then do return 0 end end
             end
-            jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO__xDocument(TransformInfoDomNodeView__new_1(l_aParentViewName), l_document))
+            jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList, 0), jm_toXmlNode_1__hO__xDocument(TransformInfoDomNodeView__new_b_1(l_aParentViewName), l_document))
             if jexc ~= 0 then do return 0 end end
         else
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
@@ -111,7 +111,7 @@ function InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS(this: in
             if jexc ~= 0 then do return 0 end end
             jm_appendChild_1__hO__xNode(l_objectConfigNode, l_parentComponentsNode)
             if jexc ~= 0 then do return 0 end end
-            local l_transformInfoDomNodeView: integer = TransformInfoDomNodeView__new_1(l_aParentViewName)
+            local l_transformInfoDomNodeView: integer = TransformInfoDomNodeView__new_b_1(l_aParentViewName)
             if jexc ~= 0 then do return 0 end end
             jm_appendChild_1__hU(l_parentComponentsNode, jm_toXmlNode_1__hO__xDocument(l_transformInfoDomNodeView, l_document))
             if jexc ~= 0 then do return 0 end end

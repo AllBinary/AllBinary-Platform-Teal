@@ -67,7 +67,7 @@ function RootStoreThemeCategoryPropertiesFactory__init_b_2(this: integer, p_tran
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     RootStoreThemeCategoryPropertiesFactory__initFields(this)
-        RootStoreThemeCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreThemeCategoryProperties__new_2(l_transformInfoInterface, l_node))
+        RootStoreThemeCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreThemeCategoryProperties__new_b_2(l_transformInfoInterface, l_node))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -84,7 +84,7 @@ function RootStoreThemeCategoryPropertiesFactory__init_c_2(this: integer, p_tran
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     RootStoreThemeCategoryPropertiesFactory__initFields(this)
-        RootStoreThemeCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreThemeCategoryProperties__new_2(l_transformInfoInterface, l_categoryPropertiesHashMap))
+        RootStoreThemeCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreThemeCategoryProperties__new_c_2(l_transformInfoInterface, l_categoryPropertiesHashMap))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

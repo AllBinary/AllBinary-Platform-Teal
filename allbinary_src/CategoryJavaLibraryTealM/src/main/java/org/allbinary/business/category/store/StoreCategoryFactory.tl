@@ -91,7 +91,7 @@ end
 function StoreCategoryFactory__m_getRootInstanceFromNode_1__pO(this: integer, p_node: integer): integer
     local l_node: integer = p_node
         while true do
-            local l_categoryPropertiesFactoryInterface: integer = RootStoreCategoryPropertiesFactory__new_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node)
+            local l_categoryPropertiesFactoryInterface: integer = RootStoreCategoryPropertiesFactory__new_b_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node)
             if jexc ~= 0 then do break end end
             local l_categoryPath: integer = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
             if jexc ~= 0 then do break end end

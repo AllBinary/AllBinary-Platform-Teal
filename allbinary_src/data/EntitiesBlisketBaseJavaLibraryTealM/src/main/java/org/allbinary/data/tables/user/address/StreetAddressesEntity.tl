@@ -201,7 +201,7 @@ function StreetAddressesEntity__m_get_0(this: integer): integer
                     do
                 local l_addressHashMap: integer = jm_get_1__hI(l_addressList, l_index)
                 if jexc ~= 0 then do break end end
-                local l_streetAddress: integer = StreetAddress__new_1(l_addressHashMap)
+                local l_streetAddress: integer = StreetAddress__new_d_1(l_addressHashMap)
                 if jexc ~= 0 then do break end end
                 if jt(jb(l_streetAddress ~= 0)) then
                     jm_add_1__hO__xStreetAddress(l_streetAddressVector, l_streetAddress)
@@ -239,7 +239,7 @@ function StreetAddressesEntity__m_get_1__pO(this: integer, p_index: integer): in
             local l_addressHashMap: integer = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_keyAndValue)
             if jexc ~= 0 then do break end end
             if jt(jb(l_addressHashMap ~= 0)) then
-                do return StreetAddress__new_1(l_addressHashMap) end
+                do return StreetAddress__new_d_1(l_addressHashMap) end
             else
                 do return 0 end
             end
@@ -270,7 +270,7 @@ function StreetAddressesEntity__m_getDefault_0(this: integer): integer
             l_addressHashMap = AbSqlBean__m_getRow_1__hO__xHashMap(this, l_updateKeyAndValue)
             if jexc ~= 0 then do break end end
             if jt(jb(l_addressHashMap ~= 0)) then
-                local l_streetAddress: integer = StreetAddress__new_1(l_addressHashMap)
+                local l_streetAddress: integer = StreetAddress__new_d_1(l_addressHashMap)
                 if jexc ~= 0 then do break end end
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(StreetAddressesEntity__uget_logUtil(this), jgetf_SUCCESS(StreetAddressesEntity__uget_commonStrings(this)), this, jr_str("getDefault"))

@@ -40,7 +40,7 @@ function CustomerStoreAdminUser__new_0(): integer
 end
 function CustomerStoreAdminUser__init_1(this: integer, p_userHashMap: integer): integer
     local l_userHashMap: integer = p_userHashMap
-        User__init_1(this, l_userHashMap)
+        User__init_b_1(this, l_userHashMap)
         if jexc ~= 0 then return 0 end
         CustomerStoreAdminUser__initFields(this)
     return 0

@@ -98,12 +98,12 @@ function GameOptionsForm__m_addTextFields_0(this: integer): integer
         local l_textField: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N82421: boolean = true
+            local jfirst_N82791: boolean = true
             while true do
-                if not jfirst_N82421 then
+                if not jfirst_N82791 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N82421 = false
+                jfirst_N82791 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index))
@@ -113,7 +113,7 @@ function GameOptionsForm__m_addTextFields_0(this: integer): integer
             jm_appendItem_2__hOO(GameOptionsForm__uget_meUtil(this), this, l_textField)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N82421::
+            ::jcl_N82791::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -134,12 +134,12 @@ function GameOptionsForm__m_addConfiguration_0(this: integer): integer
         local l_gauge: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N83059: boolean = true
+            local jfirst_N83429: boolean = true
             while true do
-                if not jfirst_N83059 then
+                if not jfirst_N83429 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N83059 = false
+                jfirst_N83429 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameConfiguration = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -157,7 +157,7 @@ function GameOptionsForm__m_addConfiguration_0(this: integer): integer
             jm_appendItem_2__hOO(GameOptionsForm__uget_meUtil(this), this, l_gauge)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N83059::
+            ::jcl_N83429::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -184,12 +184,12 @@ function GameOptionsForm__m_save_1__pO(this: integer, p_abeClientInformation: in
         local l_item: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N83800: boolean = true
+            local jfirst_N84170: boolean = true
             while true do
-                if not jfirst_N83800 then
+                if not jfirst_N84170 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N83800 = false
+                jfirst_N84170 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_item = jm_get_1__hI(this, l_index)
@@ -202,7 +202,7 @@ function GameOptionsForm__m_save_1__pO(this: integer, p_abeClientInformation: in
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N83800::
+            ::jcl_N84170::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -229,12 +229,12 @@ function GameOptionsForm__m_save_1__pO(this: integer, p_abeClientInformation: in
         local l_integer: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N84577: boolean = true
+            local jfirst_N84947: boolean = true
             while true do
-                if not jfirst_N84577 then
+                if not jfirst_N84947 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N84577 = false
+                jfirst_N84947 = false
                 if not jt(jb(l_index < l_size2)) then break end
                 do
             l_integer = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -242,7 +242,7 @@ function GameOptionsForm__m_save_1__pO(this: integer, p_abeClientInformation: in
             jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N84577::
+            ::jcl_N84947::
             end
         end
         if jexc ~= 0 then do return 0 end end

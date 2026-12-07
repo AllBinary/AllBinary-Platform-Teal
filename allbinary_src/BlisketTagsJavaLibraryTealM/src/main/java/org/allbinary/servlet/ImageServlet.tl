@@ -57,7 +57,7 @@ function ImageServlet__m_processRequest_2__pOO(this: integer, p_request: integer
             if jexc ~= 0 then do break end end
             local l_outputStream: integer = ByteArrayOutputStream__new_1(8000)
             if jexc ~= 0 then do break end end
-            local l_byteArray: integer = jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384))
+            local l_byteArray: integer = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384))
             if jexc ~= 0 then do break end end
             jm_setContentType_1__hS(l_response, jr_str("image/jpeg;charset=utf-8"))
             if jexc ~= 0 then do break end end

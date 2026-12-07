@@ -62,7 +62,7 @@ function AbCryptUtil__m_decrypt_2__pOS(this: integer, p_inputStream: integer, p_
     local l_key: integer = p_key
         local l_outputStream: integer = 0
         while true do
-            l_outputStream = jm_get_3__hOOA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384))
+            l_outputStream = jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384))
             if jexc ~= 0 then do break end end
             local l_abCrypt: integer = AbCrypt__new_1(jgetf_DESEDE(KeySpecFactory__s_getInstance_0()))
             if jexc ~= 0 then do break end end

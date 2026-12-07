@@ -84,7 +84,7 @@ function FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream(this: integer
     local l_inputStream: integer = p_inputStream
     local l_dataOutputStream: integer = p_dataOutputStream
         while true do
-            l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384))
+            l_dataOutputStream = jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384))
             if jexc ~= 0 then do break end end
             jm_flush_0(l_dataOutputStream)
             if jexc ~= 0 then do break end end
@@ -125,7 +125,7 @@ function FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream(this: in
     local l_dataInputStream: integer = p_dataInputStream
     local l_dataOutputStream: integer = p_dataOutputStream
         while true do
-            l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384))
+            l_dataOutputStream = jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384))
             if jexc ~= 0 then do break end end
             jm_flush_0(l_dataOutputStream)
             if jexc ~= 0 then do break end end

@@ -98,7 +98,7 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(this: integer, p_svgAsJson: integer
             do return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this) end
         end
         while true do
-            local l_root: integer = JSONObject__new_1(l_svgAsJson)
+            local l_root: integer = JSONObject__new_c_1(l_svgAsJson)
             if jexc ~= 0 then do break end end
             local l_svgValue: integer = jm_opt_1__hS(l_root, SVGAsJSONSimpleLoader__uget_KEY_SVG(this))
             if jexc ~= 0 then do break end end

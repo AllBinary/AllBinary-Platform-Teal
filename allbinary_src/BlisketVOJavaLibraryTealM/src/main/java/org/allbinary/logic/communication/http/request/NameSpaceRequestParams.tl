@@ -65,7 +65,7 @@ function NameSpaceRequestParams__new_1(p_httpServletRequest: integer): integer
 end
 function NameSpaceRequestParams__init_b_1(this: integer, p_pageContext: integer): integer
     local l_pageContext: integer = p_pageContext
-        RequestParams__init_1(this, l_pageContext)
+        RequestParams__init_b_1(this, l_pageContext)
         if jexc ~= 0 then return 0 end
         NameSpaceRequestParams__initFields(this)
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) then

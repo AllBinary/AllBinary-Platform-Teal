@@ -32,7 +32,7 @@ function InitDbCrypted__initFields(this: integer): integer
 end
 function InitDbCrypted__init_1(this: integer, p_databaseConnectionInfoInterface: integer): integer
     local l_databaseConnectionInfoInterface: integer = p_databaseConnectionInfoInterface
-        AbDatabaseManagement__init_1(this, l_databaseConnectionInfoInterface)
+        AbDatabaseManagement__init_b_1(this, l_databaseConnectionInfoInterface)
         if jexc ~= 0 then return 0 end
         InitDbCrypted__initFields(this)
     return 0

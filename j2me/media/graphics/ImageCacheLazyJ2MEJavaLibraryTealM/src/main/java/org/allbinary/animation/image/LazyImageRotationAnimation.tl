@@ -61,7 +61,7 @@ function LazyImageRotationAnimation__init_5(this: integer, p_layoutIndex: intege
         LazyImageRotationAnimation__uset_NULL_INDEX_ANIMATION(this, jm_getInstance_1__hI(NullRotationAnimationFactory__s_getFactoryInstance_0(), 0))
         if jexc ~= 0 then do return 0 end end
         -- local class ActualRotationAnimation
-        LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__new_1(this))
+        LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__initCaptured(ActualRotationAnimation__new_1(this), l_animationBehavior))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -301,7 +301,12 @@ function LazyImageRotationAnimation__m_toString_0(this: integer): integer
     return 0
 end
 -- jclass ActualRotationAnimation extends RotationAnimation
--- jfield ActualRotationAnimation lazyImageRotationAnimation index
+-- jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
+function ActualRotationAnimation__initCaptured(this: integer, p_c_animationBehavior: integer): integer
+    if this == 0 then return 0 end
+    ActualRotationAnimation__uset_c_animationBehavior(this, p_c_animationBehavior)
+    return this
+end
 -- jouter ActualRotationAnimation LazyImageRotationAnimation
 global ActualRotationAnimation__sinit: integer = 0
 function ActualRotationAnimation__clinit(): integer
@@ -315,7 +320,7 @@ function ActualRotationAnimation__initFields(this: integer): integer
 end
 function ActualRotationAnimation__init_1(this: integer, p_lazyImageRotationAnimation: integer): integer
     local l_lazyImageRotationAnimation: integer = p_lazyImageRotationAnimation
-                RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), ActualRotationAnimation__uget_animationBehavior(this))
+                RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4), ActualRotationAnimation__uget_c_animationBehavior(this))
                 if jexc ~= 0 then return 0 end
                 ActualRotationAnimation__initFields(this)
                 ActualRotationAnimation__uset_lazyImageRotationAnimation(this, l_lazyImageRotationAnimation)

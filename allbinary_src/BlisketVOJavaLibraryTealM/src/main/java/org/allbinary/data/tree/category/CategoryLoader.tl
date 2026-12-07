@@ -249,7 +249,7 @@ function CategoryLoader__m_addProperties_2__pOO(this: integer, p_loadedCategoryI
                     local l_categoryNode: integer = jm_item_1__hI(l_categoryNodeList, l_index)
                     if jexc ~= 0 then do break end end
                     if jt(jb(jt(jb(l_categoryNode ~= 0)) and jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_categoryNode), jgetf_NAME(CategoryData__s_getInstance_0())) == 0)))) then
-                        local l_categoryPropertiesInterface: integer = CategoryProperties__new_1(l_categoryNode)
+                        local l_categoryPropertiesInterface: integer = CategoryProperties__new_b_1(l_categoryNode)
                         if jexc ~= 0 then do break end end
                         jm_addChildProperty_1__hO__xCategoryPropertiesInterface(l_loadedCategoryInterface, l_categoryPropertiesInterface)
                         if jexc ~= 0 then do break end end

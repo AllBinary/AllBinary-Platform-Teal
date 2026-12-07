@@ -76,12 +76,12 @@ function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: integer, p_hashtabl
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N80676: boolean = true
+            local jfirst_N81046: boolean = true
             while true do
-                if not jfirst_N80676 then
+                if not jfirst_N81046 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N80676 = false
+                jfirst_N81046 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_gameFeature: integer = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -97,7 +97,7 @@ function GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: integer, p_hashtabl
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N80676::
+            ::jcl_N81046::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -119,12 +119,12 @@ function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: integer, p_form: in
         local l_name: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N81493: boolean = true
+            local jfirst_N81863: boolean = true
             while true do
-                if not jfirst_N81493 then
+                if not jfirst_N81863 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N81493 = false
+                jfirst_N81863 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_name = jr_aget(l_objectArray, l_index)
@@ -136,7 +136,7 @@ function GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: integer, p_form: in
             jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this, l_hashtable, l_name, l_option))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N81493::
+            ::jcl_N81863::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -148,12 +148,12 @@ function GameFeatureFormUtil__m_setDefault_1__pO(this: integer, p_form: integer)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N81983: boolean = true
+            local jfirst_N82353: boolean = true
             while true do
-                if not jfirst_N81983 then
+                if not jfirst_N82353 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N81983 = false
+                jfirst_N82353 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jm_get_1__hI(l_form, l_index)
@@ -166,7 +166,7 @@ function GameFeatureFormUtil__m_setDefault_1__pO(this: integer, p_form: integer)
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N81983::
+            ::jcl_N82353::
             end
         end
         if jexc ~= 0 then do return 0 end end

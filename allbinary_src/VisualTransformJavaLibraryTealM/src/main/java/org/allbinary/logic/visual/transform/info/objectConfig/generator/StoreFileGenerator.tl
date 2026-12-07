@@ -48,7 +48,7 @@ function StoreFileGenerator__init_1(this: integer, p_transformInfoInterface: int
         if jexc ~= 0 then do return 0 end end
         local l_abPath: integer = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        local l_fileName: integer = jm_get_1__hU(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()))
+        local l_fileName: integer = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
         local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end

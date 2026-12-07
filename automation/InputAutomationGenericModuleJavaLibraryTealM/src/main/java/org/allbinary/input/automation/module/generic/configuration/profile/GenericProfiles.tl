@@ -162,7 +162,7 @@ function GenericProfiles__m_get_1__pS(this: integer, p_name: integer): integer
 end
 function GenericProfiles__m_add_1__pS(this: integer, p_name: integer): integer
     local l_name: integer = p_name
-        jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_1(l_name))
+        jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_b_1(l_name))
         if jexc ~= 0 then do return 0 end end
         jm_add_1__hS(jm_getDefaultListModelHelper_0(this), l_name)
         if jexc ~= 0 then do return 0 end end
