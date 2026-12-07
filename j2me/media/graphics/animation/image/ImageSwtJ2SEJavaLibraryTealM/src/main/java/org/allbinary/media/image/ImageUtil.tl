@@ -82,7 +82,7 @@ function ImageUtil__m_create_2__pII(this: integer, p_width: integer, p_height: i
     local l_height: integer = p_height
         local l_display: integer = jm_getDisplay_0(BareMain__sget_shell())
         if jexc ~= 0 then do return 0 end end
-        do return Image__new_3(l_display, l_width, l_height) end
+        do return SwtGraphicsImage__new_3(l_display, l_width, l_height) end
     return 0
 end
 function ImageUtil__m_createBufferedImage_3__pAIZ(this: integer, p_bufferedImageArray: integer, p_percent: integer, p_scale: integer): integer
@@ -96,12 +96,12 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(this: integer, p_bufferedImage
         local l_imageData: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N91094: boolean = true
+            local jfirst_N96555: boolean = true
             while true do
-                if not jfirst_N91094 then
+                if not jfirst_N96555 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N91094 = false
+                jfirst_N96555 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
@@ -110,10 +110,10 @@ function ImageUtil__m_createBufferedImage_3__pAIZ(this: integer, p_bufferedImage
             if jexc ~= 0 then do break end end
             local l_newWidth: integer = (jidiv(ji(jgetf_width(l_imageData) * l_percent), 100))
             local l_newHeight: integer = (jidiv(ji(jgetf_height(l_imageData) * l_percent), 100))
-            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N91094::
+            ::jcl_N96555::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -131,12 +131,12 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(this: integer, p_bufferedImag
         local l_imageData: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N91769: boolean = true
+            local jfirst_N97230: boolean = true
             while true do
-                if not jfirst_N91769 then
+                if not jfirst_N97230 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N91769 = false
+                jfirst_N97230 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
@@ -145,10 +145,10 @@ function ImageUtil__m_createBufferedImage2_3__pADZ(this: integer, p_bufferedImag
             if jexc ~= 0 then do break end end
             local l_newWidth: integer = jr_d2i((jd2f(jd(jf(jd2f(jl2d(jgetf_width(l_imageData)))) * jf(l_percent)))))
             local l_newHeight: integer = jr_d2i((jd2f(jd(jf(jd2f(jl2d(jgetf_height(l_imageData)))) * jf(l_percent)))))
-            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
+            jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N91769::
+            ::jcl_N97230::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -165,18 +165,18 @@ function ImageUtil__m_createBufferedImage3_4__pAIIZ(this: integer, p_bufferedIma
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N92372: boolean = true
+            local jfirst_N97833: boolean = true
             while true do
-                if not jfirst_N92372 then
+                if not jfirst_N97833 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N92372 = false
+                jfirst_N97833 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(l_scaledBufferedImageArray, l_index, jm_createBufferedImage5_4__hOIIZ(this, jr_aget(l_bufferedImageArray, l_index), l_width, l_height, l_scale))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N92372::
+            ::jcl_N97833::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -187,7 +187,7 @@ function ImageUtil__m_createBufferedImage4_3__pOII(this: integer, p_bufferedImag
     local l_bufferedImage: integer = p_bufferedImage
     local l_newWidth: integer = p_newWidth
     local l_newHeight: integer = p_newHeight
-        do return jm_createBufferedImage5_4__hOIIZ__xImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1) end
+        do return jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, 1) end
     return 0
 end
 function ImageUtil__m_createBufferedImage5_4__pOIIZ(this: integer, p_bufferedImage: integer, p_newWidth: integer, p_newHeight: integer, p_scale: integer): integer
@@ -195,7 +195,7 @@ function ImageUtil__m_createBufferedImage5_4__pOIIZ(this: integer, p_bufferedIma
     local l_newWidth: integer = p_newWidth
     local l_newHeight: integer = p_newHeight
     local l_scale: integer = p_scale
-        do return jm_createBufferedImage6_5__hOIIZZ__xImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0) end
+        do return jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this, l_bufferedImage, l_newWidth, l_newHeight, l_scale, 0) end
     return 0
 end
 function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this: integer, p_bufferedImage: integer, p_newWidth: integer, p_newHeight: integer, p_scale: integer, p_allowTranslate: integer): integer
@@ -228,7 +228,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this: integer, p_bufferedIm
             jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(StringMaker__new_0(), jr_str("Translate dx: ")), l_dx), jr_str(" dy: ")), l_dy)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this))
             if jexc ~= 0 then do return 0 end end
         end
-        local l_newBufferedImage: integer = Image__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
+        local l_newBufferedImage: integer = SwtGraphicsImage__new_3(jm_getDisplay_0(BareMain__sget_shell()), l_newWidth, l_newHeight)
         if jexc ~= 0 then do return 0 end end
         local l_gc: integer = GC__new_1(l_newBufferedImage)
         if jexc ~= 0 then do return 0 end end
@@ -244,7 +244,7 @@ function ImageUtil__m_createBufferedImage6_5__pOIIZZ(this: integer, p_bufferedIm
         if jexc ~= 0 then do return 0 end end
         jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
         if jexc ~= 0 then do return 0 end end
-        jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
+        jm_drawImage_9__hOIIUUIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
         if jexc ~= 0 then do return 0 end end
         jm_dispose_0(l_gc)
         if jexc ~= 0 then do return 0 end end
@@ -258,7 +258,7 @@ function ImageUtil__m_drawTransformedImage_6__pOOIIII(this: integer, p_image: in
     local l_dy: integer = p_dy
     local l_width: integer = p_width
     local l_height: integer = p_height
-        local l_imageCanvas: integer = Canvas__new_2(l_parent, SWT__sget_NONE())
+        local l_imageCanvas: integer = SwtWidgetsCanvas__new_2(l_parent, SWT__sget_NONE())
         if jexc ~= 0 then do return 0 end end
         jm_addPaintListener_1__hO__xPaintListener(l_imageCanvas, ImageUtil_1__new_6(this, l_dx, l_dy, l_image, l_width, l_height))
         if jexc ~= 0 then do return 0 end end
@@ -324,7 +324,7 @@ function ImageUtil_1__m_paintControl_1__pO(this: integer, p_event: integer): int
                 if jexc ~= 0 then do return 0 end end
                 jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH())
                 if jexc ~= 0 then do return 0 end end
-                jm_drawImage_9__hOIIUIIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
+                jm_drawImage_9__hOIIUUIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

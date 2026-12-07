@@ -96,7 +96,7 @@ function ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this: integer, p_originalS
     local l_newSwtImage: integer = p_newSwtImage
     local l_gc: integer = p_gc
     local l_totalAngle: integer = p_totalAngle
-        do return jm_getRotatedImage2_4__hOOOI__xImage_Image_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle) end
+        do return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle) end
     return 0
 end
 function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this: integer, p_bufferedImage: integer, p_newSwtImage: integer, p_gc: integer, p_totalAngle: integer): integer
@@ -104,7 +104,7 @@ function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this: integer, p_bu
     local l_newSwtImage: integer = p_newSwtImage
     local l_gc: integer = p_gc
     local l_totalAngle: integer = p_totalAngle
-        do return jm_getRotatedImage2_4__hOOOI__xImage_Image_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle) end
+        do return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle) end
     return 0
 end
 function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: integer, p_bufferedImage: integer, p_numberOfFrames: integer, p_totalAngle: integer): integer
@@ -117,19 +117,19 @@ function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: integer, p_buffe
         local l_size: integer = jr_alen(l_bufferedImageArray)
         do
             local l_index: integer = 0
-            local jfirst_N76485: boolean = true
+            local jfirst_N76621: boolean = true
             while true do
-                if not jfirst_N76485 then
+                if not jfirst_N76621 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N76485 = false
+                jfirst_N76621 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_angle = ji((jidiv(l_totalAngle, l_size)) * l_index)
-            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xImage_int(this, l_bufferedImage, l_angle))
+            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N76485::
+            ::jcl_N76621::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -165,12 +165,12 @@ function ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: integer, p_buffer
         local l_nextBufferedImage: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N77475: boolean = true
+            local jfirst_N77611: boolean = true
             while true do
-                if not jfirst_N77475 then
+                if not jfirst_N77611 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77475 = false
+                jfirst_N77611 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jt(jb(jidiv(l_index, 9) ~= 0)) and jt(jb(jirem(l_index, 9) == 0)))) then
@@ -185,7 +185,7 @@ function ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: integer, p_buffer
             if jexc ~= 0 then do break end end
             l_columnIndex = ji(l_columnIndex + 1)
                 end
-            ::jcl_N77475::
+            ::jcl_N77611::
             end
         end
         if jexc ~= 0 then do return 0 end end

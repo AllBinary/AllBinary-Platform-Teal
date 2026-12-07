@@ -171,6 +171,22 @@
             <optional>true</optional>
         </dependency>
 
+        <!-- Teal integration s9: the classes microemu-javase-swt takes from its own optional dependencies (the real SWT
+             SWTProcessorUtil of SWTJavaLibraryTeal, not the NoSWT stub; Player/Controllable/Control of jsr-135-no-javax,
+             not the multiplayer AllBinaryGameClientBase Player; s8 microemu-javase-swt precedent) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>SWTJavaLibraryTeal</artifactId>
+            <version>1.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-jsr-135-no-javaxTeal</artifactId>
+            <version>3.0.0-SNAPSHOT</version>
+            <optional>true</optional>
+        </dependency>
+
 <!--
         <dependency>
             <groupId>org.microemu</groupId>
@@ -199,6 +215,105 @@
             <optional>true</optional>
         </dependency>
 
+        <!-- Teal: ABCustomGaugeItem of NullCustomUIPreJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NullCustomUIPreJavaLibraryTeal) of GameConfigurationJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NullCustomUIPreJavaLibraryTeal) of NoHardwareJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NullCustomUIPreJavaLibraryTeal) of TouchJ2MENoneJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NullCustomUIPreJavaLibraryTeal) of GameConfigurationJ2MEJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NullCustomUIPreJavaLibraryTeal) of J2MEOnlyJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to NullCustomUIPreJavaLibraryTeal) of OpenGLNoneJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: (added to GameConfigurationJavaLibraryTeal) of TempBaseJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: ImageCache of ImageCacheJ2MEJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: ItemColorFactory of J2MEWindowingJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEWindowingJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Teal: GDResources of GameResourceNoneJavaLibraryTeal is used by a dependency (an optional dependency of a dependency is not transitive, and the Teal module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryTeal</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

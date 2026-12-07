@@ -121,7 +121,8 @@ splitter="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/mai
 split=false
 if [ "$program_lines" -gt "$split_lines" ]; then
     split=true
-    parts="$(java -Xmx2g "$splitter" jprogram.tl jpart "${TEAL_PART_LINES:-90000}")" || { echo "Teal split failed"; exit 1; }
+    # s7: -runparts also writes the files of the bounded static initializer run (see the tl run step below)
+    parts="$(java -Xmx2g "$splitter" jprogram.tl jpart "${TEAL_PART_LINES:-90000}" -runparts)" || { echo "Teal split failed"; exit 1; }
     # s4: java on Windows ends the line with CR LF: without this seq failed ('5\r') and no part was checked
     parts="$(echo "$parts" | tr -d '\r' | tail -1)"
     case "$parts" in ''|*[!0-9]*) echo "Teal split failed: part count '$parts'"; exit 1;; esac
@@ -175,10 +176,57 @@ run_status=0
 if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     # tl run: the runtime setup and the static initializer of every class (the last line says how many ran)
     if [ "$split" = "true" ]; then
-        # the parts type checked the program: tl gen (no -c) writes the Lua, which tl run runs
-        "$compiler" -q gen jprogram.tl -o jprogram.lua > /dev/null 2>&1
-        run="$(timeout "$run_timeout" "$compiler" -q --wdisable unused run jprogram.lua 2>&1)"
-        run_status=$?
+        # s7: one tl gen + tl run of the whole split program (SWT 527k lines) passed the 3900 MB process cap and the
+        # timeout. Bounded instead: tl gen of every checked file part (jpartK.tl -> jpartK.lua) and of jpartdefs.tl (the
+        # last part without its main program); then one process per file part K: tl run jpartrunK.lua loads the Lua of
+        # every part plus jpartdefs.lua into one Lua state (every function of the program is defined) and runs
+        # jpartclinitK.lua = the main program's static initializer blocks of the classes defined in part K, in the main
+        # program's order. Every static initializer of the main program runs, in exactly one of the processes: the counts
+        # of the K runs must add up to the main program's count (jpartrunparts.txt "total"), and every run must print its
+        # marker. A static initializer sees the static state of its own part's earlier initializers only.
+        run_parts="$(awk '$1 == "parts" {print $2}' jpartrunparts.txt | tr -d '\r')"
+        run_total="$(awk '$1 == "total" {print $2}' jpartrunparts.txt | tr -d '\r')"
+        case "$run_parts" in ''|*[!0-9]*) run_parts=0;; esac
+        case "$run_total" in ''|*[!0-9]*) run_total=-1;; esac
+        run=""
+        run_status=0
+        gen_files="defs"
+        for part in $(seq 1 "$run_parts"); do
+            gen_files="$gen_files $part"
+        done
+        for part in $gen_files; do
+            "$compiler" -q gen "jpart$part.tl" -o "jpart$part.lua" > "jgen$part.log" 2>&1
+            gen_status=$?
+            if [ "$gen_status" != "0" ] || [ ! -s "jpart$part.lua" ]; then
+                echo "Teal split run: tl gen of jpart$part.tl failed (exit $gen_status)"
+                tail -5 "jgen$part.log"
+                run_status=1
+            fi
+        done
+        runs_done=0
+        clinits_run=0
+        if [ "$run_status" = "0" ]; then
+            for part in $(seq 1 "$run_parts"); do
+                part_run="$(timeout "$run_timeout" "$compiler" -q --wdisable unused run "jpartrun$part.lua" 2>&1 | tr -d '\r')"
+                # pipefail (top of the script): the status is tl's (or timeout's 124), not tr's
+                part_status=$?
+                part_count="$(echo "$part_run" | awk -v p="$part" '$0 ~ "^Teal static initializers run part " p ": [0-9]+$" {print $NF; exit}')"
+                echo "Teal run part $part of $run_parts: exit $part_status, static initializers ${part_count:-none}"
+                echo "$part_run" | grep -v '^Teal static initializers run part \|^=*$\|^-*$\|warnings*:$\|: unused' | tail -3
+                if [ "$part_status" != "0" ] || [ -z "$part_count" ]; then
+                    [ "$part_status" != "0" ] && run_status=$part_status || run_status=1
+                else
+                    runs_done=$((runs_done + 1))
+                    clinits_run=$((clinits_run + part_count))
+                fi
+            done
+        fi
+        echo "Teal split run: $runs_done of $run_parts parts run, static initializers $clinits_run of $run_total"
+        if [ "$run_status" = "0" ] && [ "$runs_done" = "$run_parts" ] && [ "$run_parts" -ge 1 ] && [ "$clinits_run" = "$run_total" ]; then
+            run="Teal static initializers run: $clinits_run"
+        else
+            [ "$run_status" = "0" ] && run_status=1
+        fi
     else
         run="$(timeout "$run_timeout" "$compiler" -q --wdisable unused run jprogram.tl 2>&1)"
         run_status=$?
