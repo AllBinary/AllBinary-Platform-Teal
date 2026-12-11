@@ -48,7 +48,7 @@ function MultiKeyPressesAI__new_3(p_hashtable: integer, p_ownerLayerInterface: i
     if jexc ~= 0 then return 0 end
     return this
 end
-function MultiKeyPressesAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     return 0
 end
@@ -60,12 +60,12 @@ function MultiKeyPressesAI__m_update_0(this: integer): integer
         if jt(jm_isOn_0(this)) then
             do
                 local l_index: integer = 0
-                local jfirst_N71785: boolean = true
+                local jfirst_N72978: boolean = true
                 while true do
-                    if not jfirst_N71785 then
+                    if not jfirst_N72978 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71785 = false
+                    jfirst_N72978 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_key: integer = jm_intValue_0(jr_aget(l_keys, l_index))
@@ -75,19 +75,19 @@ function MultiKeyPressesAI__m_update_0(this: integer): integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N71785::
+                ::jcl_N72978::
                 end
             end
             if jexc ~= 0 then do return 0 end end
         else
             do
                 local l_index: integer = 0
-                local jfirst_N71564: boolean = true
+                local jfirst_N72757: boolean = true
                 while true do
-                    if not jfirst_N71564 then
+                    if not jfirst_N72757 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71564 = false
+                    jfirst_N72757 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_key: integer = jm_intValue_0(jr_aget(l_keys, l_index))
@@ -97,7 +97,7 @@ function MultiKeyPressesAI__m_update_0(this: integer): integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N71564::
+                ::jcl_N72757::
                 end
             end
             if jexc ~= 0 then do return 0 end end

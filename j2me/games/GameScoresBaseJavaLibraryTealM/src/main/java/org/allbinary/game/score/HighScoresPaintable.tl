@@ -49,7 +49,7 @@ function HighScoresPaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoresPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -59,14 +59,14 @@ function HighScoresPaintable__m_updateMeasurement_1__pO(this: integer, p_graphic
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresPaintable__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         local l_colorChangeEvent: integer = l_eventObject
         HighScoresPaintable__uset_basicColor(this, jm_getBasicColorP_0(l_colorChangeEvent))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function HighScoresPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(HighScoresPaintable__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -110,7 +110,7 @@ function HighScoresPaintable__m_paint_1__pO(this: integer, p_graphics: integer):
             end
             l_vectorIndex = ji(l_vectorIndex + 1)
             end
-            ::jcl_N71845::
+            ::jcl_N71016::
         end
         if jexc ~= 0 then do return 0 end end
         l_vectorIndex = 0
@@ -125,12 +125,12 @@ function HighScoresPaintable__m_paint_1__pO(this: integer, p_graphics: integer):
             l_index = ji(l_index + 1)
             l_vectorIndex = ji(l_vectorIndex + 1)
             end
-            ::jcl_N72160::
+            ::jcl_N71331::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresPaintable__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         HighScoresPaintable__uset_basicColor(this, l_basicColor)
     return 0
@@ -139,7 +139,7 @@ function HighScoresPaintable__m_getBasicColorP_0(this: integer): integer
         do return HighScoresPaintable__uget_basicColor(this) end
     return 0
 end
-function HighScoresPaintable__m_setHighScores_1__pO(this: integer, p_highScores: integer): integer
+function HighScoresPaintable__m_setHighScores_1__pO__xHighScores(this: integer, p_highScores: integer): integer
     local l_highScores: integer = p_highScores
         HighScoresPaintable__uset_highScores(this, l_highScores)
     return 0

@@ -48,7 +48,7 @@ function GamePerformanceInitUpdatePaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -66,7 +66,7 @@ function GamePerformanceInitUpdatePaintable__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -79,12 +79,12 @@ function GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: integer, p_grap
         local l_size: integer = ji(jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this)) - 2)
         do
             local l_index: integer = l_size
-            local jfirst_N71240: boolean = true
+            local jfirst_N70362: boolean = true
             while true do
-                if not jfirst_N71240 then
+                if not jfirst_N70362 then
                     l_index = ji(l_index - 2)
                 end
-                jfirst_N71240 = false
+                jfirst_N70362 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_charArray = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this), l_index)
@@ -93,12 +93,12 @@ function GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: integer, p_grap
             if jexc ~= 0 then do break end end
             l_size2 = jr_alen(l_charArray)
             l_size3 = jr_alen(l_charArray2)
-            jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0)
+            jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_size2, 0, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0)
             if jexc ~= 0 then do break end end
-            jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_size3, ji(l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this)), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), ji(l_index + 1)), 0)
+            jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_size3, ji(l_size2 * GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this)), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), ji(l_index + 1)), 0)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71240::
+            ::jcl_N70362::
             end
         end
         if jexc ~= 0 then do return 0 end end

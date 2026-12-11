@@ -44,7 +44,7 @@ function ColorFillBasePaintable__new_1(p_basicColor: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ColorFillBasePaintable__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         ColorFillBasePaintable__uset_basicColor(this, l_basicColor)
         jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this)))
@@ -64,7 +64,7 @@ function ColorFillBasePaintable__m_setColor_1__pI(this: integer, p_color: intege
         ColorFillBasePaintable__uset_colorP(this, l_color)
     return 0
 end
-function ColorFillBasePaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function ColorFillBasePaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

@@ -54,16 +54,16 @@ function SpriteIndexedAnimation__m_getAnimationSize_0(this: integer): integer
         do return jm_getSize_0(this) end
     return 0
 end
-function SpriteIndexedAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         do
             local l_index: integer = 0
-            local jfirst_N73762: boolean = true
+            local jfirst_N71474: boolean = true
             while true do
-                if not jfirst_N73762 then
+                if not jfirst_N71474 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73762 = false
+                jfirst_N71474 = false
                 if not jt(jb(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) then break end
                 do
             if jt(jb(l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index))) then
@@ -72,7 +72,7 @@ function SpriteIndexedAnimation__m_setBasicColorP_1__pO(this: integer, p_basicCo
                 do break end
             end
                 end
-            ::jcl_N73762::
+            ::jcl_N71474::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -86,7 +86,7 @@ function SpriteIndexedAnimation__m_getBasicColorP_0(this: integer): integer
         end
     return 0
 end
-function SpriteIndexedAnimation__m_paintFrame_4__pOIII(this: integer, p_graphics: integer, p_frame: integer, p_x: integer, p_y: integer): integer
+function SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_frame: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_frame: integer = p_frame
     local l_x: integer = p_x
@@ -99,7 +99,7 @@ function SpriteIndexedAnimation__m_paintFrame_4__pOIII(this: integer, p_graphics
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SpriteIndexedAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -109,7 +109,7 @@ function SpriteIndexedAnimation__m_paintXY_3__pOII(this: integer, p_graphics: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SpriteIndexedAnimation__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function SpriteIndexedAnimation__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -151,7 +151,7 @@ function SpriteIndexedAnimation__m_getLastFrame_0(this: integer): integer
         do return jm_getSize_0(this) end
     return 0
 end
-function SpriteIndexedAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function SpriteIndexedAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end

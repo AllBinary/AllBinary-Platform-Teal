@@ -50,7 +50,7 @@ function HighScoresCanvasLevelChangeInputProcessor__new_1(p_highScoresCanvas: in
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -77,12 +77,12 @@ function HighScoresCanvasLevelChangeInputProcessor__m_update_0(this: integer): i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N79925: boolean = true
+            local jfirst_N85928: boolean = true
             while true do
-                if not jfirst_N79925 then
+                if not jfirst_N85928 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N79925 = false
+                jfirst_N85928 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_anyType: integer = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -99,7 +99,7 @@ function HighScoresCanvasLevelChangeInputProcessor__m_update_0(this: integer): i
             jm_executeUpdate_0(jm_getHighScoresCanvas_0(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N79925::
+            ::jcl_N85928::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -107,7 +107,7 @@ function HighScoresCanvasLevelChangeInputProcessor__m_update_0(this: integer): i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

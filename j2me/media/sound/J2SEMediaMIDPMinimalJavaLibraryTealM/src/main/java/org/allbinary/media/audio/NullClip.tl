@@ -48,14 +48,14 @@ function NullClip__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullClip__m_open_4__pOAII(this: integer, p_format: integer, p_data: integer, p_offset: integer, p_bufferSize: integer): integer
+function NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this: integer, p_format: integer, p_data: integer, p_offset: integer, p_bufferSize: integer): integer
     local l_format: integer = p_format
     local l_data: integer = p_data
     local l_offset: integer = p_offset
     local l_bufferSize: integer = p_bufferSize
     return 0
 end
-function NullClip__m_open_1__pO(this: integer, p_stream: integer): integer
+function NullClip__m_open_1__pO__xAudioInputStream(this: integer, p_stream: integer): integer
     local l_stream: integer = p_stream
     return 0
 end
@@ -133,7 +133,7 @@ function NullClip__m_getLevel_0(this: integer): integer
     return 0
 end
 function NullClip__m_getLineInfo_0(this: integer): integer
-        do return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT()) end
+        do return Info__new_2(Object__m_getClass_0(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT()) end
     return 0
 end
 function NullClip__m_open_0(this: integer): integer
@@ -150,21 +150,21 @@ function NullClip__m_getControls_0(this: integer): integer
         do return jr_newArray(0) end
     return 0
 end
-function NullClip__m_isControlSupported_1__pO(this: integer, p_control: integer): integer
+function NullClip__m_isControlSupported_1__pO__xType(this: integer, p_control: integer): integer
     local l_control: integer = p_control
         do return 0 end
     return 0
 end
-function NullClip__m_getControl_1__pO(this: integer, p_control: integer): integer
+function NullClip__m_getControl_1__pO__xType(this: integer, p_control: integer): integer
     local l_control: integer = p_control
         do return NullClip__sget_NULL_CONTROL() end
     return 0
 end
-function NullClip__m_addLineListener_1__pO(this: integer, p_listener: integer): integer
+function NullClip__m_addLineListener_1__pO__xLineListener(this: integer, p_listener: integer): integer
     local l_listener: integer = p_listener
     return 0
 end
-function NullClip__m_removeLineListener_1__pO(this: integer, p_listener: integer): integer
+function NullClip__m_removeLineListener_1__pO__xLineListener(this: integer, p_listener: integer): integer
     local l_listener: integer = p_listener
     return 0
 end

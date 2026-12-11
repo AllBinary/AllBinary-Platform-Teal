@@ -84,7 +84,7 @@ function NullGameCanvasRunnable__m_isGameOver_0(this: integer): integer
         do return 0 end
     return 0
 end
-function NullGameCanvasRunnable__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
     return 0
 end
@@ -96,7 +96,7 @@ function NullGameCanvasRunnable__m_getLoadStateHashtable_0(this: integer): integ
         do return jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) end
     return 0
 end
-function NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(this: integer, p_hashtable: integer): integer
+function NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable(this: integer, p_hashtable: integer): integer
     local l_hashtable: integer = p_hashtable
     return 0
 end
@@ -104,7 +104,7 @@ function NullGameCanvasRunnable__m_getType_0(this: integer): integer
         do return (-1) end
     return 0
 end
-function NullGameCanvasRunnable__m_setGameState_1__pO(this: integer, p_gameState: integer): integer
+function NullGameCanvasRunnable__m_setGameState_1__pO__xGameState(this: integer, p_gameState: integer): integer
     local l_gameState: integer = p_gameState
     return 0
 end
@@ -112,15 +112,15 @@ function NullGameCanvasRunnable__m_getGameState_0(this: integer): integer
         do return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this)) end
     return 0
 end
-function NullGameCanvasRunnable__m_itemStateChanged_1__pO(this: integer, p_item: integer): integer
+function NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
     return 0
 end
-function NullGameCanvasRunnable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function NullGameCanvasRunnable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function NullGameCanvasRunnable__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
@@ -132,7 +132,7 @@ function NullGameCanvasRunnable__m_setRunning_1__pZ(this: integer, p_isRunning: 
     local l_isRunning: integer = p_isRunning
     return 0
 end
-function NullGameCanvasRunnable__m_setThread_1__pO(this: integer, p_thread: integer): integer
+function NullGameCanvasRunnable__m_setThread_1__pO__xThread(this: integer, p_thread: integer): integer
     local l_thread: integer = p_thread
     return 0
 end

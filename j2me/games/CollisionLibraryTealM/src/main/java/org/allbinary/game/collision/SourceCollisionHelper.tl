@@ -39,7 +39,7 @@ function SourceCollisionHelper__new_1(p_layerInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SourceCollisionHelper__m_isCollidable_1__pO(this: integer, p_layerInterface: integer): integer
+function SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         if jt(jb(SourceCollisionHelper__uget_sourceLayerInterface(this) ~= l_layerInterface)) then
             do return 1 end

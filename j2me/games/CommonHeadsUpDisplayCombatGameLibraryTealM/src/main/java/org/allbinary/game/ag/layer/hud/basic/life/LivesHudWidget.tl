@@ -52,7 +52,7 @@ function LivesHudWidget__new_4(p_animationInterface: integer, p_lifeInterface: i
     if jexc ~= 0 then return 0 end
     return this
 end
-function LivesHudWidget__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -60,24 +60,24 @@ function LivesHudWidget__m_updateMeasurement_1__pO(this: integer, p_graphics: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69809: boolean = true
+            local jfirst_N69194: boolean = true
             while true do
-                if not jfirst_N69809 then
+                if not jfirst_N69194 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69809 = false
+                jfirst_N69194 = false
                 if not jt(jb(l_index < l_maxLives)) then break end
                 do
             jr_aset(LivesHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69809::
+            ::jcl_N69194::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LivesHudWidget__m_onDisplayChangeEvent_1__pO(this: integer, p_displayChangeEvent: integer): integer
+function LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
         BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent)
         if jexc ~= 0 then do return 0 end end
@@ -91,27 +91,27 @@ function LivesHudWidget__m_setX_1__pI(this: integer, p_x: integer): integer
         LivesHudWidget__uset_myFontProcessor(this, LivesHudWidget__uget_updateMyFontProcessor(this))
     return 0
 end
-function LivesHudWidget__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function LivesHudWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jm_get_0(jm_getLifeInterface_0(this))
-            local jfirst_N70275: boolean = true
+            local jfirst_N69660: boolean = true
             while true do
-                jfirst_N70275 = false
+                jfirst_N69660 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70275::
+            ::jcl_N69660::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LivesHudWidget__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function LivesHudWidget__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

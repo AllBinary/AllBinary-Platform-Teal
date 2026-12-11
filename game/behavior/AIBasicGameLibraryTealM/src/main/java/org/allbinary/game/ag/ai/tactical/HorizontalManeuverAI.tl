@@ -44,7 +44,7 @@ function HorizontalManeuverAI__new_2(p_ownerLayerInterface: integer, p_gameInput
     if jexc ~= 0 then return 0 end
     return this
 end
-function HorizontalManeuverAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function HorizontalManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         local l_ownerLayerInterface: integer = jm_getOwnerLayerInterface_0(this)
         if jexc ~= 0 then do return 0 end end

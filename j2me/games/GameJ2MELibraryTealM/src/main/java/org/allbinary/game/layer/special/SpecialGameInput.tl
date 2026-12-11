@@ -55,41 +55,41 @@ end
 function SpecialGameInput__m_strafeRight_0(this: integer): integer
     return 0
 end
-function SpecialGameInput__m_fire_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function SpecialGameInput__m_special1_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function SpecialGameInput__m_special2_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function SpecialGameInput__m_special3_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function SpecialGameInput__m_special4_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function SpecialGameInput__m_special5_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function SpecialGameInput__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function SpecialGameInput__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function SpecialGameInput__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function SpecialGameInput__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

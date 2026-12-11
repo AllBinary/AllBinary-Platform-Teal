@@ -66,7 +66,7 @@ function CountedLayerInterfaceFactoryPart__new_2(p_total: integer, p_countedPick
     if jexc ~= 0 then return 0 end
     return this
 end
-function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -76,7 +76,7 @@ function CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CountedLayerInterfaceFactoryPart__m_init_2__pIO(this: integer, p_total: integer, p_countedPickedUpLayerInterfaceFactory: integer): integer
+function CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory(this: integer, p_total: integer, p_countedPickedUpLayerInterfaceFactory: integer): integer
     local l_total: integer = p_total
     local l_countedPickedUpLayerInterfaceFactory: integer = p_countedPickedUpLayerInterfaceFactory
         jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory)
@@ -84,7 +84,7 @@ function CountedLayerInterfaceFactoryPart__m_init_2__pIO(this: integer, p_total:
         CountedLayerInterfaceFactoryPart__uset_total(this, l_total)
     return 0
 end
-function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this: integer, p_hashtable: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int(this: integer, p_hashtable: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_hashtable: integer = p_hashtable
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -111,13 +111,13 @@ function CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this: integer, p_tot
         CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this))
     return 0
 end
-function CountedLayerInterfaceFactoryPart__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
@@ -125,7 +125,7 @@ function CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0(this: integ
         do return CountedLayerInterfaceFactoryPart__uget_animationInterface(this) end
     return 0
 end
-function CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO(this: integer, p_animationInterface: integer): integer
+function CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         CountedLayerInterfaceFactoryPart__uset_animationInterface(this, l_animationInterface)
     return 0
@@ -147,7 +147,7 @@ function CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFac
         do return CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this) end
     return 0
 end
-function CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO(this: integer, p_countedPickedUpLayerInterfaceFactory: integer): integer
+function CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory(this: integer, p_countedPickedUpLayerInterfaceFactory: integer): integer
     local l_countedPickedUpLayerInterfaceFactory: integer = p_countedPickedUpLayerInterfaceFactory
         CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory)
     return 0

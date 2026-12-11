@@ -66,7 +66,7 @@ function CollidableWeaponBehavior__new_1(p_collidable: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableWeaponBehavior__m_init_1__pO(this: integer, p_sourceLayerInterface: integer): integer
+function CollidableWeaponBehavior__m_init_1__pO__xAllBinaryLayer(this: integer, p_sourceLayerInterface: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
         jm_setCollided_1__hZ(this, 0)
         if jexc ~= 0 then do return 0 end end
@@ -74,7 +74,7 @@ function CollidableWeaponBehavior__m_init_1__pO(this: integer, p_sourceLayerInte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CollidableWeaponBehavior__m_isCollision_2__pOO(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
+function CollidableWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collisionLayer: integer = p_collisionLayer
         if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_collisionLayer)) then
@@ -85,7 +85,7 @@ function CollidableWeaponBehavior__m_isCollision_2__pOO(this: integer, p_ownerLa
         do return 0 end
     return 0
 end
-function CollidableWeaponBehavior__m_collide_2__pOO(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
+function CollidableWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collisionLayer: integer = p_collisionLayer
         CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collisionLayer)
@@ -93,7 +93,7 @@ function CollidableWeaponBehavior__m_collide_2__pOO(this: integer, p_ownerLayer:
         CollidableWeaponBehavior__uset_collided(this, 1)
     return 0
 end
-function CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         if jt(jm_isCollidable_1__hO__xCollidableCompositeLayer(CollidableWeaponBehavior__uget_collisionHelper(this), l_collidableInterfaceCompositeInterface)) then
@@ -107,7 +107,7 @@ function CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this: integer, 
         do return 0 end
     return 0
 end
-function CollidableWeaponBehavior__m_collideInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         local l_ownerDamageableInterface: integer = l_ownerLayer
@@ -117,7 +117,7 @@ function CollidableWeaponBehavior__m_collideInterface_2__pOO(this: integer, p_ow
         CollidableWeaponBehavior__uset_collided(this, 1)
     return 0
 end
-function CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO(this: integer, p_layerInterface: integer): integer
+function CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         do return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0()) end
     return 0

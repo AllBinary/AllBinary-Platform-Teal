@@ -58,7 +58,7 @@ function ScrollCurrentSelectionForm__new_8(p_title: integer, p_items: integer, p
     if jexc ~= 0 then return 0 end
     return this
 end
-function ScrollCurrentSelectionForm__m_init_2__pOO(this: integer, p_rectangle: integer, p_formType: integer): integer
+function ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType(this: integer, p_rectangle: integer, p_formType: integer): integer
     local l_rectangle: integer = p_rectangle
     local l_formType: integer = p_formType
         ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
@@ -88,7 +88,7 @@ function ScrollCurrentSelectionForm__m_init_2__pOO(this: integer, p_rectangle: i
         ScrollCurrentSelectionForm__uset_myFontProcessor(this, ScrollCurrentSelectionForm__uget_updateMyFontProcessor(this))
     return 0
 end
-function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         ScrollCurrentSelectionForm__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
@@ -107,12 +107,12 @@ function ScrollCurrentSelectionForm__m_processHorizontalForm_0(this: integer): i
         local l_item: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N75084: boolean = true
+            local jfirst_N77907: boolean = true
             while true do
-                if not jfirst_N75084 then
+                if not jfirst_N77907 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75084 = false
+                jfirst_N77907 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_item = jm_get_1__hI(this, l_index)
@@ -120,7 +120,7 @@ function ScrollCurrentSelectionForm__m_processHorizontalForm_0(this: integer): i
             l_totalWidth = ji(l_totalWidth + ji(jm_getMinimumWidth_0(l_item) + ScrollCurrentSelectionForm__uget_border(this)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75084::
+            ::jcl_N77907::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -143,12 +143,12 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(this: integer): int
         local l_item2: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N75641: boolean = true
+            local jfirst_N78464: boolean = true
             while true do
-                if not jfirst_N75641 then
+                if not jfirst_N78464 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75641 = false
+                jfirst_N78464 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_item2 = jm_get_1__hI(this, l_index)
@@ -160,7 +160,7 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(this: integer): int
             l_totalHeight = ji(l_totalHeight + ji(jm_getMinimumHeight_0(l_item2) + ScrollCurrentSelectionForm__uget_border(this)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75641::
+            ::jcl_N78464::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -180,7 +180,7 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(this: integer): int
         end
     return 0
 end
-function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
     local l_index: integer = p_index
     local l_item: integer = p_item
     local l_dx: integer = p_dx
@@ -188,7 +188,7 @@ function ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII(this: int
         do return jm_getDiffX_1__hO__xABCustomItem(this, l_item) end
     return 0
 end
-function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
     local l_index: integer = p_index
     local l_item: integer = p_item
     local l_dx: integer = p_dx
@@ -196,7 +196,7 @@ function ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII(this: integer
         do return 0 end
     return 0
 end
-function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
     local l_index: integer = p_index
     local l_item: integer = p_item
     local l_dx: integer = p_dx
@@ -204,7 +204,7 @@ function ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII(this: integer, 
         do return ji(jm_getDiffX_1__hO__xABCustomItem(this, l_item) + ScrollCurrentSelectionForm__uget_halfBorder(this)) end
     return 0
 end
-function ScrollCurrentSelectionForm__m_getDiffX_1__pO(this: integer, p_item: integer): integer
+function ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         do return (jishr((ji(ScrollCurrentSelectionForm__uget_maxWidth(this) - jm_getMinimumWidth_0(l_item))), 1)) end
     return 0
@@ -217,7 +217,7 @@ function ScrollCurrentSelectionForm__m_getDy_0(this: integer): integer
         do return ScrollCurrentSelectionForm__uget_dy(this) end
     return 0
 end
-function ScrollCurrentSelectionForm__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         while true do
             jm_process_0(ScrollCurrentSelectionForm__uget_processor(this))
@@ -234,12 +234,12 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(this: integer, p_graphics: in
             local l_item: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N77097: boolean = true
+                local jfirst_N79920: boolean = true
                 while true do
-                    if not jfirst_N77097 then
+                    if not jfirst_N79920 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N77097 = false
+                    jfirst_N79920 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_item = jm_get_1__hI(this, l_index)
@@ -267,7 +267,7 @@ function ScrollCurrentSelectionForm__m_paint_1__pO(this: integer, p_graphics: in
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N77097::
+                ::jcl_N79920::
                 end
             end
             if jexc ~= 0 then do break end end

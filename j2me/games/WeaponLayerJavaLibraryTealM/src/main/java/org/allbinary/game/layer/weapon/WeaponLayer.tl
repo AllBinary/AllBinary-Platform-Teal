@@ -65,7 +65,7 @@ function WeaponLayer__new_8(p_name: integer, p_remoteInfo: integer, p_multiPlaye
     if jexc ~= 0 then return 0 end
     return this
 end
-function WeaponLayer__m_setCollidableInferface_1__pO(this: integer, p_collidableInferface: integer): integer
+function WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this: integer, p_collidableInferface: integer): integer
     local l_collidableInferface: integer = p_collidableInferface
         MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this, l_collidableInferface)
         if jexc ~= 0 then do return 0 end end
@@ -82,7 +82,7 @@ function WeaponLayer__m_initXYZ_3__pIII(this: integer, p_x: integer, p_y: intege
         WeaponLayer__uset_z(this, l_z)
     return 0
 end
-function WeaponLayer__m_init_5__pOIIOO(this: integer, p_sourceLayerInterface: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreable: integer): integer
+function WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(this: integer, p_sourceLayerInterface: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreable: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -124,7 +124,7 @@ function WeaponLayer__m_setGroupInterfaces_0(this: integer): integer
         end
     return 0
 end
-function WeaponLayer__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(jb(jt(jm_isExhausted_0(this)) and jt(jnot(jm_isDestroyed_0(this))))) then
             if jt(jm_isReadyForExplosion_0(this)) then
@@ -212,7 +212,7 @@ function WeaponLayer__m_getInitDamage_0(this: integer): integer
         do return WeaponLayer__uget_initDamage(this) end
     return 0
 end
-function WeaponLayer__m_setAnimationInterface_1__pO(this: integer, p_animationInterface: integer): integer
+function WeaponLayer__m_setAnimationInterface_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         WeaponLayer__uset_animationInterface(this, l_animationInterface)
     return 0
@@ -225,7 +225,7 @@ function WeaponLayer__m_getInitAnimationInterfaceP_0(this: integer): integer
         do return WeaponLayer__uget_initAnimationInterface(this) end
     return 0
 end
-function WeaponLayer__m_setInitAnimationInterfaceP_1__pO(this: integer, p_initAnimationInterface: integer): integer
+function WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation(this: integer, p_initAnimationInterface: integer): integer
     local l_initAnimationInterface: integer = p_initAnimationInterface
         WeaponLayer__uset_initAnimationInterface(this, l_initAnimationInterface)
     return 0
@@ -238,12 +238,12 @@ function WeaponLayer__m_getOwnerLayerInterface_0(this: integer): integer
         do return WeaponLayer__uget_sourceLayerInterface(this) end
     return 0
 end
-function WeaponLayer__m_setOwnerLayerInterface_1__pO(this: integer, p_sourceLayerInterface: integer): integer
+function WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this: integer, p_sourceLayerInterface: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
         WeaponLayer__uset_sourceLayerInterface(this, l_sourceLayerInterface)
     return 0
 end
-function WeaponLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function WeaponLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_viewPosition: integer = jm_getViewPosition_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -251,7 +251,7 @@ function WeaponLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WeaponLayer__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function WeaponLayer__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_viewPosition: integer = jm_getViewPosition_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -263,7 +263,7 @@ function WeaponLayer__m_getMovement_0(this: integer): integer
         do return WeaponLayer__uget_movement(this) end
     return 0
 end
-function WeaponLayer__m_setMovement_1__pO(this: integer, p_movement: integer): integer
+function WeaponLayer__m_setMovement_1__pO__xMovement(this: integer, p_movement: integer): integer
     local l_movement: integer = p_movement
         WeaponLayer__uset_movement(this, l_movement)
     return 0
@@ -281,7 +281,7 @@ function WeaponLayer__m_getMultiPlayerType_0(this: integer): integer
         do return WeaponLayer__uget_multiPlayerType(this) end
     return 0
 end
-function WeaponLayer__m_setWeaponPropertiesP_1__pO(this: integer, p_weaponProperties: integer): integer
+function WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties(this: integer, p_weaponProperties: integer): integer
     local l_weaponProperties: integer = p_weaponProperties
         WeaponLayer__uset_weaponProperties(this, l_weaponProperties)
     return 0
@@ -294,7 +294,7 @@ function WeaponLayer__m_implmentsTickableInterface_0(this: integer): integer
         do return 1 end
     return 0
 end
-function WeaponLayer__m_set_1__pO(this: integer, p_gl: integer): integer
+function WeaponLayer__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         jm_set_1__hO__xGL(WeaponLayer__uget_initAnimationInterface(this), l_gl)
         if jexc ~= 0 then do return 0 end end

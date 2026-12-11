@@ -73,7 +73,7 @@ function HorizontaRotationManeuverAI__m_transition_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HorizontaRotationManeuverAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         local l_rotationAnimationInterface: integer = (HorizontaRotationManeuverAI__uget_rotationAnimationInterface(this))
         local l_angleIncrementInfo: integer = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface))

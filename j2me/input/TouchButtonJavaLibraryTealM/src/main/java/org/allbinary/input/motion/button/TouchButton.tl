@@ -74,13 +74,13 @@ function TouchButton__new_7(p_touchButtonInput: integer, p_animationInterface: i
     if jexc ~= 0 then return 0 end
     return this
 end
-function TouchButton__m_paintHint_1__pO(this: integer, p_graphics: integer): integer
+function TouchButton__m_paintHint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_hintAnimationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_hintAnimationY(this))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TouchButton__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function TouchButton__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this))
         if jexc ~= 0 then do return 0 end end

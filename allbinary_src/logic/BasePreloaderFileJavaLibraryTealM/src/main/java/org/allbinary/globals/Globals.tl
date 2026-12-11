@@ -57,7 +57,7 @@ function Globals__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Globals__m_init_2__pOS(this: integer, p_classLoader: integer, p_pathString: integer): integer
+function Globals__m_init_2__pOS__xClassLoader_String(this: integer, p_classLoader: integer, p_pathString: integer): integer
     local l_classLoader: integer = p_classLoader
     local l_pathString: integer = p_pathString
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
@@ -78,7 +78,7 @@ function Globals__m_init_2__pOS(this: integer, p_classLoader: integer, p_pathStr
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" ClassLoader: "))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(l_classLoader)))
+        jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(l_classLoader)))
         if jexc ~= 0 then do return 0 end end
         jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings))
         if jexc ~= 0 then do return 0 end end

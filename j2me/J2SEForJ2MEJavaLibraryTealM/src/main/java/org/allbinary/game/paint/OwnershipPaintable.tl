@@ -58,7 +58,7 @@ function OwnershipPaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OwnershipPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -70,7 +70,7 @@ function OwnershipPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OwnershipPaintable__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         OwnershipPaintable__uset_basicColor(this, l_basicColor)
         OwnershipPaintable__uset_color(this, jm_intValue_0(l_basicColor))
@@ -81,7 +81,7 @@ function OwnershipPaintable__m_getBasicColorP_0(this: integer): integer
         do return OwnershipPaintable__uget_basicColor(this) end
     return 0
 end
-function OwnershipPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function OwnershipPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(OwnershipPaintable__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

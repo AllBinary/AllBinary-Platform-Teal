@@ -54,7 +54,7 @@ function DestroyableBaseBehavior__s_getInstance_0(): integer
     return 0
 end
 function DestroyableBaseBehavior__m_getName_0(this: integer): integer
-        do return jr_strOf(jr_classNameOf(this)) end
+        do return jr_strOf(Object__m_getClass_0(this)) end
     return 0
 end
 function DestroyableBaseBehavior__m_isDestroyed_0(this: integer): integer

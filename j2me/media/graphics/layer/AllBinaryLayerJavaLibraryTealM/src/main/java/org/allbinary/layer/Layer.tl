@@ -120,7 +120,7 @@ function Layer__m_isVisible_0(this: integer): integer
         do return Layer__uget_visible(this) end
     return 0
 end
-function Layer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function Layer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -148,7 +148,7 @@ function Layer__m_setLayerHeight_1__pI(this: integer, p_height: integer): intege
         Layer__uset_height(this, l_height)
     return 0
 end
-function Layer__m_toStringAppend_1__pO(this: integer, p_stringBuffer: integer): integer
+function Layer__m_toStringAppend_1__pO__xStringMaker(this: integer, p_stringBuffer: integer): integer
     local l_stringBuffer: integer = p_stringBuffer
     return 0
 end

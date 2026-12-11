@@ -68,7 +68,7 @@ end
 function Log__m_toString_0(this: integer): integer
         local l_className: integer = jgetf_EMPTY(CommonStrings__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        local l_clazz: integer = jr_classNameOf(Log__uget_anyType(this))
+        local l_clazz: integer = Object__m_getClass_0(Log__uget_anyType(this))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jm_getName_0(l_clazz) ~= 0)) then
             l_className = jm_getName_0(l_clazz)

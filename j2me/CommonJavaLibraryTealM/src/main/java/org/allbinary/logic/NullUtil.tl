@@ -37,7 +37,7 @@ end
 function NullUtil__initFields(this: integer): integer
     NullUtil__uset_NULL_OBJECT(this, Object__new_0())
     if jexc ~= 0 then return 0 end
-    NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)))
+    NullUtil__uset_NULL_CLASS(this, Object__m_getClass_0(NullUtil__uget_NULL_OBJECT(this)))
     if jexc ~= 0 then return 0 end
     NullUtil__uset_NULL_OBJECT_ARRAY(this, jr_newArray(0))
     if jexc ~= 0 then return 0 end

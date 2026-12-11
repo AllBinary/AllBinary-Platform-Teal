@@ -66,7 +66,7 @@ function HighScoreTextBox__new_9(p_highScoresFactoryInterface: integer, p_highSc
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoreTextBox__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function HighScoreTextBox__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_removeAllCommands_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -119,7 +119,7 @@ function HighScoreTextBox__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoreTextBox__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function HighScoreTextBox__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end

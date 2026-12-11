@@ -32,7 +32,7 @@ function FillAnimation__new_4(p_pixelBuffer: integer, p_width: integer, p_height
     if jexc ~= 0 then return 0 end
     return this
 end
-function FillAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function FillAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         local l_changed: integer = 0
         if jt(jb(jt(jb(jm_getBasicColorP_0(this) == 0)) or jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) ~= jm_intValue_0(l_basicColor))))) then
@@ -46,7 +46,7 @@ function FillAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: inte
         end
     return 0
 end
-function FillAnimation__m_changeBasicColor_1__pO(this: integer, p_basicColor: integer): integer
+function FillAnimation__m_changeBasicColor_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         local l_changed: integer = 0
         if jt(jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) or jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) ~= jm_intValue_0(l_basicColor))))) then
@@ -87,9 +87,9 @@ end
 function FillAnimation__m_updateModifiers_0(this: integer): integer
     return 0
 end
-function FillAnimation__m_paint_1__pO(this: integer, p_g: integer): integer
+function FillAnimation__m_paint_1__pO__xGraphics(this: integer, p_g: integer): integer
     local l_g: integer = p_g
-        jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1)
+        jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(l_g, FillAnimation__uget_pixelBuffer(this), 0, FillAnimation__uget_width(this), 0, 0, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1)
         if jexc ~= 0 then do return 0 end end
     return 0
 end

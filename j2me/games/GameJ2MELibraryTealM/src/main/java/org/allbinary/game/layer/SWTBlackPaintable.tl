@@ -42,7 +42,7 @@ function SWTBlackPaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SWTBlackPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function SWTBlackPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this))
         if jexc ~= 0 then do return 0 end end

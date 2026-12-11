@@ -54,7 +54,7 @@ function NullLayer__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function NullLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

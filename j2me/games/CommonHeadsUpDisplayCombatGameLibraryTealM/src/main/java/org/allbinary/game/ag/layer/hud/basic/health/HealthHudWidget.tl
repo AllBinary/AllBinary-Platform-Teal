@@ -72,18 +72,18 @@ function HealthHudWidget__m_update_0(this: integer): integer
         if jt(jb(HealthHudWidget__uget_xArray(this) ~= 0)) then
             do
                 local l_index: integer = 0
-                local jfirst_N70183: boolean = true
+                local jfirst_N69592: boolean = true
                 while true do
-                    if not jfirst_N70183 then
+                    if not jfirst_N69592 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70183 = false
+                    jfirst_N69592 = false
                     if not jt(jb(l_index < jr_alen(HealthHudWidget__uget_xArray(this)))) then break end
                     do
                 jr_aset(HealthHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70183::
+                ::jcl_N69592::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -114,18 +114,18 @@ function HealthHudWidget__m_onHealthChange_0(this: integer): integer
         end
     return 0
 end
-function HealthHudWidget__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function HealthHudWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71174: boolean = true
+            local jfirst_N70583: boolean = true
             while true do
-                if not jfirst_N71174 then
+                if not jfirst_N70583 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71174 = false
+                jfirst_N70583 = false
                 if not jt(jb(l_index < HealthHudWidget__uget_max(this))) then break end
                 do
             if jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this)))) then
@@ -133,13 +133,13 @@ function HealthHudWidget__m_paint_1__pO(this: integer, p_graphics: integer): int
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N71174::
+            ::jcl_N70583::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HealthHudWidget__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function HealthHudWidget__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

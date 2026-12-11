@@ -54,7 +54,7 @@ function AllBinaryCollisionManager__s_getInstance_0(): integer
         do return AllBinaryCollisionManager__sget_allBinaryCollisionManager() end
     return 0
 end
-function AllBinaryCollisionManager__m_process_3__pOOI(this: integer, p_layerManager: integer, p_collidableInterfaceCompositeInterface: integer, p_startIndex: integer): integer
+function AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(this: integer, p_layerManager: integer, p_collidableInterfaceCompositeInterface: integer, p_startIndex: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
     local l_startIndex: integer = p_startIndex
@@ -62,12 +62,12 @@ function AllBinaryCollisionManager__m_process_3__pOOI(this: integer, p_layerMana
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_startIndex + 1)
-            local jfirst_N69963: boolean = true
+            local jfirst_N71866: boolean = true
             while true do
-                if not jfirst_N69963 then
+                if not jfirst_N71866 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69963 = false
+                jfirst_N71866 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_collidableInterfaceCompositeInterface2: integer = jm_getLayerAt_1__hI(l_layerManager, l_index)
@@ -75,13 +75,13 @@ function AllBinaryCollisionManager__m_process_3__pOOI(this: integer, p_layerMana
             jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69963::
+            ::jcl_N71866::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryCollisionManager__m_collide_3__pOOO(this: integer, p_layerManager: integer, p_collidableInterfaceCompositeInterface: integer, p_collidableInterfaceCompositeInterface2: integer): integer
+function AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this: integer, p_layerManager: integer, p_collidableInterfaceCompositeInterface: integer, p_collidableInterfaceCompositeInterface2: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
     local l_collidableInterfaceCompositeInterface2: integer = p_collidableInterfaceCompositeInterface2

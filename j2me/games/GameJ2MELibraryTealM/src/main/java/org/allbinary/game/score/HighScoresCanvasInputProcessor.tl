@@ -47,7 +47,7 @@ end
 function HighScoresCanvasInputProcessor__m_close_0(this: integer): integer
     return 0
 end
-function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
         PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if jexc ~= 0 then do return 0 end end
@@ -55,7 +55,7 @@ function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
         PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if jexc ~= 0 then do return 0 end end
@@ -63,7 +63,7 @@ function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
         PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
         if jexc ~= 0 then do return 0 end end
@@ -71,7 +71,7 @@ function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresCanvasInputProcessor__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

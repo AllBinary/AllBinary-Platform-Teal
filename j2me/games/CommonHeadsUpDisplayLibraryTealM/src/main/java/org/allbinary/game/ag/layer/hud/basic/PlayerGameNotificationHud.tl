@@ -77,7 +77,7 @@ function PlayerGameNotificationHud__new_4(p_location: integer, p_direction: inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function PlayerGameNotificationHud__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         while true do
             GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
@@ -117,7 +117,7 @@ function PlayerGameNotificationHud__m_getPoint_2__pII(this: integer, p_x: intege
         do return PlayerGameNotificationHud__uget_point(this) end
     return 0
 end
-function PlayerGameNotificationHud__m_add_4__pSOOO(this: integer, p_string: integer, p_seconds: integer, p_basicColor: integer, p_permanent: integer): integer
+function PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this: integer, p_string: integer, p_seconds: integer, p_basicColor: integer, p_permanent: integer): integer
     local l_string: integer = p_string
     local l_seconds: integer = p_seconds
     local l_basicColor: integer = p_basicColor
@@ -218,7 +218,7 @@ function PlayerGameNotificationHud__m_clear_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PlayerGameNotificationHud__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function PlayerGameNotificationHud__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

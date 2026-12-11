@@ -54,7 +54,7 @@ function DamageableBaseBehavior__s_getInstance_0(): integer
     return 0
 end
 function DamageableBaseBehavior__m_getName_0(this: integer): integer
-        do return jr_strOf(jr_classNameOf(this)) end
+        do return jr_strOf(Object__m_getClass_0(this)) end
     return 0
 end
 function DamageableBaseBehavior__m_damage_2__pII(this: integer, p_damage: integer, p_damageType: integer): integer

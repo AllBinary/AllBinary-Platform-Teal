@@ -57,7 +57,7 @@ function StraightMultiProjectileWeaponPart__new_7(p_animationInterface: integer,
     if jexc ~= 0 then return 0 end
     return this
 end
-function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreableInterface: integer): integer
+function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreableInterface: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -81,12 +81,12 @@ function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: integ
         local l_next: integer = ji(0 - l_halfWidth)
         do
             local l_index: integer = 0
-            local jfirst_N74354: boolean = true
+            local jfirst_N75768: boolean = true
             while true do
-                if not jfirst_N74354 then
+                if not jfirst_N75768 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74354 = false
+                jfirst_N75768 = false
                 if not jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this))) then break end
                 do
             l_sine = (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)))
@@ -97,11 +97,11 @@ function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this: integ
             l_beamY = ji(0 - ji((jldiv(l_cosine, jgetf_SCALE(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this))))))
             l_weaponLayer = jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(StraightMultiProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, ji(l_x + l_beamX), ji(l_y + l_beamY), 0, l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface)
             if jexc ~= 0 then do break end end
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if jexc ~= 0 then do break end end
             l_next = ji(l_next + l_increment)
                 end
-            ::jcl_N74354::
+            ::jcl_N75768::
             end
         end
         if jexc ~= 0 then do return 0 end end

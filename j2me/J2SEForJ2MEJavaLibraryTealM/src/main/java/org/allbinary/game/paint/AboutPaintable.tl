@@ -64,7 +64,7 @@ function AboutPaintable__new_2(p_info: integer, p_developers: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AboutPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function AboutPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -75,36 +75,36 @@ function AboutPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: in
         local l_infoSize: integer = jr_alen(AboutPaintable__uget_info(this))
         do
             local l_index: integer = 0
-            local jfirst_N70383: boolean = true
+            local jfirst_N69576: boolean = true
             while true do
-                if not jfirst_N70383 then
+                if not jfirst_N69576 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70383 = false
+                jfirst_N69576 = false
                 if not jt(jb(l_index < l_infoSize)) then break end
                 do
             jr_aset(AboutPaintable__uget_infoBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_info(this), l_index)), 1)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70383::
+            ::jcl_N69576::
             end
         end
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(AboutPaintable__uget_developers(this))
         do
             local l_index: integer = 0
-            local jfirst_N70593: boolean = true
+            local jfirst_N69786: boolean = true
             while true do
-                if not jfirst_N70593 then
+                if not jfirst_N69786 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70593 = false
+                jfirst_N69786 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(AboutPaintable__uget_developersBeginWidth(this), l_index, (jishr(jm_stringWidth_1__hS(l_font, jr_aget(AboutPaintable__uget_developers(this), l_index)), 1)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70593::
+            ::jcl_N69786::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -116,7 +116,7 @@ function AboutPaintable__m_getPaintableArrayInstance_0(this: integer): integer
         do return AboutPaintable__uget_paintableArray(this) end
     return 0
 end
-function AboutPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function AboutPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -127,36 +127,36 @@ function AboutPaintable__m_paint_1__pO(this: integer, p_graphics: integer): inte
         local l_infoSize: integer = jr_alen(AboutPaintable__uget_info(this))
         do
             local l_index: integer = 0
-            local jfirst_N71124: boolean = true
+            local jfirst_N70317: boolean = true
             while true do
-                if not jfirst_N71124 then
+                if not jfirst_N70317 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71124 = false
+                jfirst_N70317 = false
                 if not jt(jb(l_index < l_infoSize)) then break end
                 do
             jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_info(this), l_index), ji(l_halfWidth - jr_aget(AboutPaintable__uget_infoBeginWidth(this), l_index)), ji((ji(4 + l_index)) * AboutPaintable__uget_charHeight(this)), AboutPaintable__uget_anchor(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71124::
+            ::jcl_N70317::
             end
         end
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(AboutPaintable__uget_developers(this))
         do
             local l_index: integer = 0
-            local jfirst_N71377: boolean = true
+            local jfirst_N70570: boolean = true
             while true do
-                if not jfirst_N71377 then
+                if not jfirst_N70570 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71377 = false
+                jfirst_N70570 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_drawString_4__hSIII(l_graphics, jr_aget(AboutPaintable__uget_developers(this), l_index), ji(l_halfWidth - jr_aget(AboutPaintable__uget_developersBeginWidth(this), l_index)), ji((ji(ji(5 + l_infoSize) + l_index)) * AboutPaintable__uget_charHeight(this)), AboutPaintable__uget_anchor(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71377::
+            ::jcl_N70570::
             end
         end
         if jexc ~= 0 then do return 0 end end

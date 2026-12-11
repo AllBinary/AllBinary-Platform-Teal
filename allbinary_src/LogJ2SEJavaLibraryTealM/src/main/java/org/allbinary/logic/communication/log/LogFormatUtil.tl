@@ -81,14 +81,14 @@ function LogFormatUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LogFormatUtil__m_get_4__pSSSO(this: integer, p_className: integer, p_functionName: integer, p_specialMessage: integer, p_exception: integer): integer
+function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this: integer, p_className: integer, p_functionName: integer, p_specialMessage: integer, p_exception: integer): integer
     local l_className: integer = p_className
     local l_functionName: integer = p_functionName
     local l_specialMessage: integer = p_specialMessage
     local l_exception: integer = p_exception
         local l_stringBuffer: integer = jm_getF_2__hSS(this, l_className, l_functionName)
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)))
+        jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this))
         if jexc ~= 0 then do return 0 end end
@@ -134,7 +134,7 @@ function LogFormatUtil__m_getF_2__pSS(this: integer, p_className: integer, p_fun
         do return l_stringBuffer end
     return 0
 end
-function LogFormatUtil__m_getO_1__pO(this: integer, p_exception: integer): integer
+function LogFormatUtil__m_getO_1__pO__xAny(this: integer, p_exception: integer): integer
     local l_exception: integer = p_exception
         if jt(jb(l_exception ~= jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))) then
             local l_stringBuffer: integer = StringMaker__new_0()

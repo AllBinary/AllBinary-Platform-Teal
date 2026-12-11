@@ -49,7 +49,7 @@ function HackRotationSpriteIndexedAnimation__m_getAnimationSize_0(this: integer)
         do return jm_getSize_0(this) end
     return 0
 end
-function HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: integer, p_g: integer, p_frame: integer, p_x: integer, p_y: integer): integer
+function HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this: integer, p_g: integer, p_frame: integer, p_x: integer, p_y: integer): integer
     local l_g: integer = p_g
     local l_frame: integer = p_frame
     local l_x: integer = p_x
@@ -60,7 +60,7 @@ function HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this: integer, p_g: integer, p_x: integer, p_y: integer): integer
+function HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_g: integer, p_x: integer, p_y: integer): integer
     local l_g: integer = p_g
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -70,7 +70,7 @@ function HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII(this: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HackRotationSpriteIndexedAnimation__m_paint_1__pO(this: integer, p_g: integer): integer
+function HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics(this: integer, p_g: integer): integer
     local l_g: integer = p_g
         jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g)
         if jexc ~= 0 then do return 0 end end
@@ -100,7 +100,7 @@ function HackRotationSpriteIndexedAnimation__m_getFrame_0(this: integer): intege
         do return jm_getFrame_0(HackRotationSpriteIndexedAnimation__uget_sprite(this)) end
     return 0
 end
-function HackRotationSpriteIndexedAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end

@@ -62,7 +62,7 @@ function PressStartMenuPaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PressStartMenuPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -74,7 +74,7 @@ function PressStartMenuPaintable__m_updateMeasurement_1__pO(this: integer, p_gra
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PressStartMenuPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function PressStartMenuPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         if jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this))) then
             if jt(jm_isFlash_0(this)) then

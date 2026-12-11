@@ -58,7 +58,7 @@ function NumberStringHud__new_6(p_prependString: integer, p_max: integer, p_loca
     if jexc ~= 0 then return 0 end
     return this
 end
-function NumberStringHud__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function NumberStringHud__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -96,13 +96,13 @@ function NumberStringHud__m_reduce_1__pI(this: integer, p_value: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NumberStringHud__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function NumberStringHud__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NumberStringHud__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -114,13 +114,13 @@ function NumberStringHud__m_paintXY_3__pOII(this: integer, p_graphics: integer, 
         local l_len2: integer = NumberStringHud__uget_valueTotalDigits(this)
         jm_setBasicColorP_2__hOU(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
         if jexc ~= 0 then do return 0 end end
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
         if jexc ~= 0 then do return 0 end end
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, ji(l_x - NumberStringHud__uget_offset(this)), l_y, 0)
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_len2, ji(l_x - NumberStringHud__uget_offset(this)), l_y, 0)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NumberStringHud__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function NumberStringHud__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

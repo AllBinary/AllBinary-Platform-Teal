@@ -66,7 +66,7 @@ function RegistrationConfiguration__m_write_0(this: integer): integer
     return 0
 end
 function RegistrationConfiguration__m_toString_0(this: integer): integer
-        do return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jr_strOf(jm_getRegistrationCode_0(this)))) end
+        do return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jm_getRegistrationCode_0(this))) end
     return 0
 end
 function RegistrationConfiguration__m_setRegistrationCode_1__pS(this: integer, p_registrationCode: integer): integer

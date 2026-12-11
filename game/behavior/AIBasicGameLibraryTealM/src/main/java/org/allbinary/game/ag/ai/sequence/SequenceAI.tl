@@ -53,7 +53,7 @@ function SequenceAI__new_3(p_artificialIntelligenceInterfaceArray: integer, p_ow
     if jexc ~= 0 then return 0 end
     return this
 end
-function SequenceAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager)
         if jexc ~= 0 then do return 0 end end

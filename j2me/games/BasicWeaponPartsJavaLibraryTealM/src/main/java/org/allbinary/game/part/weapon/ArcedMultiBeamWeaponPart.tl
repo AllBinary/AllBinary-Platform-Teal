@@ -50,7 +50,7 @@ function ArcedMultiBeamWeaponPart__new_7(p_animationInterface: integer, p_source
     if jexc ~= 0 then return 0 end
     return this
 end
-function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreableInterface: integer): integer
+function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreableInterface: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -62,21 +62,21 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this: integer, p_all
         local l_weaponLayer: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N73847: boolean = true
+            local jfirst_N75261: boolean = true
             while true do
-                if not jfirst_N73847 then
+                if not jfirst_N75261 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73847 = false
+                jfirst_N75261 = false
                 if not jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this))) then break end
                 do
             l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji(l_minAngle + l_increment)), l_otherAngle, l_weaponProperties, l_scoreableInterface)
             if jexc ~= 0 then do break end end
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if jexc ~= 0 then do break end end
             l_next = ji(l_next + l_increment)
                 end
-            ::jcl_N73847::
+            ::jcl_N75261::
             end
         end
         if jexc ~= 0 then do return 0 end end

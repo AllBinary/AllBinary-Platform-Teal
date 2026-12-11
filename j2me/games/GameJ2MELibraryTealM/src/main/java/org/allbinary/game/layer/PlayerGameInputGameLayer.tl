@@ -53,11 +53,11 @@ end
 function PlayerGameInputGameLayer__m_initInputProcessors_0(this: integer): integer
     return 0
 end
-function PlayerGameInputGameLayer__m_processInput_1__pO(this: integer, p_myManager: integer): integer
+function PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_myManager: integer): integer
     local l_myManager: integer = p_myManager
     return 0
 end
-function PlayerGameInputGameLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function PlayerGameInputGameLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

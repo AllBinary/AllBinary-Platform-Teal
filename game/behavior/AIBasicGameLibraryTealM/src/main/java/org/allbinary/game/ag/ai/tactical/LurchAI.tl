@@ -43,7 +43,7 @@ function LurchAI__new_2(p_ownerLayerInterface: integer, p_gameInput: integer): i
     if jexc ~= 0 then return 0 end
     return this
 end
-function LurchAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function LurchAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(jb(LurchAI__uget_currentSpeed(this) == (-1))) then
             LurchAI__uset_currentSpeed(this, 5)

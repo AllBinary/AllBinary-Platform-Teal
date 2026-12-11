@@ -42,13 +42,13 @@ function ArrayUtil__s_getInstance_0(): integer
         do return ArrayUtil__sget_instance() end
     return 0
 end
-function ArrayUtil__m_copyOf_2__pAI(this: integer, p_original: integer, p_newLength: integer): integer
+function ArrayUtil__m_copyOf_2__pAI__xAnyA_int(this: integer, p_original: integer, p_newLength: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
-        do return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original)) end
+        do return jm_copyOfType_3__hAIU(this, l_original, l_newLength, Object__m_getClass_0(l_original)) end
     return 0
 end
-function ArrayUtil__m_copyOfType_3__pAIO(this: integer, p_original: integer, p_newLength: integer, p_newType: integer): integer
+function ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(this: integer, p_original: integer, p_newLength: integer, p_newType: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
     local l_newType: integer = p_newType
@@ -59,7 +59,7 @@ function ArrayUtil__m_copyOfType_3__pAIO(this: integer, p_original: integer, p_n
         do return l_copy end
     return 0
 end
-function ArrayUtil__m_copyOfbyte_2__pAI(this: integer, p_original: integer, p_newLength: integer): integer
+function ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(this: integer, p_original: integer, p_newLength: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
         local l_copy: integer = jr_newArray(l_newLength)
@@ -69,7 +69,7 @@ function ArrayUtil__m_copyOfbyte_2__pAI(this: integer, p_original: integer, p_ne
         do return l_copy end
     return 0
 end
-function ArrayUtil__m_copyOfshort_2__pAI(this: integer, p_original: integer, p_newLength: integer): integer
+function ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(this: integer, p_original: integer, p_newLength: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
         local l_copy: integer = jr_newArray(l_newLength)
@@ -79,7 +79,7 @@ function ArrayUtil__m_copyOfshort_2__pAI(this: integer, p_original: integer, p_n
         do return l_copy end
     return 0
 end
-function ArrayUtil__m_copyOfint_2__pAI(this: integer, p_original: integer, p_newLength: integer): integer
+function ArrayUtil__m_copyOfint_2__pAI__xintA_int(this: integer, p_original: integer, p_newLength: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
         local l_copy: integer = jr_newArray(l_newLength)
@@ -89,7 +89,7 @@ function ArrayUtil__m_copyOfint_2__pAI(this: integer, p_original: integer, p_new
         do return l_copy end
     return 0
 end
-function ArrayUtil__m_copyOflong_2__pAI(this: integer, p_original: integer, p_newLength: integer): integer
+function ArrayUtil__m_copyOflong_2__pAI__xlongA_int(this: integer, p_original: integer, p_newLength: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
         local l_copy: integer = jr_newArray(l_newLength)
@@ -99,7 +99,7 @@ function ArrayUtil__m_copyOflong_2__pAI(this: integer, p_original: integer, p_ne
         do return l_copy end
     return 0
 end
-function ArrayUtil__m_copyOfchar_2__pAI(this: integer, p_original: integer, p_newLength: integer): integer
+function ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(this: integer, p_original: integer, p_newLength: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
         local l_copy: integer = jr_newArray(l_newLength)
@@ -109,7 +109,7 @@ function ArrayUtil__m_copyOfchar_2__pAI(this: integer, p_original: integer, p_ne
         do return l_copy end
     return 0
 end
-function ArrayUtil__m_copyOffloat_2__pAI(this: integer, p_original: integer, p_newLength: integer): integer
+function ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(this: integer, p_original: integer, p_newLength: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
         local l_copy: integer = jr_newArray(l_newLength)
@@ -119,7 +119,7 @@ function ArrayUtil__m_copyOffloat_2__pAI(this: integer, p_original: integer, p_n
         do return l_copy end
     return 0
 end
-function ArrayUtil__m_copyOfdouble_2__pAI(this: integer, p_original: integer, p_newLength: integer): integer
+function ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(this: integer, p_original: integer, p_newLength: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
         local l_copy: integer = jr_newArray(l_newLength)
@@ -129,7 +129,7 @@ function ArrayUtil__m_copyOfdouble_2__pAI(this: integer, p_original: integer, p_
         do return l_copy end
     return 0
 end
-function ArrayUtil__m_copyOfboolean_2__pAI(this: integer, p_original: integer, p_newLength: integer): integer
+function ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(this: integer, p_original: integer, p_newLength: integer): integer
     local l_original: integer = p_original
     local l_newLength: integer = p_newLength
         local l_copy: integer = jr_newArray(l_newLength)
@@ -139,19 +139,19 @@ function ArrayUtil__m_copyOfboolean_2__pAI(this: integer, p_original: integer, p
         do return l_copy end
     return 0
 end
-function ArrayUtil__m_reverse_1__pA(this: integer, p_intArray: integer): integer
+function ArrayUtil__m_reverse_1__pA__xintA(this: integer, p_intArray: integer): integer
     local l_intArray: integer = p_intArray
         local l_length: integer = ji(jr_alen(l_intArray) - 1)
         local l_temp: integer = 0
         local l_size: integer = jidiv(l_length, 2)
         do
             local l_index: integer = 0
-            local jfirst_N70021: boolean = true
+            local jfirst_N69027: boolean = true
             while true do
-                if not jfirst_N70021 then
+                if not jfirst_N69027 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70021 = false
+                jfirst_N69027 = false
                 if not jt(jb(l_index <= l_size)) then break end
                 do
             l_temp = jr_aget(l_intArray, l_index)
@@ -161,13 +161,13 @@ function ArrayUtil__m_reverse_1__pA(this: integer, p_intArray: integer): integer
             jr_aset(l_intArray, ji(l_length - l_index), l_temp)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70021::
+            ::jcl_N69027::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ArrayUtil__m_flip_3__pAII(this: integer, p_intArray: integer, p_width: integer, p_height: integer): integer
+function ArrayUtil__m_flip_3__pAII__xintA_int_int(this: integer, p_intArray: integer, p_width: integer, p_height: integer): integer
     local l_intArray: integer = p_intArray
     local l_width: integer = p_width
     local l_height: integer = p_height
@@ -177,22 +177,22 @@ function ArrayUtil__m_flip_3__pAII(this: integer, p_intArray: integer, p_width: 
         local l_rowIndex: integer = 0
         do
             local l_y: integer = 0
-            local jfirst_N70424: boolean = true
+            local jfirst_N69430: boolean = true
             while true do
-                if not jfirst_N70424 then
+                if not jfirst_N69430 then
                     l_y = ji(l_y + 1)
                 end
-                jfirst_N70424 = false
+                jfirst_N69430 = false
                 if not jt(jb(l_y <= jidiv(l_length, 2))) then break end
                 do
             do
                 local l_x: integer = 0
-                local jfirst_N70432: boolean = true
+                local jfirst_N69438: boolean = true
                 while true do
-                    if not jfirst_N70432 then
+                    if not jfirst_N69438 then
                         l_x = ji(l_x + 1)
                     end
-                    jfirst_N70432 = false
+                    jfirst_N69438 = false
                     if not jt(jb(l_x < l_width)) then break end
                     do
                 l_rowIndex = (ji((ji(l_length - l_y)) * l_width))
@@ -204,18 +204,18 @@ function ArrayUtil__m_flip_3__pAII(this: integer, p_intArray: integer, p_width: 
                 jr_aset(l_intArray, ji(l_rowIndex + l_x), l_temp)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70432::
+                ::jcl_N69438::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70424::
+            ::jcl_N69430::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: integer, p_twoDimensionalIntArray: integer): integer
+function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this: integer, p_twoDimensionalIntArray: integer): integer
     local l_twoDimensionalIntArray: integer = p_twoDimensionalIntArray
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -226,24 +226,24 @@ function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: integer, p_twoD
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71144: boolean = true
+            local jfirst_N70150: boolean = true
             while true do
-                if not jfirst_N71144 then
+                if not jfirst_N70150 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71144 = false
+                jfirst_N70150 = false
                 if not jt(jb(l_index < l_endIndex)) then break end
                 do
             jm_append_1__hS(l_stringBuffer, jgetf_BRACE_OPEN(l_commonSeps))
             if jexc ~= 0 then do break end end
             do
                 local l_index2: integer = 0
-                local jfirst_N71191: boolean = true
+                local jfirst_N70197: boolean = true
                 while true do
-                    if not jfirst_N71191 then
+                    if not jfirst_N70197 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N71191 = false
+                    jfirst_N70197 = false
                     if not jt(jb(l_index2 < l_endIndex2)) then break end
                     do
                 jm_appendint_1__hU(l_stringBuffer, ji(jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2)))
@@ -251,7 +251,7 @@ function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: integer, p_twoD
                 jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71191::
+                ::jcl_N70197::
                 end
             end
             if jexc ~= 0 then do break end end
@@ -260,14 +260,14 @@ function ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: integer, p_twoD
             jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71144::
+            ::jcl_N70150::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return jm_toString_0(l_stringBuffer) end
     return 0
 end
-function ArrayUtil__m_toStringFromObjectArray_1__pA(this: integer, p_objectArray: integer): integer
+function ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this: integer, p_objectArray: integer): integer
     local l_objectArray: integer = p_objectArray
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -275,12 +275,12 @@ function ArrayUtil__m_toStringFromObjectArray_1__pA(this: integer, p_objectArray
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71693: boolean = true
+            local jfirst_N70699: boolean = true
             while true do
-                if not jfirst_N71693 then
+                if not jfirst_N70699 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71693 = false
+                jfirst_N70699 = false
                 if not jt(jb(l_index < jr_alen(l_objectArray))) then break end
                 do
             jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jr_aget(l_objectArray, l_index)))
@@ -288,14 +288,14 @@ function ArrayUtil__m_toStringFromObjectArray_1__pA(this: integer, p_objectArray
             jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71693::
+            ::jcl_N70699::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return jm_toString_0(l_stringBuffer) end
     return 0
 end
-function ArrayUtil__m_toStringFromByteArray_1__pA(this: integer, p_byteArray: integer): integer
+function ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this: integer, p_byteArray: integer): integer
     local l_byteArray: integer = p_byteArray
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -303,12 +303,12 @@ function ArrayUtil__m_toStringFromByteArray_1__pA(this: integer, p_byteArray: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N72073: boolean = true
+            local jfirst_N71079: boolean = true
             while true do
-                if not jfirst_N72073 then
+                if not jfirst_N71079 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72073 = false
+                jfirst_N71079 = false
                 if not jt(jb(l_index < jr_alen(l_byteArray))) then break end
                 do
             jm_appendbyte_1__hI(l_stringBuffer, jr_aget(l_byteArray, l_index))
@@ -316,7 +316,7 @@ function ArrayUtil__m_toStringFromByteArray_1__pA(this: integer, p_byteArray: in
             jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72073::
+            ::jcl_N71079::
             end
         end
         if jexc ~= 0 then do return 0 end end

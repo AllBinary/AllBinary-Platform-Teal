@@ -43,7 +43,7 @@ function NullDisplayable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullDisplayable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function NullDisplayable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this))
         if jexc ~= 0 then do return 0 end end

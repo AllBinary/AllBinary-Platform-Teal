@@ -54,7 +54,7 @@ function DropLayerProcessor__s_getInstance_0(): integer
         do return DropLayerProcessor__sget_LAYER_PROCESSOR() end
     return 0
 end
-function DropLayerProcessor__m_process_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         local l_list: integer = jm_getList_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -64,12 +64,12 @@ function DropLayerProcessor__m_process_1__pO(this: integer, p_allBinaryLayerMana
         local l_dropLayerInterface: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N70131: boolean = true
+            local jfirst_N72019: boolean = true
             while true do
-                if not jfirst_N70131 then
+                if not jfirst_N72019 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70131 = false
+                jfirst_N72019 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_layerInterface = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -77,10 +77,10 @@ function DropLayerProcessor__m_process_1__pO(this: integer, p_allBinaryLayerMana
             l_dropLayerInterface = l_layerInterface
             l_layerInterface = jm_getDroppedLayer_0(l_dropLayerInterface)
             if jexc ~= 0 then do break end end
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface))
+            jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70131::
+            ::jcl_N72019::
             end
         end
         if jexc ~= 0 then do return 0 end end

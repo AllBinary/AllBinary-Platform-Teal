@@ -23,7 +23,7 @@ function CollisionProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollisionProcessor__m_isCollision_2__pOO(this: integer, p_myLayer: integer, p_myLayer2: integer): integer
+function CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: integer, p_myLayer: integer, p_myLayer2: integer): integer
     local l_myLayer: integer = p_myLayer
     local l_myLayer2: integer = p_myLayer2
         do return 0 end

@@ -66,7 +66,7 @@ function LayerCollisionUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LayerCollisionUtil__m_isCollision_2__pOO(this: integer, p_myLayer: integer, p_myLayer2: integer): integer
+function LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: integer, p_myLayer: integer, p_myLayer2: integer): integer
     local l_myLayer: integer = p_myLayer
     local l_myLayer2: integer = p_myLayer2
         do return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2) end

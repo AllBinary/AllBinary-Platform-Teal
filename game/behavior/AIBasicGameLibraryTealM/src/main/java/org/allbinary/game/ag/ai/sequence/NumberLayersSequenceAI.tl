@@ -44,7 +44,7 @@ function NumberLayersSequenceAI__new_4(p_numberOfEnemiesLeft: integer, p_artific
     if jexc ~= 0 then return 0 end
     return this
 end
-function NumberLayersSequenceAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(jb(jm_getIndex_0(this) == 0)) then
             if jt(jb(jm_getSize_0(l_allBinaryLayerManager) < NumberLayersSequenceAI__uget_numberOfLayersLeft(this))) then

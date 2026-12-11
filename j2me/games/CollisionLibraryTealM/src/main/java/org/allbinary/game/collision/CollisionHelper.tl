@@ -41,7 +41,7 @@ function CollisionHelper__new_1(p_sourceLayerInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollisionHelper__m_isCollidable_1__pO(this: integer, p_layerInterface: integer): integer
+function CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         do return 1 end
     return 0
@@ -50,7 +50,7 @@ function CollisionHelper__m_getOwnerLayerInterface_0(this: integer): integer
         do return CollisionHelper__uget_sourceLayerInterface(this) end
     return 0
 end
-function CollisionHelper__m_setOwnerLayerInterface_1__pO(this: integer, p_sourceLayerInterface: integer): integer
+function CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this: integer, p_sourceLayerInterface: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
         CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface)
     return 0

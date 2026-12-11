@@ -42,7 +42,7 @@ function CommandCurrentSelectionForm__init_6(this: integer, p_title: integer, p_
         CommandCurrentSelectionForm__initFields(this)
         jm_initAnimations_0(this)
         if jexc ~= 0 then do return 0 end end
-        jm_addAll_1__hA(this, l_items)
+        jm_addAll_1__hA__xABCustomItemA(this, l_items)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -53,7 +53,7 @@ function CommandCurrentSelectionForm__new_6(p_title: integer, p_items: integer, 
     if jexc ~= 0 then return 0 end
     return this
 end
-function CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -66,53 +66,53 @@ function CommandCurrentSelectionForm__m_initAnimations_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-            local jfirst_N75324: boolean = true
+            local jfirst_N78154: boolean = true
             while true do
-                jfirst_N75324 = false
+                jfirst_N78154 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, l_nullAnimation)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75324::
+            ::jcl_N78154::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-            local jfirst_N75438: boolean = true
+            local jfirst_N78268: boolean = true
             while true do
-                jfirst_N75438 = false
+                jfirst_N78268 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, l_nullAnimation)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75438::
+            ::jcl_N78268::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CommandCurrentSelectionForm__m_addAll_1__pA(this: integer, p_items: integer): integer
+function CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this: integer, p_items: integer): integer
     local l_items: integer = p_items
         do
             local l_index: integer = jr_alen(l_items)
-            local jfirst_N75577: boolean = true
+            local jfirst_N78407: boolean = true
             while true do
-                jfirst_N75577 = false
+                jfirst_N78407 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_addAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75577::
+            ::jcl_N78407::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CommandCurrentSelectionForm__m_addAt_2__pIO(this: integer, p_index: integer, p_item: integer): integer
+function CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this: integer, p_index: integer, p_item: integer): integer
     local l_index: integer = p_index
     local l_item: integer = p_item
         local l_basicColorFactory: integer = BasicColorFactory__s_getInstance_0()
@@ -144,14 +144,14 @@ function CommandCurrentSelectionForm__m_addAt_2__pIO(this: integer, p_index: int
         end
     return 0
 end
-function CommandCurrentSelectionForm__m_updateAll_2__pOA(this: integer, p_graphics: integer, p_items: integer): integer
+function CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(this: integer, p_graphics: integer, p_items: integer): integer
     local l_graphics: integer = p_graphics
     local l_items: integer = p_items
         do
             local l_index: integer = jr_alen(l_items)
-            local jfirst_N76762: boolean = true
+            local jfirst_N79592: boolean = true
             while true do
-                jfirst_N76762 = false
+                jfirst_N79592 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
@@ -159,13 +159,13 @@ function CommandCurrentSelectionForm__m_updateAll_2__pOA(this: integer, p_graphi
             jm_updateAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N76762::
+            ::jcl_N79592::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CommandCurrentSelectionForm__m_updateAt_2__pIO(this: integer, p_index: integer, p_item: integer): integer
+function CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(this: integer, p_index: integer, p_item: integer): integer
     local l_index: integer = p_index
     local l_item: integer = p_item
         local l_basicColorFactory: integer = BasicColorFactory__s_getInstance_0()
@@ -245,7 +245,7 @@ function CommandCurrentSelectionForm__m_getSelectedCommand_0(this: integer): int
         do return jm_getCommand_0(l_commandTextItem) end
     return 0
 end
-function CommandCurrentSelectionForm__m_append_1__pO(this: integer, p_item: integer): integer
+function CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         local l_result: integer = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item)
         if jexc ~= 0 then do return 0 end end
@@ -267,21 +267,21 @@ function CommandCurrentSelectionForm__m_deleteAll_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CommandCurrentSelectionForm__m_insert_2__pIO(this: integer, p_itemNum: integer, p_item: integer): integer
+function CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem(this: integer, p_itemNum: integer, p_item: integer): integer
     local l_itemNum: integer = p_itemNum
     local l_item: integer = p_item
         ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CommandCurrentSelectionForm__m_set_2__pIO(this: integer, p_itemNum: integer, p_item: integer): integer
+function CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem(this: integer, p_itemNum: integer, p_item: integer): integer
     local l_itemNum: integer = p_itemNum
     local l_item: integer = p_item
         ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CommandCurrentSelectionForm__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function CommandCurrentSelectionForm__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -289,7 +289,7 @@ function CommandCurrentSelectionForm__m_paint_1__pO(this: integer, p_graphics: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
+function CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item
@@ -300,7 +300,7 @@ function CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this: integer, p_gra
         do return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y) end
     return 0
 end
-function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
+function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item

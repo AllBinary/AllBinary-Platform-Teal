@@ -58,13 +58,13 @@ function GameNotificationHud__new_4(p_location: integer, p_direction: integer, p
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameNotificationHud__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameNotificationHud__m_onGameNotificationEvent_1__pO(this: integer, p_gameNotificationEvent: integer): integer
+function GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent(this: integer, p_gameNotificationEvent: integer): integer
     local l_gameNotificationEvent: integer = p_gameNotificationEvent
         if jt(jb(GameNotificationHud__uget_lastGameNotificationEvent(this) ~= l_gameNotificationEvent)) then
             GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent)
@@ -75,7 +75,7 @@ function GameNotificationHud__m_onGameNotificationEvent_1__pO(this: integer, p_g
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameNotificationHud__m_add_4__pSOOO(this: integer, p_string: integer, p_seconds: integer, p_basicColor: integer, p_permanent: integer): integer
+function GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this: integer, p_string: integer, p_seconds: integer, p_basicColor: integer, p_permanent: integer): integer
     local l_string: integer = p_string
     local l_seconds: integer = p_seconds
     local l_basicColor: integer = p_basicColor
@@ -85,7 +85,7 @@ end
 function GameNotificationHud__m_processTick_0(this: integer): integer
     return 0
 end
-function GameNotificationHud__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function GameNotificationHud__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

@@ -64,7 +64,7 @@ end
 function TestingInputSingleton__m_initInputProcessors_0(this: integer): integer
     return 0
 end
-function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this: integer, p_aTestInputInterface: integer): integer
+function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface(this: integer, p_aTestInputInterface: integer): integer
     local l_aTestInputInterface: integer = p_aTestInputInterface
         local l_testInputInterface: integer = l_aTestInputInterface
         TestingInputSingleton__uset_testInputPaintable(this, l_testInputInterface)
@@ -84,7 +84,7 @@ function TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TestingInputSingleton__m_processInputList_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_list: integer): integer
+function TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(this: integer, p_allbinaryLayerManager: integer, p_list: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_list: integer = p_list
         local l_key: integer = 0
@@ -93,12 +93,12 @@ function TestingInputSingleton__m_processInputList_2__pOO(this: integer, p_allbi
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N79115: boolean = true
+            local jfirst_N84374: boolean = true
             while true do
-                if not jfirst_N79115 then
+                if not jfirst_N84374 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N79115 = false
+                jfirst_N84374 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameKeyEvent = (jr_aget(jgetf_objectArray(l_list), l_index))
@@ -108,13 +108,13 @@ function TestingInputSingleton__m_processInputList_2__pOO(this: integer, p_allbi
             jm_processEvent_2__hOU(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE())
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N79115::
+            ::jcl_N84374::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TestingInputSingleton__m_processInput_1__pO(this: integer, p_allbinaryLayerManager: integer): integer
+function TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_allbinaryLayerManager: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
         jm_processInputList_2__hOU(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -122,7 +122,7 @@ function TestingInputSingleton__m_processInput_1__pO(this: integer, p_allbinaryL
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TestingInputSingleton__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function TestingInputSingleton__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -151,7 +151,7 @@ function TestingInputSingleton_1__new_2(p_jouter: integer, p_c_testInputInterfac
     if jexc ~= 0 then return 0 end
     return this
 end
-function TestingInputSingleton_1__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
                 jm_up_0(TestingInputSingleton_1__uget_c_testInputInterface(this))
@@ -177,7 +177,7 @@ function TestingInputSingleton_2__new_2(p_jouter: integer, p_c_testInputInterfac
     if jexc ~= 0 then return 0 end
     return this
 end
-function TestingInputSingleton_2__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
                 jm_down_0(TestingInputSingleton_2__uget_c_testInputInterface(this))
@@ -203,7 +203,7 @@ function TestingInputSingleton_3__new_2(p_jouter: integer, p_c_testInputInterfac
     if jexc ~= 0 then return 0 end
     return this
 end
-function TestingInputSingleton_3__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
                 jm_left_0(TestingInputSingleton_3__uget_c_testInputInterface(this))
@@ -229,7 +229,7 @@ function TestingInputSingleton_4__new_2(p_jouter: integer, p_c_testInputInterfac
     if jexc ~= 0 then return 0 end
     return this
 end
-function TestingInputSingleton_4__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
                 jm_right_0(TestingInputSingleton_4__uget_c_testInputInterface(this))
@@ -255,7 +255,7 @@ function TestingInputSingleton_5__new_2(p_jouter: integer, p_c_testInputInterfac
     if jexc ~= 0 then return 0 end
     return this
 end
-function TestingInputSingleton_5__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
                 jm_strafeLeft_0(TestingInputSingleton_5__uget_c_testInputInterface(this))
@@ -281,7 +281,7 @@ function TestingInputSingleton_6__new_2(p_jouter: integer, p_c_testInputInterfac
     if jexc ~= 0 then return 0 end
     return this
 end
-function TestingInputSingleton_6__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
                 jm_strafeRight_0(TestingInputSingleton_6__uget_c_testInputInterface(this))

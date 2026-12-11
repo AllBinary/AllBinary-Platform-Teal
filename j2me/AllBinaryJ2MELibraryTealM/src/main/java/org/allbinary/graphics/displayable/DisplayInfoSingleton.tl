@@ -113,12 +113,12 @@ function DisplayInfoSingleton__init_0(this: integer): integer
         local l_size: integer = jr_alen(DisplayInfoSingleton__uget_last(this))
         do
             local l_index: integer = 0
-            local jfirst_N78942: boolean = true
+            local jfirst_N73227: boolean = true
             while true do
-                if not jfirst_N78942 then
+                if not jfirst_N73227 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78942 = false
+                jfirst_N73227 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0)
@@ -128,7 +128,7 @@ function DisplayInfoSingleton__init_0(this: integer): integer
             jr_aset(DisplayInfoSingleton__uget_full(this), l_index, 0)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78942::
+            ::jcl_N73227::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -334,7 +334,7 @@ function DisplayInfoSingleton__m_processForced_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DisplayInfoSingleton__m_update_2__pOS(this: integer, p_displayable: integer, p_reason: integer): integer
+function DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(this: integer, p_displayable: integer, p_reason: integer): integer
     local l_displayable: integer = p_displayable
     local l_reason: integer = p_reason
         local l_aLastWidth: integer = jm_getWidth_0(l_displayable)
@@ -438,7 +438,7 @@ function DisplayInfoSingleton__m_toString_0(this: integer): integer
         do return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer) end
     return 0
 end
-function DisplayInfoSingleton__m_toStringAppend_1__pO(this: integer, p_stringBuffer: integer): integer
+function DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this: integer, p_stringBuffer: integer): integer
     local l_stringBuffer: integer = p_stringBuffer
         jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this))
         if jexc ~= 0 then do return 0 end end
@@ -490,7 +490,7 @@ function DisplayInfoSingleton__m_toStringAppend_1__pO(this: integer, p_stringBuf
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_SPACE(DisplayInfoSingleton__uget_commonSeps(this)))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf((jt(jm_isPortrait_0(this)) and DisplayInfoSingleton__uget_PORTRAIT(this) or DisplayInfoSingleton__uget_LANDSCAPE(this))))
+        jm_append_1__hO(l_stringBuffer, (jt(jm_isPortrait_0(this)) and DisplayInfoSingleton__uget_PORTRAIT(this) or DisplayInfoSingleton__uget_LANDSCAPE(this)))
         if jexc ~= 0 then do return 0 end end
         do return jm_toString_0(l_stringBuffer) end
     return 0
@@ -548,7 +548,7 @@ function DisplayInfoSingleton__m_setCustom_2__pII(this: integer, p_width: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DisplayInfoSingleton__m_setScalableListener_1__pO(this: integer, p_scalableListener: integer): integer
+function DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable(this: integer, p_scalableListener: integer): integer
     local l_scalableListener: integer = p_scalableListener
         DisplayInfoSingleton__uset_scalableListener(this, l_scalableListener)
     return 0

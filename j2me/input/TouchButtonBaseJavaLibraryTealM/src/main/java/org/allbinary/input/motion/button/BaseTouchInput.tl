@@ -48,7 +48,7 @@ function BaseTouchInput__m_getList_0(this: integer): integer
     return 0
 end
 function BaseTouchInput__m_toString_0(this: integer): integer
-        do return jr_strOf(jr_classNameOf(this)) end
+        do return jr_strOf(Object__m_getClass_0(this)) end
     return 0
 end
 

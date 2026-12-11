@@ -53,7 +53,7 @@ function PaintableToImageUtil__s_getImage_3__pOII(p_paintableInterface: integer,
     local l_paintableInterface: integer = p_paintableInterface
     local l_width: integer = p_width
     local l_height: integer = p_height
-        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(jr_classNameOf(PaintableToImageUtil__sget_instance())), l_width, l_height)
+        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(Object__m_getClass_0(PaintableToImageUtil__sget_instance())), l_width, l_height)
         if jexc ~= 0 then do return 0 end end
         local l_graphics: integer = jm_getGraphics_0(l_image)
         if jexc ~= 0 then do return 0 end end

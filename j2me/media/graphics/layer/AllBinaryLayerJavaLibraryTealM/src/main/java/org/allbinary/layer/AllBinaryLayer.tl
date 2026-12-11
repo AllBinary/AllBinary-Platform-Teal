@@ -60,7 +60,7 @@ function AllBinaryLayer__init_3(this: integer, p_name: integer, p_rectangle: int
         if jexc ~= 0 then return 0 end
         AllBinaryLayer__initFields(this)
         local l_localName: integer = 0
-        l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
+        l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
         if jexc ~= 0 then do return 0 end end
         AllBinaryLayer__uset_name(this, l_localName)
         local l_point: integer = jm_getPoint_0(l_rectangle)
@@ -129,17 +129,17 @@ function AllBinaryLayer__m_isVisible_0(this: integer): integer
         do return Layer__m_isVisible_0(this) end
     return 0
 end
-function AllBinaryLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         Layer__m_paint_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryLayer__m_onChangeEvent_1__pO(this: integer, p_layerManagerEvent: integer): integer
+function AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this: integer, p_layerManagerEvent: integer): integer
     local l_layerManagerEvent: integer = p_layerManagerEvent
     return 0
 end
-function AllBinaryLayer__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryLayer__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
@@ -185,7 +185,7 @@ function AllBinaryLayer__m_getViewPosition_0(this: integer): integer
         do return AllBinaryLayer__uget_viewPosition(this) end
     return 0
 end
-function AllBinaryLayer__m_setViewPosition_1__pO(this: integer, p_viewPosition: integer): integer
+function AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(this: integer, p_viewPosition: integer): integer
     local l_viewPosition: integer = p_viewPosition
         AllBinaryLayer__uset_viewPosition(this, l_viewPosition)
     return 0
@@ -222,7 +222,7 @@ function AllBinaryLayer__m_getMultiPlayerType_0(this: integer): integer
         do return (-1) end
     return 0
 end
-function AllBinaryLayer__m_toStringAppend_1__pO(this: integer, p_stringBuffer: integer): integer
+function AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(this: integer, p_stringBuffer: integer): integer
     local l_stringBuffer: integer = p_stringBuffer
         local l_commonSeps: integer = CommonSeps__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -234,7 +234,7 @@ function AllBinaryLayer__m_toStringAppend_1__pO(this: integer, p_stringBuffer: i
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_COLON(l_commonSeps))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()))
+        jm_append_1__hO(l_stringBuffer, AllBinaryLayer__sget_TYPE())
         if jexc ~= 0 then do return 0 end end
         jm_appendint_1__hI(l_stringBuffer, jm_getType_0(this))
         if jexc ~= 0 then do return 0 end end

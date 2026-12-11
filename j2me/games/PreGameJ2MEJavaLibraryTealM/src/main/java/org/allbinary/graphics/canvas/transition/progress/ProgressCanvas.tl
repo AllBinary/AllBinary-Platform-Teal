@@ -79,7 +79,7 @@ function ProgressCanvas__new_3(p_title: integer, p_backgroundBasicColor: integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ProgressCanvas__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -89,16 +89,16 @@ function ProgressCanvas__m_updateMeasurement_1__pO(this: integer, p_graphics: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ProgressCanvas__m_init_1__pO(this: integer, p_gameMidlet: integer): integer
+function ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(this: integer, p_gameMidlet: integer): integer
     local l_gameMidlet: integer = p_gameMidlet
         ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet)
     return 0
 end
-function ProgressCanvas__m_update_1__pO(this: integer, p_graphics: integer): integer
+function ProgressCanvas__m_update_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function ProgressCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function ProgressCanvas__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
     return 0
 end
@@ -228,13 +228,13 @@ function ProgressCanvas__m_setValue_1__pI(this: integer, p_value: integer): inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ProgressCanvas__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function ProgressCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ProgressCanvas__m_paint2_1__pO(this: integer, p_graphics: integer): integer
+function ProgressCanvas__m_paint2_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -247,7 +247,7 @@ function ProgressCanvas__m_paint2_1__pO(this: integer, p_graphics: integer): int
         ProgressCanvas__uset_hasPainted(this, 1)
     return 0
 end
-function ProgressCanvas__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function ProgressCanvas__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

@@ -42,18 +42,18 @@ function KeyPressesAI__init_3(this: integer, p_hashtable: integer, p_ownerLayerI
         local l_size: integer = jr_alen(l_objectArray)
         do
             local l_index: integer = 0
-            local jfirst_N71134: boolean = true
+            local jfirst_N72327: boolean = true
             while true do
-                if not jfirst_N71134 then
+                if not jfirst_N72327 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71134 = false
+                jfirst_N72327 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(KeyPressesAI__uget_keys(this), l_index, jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71134::
+            ::jcl_N72327::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -66,23 +66,23 @@ function KeyPressesAI__new_3(p_hashtable: integer, p_ownerLayerInterface: intege
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyPressesAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(KeyPressesAI__uget_on(this)) then
             do
                 local l_index: integer = 0
-                local jfirst_N71417: boolean = true
+                local jfirst_N72610: boolean = true
                 while true do
-                    if not jfirst_N71417 then
+                    if not jfirst_N72610 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71417 = false
+                    jfirst_N72610 = false
                     if not jt(jb(l_index < jr_alen(KeyPressesAI__uget_keys(this)))) then break end
                     do
-                BasicAI__m_processKeyAI_1__hI(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)))
+                BasicAI__m_processKeyAI_1__hU(this, jm_intValue_0(jr_aget(KeyPressesAI__uget_keys(this), l_index)))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71417::
+                ::jcl_N72610::
                 end
             end
             if jexc ~= 0 then do return 0 end end

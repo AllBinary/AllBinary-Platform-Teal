@@ -64,7 +64,7 @@ function CountedLayersHudPaintable__new_5(p_partInterfaceArray: integer, p_dropS
     if jexc ~= 0 then return 0 end
     return this
 end
-function CountedLayersHudPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -82,7 +82,7 @@ function CountedLayersHudPaintable__m_updateMeasurement_1__pO(this: integer, p_g
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CountedLayersHudPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function CountedLayersHudPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -98,12 +98,12 @@ function CountedLayersHudPaintable__m_paint_1__pO(this: integer, p_graphics: int
         local l_charArray: integer = 0
         do
             local l_index: integer = CountedLayersHudPaintable__uget_startIndex(this)
-            local jfirst_N73070: boolean = true
+            local jfirst_N74799: boolean = true
             while true do
-                if not jfirst_N73070 then
+                if not jfirst_N74799 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73070 = false
+                jfirst_N74799 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_countedLayerInterfaceFactory = jr_aget(CountedLayersHudPaintable__uget_partInterfaceArray(this), l_index)
@@ -124,12 +124,12 @@ function CountedLayersHudPaintable__m_paint_1__pO(this: integer, p_graphics: int
                 if jexc ~= 0 then do break end end
                 l_charArray = jm_getTotalString_0(l_countedLayerInterfaceFactory)
                 if jexc ~= 0 then do break end end
-                jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji(l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory)), l_y, 0)
+                jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, jr_alen(l_charArray), ji(l_widthEdge - jm_getXOffset_0(l_countedLayerInterfaceFactory)), l_y, 0)
                 if jexc ~= 0 then do break end end
                 l_count = ji(l_count + 1)
             end
                 end
-            ::jcl_N73070::
+            ::jcl_N74799::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -141,7 +141,7 @@ function CountedLayersHudPaintable__m_paint_1__pO(this: integer, p_graphics: int
         end
     return 0
 end
-function CountedLayersHudPaintable__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

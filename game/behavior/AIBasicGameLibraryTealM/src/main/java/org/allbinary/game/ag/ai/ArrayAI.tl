@@ -43,23 +43,23 @@ function ArrayAI__new_3(p_artificialIntelligenceInterface: integer, p_ownerLayer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ArrayAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         local l_size: integer = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N70194: boolean = true
+            local jfirst_N72106: boolean = true
             while true do
-                if not jfirst_N70194 then
+                if not jfirst_N72106 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70194 = false
+                jfirst_N72106 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70194::
+            ::jcl_N72106::
             end
         end
         if jexc ~= 0 then do return 0 end end

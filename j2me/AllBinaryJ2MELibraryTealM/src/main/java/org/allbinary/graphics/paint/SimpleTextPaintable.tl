@@ -55,7 +55,7 @@ function SimpleTextPaintable__new_2(p_text: integer, p_basicColor: integer): int
     if jexc ~= 0 then return 0 end
     return this
 end
-function SimpleTextPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -67,7 +67,7 @@ function SimpleTextPaintable__m_updateMeasurement_1__pO(this: integer, p_graphic
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SimpleTextPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function SimpleTextPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -79,7 +79,7 @@ function SimpleTextPaintable__m_paint_1__pO(this: integer, p_graphics: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SimpleTextPaintable__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         SimpleTextPaintable__uset_basicColor(this, l_basicColor)
     return 0

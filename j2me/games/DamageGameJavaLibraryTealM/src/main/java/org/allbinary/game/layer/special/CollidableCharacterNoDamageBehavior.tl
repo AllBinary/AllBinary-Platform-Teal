@@ -39,7 +39,7 @@ function CollidableCharacterNoDamageBehavior__new_1(p_collidable: integer): inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableCharacterNoDamageBehavior__m_collide_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         local l_collisionTypeFactory: integer = CollisionTypeFactory__s_getInstance_0()
@@ -54,7 +54,7 @@ function CollidableCharacterNoDamageBehavior__m_collide_2__pOO(this: integer, p_
         end
     return 0
 end
-function CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterNoDamageBehavior__uget_commonStrings(this)), this)

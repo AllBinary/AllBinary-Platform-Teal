@@ -51,7 +51,7 @@ function BasicRandomAI__new_4(p_ownerLayerInterface: integer, p_gameInput: integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicRandomAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(jm_isTime_1__hL(jm_getTimeDelayHelper_0(BasicRandomAI__uget_inputProbability(this)), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) then
             BasicRandomAI__uset_i_random(this, jm_getAbsoluteNextInt_1__hI(BasicRandomAI__uget_myRandomFactory(this), jm_getMax_0(BasicRandomAI__uget_inputProbability(this))))
@@ -71,12 +71,12 @@ function BasicRandomAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager
                 local l_likelyhoodIntegerKeyArray: integer = 0
                 do
                     local l_index: integer = 0
-                    local jfirst_N78216: boolean = true
+                    local jfirst_N83368: boolean = true
                     while true do
-                        if not jfirst_N78216 then
+                        if not jfirst_N83368 then
                             l_index = ji(l_index + 1)
                         end
-                        jfirst_N78216 = false
+                        jfirst_N83368 = false
                         if not jt(jb(l_index < l_size)) then break end
                         do
                     local l_key: integer = jr_aget(BasicRandomAI__uget_keyArray(this), l_index)
@@ -91,7 +91,7 @@ function BasicRandomAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager
                         end
                     end
                         end
-                    ::jcl_N78216::
+                    ::jcl_N83368::
                     end
                 end
                 if jexc ~= 0 then do return 0 end end

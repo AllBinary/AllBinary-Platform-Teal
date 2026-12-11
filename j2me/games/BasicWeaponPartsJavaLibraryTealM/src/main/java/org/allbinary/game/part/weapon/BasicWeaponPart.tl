@@ -75,7 +75,7 @@ function BasicWeaponPart__new_5(p_animationInterface: integer, p_sourceLayerInte
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicWeaponPart__m_init_4__pOOOO(this: integer, p_sourceLayerInterface: integer, p_weaponProperties: integer, p_scoreableInterface: integer, p_relativeRelationship: integer): integer
+function BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this: integer, p_sourceLayerInterface: integer, p_weaponProperties: integer, p_scoreableInterface: integer, p_relativeRelationship: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
     local l_weaponProperties: integer = p_weaponProperties
     local l_scoreableInterface: integer = p_scoreableInterface
@@ -88,7 +88,7 @@ function BasicWeaponPart__m_init_4__pOOOO(this: integer, p_sourceLayerInterface:
         BasicWeaponPart__uset_relativeRelationship(this, l_relativeRelationship)
     return 0
 end
-function BasicWeaponPart__m_process_3__pOII(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer): integer
+function BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -96,7 +96,7 @@ function BasicWeaponPart__m_process_3__pOII(this: integer, p_allbinaryLayerManag
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicWeaponPart__m_processScore_5__pOIIOO(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreableInterface: integer): integer
+function BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: integer, p_allbinaryLayerManager: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreableInterface: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -110,7 +110,7 @@ function BasicWeaponPart__m_getOwnerLayerInterface_0(this: integer): integer
         do return BasicWeaponPart__uget_ownerLayerInterface(this) end
     return 0
 end
-function BasicWeaponPart__m_setOwnerLayerInterface_1__pO(this: integer, p_ownerLayerInterface: integer): integer
+function BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this: integer, p_ownerLayerInterface: integer): integer
     local l_ownerLayerInterface: integer = p_ownerLayerInterface
         BasicWeaponPart__uset_ownerLayerInterface(this, l_ownerLayerInterface)
     return 0
@@ -119,12 +119,12 @@ function BasicWeaponPart__m_getAnimationInterface_0(this: integer): integer
         do return BasicWeaponPart__uget_animationInterface(this) end
     return 0
 end
-function BasicWeaponPart__m_setAnimationInterface_1__pO(this: integer, p_animationInterface: integer): integer
+function BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         BasicWeaponPart__uset_animationInterface(this, l_animationInterface)
     return 0
 end
-function BasicWeaponPart__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function BasicWeaponPart__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_viewPosition: integer = jm_getViewPosition_0(jm_getOwnerLayerInterface_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -136,7 +136,7 @@ function BasicWeaponPart__m_paint_1__pO(this: integer, p_graphics: integer): int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicWeaponPart__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function BasicWeaponPart__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
@@ -144,7 +144,7 @@ function BasicWeaponPart__m_getWeaponProperties_0(this: integer): integer
         do return BasicWeaponPart__uget_weaponProperties(this) end
     return 0
 end
-function BasicWeaponPart__m_setWeaponProperties_1__pO(this: integer, p_weaponProperties: integer): integer
+function BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(this: integer, p_weaponProperties: integer): integer
     local l_weaponProperties: integer = p_weaponProperties
         BasicWeaponPart__uset_weaponProperties(this, l_weaponProperties)
     return 0

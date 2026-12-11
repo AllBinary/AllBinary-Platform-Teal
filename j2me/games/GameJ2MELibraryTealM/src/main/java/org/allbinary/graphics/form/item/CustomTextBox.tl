@@ -122,7 +122,7 @@ function CustomTextBox__m_keyReleasedByDevice_2__pII(this: integer, p_keyCode: i
     local l_deviceId: integer = p_deviceId
     return 0
 end
-function CustomTextBox__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function CustomTextBox__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_setColor_1__hU(l_graphics, CustomTextBox__uget_backgroundColor(this))
         if jexc ~= 0 then do return 0 end end
@@ -140,7 +140,7 @@ function CustomTextBox__m_paint_1__pO(this: integer, p_graphics: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CustomTextBox__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

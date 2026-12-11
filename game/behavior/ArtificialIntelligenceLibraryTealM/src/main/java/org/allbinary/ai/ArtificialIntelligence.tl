@@ -65,7 +65,7 @@ function ArtificialIntelligence__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ArtificialIntelligence__m_processAI_1__pO(this: integer, p_layerManager: integer): integer
+function ArtificialIntelligence__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
     return 0
 end

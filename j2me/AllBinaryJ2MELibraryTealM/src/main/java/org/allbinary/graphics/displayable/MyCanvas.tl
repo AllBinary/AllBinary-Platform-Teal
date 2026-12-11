@@ -90,12 +90,12 @@ function MyCanvas__m_getCommandStack_0(this: integer): integer
         do return MyCanvas__uget_commandStack(this) end
     return 0
 end
-function MyCanvas__m_isCommand_1__pO(this: integer, p_command: integer): integer
+function MyCanvas__m_isCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
         do return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) end
     return 0
 end
-function MyCanvas__m_addCommand_1__pO(this: integer, p_command: integer): integer
+function MyCanvas__m_addCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
         if jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command))) then
             jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
@@ -105,7 +105,7 @@ function MyCanvas__m_addCommand_1__pO(this: integer, p_command: integer): intege
         end
     return 0
 end
-function MyCanvas__m_removeCommand_1__pO(this: integer, p_command: integer): integer
+function MyCanvas__m_removeCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
         jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
         if jexc ~= 0 then do return 0 end end
@@ -118,24 +118,24 @@ function MyCanvas__m_removeAllCommands_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N80596: boolean = true
+            local jfirst_N84213: boolean = true
             while true do
-                if not jfirst_N80596 then
+                if not jfirst_N84213 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N80596 = false
+                jfirst_N84213 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N80596::
+            ::jcl_N84213::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MyCanvas__m_setCommandListener_1__pO(this: integer, p_l: integer): integer
+function MyCanvas__m_setCommandListener_1__pO__xCommandListener(this: integer, p_l: integer): integer
     local l_l: integer = p_l
         Canvas__m_setCommandListener_1__hO__xCommandListener(this, l_l)
         if jexc ~= 0 then do return 0 end end
@@ -182,15 +182,15 @@ function MyCanvas__m_process_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MyCanvas__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function MyCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function MyCanvas__m_draw_1__pO(this: integer, p_graphics: integer): integer
+function MyCanvas__m_draw_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function MyCanvas__m_hasChild_1__pO(this: integer, p_displayable: integer): integer
+function MyCanvas__m_hasChild_1__pO__xMyCanvas(this: integer, p_displayable: integer): integer
     local l_displayable: integer = p_displayable
         do return jm_contains_1__hS(MyCanvas__uget_childNameList(this), jgetf_name(l_displayable)) end
     return 0
@@ -241,7 +241,7 @@ function MyCanvas__m_pointerReleased_2__pII(this: integer, p_x: integer, p_y: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MyCanvas__m_nextSong_3__pOII(this: integer, p_nextSongSound: integer, p_leftVolume: integer, p_rightVolume: integer): integer
+function MyCanvas__m_nextSong_3__pOII__xSound_int_int(this: integer, p_nextSongSound: integer, p_leftVolume: integer, p_rightVolume: integer): integer
     local l_nextSongSound: integer = p_nextSongSound
     local l_leftVolume: integer = p_leftVolume
     local l_rightVolume: integer = p_rightVolume

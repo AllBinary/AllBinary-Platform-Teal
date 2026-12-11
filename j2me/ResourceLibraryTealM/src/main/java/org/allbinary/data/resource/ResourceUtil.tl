@@ -75,9 +75,9 @@ function ResourceUtil__m_setLoadingPaths_2__pSS(this: integer, p_path: integer, 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ResourceUtil__m_setClassLoader_1__pO(this: integer, p_classLoader: integer): integer
+function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(this: integer, p_classLoader: integer): integer
     local l_classLoader: integer = p_classLoader
-        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_strOf(jr_classNameOf(l_classLoader)))), this, jr_str("setClassLoader"))
+        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_strOf(Object__m_getClass_0(l_classLoader)))), this, jr_str("setClassLoader"))
         if jexc ~= 0 then do return 0 end end
         ResourceUtil__sset_classLoader(l_classLoader)
     return 0
@@ -106,7 +106,7 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: integer, p_reso
         if jexc ~= 0 then do return 0 end end
         local l_resourcePath: integer = jm_substring_1__hI(l_resource, ji(l_index + l_startIndex))
         if jexc ~= 0 then do return 0 end end
-        local l_inputStream: integer = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+        local l_inputStream: integer = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_inputStream ~= 0)) then
             do return l_inputStream end
@@ -125,7 +125,7 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: integer, p_reso
         do return l_inputStream end
     return 0
 end
-function ResourceUtil__m_addResource_2__pSO(this: integer, p_resource: integer, p_value: integer): integer
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this: integer, p_resource: integer, p_value: integer): integer
     local l_resource: integer = p_resource
     local l_value: integer = p_value
     return 0

@@ -74,7 +74,7 @@ function StartIntermissionPaintable__new_4(p_gameCanvas: integer, p_stringArray:
     if jexc ~= 0 then return 0 end
     return this
 end
-function StartIntermissionPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -84,7 +84,7 @@ function StartIntermissionPaintable__m_updateMeasurement_1__pO(this: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StartIntermissionPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function StartIntermissionPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -99,12 +99,12 @@ function StartIntermissionPaintable__m_paint_1__pO(this: integer, p_graphics: in
         local l_beginWidth: integer = 0
         do
             local l_index: integer = ji(jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1)
-            local jfirst_N83722: boolean = true
+            local jfirst_N89673: boolean = true
             while true do
-                if not jfirst_N83722 then
+                if not jfirst_N89673 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N83722 = false
+                jfirst_N89673 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             if jt(StartIntermissionPaintable__uget_hasChanged(this)) then
@@ -116,7 +116,7 @@ function StartIntermissionPaintable__m_paint_1__pO(this: integer, p_graphics: in
             jm_drawString_4__hSIII(l_graphics, jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index), ji(jm_getLastHalfWidth_0(l_displayInfo) - l_beginWidth), ji(jm_getLastHalfHeight_0(l_displayInfo) - jr_aget(StartIntermissionPaintable__uget_lineYOffsetArray(this), l_index)), StartIntermissionPaintable__uget_anchor(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N83722::
+            ::jcl_N89673::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -132,24 +132,24 @@ function StartIntermissionPaintable__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1)
-            local jfirst_N84468: boolean = true
+            local jfirst_N90419: boolean = true
             while true do
-                if not jfirst_N84468 then
+                if not jfirst_N90419 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N84468 = false
+                jfirst_N90419 = false
                 if not jt(jb(l_index >= 1)) then break end
                 do
             jr_aset(StartIntermissionPaintable__uget_stringArray(this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N84468::
+            ::jcl_N90419::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StartIntermissionPaintable__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         StartIntermissionPaintable__uset_basicColor(this, l_basicColor)
     return 0

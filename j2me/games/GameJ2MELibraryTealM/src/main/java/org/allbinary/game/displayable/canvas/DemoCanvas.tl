@@ -173,13 +173,13 @@ function DemoCanvas__new_7(p_abeClientInformation: integer, p_commandListener: i
     if jexc ~= 0 then return 0 end
     return this
 end
-function DemoCanvas__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DemoCanvas__m_onDisplayChangeEvent_1__pO(this: integer, p_displayChangeEvent: integer): integer
+function DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
         while true do
             jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(DemoCanvas__uget_commonLabels(this))), jm_toString_0(DemoCanvas__uget_displayInfo(this)))), this, jgetf_ON_DISPLAY_CHANGE_EVENT(DemoCanvas__uget_canvasStrings(this)))
@@ -260,7 +260,7 @@ function DemoCanvas__m_getCustomCommands_0(this: integer): integer
         end
     return 0
 end
-function DemoCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function DemoCanvas__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_removeAllCommands_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -269,18 +269,18 @@ function DemoCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer)
         local l_size: integer = jr_alen(l_commandArray)
         do
             local l_index: integer = 0
-            local jfirst_N106595: boolean = true
+            local jfirst_N106836: boolean = true
             while true do
-                if not jfirst_N106595 then
+                if not jfirst_N106836 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N106595 = false
+                jfirst_N106836 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N106595::
+            ::jcl_N106836::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -294,11 +294,11 @@ function DemoCanvas__m_initPostPaint_0(this: integer): integer
     return 0
 end
 function DemoCanvas__m_mediaInit_0(this: integer): integer
-        AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0())
+        AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory(EarlySoundsFactory__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DemoCanvas__m_itemStateChanged_1__pO(this: integer, p_item: integer): integer
+function DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this)), this)
         if jexc ~= 0 then do return 0 end end
@@ -484,7 +484,7 @@ function DemoCanvas__m_isGameOver_0(this: integer): integer
         do return 0 end
     return 0
 end
-function DemoCanvas__m_setLoadStateHashtable_1__pO(this: integer, p_hashtable: integer): integer
+function DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this: integer, p_hashtable: integer): integer
     local l_hashtable: integer = p_hashtable
         jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jr_str("Trying to continue a demo lol - only continue a game canvas not the demo"), this, jr_str("setLoadStateHashtable"))
         if jexc ~= 0 then do return 0 end end
@@ -506,7 +506,7 @@ function DemoCanvas__m_setHighScoreSubmitted_1__pZ(this: integer, p_isNotUsed: i
     local l_isNotUsed: integer = p_isNotUsed
     return 0
 end
-function DemoCanvas__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function DemoCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -524,7 +524,7 @@ function DemoCanvas__m_paint_1__pO(this: integer, p_graphics: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DemoCanvas__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function DemoCanvas__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -800,7 +800,7 @@ function DemoCanvas__m_run_0(this: integer): integer
                     jm_processLoopSleep_0(this)
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N116454::
+                    ::jcl_N116695::
                 end
                 if jexc ~= 0 then do break end end
                 local l_demoGameRunnable: integer = DemoGameRunnable__new_1(this)
@@ -829,7 +829,7 @@ function DemoCanvas__m_run_0(this: integer): integer
                     jm_run3_0(this)
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N116853::
+                    ::jcl_N117094::
                 end
                 if jexc ~= 0 then do break end end
                 jm_end_0(this)
@@ -911,7 +911,7 @@ function DemoCanvas__m_end_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DemoCanvas__m_setGameState_1__pO(this: integer, p_gameState: integer): integer
+function DemoCanvas__m_setGameState_1__pO__xGameState(this: integer, p_gameState: integer): integer
     local l_gameState: integer = p_gameState
     return 0
 end
@@ -952,7 +952,7 @@ function DemoCanvas__m_getRealHighScoresPaintable_0(this: integer): integer
         do return DemoCanvas__uget_realHighScoresPaintable(this) end
     return 0
 end
-function DemoCanvas__m_setSpecialAnimationInterface_1__pO(this: integer, p_specialAnimationInterface: integer): integer
+function DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(this: integer, p_specialAnimationInterface: integer): integer
     local l_specialAnimationInterface: integer = p_specialAnimationInterface
         jm_setFrame_1__hI(l_specialAnimationInterface, 0)
         if jexc ~= 0 then do return 0 end end
@@ -963,7 +963,7 @@ function DemoCanvas__m_getSpecialAnimationInterface_0(this: integer): integer
         do return DemoCanvas__uget_specialAnimationInterface(this) end
     return 0
 end
-function DemoCanvas__m_setPaintableInterface_1__pO(this: integer, p_paintableInterface: integer): integer
+function DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(this: integer, p_paintableInterface: integer): integer
     local l_paintableInterface: integer = p_paintableInterface
         DemoCanvas__uset_paintableInterface(this, l_paintableInterface)
     return 0
@@ -972,7 +972,7 @@ function DemoCanvas__m_getPaintableInterface_0(this: integer): integer
         do return DemoCanvas__uget_paintableInterface(this) end
     return 0
 end
-function DemoCanvas__m_setDefaultPaintableInterface_1__pO(this: integer, p_defaultPaintableInterface: integer): integer
+function DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(this: integer, p_defaultPaintableInterface: integer): integer
     local l_defaultPaintableInterface: integer = p_defaultPaintableInterface
         DemoCanvas__uset_defaultPaintableInterface(this, l_defaultPaintableInterface)
     return 0
@@ -985,7 +985,7 @@ function DemoCanvas__m_getHighScoresFactoryInterface_0(this: integer): integer
         do return DemoCanvas__uget_highScoresFactoryInterface(this) end
     return 0
 end
-function DemoCanvas__m_setMenuInputProcessor_1__pO(this: integer, p_menuInputProcessor: integer): integer
+function DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this: integer, p_menuInputProcessor: integer): integer
     local l_menuInputProcessor: integer = p_menuInputProcessor
         DemoCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)
     return 0
@@ -998,7 +998,7 @@ function DemoCanvas__m_getMenuForm_0(this: integer): integer
         do return DemoCanvas__uget_menuForm(this) end
     return 0
 end
-function DemoCanvas__m_setMenuForm_1__pO(this: integer, p_menuForm: integer): integer
+function DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this: integer, p_menuForm: integer): integer
     local l_menuForm: integer = p_menuForm
         DemoCanvas__uset_menuForm(this, l_menuForm)
     return 0
@@ -1011,7 +1011,7 @@ function DemoCanvas__m_getOverlayPaintable_0(this: integer): integer
         do return DemoCanvas__uget_overlayPaintable(this) end
     return 0
 end
-function DemoCanvas__m_setBasicGameDemoPaintable_1__pO(this: integer, p_basicGameDemoPaintable: integer): integer
+function DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(this: integer, p_basicGameDemoPaintable: integer): integer
     local l_basicGameDemoPaintable: integer = p_basicGameDemoPaintable
         DemoCanvas__uset_basicGameDemoPaintable(this, l_basicGameDemoPaintable)
     return 0

@@ -53,11 +53,11 @@ function AnimationFrameToImageUtil__s_getInstance_0(): integer
         do return AnimationFrameToImageUtil__sget_instance() end
     return 0
 end
-function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this: integer, p_width: integer, p_height: integer, p_animationInterface: integer): integer
+function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(this: integer, p_width: integer, p_height: integer, p_animationInterface: integer): integer
     local l_width: integer = p_width
     local l_height: integer = p_height
     local l_animationInterface: integer = p_animationInterface
-        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(jr_classNameOf(AnimationFrameToImageUtil__sget_instance())), (jishr((ji(l_width * 3)), 1)), (jishr((ji(l_height * 3)), 1)))
+        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), (jishr((ji(l_width * 3)), 1)), (jishr((ji(l_height * 3)), 1)))
         if jexc ~= 0 then do return 0 end end
         local l_graphics: integer = jm_getGraphics_0(l_image)
         if jexc ~= 0 then do return 0 end end
@@ -72,11 +72,11 @@ function AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this: integer
         do return l_image end
     return 0
 end
-function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this: integer, p_width: integer, p_height: integer, p_animationInterface: integer): integer
+function AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(this: integer, p_width: integer, p_height: integer, p_animationInterface: integer): integer
     local l_width: integer = p_width
     local l_height: integer = p_height
     local l_animationInterface: integer = p_animationInterface
-        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(jr_classNameOf(AnimationFrameToImageUtil__sget_instance())), l_width, l_height)
+        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(Object__m_getClass_0(AnimationFrameToImageUtil__sget_instance())), l_width, l_height)
         if jexc ~= 0 then do return 0 end end
         local l_graphics: integer = jm_getGraphics_0(l_image)
         if jexc ~= 0 then do return 0 end end

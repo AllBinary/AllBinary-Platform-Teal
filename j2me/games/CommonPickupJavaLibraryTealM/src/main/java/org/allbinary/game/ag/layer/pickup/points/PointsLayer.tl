@@ -41,11 +41,11 @@ function PointsLayer__new_1(p_points: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PointsLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function PointsLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function PointsLayer__m_visit_1__pO(this: integer, p_scoreableInterface: integer): integer
+function PointsLayer__m_visit_1__pO__xScoreableInterface(this: integer, p_scoreableInterface: integer): integer
     local l_scoreableInterface: integer = p_scoreableInterface
         jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this))
         if jexc ~= 0 then do return 0 end end

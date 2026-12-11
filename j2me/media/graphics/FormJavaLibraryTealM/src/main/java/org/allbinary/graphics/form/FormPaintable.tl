@@ -41,7 +41,7 @@ function FormPaintable__new_1(p_form: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function FormPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function FormPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(FormPaintable__uget_form(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

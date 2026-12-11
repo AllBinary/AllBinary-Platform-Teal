@@ -39,23 +39,23 @@ function CollidableNeverCollideBehavior__new_1(p_isCollidable: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableNeverCollideBehavior__m_isCollision_2__pOO(this: integer, p_ownerLayer: integer, p_allbinaryCollidableLayer: integer): integer
+function CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_allbinaryCollidableLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_allbinaryCollidableLayer: integer = p_allbinaryCollidableLayer
         do return 0 end
     return 0
 end
-function CollidableNeverCollideBehavior__m_collide_2__pOO(this: integer, p_ownerLayer: integer, p_allbinaryCollidableLayer: integer): integer
+function CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_allbinaryCollidableLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_allbinaryCollidableLayer: integer = p_allbinaryCollidableLayer
     return 0
 end
-function CollidableNeverCollideBehavior__m_collideInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
     return 0
 end
-function CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         do return 0 end

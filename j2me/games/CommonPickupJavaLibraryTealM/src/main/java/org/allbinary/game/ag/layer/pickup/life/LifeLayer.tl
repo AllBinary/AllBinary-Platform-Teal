@@ -38,11 +38,11 @@ function LifeLayer__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LifeLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function LifeLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function LifeLayer__m_visit_1__pO(this: integer, p_lifeInterface: integer): integer
+function LifeLayer__m_visit_1__pO__xLife(this: integer, p_lifeInterface: integer): integer
     local l_lifeInterface: integer = p_lifeInterface
         jm_add_1__hI(l_lifeInterface, jr_i16(1))
         if jexc ~= 0 then do return 0 end end

@@ -65,7 +65,7 @@ function TimeHudWidget__new_5(p_location: integer, p_direction: integer, p_buffe
     if jexc ~= 0 then return 0 end
     return this
 end
-function TimeHudWidget__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function TimeHudWidget__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -95,7 +95,7 @@ function TimeHudWidget__m_getTimer_0(this: integer): integer
         do return TimeHudWidget__uget_timer(this) end
     return 0
 end
-function TimeHudWidget__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function TimeHudWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this)), TimeHudWidget__uget_string(this), 0, TimeHudWidget__uget_totalDigits(this), TimeHudWidget__uget_offset(this))
         if jexc ~= 0 then do return 0 end end

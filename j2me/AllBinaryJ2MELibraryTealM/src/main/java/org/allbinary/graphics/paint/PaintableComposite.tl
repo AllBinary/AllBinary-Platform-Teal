@@ -41,43 +41,43 @@ function PaintableComposite__new_1(p_paintableArray: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PaintableComposite__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function PaintableComposite__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         do
             local l_index: integer = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1)
-            local jfirst_N66519: boolean = true
+            local jfirst_N66464: boolean = true
             while true do
-                if not jfirst_N66519 then
+                if not jfirst_N66464 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N66519 = false
+                jfirst_N66464 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N66519::
+            ::jcl_N66464::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PaintableComposite__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function PaintableComposite__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         do
             local l_index: integer = ji(jr_alen(PaintableComposite__uget_paintableArray(this)) - 1)
-            local jfirst_N66722: boolean = true
+            local jfirst_N66667: boolean = true
             while true do
-                if not jfirst_N66722 then
+                if not jfirst_N66667 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N66722 = false
+                jfirst_N66667 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N66722::
+            ::jcl_N66667::
             end
         end
         if jexc ~= 0 then do return 0 end end

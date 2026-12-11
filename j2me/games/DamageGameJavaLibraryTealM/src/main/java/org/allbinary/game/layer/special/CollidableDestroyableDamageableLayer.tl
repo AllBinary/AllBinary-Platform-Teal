@@ -105,7 +105,7 @@ function CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this: i
         CollidableDestroyableDamageableLayer__uset_initZ(this, l_z)
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         CollidableCompositeLayer__m_paint_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -133,12 +133,12 @@ function CollidableDestroyableDamageableLayer__m_getGroupInterface_0(this: integ
         do return CollidableDestroyableDamageableLayer__uget_groupInterface(this) end
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(this: integer, p_teamInterface: integer): integer
+function CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA(this: integer, p_teamInterface: integer): integer
     local l_teamInterface: integer = p_teamInterface
         CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface)
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
         if jt(jb(CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP(this) == 0)) then
@@ -190,32 +190,32 @@ end
 function CollidableDestroyableDamageableLayer__m_strafeRight_0(this: integer): integer
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_fire_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_special1_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_special2_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_special3_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_special4_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_special5_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
@@ -236,19 +236,19 @@ function CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI(this: integer,
     local l_xAnalogValue: integer = p_xAnalogValue
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI(this: integer, p_layerManager: integer, p_gameKeyEvent: integer, p_xAnalogValue: integer): integer
+function CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this: integer, p_layerManager: integer, p_gameKeyEvent: integer, p_xAnalogValue: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     local l_xAnalogValue: integer = p_xAnalogValue
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI(this: integer, p_layerManager: integer, p_gameKeyEvent: integer, p_xAnalogValue: integer): integer
+function CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this: integer, p_layerManager: integer, p_gameKeyEvent: integer, p_xAnalogValue: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     local l_xAnalogValue: integer = p_xAnalogValue
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(this: integer, p_destroyedEvent: integer): integer
+function CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent(this: integer, p_destroyedEvent: integer): integer
     local l_destroyedEvent: integer = p_destroyedEvent
     return 0
 end
@@ -256,16 +256,16 @@ function CollidableDestroyableDamageableLayer__m_getPickupBehavior_0(this: integ
         do return CollidableDestroyableDamageableLayer__uget_pickupBehavior(this) end
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(this: integer, p_pickupBehavior: integer): integer
+function CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior(this: integer, p_pickupBehavior: integer): integer
     local l_pickupBehavior: integer = p_pickupBehavior
         CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior)
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_addPart_1__pO(this: integer, p_pickedUpLayerInterfaceFactoryInterface: integer): integer
+function CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface(this: integer, p_pickedUpLayerInterfaceFactoryInterface: integer): integer
     local l_pickedUpLayerInterfaceFactoryInterface: integer = p_pickedUpLayerInterfaceFactoryInterface
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(this: integer, p_partInterfaceArray: integer): integer
+function CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA(this: integer, p_partInterfaceArray: integer): integer
     local l_partInterfaceArray: integer = p_partInterfaceArray
         CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this, l_partInterfaceArray)
     return 0
@@ -274,7 +274,7 @@ function CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(this: i
         do return CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this) end
     return 0
 end
-function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this: integer, p_stringBuffer: integer): integer
+function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(this: integer, p_stringBuffer: integer): integer
     local l_stringBuffer: integer = p_stringBuffer
         local l_commonSeps: integer = CommonSeps__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -289,12 +289,12 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this: inte
         local l_size: integer = jr_alen(l_groupInterfaceArray)
         do
             local l_index: integer = 0
-            local jfirst_N81261: boolean = true
+            local jfirst_N90759: boolean = true
             while true do
-                if not jfirst_N81261 then
+                if not jfirst_N90759 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N81261 = false
+                jfirst_N90759 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)))
@@ -302,7 +302,7 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this: inte
             jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N81261::
+            ::jcl_N90759::
             end
         end
         if jexc ~= 0 then do return 0 end end

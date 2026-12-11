@@ -54,13 +54,13 @@ function IconLayer__new_3(p_animationInterface: integer, p_width: integer, p_hei
     if jexc ~= 0 then return 0 end
     return this
 end
-function IconLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function IconLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function IconLayer__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function IconLayer__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this))
         if jexc ~= 0 then do return 0 end end

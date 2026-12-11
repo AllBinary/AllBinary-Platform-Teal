@@ -80,40 +80,40 @@ function TouchButtonsMappingPaintable__m_createPaintableTable_0(this: integer): 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_totalColumns - 1)
-            local jfirst_N70377: boolean = true
+            local jfirst_N69144: boolean = true
             while true do
-                if not jfirst_N70377 then
+                if not jfirst_N69144 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N70377 = false
+                jfirst_N69144 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             do
                 local l_rowIndex: integer = ji(l_totalRows - 1)
-                local jfirst_N70385: boolean = true
+                local jfirst_N69152: boolean = true
                 while true do
-                    if not jfirst_N70385 then
+                    if not jfirst_N69152 then
                         l_rowIndex = ji(l_rowIndex - 1)
                     end
-                    jfirst_N70385 = false
+                    jfirst_N69152 = false
                     if not jt(jb(l_rowIndex >= 0)) then break end
                     do
                 jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70385::
+                ::jcl_N69152::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70377::
+            ::jcl_N69144::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_paintableTable end
     return 0
 end
-function TouchButtonsMappingPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_totalColumns: integer = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))
         if jexc ~= 0 then do return 0 end end
@@ -121,33 +121,33 @@ function TouchButtonsMappingPaintable__m_paint_1__pO(this: integer, p_graphics: 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_totalColumns - 1)
-            local jfirst_N70882: boolean = true
+            local jfirst_N69649: boolean = true
             while true do
-                if not jfirst_N70882 then
+                if not jfirst_N69649 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N70882 = false
+                jfirst_N69649 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             do
                 local l_rowIndex: integer = ji(l_totalRows - 1)
-                local jfirst_N70890: boolean = true
+                local jfirst_N69657: boolean = true
                 while true do
-                    if not jfirst_N70890 then
+                    if not jfirst_N69657 then
                         l_rowIndex = ji(l_rowIndex - 1)
                     end
-                    jfirst_N70890 = false
+                    jfirst_N69657 = false
                     if not jt(jb(l_rowIndex >= 0)) then break end
                     do
                 jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70890::
+                ::jcl_N69657::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70882::
+            ::jcl_N69649::
             end
         end
         if jexc ~= 0 then do return 0 end end

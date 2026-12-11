@@ -46,7 +46,7 @@ function BasicInputMappingHelpPaintable__new_2(p_gameInputMappingArray: integer,
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicInputMappingHelpPaintable__m_update_2__pOO(this: integer, p_selectedGameKey: integer, p_selectedInput: integer): integer
+function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this: integer, p_selectedGameKey: integer, p_selectedInput: integer): integer
     local l_selectedGameKey: integer = p_selectedGameKey
     local l_selectedInput: integer = p_selectedInput
         local l_gameKeyMapping: integer = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
@@ -62,12 +62,12 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO(this: integer, p_select
         local l_list: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N69665: boolean = true
+            local jfirst_N69264: boolean = true
             while true do
-                if not jfirst_N69665 then
+                if not jfirst_N69264 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69665 = false
+                jfirst_N69264 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index)
@@ -78,18 +78,18 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO(this: integer, p_select
             if jexc ~= 0 then do break end end
             jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
             if jexc ~= 0 then do break end end
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))))
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69665::
+            ::jcl_N69264::
             end
         end
         if jexc ~= 0 then do return 0 end end
-        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+        HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicInputMappingHelpPaintable__m_get_1__pO(this: integer, p_keyList: integer): integer
+function BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this: integer, p_keyList: integer): integer
     local l_keyList: integer = p_keyList
         local l_commonSeps: integer = CommonSeps__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -101,12 +101,12 @@ function BasicInputMappingHelpPaintable__m_get_1__pO(this: integer, p_keyList: i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70340: boolean = true
+            local jfirst_N69939: boolean = true
             while true do
-                if not jfirst_N70340 then
+                if not jfirst_N69939 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70340 = false
+                jfirst_N69939 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)
@@ -130,7 +130,7 @@ function BasicInputMappingHelpPaintable__m_get_1__pO(this: integer, p_keyList: i
                 end
             end
                 end
-            ::jcl_N70340::
+            ::jcl_N69939::
             end
         end
         if jexc ~= 0 then do return 0 end end

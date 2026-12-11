@@ -73,7 +73,7 @@ function BasicAI__new_2(p_ownerLayerInterface: integer, p_gameInput: integer): i
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function BasicAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
@@ -105,7 +105,7 @@ function BasicAI__m_getGameInput_0(this: integer): integer
     return 0
 end
 function BasicAI__m_getName_0(this: integer): integer
-        do return jr_strOf(jr_classNameOf(this)) end
+        do return jr_strOf(Object__m_getClass_0(this)) end
     return 0
 end
 function BasicAI__m_toString_0(this: integer): integer

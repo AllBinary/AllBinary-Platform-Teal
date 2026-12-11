@@ -68,7 +68,7 @@ function ResourceUtil__m_setLoadingPaths_2__pSS(this: integer, p_path: integer, 
         ResourceUtil__uset_ext(this, l_ext)
     return 0
 end
-function ResourceUtil__m_setClassLoader_1__pO(this: integer, p_classLoader: integer): integer
+function ResourceUtil__m_setClassLoader_1__pO__xClassLoader(this: integer, p_classLoader: integer): integer
     local l_classLoader: integer = p_classLoader
     return 0
 end
@@ -95,14 +95,14 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: integer, p_reso
         if jt(jb(l_inputStream ~= 0)) then
             local l_byteArray: integer = jr_newArray(jm_available_0(l_inputStream))
             if jexc ~= 0 then do return 0 end end
-            jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
+            jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
             if jexc ~= 0 then do return 0 end end
             do return ByteArrayInputStream__new_1(l_byteArray) end
         end
         do return l_inputStream end
     return 0
 end
-function ResourceUtil__m_addResource_2__pSO(this: integer, p_resource: integer, p_value: integer): integer
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this: integer, p_resource: integer, p_value: integer): integer
     local l_resource: integer = p_resource
     local l_value: integer = p_value
     return 0

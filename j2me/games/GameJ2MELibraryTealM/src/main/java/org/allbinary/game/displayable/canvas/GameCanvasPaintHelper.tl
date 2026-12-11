@@ -44,7 +44,7 @@ end
 function GameCanvasPaintHelper__m_process_0(this: integer): integer
     return 0
 end
-function GameCanvasPaintHelper__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function GameCanvasPaintHelper__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_draw_1__hO__xGraphics(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

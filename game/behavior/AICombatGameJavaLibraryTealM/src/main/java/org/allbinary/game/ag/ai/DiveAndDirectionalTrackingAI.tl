@@ -77,7 +77,7 @@ function DiveAndDirectionalTrackingAI__new_4(p_ownerLayerInterface: integer, p_a
     if jexc ~= 0 then return 0 end
     return this
 end
-function DiveAndDirectionalTrackingAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(jm_isBeyondTarget_0(this)) then
             jm_init_0(this)
@@ -106,7 +106,7 @@ function DiveAndDirectionalTrackingAI__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DiveAndDirectionalTrackingAI__m_target_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(jb(jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this)) == 0)) then
             do return 0 end
@@ -296,19 +296,19 @@ function DiveAndDirectionalTrackingAI__m_isBeyondTarget_0(this: integer): intege
         end
     return 0
 end
-function DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this: integer, p_trackingEvent: integer): integer
+function DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(this: integer, p_trackingEvent: integer): integer
     local l_trackingEvent: integer = p_trackingEvent
         jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this: integer, p_destroyedEvent: integer): integer
+function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(this: integer, p_destroyedEvent: integer): integer
     local l_destroyedEvent: integer = p_destroyedEvent
         if jt(jb(jm_getOwnerLayerInterface_0(this) == jm_getLayerInterface_0(l_destroyedEvent))) then
             jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this)
@@ -318,7 +318,7 @@ function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this: integer, p_dest
         end
     return 0
 end
-function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(this: integer, p_lastDirection: integer): integer
+function DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(this: integer, p_lastDirection: integer): integer
     local l_lastDirection: integer = p_lastDirection
         DiveAndDirectionalTrackingAI__uset_lastDirection(this, l_lastDirection)
         local l_value: integer = jm_getValue_0(jm_getLastDirection_0(this))

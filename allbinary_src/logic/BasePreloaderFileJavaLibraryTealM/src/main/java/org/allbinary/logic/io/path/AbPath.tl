@@ -60,7 +60,7 @@ function AbPath__s_createAbPath_0(): integer
         while true do
             local l_EMPTY_STRING: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
             if jexc ~= 0 then do break end end
-            do return AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING) end
+            do local jreturn: integer = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING) if jexc ~= 0 then do break end end do return jreturn end end
             break
         end
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
@@ -147,7 +147,7 @@ function AbPath__m_getPathFromPath_1__pS(this: integer, p_aPath: integer): integ
                         if jexc ~= 0 then do break end end
                     end
                     end
-                    ::jcl_N68619::
+                    ::jcl_N68272::
                 end
                 if jexc ~= 0 then do return 0 end end
                 l_tempPath = jm_substring_2__hII(l_tempPath, l_beginIndex, jm_length_0(l_tempPath))
@@ -175,7 +175,7 @@ function AbPath__m_toString_0(this: integer): integer
             jm_append_1__hS(l_stringBuffer, AbPath__sget_NETWORK_SEP())
             if jexc ~= 0 then do return 0 end end
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getPath_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, AbPath__uget_nameP(this))
         if jexc ~= 0 then do return 0 end end

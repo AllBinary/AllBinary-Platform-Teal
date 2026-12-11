@@ -86,7 +86,7 @@ function GameInputMappingInstructionsCanvas__new_2(p_commandListener: integer, p
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_removeAllCommands_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -96,7 +96,7 @@ function GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameInputMappingInstructionsCanvas__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

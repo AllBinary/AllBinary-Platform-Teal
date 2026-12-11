@@ -109,7 +109,7 @@ function GameInputMappingCanvas__m_close_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameInputMappingCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_removeAllCommands_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -154,7 +154,7 @@ function GameInputMappingCanvas__m_addGameKey_2__pIZ(this: integer, p_keyCode: i
     local l_keyCode: integer = p_keyCode
     local l_repeated: integer = p_repeated
         while true do
-            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Raw Device Key Code: ")), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)))
+            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str("Raw Device Key Code: ")), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)))
             if jexc ~= 0 then do break end end
             local l_gameKey: integer = jm_getInstanceForCanvas_2__hOI(GameInputMappingCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode)
             if jexc ~= 0 then do break end end
@@ -173,7 +173,7 @@ function GameInputMappingCanvas__m_addGameKey_2__pIZ(this: integer, p_keyCode: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameInputMappingCanvas__m_processInputMapping_2__pOO(this: integer, p_gameKey: integer, p_input: integer): integer
+function GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input(this: integer, p_gameKey: integer, p_input: integer): integer
     local l_gameKey: integer = p_gameKey
     local l_input: integer = p_input
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -197,7 +197,7 @@ function GameInputMappingCanvas__m_processInputMapping_2__pOO(this: integer, p_g
         end
     return 0
 end
-function GameInputMappingCanvas__m_setSelectedAction_1__pO(this: integer, p_gameKey: integer): integer
+function GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey(this: integer, p_gameKey: integer): integer
     local l_gameKey: integer = p_gameKey
         jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected GameKey: ")), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str("setSelectedAction"))
         if jexc ~= 0 then do return 0 end end
@@ -209,7 +209,7 @@ function GameInputMappingCanvas__m_setSelectedAction_1__pO(this: integer, p_game
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameInputMappingCanvas__m_gameActionCrud_2__pOO(this: integer, p_gameKey: integer, p_input: integer): integer
+function GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input(this: integer, p_gameKey: integer, p_input: integer): integer
     local l_gameKey: integer = p_gameKey
     local l_input: integer = p_input
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -250,7 +250,7 @@ function GameInputMappingCanvas__m_gameActionCrud_2__pOO(this: integer, p_gameKe
         end
     return 0
 end
-function GameInputMappingCanvas__m_addNewMapping_2__pOO(this: integer, p_gameKey: integer, p_input: integer): integer
+function GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input(this: integer, p_gameKey: integer, p_input: integer): integer
     local l_gameKey: integer = p_gameKey
     local l_input: integer = p_input
         local l_METHOD_NAME: integer = jr_str("addNewMapping")
@@ -332,7 +332,7 @@ function GameInputMappingCanvas__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameInputMappingCanvas__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function GameInputMappingCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

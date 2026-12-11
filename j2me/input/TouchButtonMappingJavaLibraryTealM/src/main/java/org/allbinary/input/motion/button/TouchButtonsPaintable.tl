@@ -47,7 +47,7 @@ function TouchButtonsPaintable__new_1(p_basicColor: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TouchButtonsPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function TouchButtonsPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_list: integer = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this))
         if jexc ~= 0 then do return 0 end end
@@ -56,9 +56,9 @@ function TouchButtonsPaintable__m_paint_1__pO(this: integer, p_graphics: integer
         local l_touchButton: integer = 0
         do
             local l_index: integer = jm_size_0(l_list)
-            local jfirst_N68955: boolean = true
+            local jfirst_N68514: boolean = true
             while true do
-                jfirst_N68955 = false
+                jfirst_N68514 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -66,15 +66,15 @@ function TouchButtonsPaintable__m_paint_1__pO(this: integer, p_graphics: integer
             jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68955::
+            ::jcl_N68514::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jm_size_0(l_list)
-            local jfirst_N69114: boolean = true
+            local jfirst_N68673: boolean = true
             while true do
-                jfirst_N69114 = false
+                jfirst_N68673 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -82,7 +82,7 @@ function TouchButtonsPaintable__m_paint_1__pO(this: integer, p_graphics: integer
             jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69114::
+            ::jcl_N68673::
             end
         end
         if jexc ~= 0 then do return 0 end end

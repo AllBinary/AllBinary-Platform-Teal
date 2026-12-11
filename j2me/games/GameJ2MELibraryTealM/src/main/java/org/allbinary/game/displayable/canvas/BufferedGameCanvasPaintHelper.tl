@@ -75,7 +75,7 @@ function BufferedGameCanvasPaintHelper__m_process_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BufferedGameCanvasPaintHelper__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function BufferedGameCanvasPaintHelper__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))))
         if jexc ~= 0 then do return 0 end end

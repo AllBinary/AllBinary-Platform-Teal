@@ -71,7 +71,7 @@ function BasicPopupMenuPaintable__new_3(p_rectangle: integer, p_backgroundBasicC
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -112,7 +112,7 @@ function BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: integer, p_gra
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicPopupMenuPaintable__m_init_1__pO(this: integer, p_rectangle: integer): integer
+function BasicPopupMenuPaintable__m_init_1__pO__xRectangle(this: integer, p_rectangle: integer): integer
     local l_rectangle: integer = p_rectangle
         BasicPopupMenuPaintable__uset_rectangle(this, l_rectangle)
         local l_width: integer = jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this))
@@ -129,7 +129,7 @@ function BasicPopupMenuPaintable__m_init_1__pO(this: integer, p_rectangle: integ
         end
     return 0
 end
-function BasicPopupMenuPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function BasicPopupMenuPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

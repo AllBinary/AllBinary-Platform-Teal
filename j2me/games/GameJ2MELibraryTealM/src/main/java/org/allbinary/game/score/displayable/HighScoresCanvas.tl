@@ -94,7 +94,7 @@ function HighScoresCanvas__new_6(p_commandListener: integer, p_allBinaryGameLaye
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoresCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function HighScoresCanvas__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_removeAllCommands_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -118,7 +118,7 @@ function HighScoresCanvas__m_close_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresCanvas__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function HighScoresCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -152,7 +152,7 @@ function HighScoresCanvas__m_getHighScoresPaintable_0(this: integer): integer
         do return HighScoresCanvas__uget_highScoresPaintable(this) end
     return 0
 end
-function HighScoresCanvas__m_setHighScoresArray_1__pA(this: integer, p_highScoresArray: integer): integer
+function HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA(this: integer, p_highScoresArray: integer): integer
     local l_highScoresArray: integer = p_highScoresArray
         while true do
             if jt(jb(l_highScoresArray ~= 0)) then
@@ -162,7 +162,7 @@ function HighScoresCanvas__m_setHighScoresArray_1__pA(this: integer, p_highScore
                 jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jgetf_START(HighScoresCanvas__uget_commonStrings(this)), this, jr_str("setHighScoresArray"))
                 if jexc ~= 0 then do break end end
             end
-            jm_setHighScoresArray_1__hA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray)
+            jm_setHighScoresArray_1__hA__xHighScoresA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray)
             if jexc ~= 0 then do break end end
             jm_updateCommand_1__hO(this, HighScoresCanvas__uget_currentCommand(this))
             if jexc ~= 0 then do break end end
@@ -179,7 +179,7 @@ function HighScoresCanvas__m_setHighScoresArray_1__pA(this: integer, p_highScore
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresCanvas__m_updateCommand_1__pO(this: integer, p_command: integer): integer
+function HighScoresCanvas__m_updateCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
         jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
@@ -198,7 +198,7 @@ function HighScoresCanvas__m_updateCommand_1__pO(this: integer, p_command: integ
                 jm_setHighScores_1__hO(jm_getHighScoresPaintable_0(this), jr_aget(l_highScoresArray, l_index))
                 if jexc ~= 0 then do return 0 end end
             else
-                jm_setHighScores_1__hU(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0())
+                jm_setHighScores_1__hU__xHighScores(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
             end
             if jt(jb(l_index ~= l_nextIndex)) then
@@ -225,7 +225,7 @@ function HighScoresCanvas__m_getGameInfo_0(this: integer): integer
         do return HighScoresCanvas__uget_gameInfo(this) end
     return 0
 end
-function HighScoresCanvas__m_setPaintable_1__pO(this: integer, p_paintable: integer): integer
+function HighScoresCanvas__m_setPaintable_1__pO__xPaintable(this: integer, p_paintable: integer): integer
     local l_paintable: integer = p_paintable
         HighScoresCanvas__uset_paintable(this, l_paintable)
         jm_onChangeRepaint_1__hO(HighScoresCanvas__uget_repaintBehavior(this), this)

@@ -43,7 +43,7 @@ function SpinnerAI__new_3(p_direction: integer, p_ownerLayerInterface: integer, 
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpinnerAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(SpinnerAI__uget_isEven(this)) then
             BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0))

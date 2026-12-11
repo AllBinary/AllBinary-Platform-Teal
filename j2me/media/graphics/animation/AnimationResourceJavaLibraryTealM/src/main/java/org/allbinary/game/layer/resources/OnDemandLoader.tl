@@ -45,7 +45,7 @@ function OnDemandLoader__new_3(p_onDemandResourcesFactory: integer, p_gameLayerP
     if jexc ~= 0 then return 0 end
     return this
 end
-function OnDemandLoader__m_init_3__pOIS(this: integer, p_imageCache: integer, p_level: integer, p_loadingString: integer): integer
+function OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this: integer, p_imageCache: integer, p_level: integer, p_loadingString: integer): integer
     local l_imageCache: integer = p_imageCache
     local l_level: integer = p_level
     local l_loadingString: integer = p_loadingString
@@ -65,7 +65,7 @@ function OnDemandLoader__m_init_3__pOIS(this: integer, p_imageCache: integer, p_
         end
     return 0
 end
-function OnDemandLoader__m_initAll_2__pOS(this: integer, p_imageCache: integer, p_loadingString: integer): integer
+function OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this: integer, p_imageCache: integer, p_loadingString: integer): integer
     local l_imageCache: integer = p_imageCache
     local l_loadingString: integer = p_loadingString
         local l_index: integer = 0
@@ -73,25 +73,25 @@ function OnDemandLoader__m_initAll_2__pOS(this: integer, p_imageCache: integer, 
         local l_onDemandResources: integer = 0
         do
             local l_onDemandIndex: integer = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
-            local jfirst_N70714: boolean = true
+            local jfirst_N69161: boolean = true
             while true do
-                jfirst_N70714 = false
+                jfirst_N69161 = false
                 if not jt(jb((function(): integer l_onDemandIndex = ji(l_onDemandIndex - 1) return l_onDemandIndex end)() >= 0)) then break end
                 do
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
             if jexc ~= 0 then do break end end
             if jt(jb(l_onDemandResources ~= OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())) then
                 l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N70714::
+            ::jcl_N69161::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OnDemandLoader__m_initLevel_4__pOOIS(this: integer, p_layerPlacementInterfaceBasicArrayListFactoryInterface: integer, p_imageCache: integer, p_level: integer, p_loadingString: integer): integer
+function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this: integer, p_layerPlacementInterfaceBasicArrayListFactoryInterface: integer, p_imageCache: integer, p_level: integer, p_loadingString: integer): integer
     local l_layerPlacementInterfaceBasicArrayListFactoryInterface: integer = p_layerPlacementInterfaceBasicArrayListFactoryInterface
     local l_imageCache: integer = p_imageCache
     local l_level: integer = p_level
@@ -107,19 +107,19 @@ function OnDemandLoader__m_initLevel_4__pOOIS(this: integer, p_layerPlacementInt
         local l_onDemandResources: integer = 0
         do
             local l_onDemandIndex: integer = jr_alen(l_onDemandArray)
-            local jfirst_N71338: boolean = true
+            local jfirst_N69785: boolean = true
             while true do
-                jfirst_N71338 = false
+                jfirst_N69785 = false
                 if not jt(jb((function(): integer l_onDemandIndex = ji(l_onDemandIndex - 1) return l_onDemandIndex end)() >= 0)) then break end
                 do
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
             if jexc ~= 0 then do break end end
             if jt(jb(l_onDemandResources ~= OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES())) then
                 l_index = jm_initAt_5__hOOISI(l_onDemandResources, l_imageCache, OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this), l_portion, l_loadingString, l_index)
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N71338::
+            ::jcl_N69785::
             end
         end
         if jexc ~= 0 then do return 0 end end

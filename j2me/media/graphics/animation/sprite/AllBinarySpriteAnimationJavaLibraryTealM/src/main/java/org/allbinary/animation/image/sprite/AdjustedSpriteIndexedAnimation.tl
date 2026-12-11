@@ -47,7 +47,7 @@ function AdjustedSpriteIndexedAnimation__new_6(p_sprite: integer, p_image: integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: integer, p_graphics: integer, p_frame: integer, p_x: integer, p_y: integer): integer
+function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_frame: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_frame: integer = p_frame
     local l_x: integer = p_x
@@ -60,7 +60,7 @@ function AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this: integer, p_g: integer, p_x: integer, p_y: integer): integer
+function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_g: integer, p_x: integer, p_y: integer): integer
     local l_g: integer = p_g
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -70,7 +70,7 @@ function AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this: integer, p_g: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdjustedSpriteIndexedAnimation__m_paint_1__pO(this: integer, p_g: integer): integer
+function AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics(this: integer, p_g: integer): integer
     local l_g: integer = p_g
         jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this))
         if jexc ~= 0 then do return 0 end end

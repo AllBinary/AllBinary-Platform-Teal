@@ -58,7 +58,7 @@ function PickupLayer__new_7(p_name: integer, p_remoteInfo: integer, p_total: int
     if jexc ~= 0 then return 0 end
     return this
 end
-function PickupLayer__m_init_2__pOO(this: integer, p_pickedUpLayerInterfaceFactoryInterface: integer, p_animationInterface: integer): integer
+function PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this: integer, p_pickedUpLayerInterfaceFactoryInterface: integer, p_animationInterface: integer): integer
     local l_pickedUpLayerInterfaceFactoryInterface: integer = p_pickedUpLayerInterfaceFactoryInterface
     local l_animationInterface: integer = p_animationInterface
         PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface)
@@ -75,7 +75,7 @@ function PickupLayer__m_initXYZ_3__pIII(this: integer, p_x: integer, p_y: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PickupLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function PickupLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_viewPosition: integer = jm_getViewPosition_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -87,7 +87,7 @@ function PickupLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PickupLayer__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function PickupLayer__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_viewPosition: integer = jm_getViewPosition_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -131,7 +131,7 @@ function PickupLayer__m_getDamage_1__pI(this: integer, p_damageType: integer): i
         do return 0 end
     return 0
 end
-function PickupLayer__m_set_1__pO(this: integer, p_gl: integer): integer
+function PickupLayer__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         local l_openGLSurfaceChangedInterface: integer = PickupLayer__uget_animationInterface(this)
         jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl)

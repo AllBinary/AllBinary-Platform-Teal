@@ -41,7 +41,7 @@ function MultipleScrollSelectionFormRectPaintable__new_1(p_multipleScrollSelecti
     if jexc ~= 0 then return 0 end
     return this
 end
-function MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function MultipleScrollSelectionFormRectPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_fillRect_1__hO__xGraphics(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

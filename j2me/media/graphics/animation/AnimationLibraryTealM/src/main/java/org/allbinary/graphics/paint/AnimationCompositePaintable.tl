@@ -41,13 +41,13 @@ function AnimationCompositePaintable__new_1(p_animationInterface: integer): inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function AnimationCompositePaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function AnimationCompositePaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paintXY_3__hOII__xGraphics_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AnimationCompositePaintable__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function AnimationCompositePaintable__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0)
         if jexc ~= 0 then do return 0 end end

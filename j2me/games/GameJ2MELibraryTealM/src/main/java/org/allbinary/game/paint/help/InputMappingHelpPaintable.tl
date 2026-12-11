@@ -105,7 +105,7 @@ function InputMappingHelpPaintable__new_3(p_gameInputMappingArray: integer, p_ba
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -136,12 +136,12 @@ function InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: integer, p_g
         local l_size2: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N73813: boolean = true
+            local jfirst_N72412: boolean = true
             while true do
-                if not jfirst_N73813 then
+                if not jfirst_N72412 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73813 = false
+                jfirst_N72412 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_list = jr_aget(InputMappingHelpPaintable__uget_keyMappingArray(this), l_index)
@@ -170,12 +170,12 @@ function InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: integer, p_g
             if jexc ~= 0 then do break end end
             do
                 local l_index2: integer = 0
-                local jfirst_N74608: boolean = true
+                local jfirst_N73207: boolean = true
                 while true do
-                    if not jfirst_N74608 then
+                    if not jfirst_N73207 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N74608 = false
+                    jfirst_N73207 = false
                     if not jt(jb(l_index2 < l_size2)) then break end
                     do
                 l_input = jr_aget(jgetf_objectArray(l_list), l_index2)
@@ -203,12 +203,12 @@ function InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: integer, p_g
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N74608::
+                ::jcl_N73207::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73813::
+            ::jcl_N72412::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -217,7 +217,7 @@ function InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: integer, p_g
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputMappingHelpPaintable__m_update_2__pOO(this: integer, p_selectedGameKey: integer, p_selectedInput: integer): integer
+function InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this: integer, p_selectedGameKey: integer, p_selectedInput: integer): integer
     local l_selectedGameKey: integer = p_selectedGameKey
     local l_selectedInput: integer = p_selectedInput
         local l_stringMaker: integer = StringMaker__new_0()
@@ -240,12 +240,12 @@ function InputMappingHelpPaintable__m_update_2__pOO(this: integer, p_selectedGam
         local l_list: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N76295: boolean = true
+            local jfirst_N74894: boolean = true
             while true do
-                if not jfirst_N76295 then
+                if not jfirst_N74894 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N76295 = false
+                jfirst_N74894 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameInputMapping = jr_aget(InputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index)
@@ -260,18 +260,18 @@ function InputMappingHelpPaintable__m_update_2__pOO(this: integer, p_selectedGam
             if jexc ~= 0 then do break end end
             do
                 local l_index2: integer = 0
-                local jfirst_N76523: boolean = true
+                local jfirst_N75122: boolean = true
                 while true do
-                    if not jfirst_N76523 then
+                    if not jfirst_N75122 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N76523 = false
+                    jfirst_N75122 = false
                     if not jt(jb(l_index2 < l_size2)) then break end
                     do
                 jr_aset(jr_aget(l_inputBasicColorArray, l_index), l_index2, InputMappingHelpPaintable__uget_basicColor(this))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N76523::
+                ::jcl_N75122::
                 end
             end
             if jexc ~= 0 then do break end end
@@ -301,19 +301,19 @@ function InputMappingHelpPaintable__m_update_2__pOO(this: integer, p_selectedGam
             jr_aset(l_keyMappingArray, l_index, l_list)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N76295::
+            ::jcl_N74894::
             end
         end
         if jexc ~= 0 then do return 0 end end
         InputMappingHelpPaintable__uset_keyMappingArray(this, l_keyMappingArray)
         InputMappingHelpPaintable__uset_actionBasicColor(this, l_actionBasicColor)
         InputMappingHelpPaintable__uset_inputBasicColorArray(this, l_inputBasicColorArray)
-        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+        HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
         if jexc ~= 0 then do return 0 end end
         InputMappingHelpPaintable__uset_myFontProcessor(this, InputMappingHelpPaintable__uget_updateMyFontProcessor(this))
     return 0
 end
-function InputMappingHelpPaintable__m_get_1__pO(this: integer, p_keyList: integer): integer
+function InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this: integer, p_keyList: integer): integer
     local l_keyList: integer = p_keyList
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -322,12 +322,12 @@ function InputMappingHelpPaintable__m_get_1__pO(this: integer, p_keyList: intege
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N77712: boolean = true
+            local jfirst_N76311: boolean = true
             while true do
-                if not jfirst_N77712 then
+                if not jfirst_N76311 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77712 = false
+                jfirst_N76311 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)
@@ -349,14 +349,14 @@ function InputMappingHelpPaintable__m_get_1__pO(this: integer, p_keyList: intege
                 end
             end
                 end
-            ::jcl_N77712::
+            ::jcl_N76311::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return jm_toString_0(l_stringBuffer) end
     return 0
 end
-function InputMappingHelpPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -378,12 +378,12 @@ function InputMappingHelpPaintable__m_paint_1__pO(this: integer, p_graphics: int
         local l_beginWidth: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N78746: boolean = true
+            local jfirst_N77345: boolean = true
             while true do
-                if not jfirst_N78746 then
+                if not jfirst_N77345 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78746 = false
+                jfirst_N77345 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_y = ji((ji(l_index + 3)) * jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this)))
@@ -404,12 +404,12 @@ function InputMappingHelpPaintable__m_paint_1__pO(this: integer, p_graphics: int
             if jexc ~= 0 then do break end end
             do
                 local l_index2: integer = 0
-                local jfirst_N79208: boolean = true
+                local jfirst_N77807: boolean = true
                 while true do
-                    if not jfirst_N79208 then
+                    if not jfirst_N77807 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N79208 = false
+                    jfirst_N77807 = false
                     if not jt(jb(l_index2 < l_size2)) then break end
                     do
                 l_input = jr_aget(jgetf_objectArray(l_list), l_index2)
@@ -429,12 +429,12 @@ function InputMappingHelpPaintable__m_paint_1__pO(this: integer, p_graphics: int
                 l_deltaX = ji(l_deltaX + jr_aget(jr_aget(jgetf_sepWidthArray(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), l_index), l_index2))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N79208::
+                ::jcl_N77807::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78746::
+            ::jcl_N77345::
             end
         end
         if jexc ~= 0 then do return 0 end end

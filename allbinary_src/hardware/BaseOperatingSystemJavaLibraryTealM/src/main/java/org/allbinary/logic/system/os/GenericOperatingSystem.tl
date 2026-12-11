@@ -114,11 +114,11 @@ function GenericOperatingSystem__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_osBuffer, l_NEW_LINE)
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)))
+        jm_append_1__hO(l_osBuffer, jm_getArch_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_osBuffer, l_NEW_LINE)
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)))
+        jm_append_1__hO(l_osBuffer, jm_getVersion_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_osBuffer, l_NEW_LINE)
         if jexc ~= 0 then do return 0 end end

@@ -66,12 +66,12 @@ function Sounds__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N82500: boolean = true
+            local jfirst_N84822: boolean = true
             while true do
-                if not jfirst_N82500 then
+                if not jfirst_N84822 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N82500 = false
+                jfirst_N84822 = false
                 if not jt(jb(l_i < jr_alen(l_soundInterfaceArray))) then break end
                 do
             local l_soundInterface: integer = jr_aget(l_soundInterfaceArray, l_i)
@@ -89,7 +89,7 @@ function Sounds__m_init_0(this: integer): integer
                 if jexc ~= 0 then do break end end
                 jm_append_1__hS(l_stringBuffer, jgetf_SOUND(Sounds__uget_soundStrings(this)))
                 if jexc ~= 0 then do break end end
-                jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(l_soundInterface)))
+                jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(l_soundInterface)))
                 if jexc ~= 0 then do break end end
                 jm_putF_3__hSOS(Sounds__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(Sounds__uget_commonStrings(this)))
                 if jexc ~= 0 then do break end end
@@ -99,7 +99,7 @@ function Sounds__m_init_0(this: integer): integer
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N82500::
+            ::jcl_N84822::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -119,12 +119,12 @@ function Sounds__m_stopAll_0(this: integer): integer
         local l_player: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N83457: boolean = true
+            local jfirst_N85779: boolean = true
             while true do
-                if not jfirst_N83457 then
+                if not jfirst_N85779 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N83457 = false
+                jfirst_N85779 = false
                 if not jt(jb(l_index < jr_alen(l_soundInterfaceArray))) then break end
                 do
             if jt(jb(jr_aget(l_soundInterfaceArray, l_index) ~= 0)) then
@@ -138,7 +138,7 @@ function Sounds__m_stopAll_0(this: integer): integer
                 end
             end
                 end
-            ::jcl_N83457::
+            ::jcl_N85779::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -154,12 +154,12 @@ function Sounds__m_closeAll_0(this: integer): integer
         local l_player: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N83962: boolean = true
+            local jfirst_N86284: boolean = true
             while true do
-                if not jfirst_N83962 then
+                if not jfirst_N86284 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N83962 = false
+                jfirst_N86284 = false
                 if not jt(jb(l_index < jr_alen(l_soundInterfaceArray))) then break end
                 do
             if jt(jb(jr_aget(l_soundInterfaceArray, l_index) ~= 0)) then
@@ -173,7 +173,7 @@ function Sounds__m_closeAll_0(this: integer): integer
                 end
             end
                 end
-            ::jcl_N83962::
+            ::jcl_N86284::
             end
         end
         if jexc ~= 0 then do return 0 end end

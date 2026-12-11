@@ -227,7 +227,7 @@ function AllBinaryGameCanvas__new_5(p_commandListener: integer, p_gameLayerManag
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryGameCanvas__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         while true do
             local l_font: integer = jm_getFont_0(l_graphics)
@@ -277,13 +277,13 @@ function AllBinaryGameCanvas__m_setCurrentThread_0(this: integer): integer
         end
     return 0
 end
-function AllBinaryGameCanvas__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(this: integer, p_displayChangeEvent: integer): integer
+function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
         while true do
             jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
@@ -302,7 +302,7 @@ function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO(this: integer, p_disp
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO(this: integer, p_displayChangeEvent: integer): integer
+function AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
         local l_formType: integer = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
@@ -376,7 +376,7 @@ function AllBinaryGameCanvas__m_initMenu2_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_rectangle: integer = jm_createFormRectangle_0(AllBinaryGameCanvas__uget_formUtil(this))
         if jexc ~= 0 then do return 0 end end
-        jm_setMenuForm_1__hU(this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 25, 0, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
+        jm_setMenuForm_1__hU__xScrollSelectionForm(this, CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 25, 0, jm_getBackgroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
         if jexc ~= 0 then do return 0 end end
         local l_scrollSelectionForm: integer = jm_getMenuForm_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -427,18 +427,18 @@ function AllBinaryGameCanvas__m_updateMenu2_0(this: integer): integer
         local l_size: integer = jr_alen(l_items)
         do
             local l_index: integer = 0
-            local jfirst_N112445: boolean = true
+            local jfirst_N113055: boolean = true
             while true do
-                if not jfirst_N112445 then
+                if not jfirst_N113055 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N112445 = false
+                jfirst_N113055 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
-            jm_append_1(l_scrollSelectionForm, jr_strOf(jr_aget(l_items, l_index)))
+            jm_append_1__hO(l_scrollSelectionForm, jr_aget(l_items, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N112445::
+            ::jcl_N113055::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -492,7 +492,7 @@ function AllBinaryGameCanvas__m_popupMenu_0(this: integer): integer
     return 0
 end
 function AllBinaryGameCanvas__m_popupMenu2_0(this: integer): integer
-        jm_add_1__hU(AllBinaryGameCanvas__uget_primaryPlayerQueue(this), SelectSound__s_getInstance_0())
+        jm_add_1__hU__xSound(AllBinaryGameCanvas__uget_primaryPlayerQueue(this), SelectSound__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         jm_setMenuPaintable_1__hO(this, jm_getFormPaintable_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -515,7 +515,7 @@ function AllBinaryGameCanvas__m_toggleMenu_0(this: integer): integer
             jm_popupMenu_0(this)
             if jexc ~= 0 then do return 0 end end
         elseif jt(jb(jm_getMenuPaintable_0(this) == jm_getFormPaintable_0(this))) then
-            jm_add_1__hU(AllBinaryGameCanvas__uget_primaryPlayerQueue(this), SelectSound__s_getInstance_0())
+            jm_add_1__hU__xSound(AllBinaryGameCanvas__uget_primaryPlayerQueue(this), SelectSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             jm_unPause_0(this)
             if jexc ~= 0 then do return 0 end end
@@ -557,7 +557,7 @@ function AllBinaryGameCanvas__m_close_0(this: integer): integer
     return 0
 end
 function AllBinaryGameCanvas__m_processorInit_0(this: integer): integer
-        jm_setMainStateProcessor_1__hU(this, Processor__s_getInstance_0())
+        jm_setMainStateProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         jm_setProcessGameProcessorInit_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -573,7 +573,7 @@ function AllBinaryGameCanvas__m_initSpecialPaint_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_init_2__pOZ(this: integer, p_gameLayerManager: integer, p_buffered: integer): integer
+function AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean(this: integer, p_gameLayerManager: integer, p_buffered: integer): integer
     local l_gameLayerManager: integer = p_gameLayerManager
     local l_buffered: integer = p_buffered
         jm_setStartTimeTNT_0(AllBinaryGameCanvas__uget_gameStateTimeHelper(this))
@@ -590,7 +590,7 @@ function AllBinaryGameCanvas__m_init_2__pOZ(this: integer, p_gameLayerManager: i
             jthrow(Exception__new_1(jr_str("Buffering is disabled")))
             if jexc ~= 0 then do return 0 end end
         end
-        jm_setGameInputProcessor_1__hU(this, Processor__s_getInstance_0())
+        jm_setGameInputProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         local l_features: integer = Features__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -607,7 +607,7 @@ function AllBinaryGameCanvas__m_init_2__pOZ(this: integer, p_gameLayerManager: i
         end
         AllBinaryGameCanvas__uset_realEndGameProcessor(this, EndGameProcessor__new_1(this))
         if jexc ~= 0 then do return 0 end end
-        jm_setEndGameProcessor_1__hU(this, Processor__s_getInstance_0())
+        jm_setEndGameProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         AllBinaryGameCanvas__uset_realStartIntermissionProcessor(this, StartIntermissionProcessor__new_1(this))
         if jexc ~= 0 then do return 0 end end
@@ -615,9 +615,9 @@ function AllBinaryGameCanvas__m_init_2__pOZ(this: integer, p_gameLayerManager: i
         if jexc ~= 0 then do return 0 end end
         jm_setEndGameStatePaintable_1__hO__xEndGamePaintable(this, EndGamePaintable__new_1(this))
         if jexc ~= 0 then do return 0 end end
-        jm_setEndGamePaintable_1__hU(this, NullPaintable__s_getInstance_0())
+        jm_setEndGamePaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        jm_setIntermissionPaintable_1__hU(this, NullPaintable__s_getInstance_0())
+        jm_setIntermissionPaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         jm_setListener_1__hO(jm_getStartIntermissionInterface_0(this), this)
         if jexc ~= 0 then do return 0 end end
@@ -635,7 +635,7 @@ function AllBinaryGameCanvas__m_notifyIntermission_1__pZ(this: integer, p_enable
             jm_setIntermissionPaintable_1__hO(this, jm_getStartIntermissionPaintable_0(this))
             if jexc ~= 0 then do return 0 end end
         else
-            jm_setIntermissionPaintable_1__hU(this, NullPaintable__s_getInstance_0())
+            jm_setIntermissionPaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
         end
     return 0
@@ -645,7 +645,7 @@ function AllBinaryGameCanvas__m_mediaInit_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_initConfigurable_1__pO(this: integer, p_abeClientInformation: integer): integer
+function AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -683,7 +683,7 @@ function AllBinaryGameCanvas__m_initConfigurable_1__pO(this: integer, p_abeClien
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_initApp_1__pO(this: integer, p_abeClientInformation: integer): integer
+function AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         jm_initConfigurable_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation)
         if jexc ~= 0 then do return 0 end end
@@ -714,7 +714,7 @@ function AllBinaryGameCanvas__m_initTouch_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO(this: integer, p_nextTouchInput: integer): integer
+function AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput(this: integer, p_nextTouchInput: integer): integer
     local l_nextTouchInput: integer = p_nextTouchInput
         if jt(jb(l_nextTouchInput ~= AllBinaryGameCanvas__uget_currentTouchInputFactory(this))) then
             AllBinaryGameCanvas__uset_currentTouchInputFactory(this, l_nextTouchInput)
@@ -735,20 +735,20 @@ function AllBinaryGameCanvas__m_updateTouch2_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         if jt(jm_isFeature_1__hU(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) then
             if jt(jb(ji(jm_getCurrentLevel_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) - jm_getStartLevel_0(this)) == 1)) then
-                jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0())
+                jm_setTouchPaintableP_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
             end
         end
     return 0
 end
 function AllBinaryGameCanvas__m_postInitTouch_0(this: integer): integer
-        jm_setTouchButtonsPaintable_1__hU(this, TouchButtonsPaintableFactory__s_getInstance_1__hU(jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
+        jm_setTouchButtonsPaintable_1__hU__xPaintable(this, TouchButtonsPaintableFactory__s_getInstance_1__hU(jm_getForegroundBasicColor_0(AllBinaryGameCanvas__uget_gameLayerManager(this))))
         if jexc ~= 0 then do return 0 end end
         jm_updateScreenButtonPaintable_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_removeAllCommands_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -789,7 +789,7 @@ function AllBinaryGameCanvas__m_addCommands_0(this: integer): integer
         end
     return 0
 end
-function AllBinaryGameCanvas__m_itemStateChanged_1__pO(this: integer, p_item: integer): integer
+function AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         while true do
             local l_itemLabel: integer = jm_getLabel_0(l_item)
@@ -843,10 +843,10 @@ function AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0(this: integer): i
             jm_setTouchPaintableP_1__hO(this, jm_getTouchButtonsPaintable_0(this))
             if jexc ~= 0 then do return 0 end end
         elseif jt(jm_isFeature_1__hU(l_features, jgetf_HIDE_SCREEN_BUTTONS(AllBinaryGameCanvas__uget_touchFeatureFactory(this)))) then
-            jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0())
+            jm_setTouchPaintableP_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
         else
-            jm_setTouchPaintableP_1__hU(this, NullPaintable__s_getInstance_0())
+            jm_setTouchPaintableP_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
         end
     return 0
@@ -855,7 +855,7 @@ function AllBinaryGameCanvas__m_getLayerManager_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_gameLayerManager(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setLayerManager_1__pO(this: integer, p_layerManager: integer): integer
+function AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
         AllBinaryGameCanvas__uset_gameLayerManager(this, l_layerManager)
     return 0
@@ -890,7 +890,7 @@ function AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ(this: integer, p_hig
     local l_highScoreSubmitted: integer = p_highScoreSubmitted
         AllBinaryGameCanvas__uset_highScoreSubmitted(this, l_highScoreSubmitted)
         if jt(l_highScoreSubmitted) then
-            jm_setSelectedHighScores_1__hU(AllBinaryGameCanvas__uget_highScoresHelper(this), NullHighScoresSingletonFactory__s_getInstance_0())
+            jm_setSelectedHighScores_1__hU__xHighScores(AllBinaryGameCanvas__uget_highScoresHelper(this), NullHighScoresSingletonFactory__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
         end
         jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str("isHighScoreSubmitted: ")), l_highScoreSubmitted)), this, jr_str("setHighScoreSubmitted"))
@@ -901,7 +901,7 @@ function AllBinaryGameCanvas__m_getGameState_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_gameState(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setGameState_1__pO(this: integer, p_gameState: integer): integer
+function AllBinaryGameCanvas__m_setGameState_1__pO__xGameState(this: integer, p_gameState: integer): integer
     local l_gameState: integer = p_gameState
         jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this))), jm_toString_1__hO__xGameState(AllBinaryGameCanvas__uget_stringUtil(this), l_gameState))), this, jgetf_SET_GAME_STATE(AllBinaryGameCanvas__uget_gameStrings(this)))
         if jexc ~= 0 then do return 0 end end
@@ -948,12 +948,12 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this: integer)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
-            local jfirst_N121286: boolean = true
+            local jfirst_N121896: boolean = true
             while true do
-                if not jfirst_N121286 then
+                if not jfirst_N121896 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N121286 = false
+                jfirst_N121896 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_playerGameInput: integer = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -963,13 +963,13 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this: integer)
             jm_removeNonAIInputGameKeyEvents_0(l_playerGameInput)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N121286::
+            ::jcl_N121896::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_removeKeyInputListener_1__pO(this: integer, p_playerGameInput: integer): integer
+function AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput(this: integer, p_playerGameInput: integer): integer
     local l_playerGameInput: integer = p_playerGameInput
         jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
         if jexc ~= 0 then do return 0 end end
@@ -985,7 +985,7 @@ function AllBinaryGameCanvas__m_updateEndGameProcessor2_0(this: integer): intege
             jm_setEndGameProcessor_1__hO(this, AllBinaryGameCanvas__uget_realEndGameProcessor(this))
             if jexc ~= 0 then do return 0 end end
         else
-            jm_setEndGameProcessor_1__hU(this, Processor__s_getInstance_0())
+            jm_setEndGameProcessor_1__hU__xProcessor(this, Processor__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
         end
     return 0
@@ -1009,7 +1009,7 @@ function AllBinaryGameCanvas__m_cleanupGame_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO(this: integer, p_resourceLoadingLevel: integer): integer
+function AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel(this: integer, p_resourceLoadingLevel: integer): integer
     local l_resourceLoadingLevel: integer = p_resourceLoadingLevel
         local l_gameInitializedEvent: integer = jgetf_EVENT(GameInitializationUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
@@ -1052,7 +1052,7 @@ function AllBinaryGameCanvas__m_buildGame_1__pI(this: integer, p_portion: intege
         if jexc ~= 0 then do return 0 end end
         jm_fetchHighScores_2__hUO(AllBinaryGameCanvas__uget_highScoresFactoryInterface(this), jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this)), AllBinaryGameCanvas__uget_highScoresHelper(this))
         if jexc ~= 0 then do return 0 end end
-        jm_setHighScoresPaintable_1__hU(this, NullPaintable__s_getInstance_0())
+        jm_setHighScoresPaintable_1__hU__xPaintable(this, NullPaintable__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         jm_addNormalPortion_2__hIS(l_progressCanvas, l_portion, jr_str("Finishing."))
         if jexc ~= 0 then do return 0 end end
@@ -1107,12 +1107,12 @@ function AllBinaryGameCanvas__m_buildGame2_0(this: integer): integer
         local l_playerGameInput: integer = 0
         do
             local l_index: integer = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
-            local jfirst_N123882: boolean = true
+            local jfirst_N124492: boolean = true
             while true do
-                if not jfirst_N123882 then
+                if not jfirst_N124492 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N123882 = false
+                jfirst_N124492 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -1124,19 +1124,19 @@ function AllBinaryGameCanvas__m_buildGame2_0(this: integer): integer
             jm_addKeyInputListener_1__hO__xPlayerGameInput(this, l_playerGameInput)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N123882::
+            ::jcl_N124492::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_addKeyInputListener_1__pO(this: integer, p_playerGameInput: integer): integer
+function AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput(this: integer, p_playerGameInput: integer): integer
     local l_playerGameInput: integer = p_playerGameInput
         jm_addListenerForPlayer_2__hOI__xPlayerGameInput_int(GameKeyEventHandler__s_getInstance_0(), l_playerGameInput, jm_getPlayerInputId_0(l_playerGameInput))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO(this: integer, p_gameCanvasStartListener: integer): integer
+function AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface(this: integer, p_gameCanvasStartListener: integer): integer
     local l_gameCanvasStartListener: integer = p_gameCanvasStartListener
         AllBinaryGameCanvas__uset_gameCanvasStartListener(this, l_gameCanvasStartListener)
     return 0
@@ -1164,7 +1164,7 @@ function AllBinaryGameCanvas__m_getLoadStateHashtable_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_hashtable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO(this: integer, p_hashtable: integer): integer
+function AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this: integer, p_hashtable: integer): integer
     local l_hashtable: integer = p_hashtable
         jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), jm_toString_1__hO__xABHashtable(AllBinaryGameCanvas__uget_stringUtil(this), l_hashtable))), this, jr_str("setLoadStateHashtable"))
         if jexc ~= 0 then do return 0 end end
@@ -1183,13 +1183,13 @@ function AllBinaryGameCanvas__m_getCurrentStateHashtable_0(this: integer): integ
         do return l_hashtable end
     return 0
 end
-function AllBinaryGameCanvas__m_paintGameOver_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinaryGameCanvas__uget_commonStrings(this)), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_draw_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameCanvas__m_draw_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -1199,13 +1199,13 @@ function AllBinaryGameCanvas__m_draw_1__pO(this: integer, p_graphics: integer): 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_clear_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameCanvas__m_clear_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_colorFillPaintable(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_process_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFontProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -1219,14 +1219,14 @@ function AllBinaryGameCanvas__m_paint_1__pO(this: integer, p_graphics: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
 function AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0(this: integer): integer
     return 0
 end
-function AllBinaryGameCanvas__m_nonBotPaint_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(AllBinaryGameCanvas__uget_endGamePaintable(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -1238,7 +1238,7 @@ function AllBinaryGameCanvas__m_nonBotPaint_1__pO(this: integer, p_graphics: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_paintIntermission_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
@@ -1362,7 +1362,7 @@ function AllBinaryGameCanvas__m_shouldWait_0(this: integer): integer
                     Thread__s_sleep_1__hL(AllBinaryGameCanvas__uget_YIELD_SLEEP(this))
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N128553::
+                    ::jcl_N129163::
                 end
                 if jexc ~= 0 then do return 0 end end
             end
@@ -1446,7 +1446,7 @@ function AllBinaryGameCanvas__m_run2_0(this: integer): integer
                 jm_run3_0(this)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N129772::
+                ::jcl_N130382::
             end
             if jexc ~= 0 then do return 0 end end
             jm_end_0(this)
@@ -1459,7 +1459,7 @@ function AllBinaryGameCanvas__m_run2_0(this: integer): integer
                 jm_run3_0(this)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N129610::
+                ::jcl_N130220::
             end
             if jexc ~= 0 then do return 0 end end
             jm_end_0(this)
@@ -1544,7 +1544,7 @@ function AllBinaryGameCanvas__m_createHighScore_1__pL(this: integer, p_score: in
         do return HighScore__new_4(0, jr_str("NONE"), GameInfo__new_5(jm_getGameType_0(l_gameInfo), jm_getGameMode_0(l_gameInfo), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), 0, 0), l_score) end
     return 0
 end
-function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(this: integer, p_abeClientInformation: integer, p_name: integer, p_score: integer, p_autoSubmit: integer, p_isLast: integer): integer
+function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(this: integer, p_abeClientInformation: integer, p_name: integer, p_score: integer, p_autoSubmit: integer, p_isLast: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_name: integer = p_name
     local l_score: integer = p_score
@@ -1554,7 +1554,7 @@ function AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ(this: integer, p_abeClien
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ(this: integer, p_abeClientInformation: integer, p_name: integer, p_score: integer, p_autoSubmit: integer, p_isLast: integer): integer
+function AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(this: integer, p_abeClientInformation: integer, p_name: integer, p_score: integer, p_autoSubmit: integer, p_isLast: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_name: integer = p_name
     local l_score: integer = p_score
@@ -1591,7 +1591,7 @@ function AllBinaryGameCanvas__m_getSourceId_0(this: integer): integer
         do return AllBinaryGameCanvas__sget_id() end
     return 0
 end
-function AllBinaryGameCanvas__m_setProgressPaintable_1__pO(this: integer, p_paintable: integer): integer
+function AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface(this: integer, p_paintable: integer): integer
     local l_paintable: integer = p_paintable
         AllBinaryGameCanvas__uset_progressPaintable(this, l_paintable)
     return 0
@@ -1604,7 +1604,7 @@ function AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0(this: integer
         do return AllBinaryGameCanvas__uget_endLevelIntermissionInterface(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setTouchPaintableP_1__pO(this: integer, p_paintable: integer): integer
+function AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable(this: integer, p_paintable: integer): integer
     local l_paintable: integer = p_paintable
         AllBinaryGameCanvas__uset_touchPaintable(this, l_paintable)
     return 0
@@ -1613,7 +1613,7 @@ function AllBinaryGameCanvas__m_getTouchPaintableP_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_touchPaintable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setEndGamePaintable_1__pO(this: integer, p_endGamePaintable: integer): integer
+function AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable(this: integer, p_endGamePaintable: integer): integer
     local l_endGamePaintable: integer = p_endGamePaintable
         AllBinaryGameCanvas__uset_endGamePaintable(this, l_endGamePaintable)
     return 0
@@ -1622,7 +1622,7 @@ function AllBinaryGameCanvas__m_getEndGamePaintable_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_endGamePaintable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO(this: integer, p_intermissionPaintable: integer): integer
+function AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable(this: integer, p_intermissionPaintable: integer): integer
     local l_intermissionPaintable: integer = p_intermissionPaintable
         AllBinaryGameCanvas__uset_intermissionPaintable(this, l_intermissionPaintable)
     return 0
@@ -1635,7 +1635,7 @@ function AllBinaryGameCanvas__m_getEndGameInfoP_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_endGameInfo(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO(this: integer, p_highScoresPaintable: integer): integer
+function AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable(this: integer, p_highScoresPaintable: integer): integer
     local l_highScoresPaintable: integer = p_highScoresPaintable
         AllBinaryGameCanvas__uset_highScoresPaintable(this, l_highScoresPaintable)
     return 0
@@ -1652,12 +1652,12 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this: integer): integ
         local l_playerGameInput: integer = 0
         do
             local l_index: integer = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
-            local jfirst_N133281: boolean = true
+            local jfirst_N133891: boolean = true
             while true do
-                if not jfirst_N133281 then
+                if not jfirst_N133891 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N133281 = false
+                jfirst_N133891 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -1665,7 +1665,7 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this: integer): integ
             jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N133281::
+            ::jcl_N133891::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -1673,13 +1673,13 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_addPlayerGameInput_1__pO(this: integer, p_playerGameInput: integer): integer
+function AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput(this: integer, p_playerGameInput: integer): integer
     local l_playerGameInput: integer = p_playerGameInput
         jm_add_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_playerGameInput)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO(this: integer, p_menuInputProcessor: integer): integer
+function AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this: integer, p_menuInputProcessor: integer): integer
     local l_menuInputProcessor: integer = p_menuInputProcessor
         AllBinaryGameCanvas__uset_menuInputProcessor(this, l_menuInputProcessor)
     return 0
@@ -1692,7 +1692,7 @@ function AllBinaryGameCanvas__m_getMenuForm_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_menuForm(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setMenuForm_1__pO(this: integer, p_menuForm: integer): integer
+function AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this: integer, p_menuForm: integer): integer
     local l_menuForm: integer = p_menuForm
         AllBinaryGameCanvas__uset_menuForm(this, l_menuForm)
     return 0
@@ -1706,7 +1706,7 @@ function AllBinaryGameCanvas__m_setStartLevel_1__pI(this: integer, p_startLevel:
         AllBinaryGameCanvas__uset_startLevel(this, l_startLevel)
     return 0
 end
-function AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO(this: integer, p_touchButtonsPaintable: integer): integer
+function AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable(this: integer, p_touchButtonsPaintable: integer): integer
     local l_touchButtonsPaintable: integer = p_touchButtonsPaintable
         AllBinaryGameCanvas__uset_touchButtonsPaintable(this, l_touchButtonsPaintable)
     return 0
@@ -1715,7 +1715,7 @@ function AllBinaryGameCanvas__m_getTouchButtonsPaintable_0(this: integer): integ
         do return AllBinaryGameCanvas__uget_touchButtonsPaintable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setGameInputProcessor_1__pO(this: integer, p_gameInputProcessor: integer): integer
+function AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor(this: integer, p_gameInputProcessor: integer): integer
     local l_gameInputProcessor: integer = p_gameInputProcessor
         AllBinaryGameCanvas__uset_gameInputProcessor(this, l_gameInputProcessor)
     return 0
@@ -1724,7 +1724,7 @@ function AllBinaryGameCanvas__m_getGameInputProcessor_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_gameInputProcessor(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setEndGameProcessor_1__pO(this: integer, p_endGameProcessor: integer): integer
+function AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor(this: integer, p_endGameProcessor: integer): integer
     local l_endGameProcessor: integer = p_endGameProcessor
         AllBinaryGameCanvas__uset_endGameProcessor(this, l_endGameProcessor)
     return 0
@@ -1733,7 +1733,7 @@ function AllBinaryGameCanvas__m_getEndGameProcessor_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_endGameProcessor(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO(this: integer, p_endGameStatePaintable: integer): integer
+function AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable(this: integer, p_endGameStatePaintable: integer): integer
     local l_endGameStatePaintable: integer = p_endGameStatePaintable
         AllBinaryGameCanvas__uset_endGameStatePaintable(this, l_endGameStatePaintable)
     return 0
@@ -1742,7 +1742,7 @@ function AllBinaryGameCanvas__m_getEndGameStatePaintable_0(this: integer): integ
         do return AllBinaryGameCanvas__uget_endGameStatePaintable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO(this: integer, p_nonBotPaintable: integer): integer
+function AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable(this: integer, p_nonBotPaintable: integer): integer
     local l_nonBotPaintable: integer = p_nonBotPaintable
         AllBinaryGameCanvas__uset_nonBotPaintable(this, l_nonBotPaintable)
     return 0
@@ -1751,7 +1751,7 @@ function AllBinaryGameCanvas__m_getNonBotPaintableP_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_nonBotPaintable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO(this: integer, p_startIntermissionPaintable: integer): integer
+function AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable(this: integer, p_startIntermissionPaintable: integer): integer
     local l_startIntermissionPaintable: integer = p_startIntermissionPaintable
         AllBinaryGameCanvas__uset_startIntermissionPaintable(this, l_startIntermissionPaintable)
     return 0
@@ -1760,7 +1760,7 @@ function AllBinaryGameCanvas__m_getStartIntermissionPaintable_0(this: integer): 
         do return AllBinaryGameCanvas__uget_startIntermissionPaintable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setMainStateProcessor_1__pO(this: integer, p_mainStateProcessor: integer): integer
+function AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor(this: integer, p_mainStateProcessor: integer): integer
     local l_mainStateProcessor: integer = p_mainStateProcessor
         AllBinaryGameCanvas__uset_mainStateProcessor(this, l_mainStateProcessor)
     return 0
@@ -1769,7 +1769,7 @@ function AllBinaryGameCanvas__m_getMainStateProcessor_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_mainStateProcessor(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO(this: integer, p_processGameProcessor: integer): integer
+function AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor(this: integer, p_processGameProcessor: integer): integer
     local l_processGameProcessor: integer = p_processGameProcessor
         AllBinaryGameCanvas__uset_processGameProcessor(this, l_processGameProcessor)
     return 0
@@ -1778,7 +1778,7 @@ function AllBinaryGameCanvas__m_getProcessGameProcessor_0(this: integer): intege
         do return AllBinaryGameCanvas__uget_processGameProcessor(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO(this: integer, p_openMenuPaintable: integer): integer
+function AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable(this: integer, p_openMenuPaintable: integer): integer
     local l_openMenuPaintable: integer = p_openMenuPaintable
         AllBinaryGameCanvas__uset_openMenuPaintable(this, l_openMenuPaintable)
     return 0
@@ -1787,7 +1787,7 @@ function AllBinaryGameCanvas__m_getOpenMenuPaintable_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_openMenuPaintable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO(this: integer, p_popupMenuInputProcessor: integer): integer
+function AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this: integer, p_popupMenuInputProcessor: integer): integer
     local l_popupMenuInputProcessor: integer = p_popupMenuInputProcessor
         AllBinaryGameCanvas__uset_popupMenuInputProcessor(this, l_popupMenuInputProcessor)
     return 0
@@ -1808,7 +1808,7 @@ function AllBinaryGameCanvas__m_getRawInputProcessor_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_rawInputProcessor(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setInputProcessor_1__pO(this: integer, p_inputProcessor: integer): integer
+function AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor(this: integer, p_inputProcessor: integer): integer
     local l_inputProcessor: integer = p_inputProcessor
         AllBinaryGameCanvas__uset_inputProcessor(this, l_inputProcessor)
     return 0
@@ -1817,7 +1817,7 @@ function AllBinaryGameCanvas__m_getInputProcessor_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_inputProcessor(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setMenuPaintable_1__pO(this: integer, p_menuPaintable: integer): integer
+function AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable(this: integer, p_menuPaintable: integer): integer
     local l_menuPaintable: integer = p_menuPaintable
         AllBinaryGameCanvas__uset_menuPaintable(this, l_menuPaintable)
     return 0
@@ -1826,7 +1826,7 @@ function AllBinaryGameCanvas__m_getMenuPaintable_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_menuPaintable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setFormPaintable_1__pO(this: integer, p_formPaintable: integer): integer
+function AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable(this: integer, p_formPaintable: integer): integer
     local l_formPaintable: integer = p_formPaintable
         AllBinaryGameCanvas__uset_formPaintable(this, l_formPaintable)
     return 0
@@ -1835,7 +1835,7 @@ function AllBinaryGameCanvas__m_getFormPaintable_0(this: integer): integer
         do return AllBinaryGameCanvas__uget_formPaintable(this) end
     return 0
 end
-function AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO(this: integer, p_gameSpecificPaintable: integer): integer
+function AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable(this: integer, p_gameSpecificPaintable: integer): integer
     local l_gameSpecificPaintable: integer = p_gameSpecificPaintable
         AllBinaryGameCanvas__uset_gameSpecificPaintable(this, l_gameSpecificPaintable)
     return 0

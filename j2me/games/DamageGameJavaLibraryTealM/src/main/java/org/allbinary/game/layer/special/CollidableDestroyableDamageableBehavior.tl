@@ -42,7 +42,7 @@ function CollidableDestroyableDamageableBehavior__new_1(p_collidable: integer): 
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
+function CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collisionLayer: integer = p_collisionLayer
         if jt(jb(jr_aget(jm_getGroupInterface_0(l_ownerLayer), 0) ~= jr_aget(jm_getGroupInterface_0(l_collisionLayer), 0))) then
@@ -51,7 +51,7 @@ function CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO(this: int
         do return 0 end
     return 0
 end
-function CollidableDestroyableDamageableBehavior__m_collide_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         local l_ownerCollidableDestroyableDamageableLayer: integer = l_ownerLayer
@@ -60,7 +60,7 @@ function CollidableDestroyableDamageableBehavior__m_collide_2__pOO(this: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         ForcedLogUtil__s_log_2__hSO(jr_str("No Longer Used"), this)
@@ -68,7 +68,7 @@ function CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO(
         do return 0 end
     return 0
 end
-function CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         ForcedLogUtil__s_log_2__hSO(jr_str("No Longer Used"), this)

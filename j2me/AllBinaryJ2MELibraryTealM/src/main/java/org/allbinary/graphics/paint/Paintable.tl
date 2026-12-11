@@ -37,15 +37,15 @@ function Paintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Paintable__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function Paintable__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
     return 0
 end
-function Paintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function Paintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function Paintable__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function Paintable__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

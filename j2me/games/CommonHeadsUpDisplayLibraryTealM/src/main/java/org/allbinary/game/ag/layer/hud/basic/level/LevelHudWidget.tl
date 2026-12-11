@@ -62,7 +62,7 @@ function LevelHudWidget__new_3(p_maxlevel: integer, p_location: integer, p_direc
     if jexc ~= 0 then return 0 end
     return this
 end
-function LevelHudWidget__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function LevelHudWidget__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -111,13 +111,13 @@ function LevelHudWidget__m_isComplete_0(this: integer): integer
         end
     return 0
 end
-function LevelHudWidget__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function LevelHudWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LevelHudWidget__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function LevelHudWidget__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

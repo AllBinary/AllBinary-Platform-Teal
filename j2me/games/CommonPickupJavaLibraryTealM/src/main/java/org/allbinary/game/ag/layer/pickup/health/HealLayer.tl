@@ -38,11 +38,11 @@ function HealLayer__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HealLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function HealLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function HealLayer__m_visit_1__pO(this: integer, p_healthInterface: integer): integer
+function HealLayer__m_visit_1__pO__xHealthInterface(this: integer, p_healthInterface: integer): integer
     local l_healthInterface: integer = p_healthInterface
         if jt(jm_isAlive_0(l_healthInterface)) then
             jm_healMax_0(l_healthInterface)

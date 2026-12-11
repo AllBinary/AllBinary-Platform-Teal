@@ -38,7 +38,7 @@ function NullAI__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function NullAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     return 0
 end

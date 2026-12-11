@@ -41,7 +41,7 @@ function GameCanvasNonBotPaintable__new_1(p_gameCanvas: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameCanvasNonBotPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function GameCanvasNonBotPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_nonBotPaint_1__hO__xGraphics(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
