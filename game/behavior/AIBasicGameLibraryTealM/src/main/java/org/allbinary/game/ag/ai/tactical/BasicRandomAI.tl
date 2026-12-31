@@ -71,12 +71,12 @@ function BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer,
                 local l_likelyhoodIntegerKeyArray: integer = 0
                 do
                     local l_index: integer = 0
-                    local jfirst_N83368: boolean = true
+                    local jfirst_N78335: boolean = true
                     while true do
-                        if not jfirst_N83368 then
+                        if not jfirst_N78335 then
                             l_index = ji(l_index + 1)
                         end
-                        jfirst_N83368 = false
+                        jfirst_N78335 = false
                         if not jt(jb(l_index < l_size)) then break end
                         do
                     local l_key: integer = jr_aget(BasicRandomAI__uget_keyArray(this), l_index)
@@ -91,7 +91,7 @@ function BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer,
                         end
                     end
                         end
-                    ::jcl_N83368::
+                    ::jcl_N78335::
                     end
                 end
                 if jexc ~= 0 then do return 0 end end

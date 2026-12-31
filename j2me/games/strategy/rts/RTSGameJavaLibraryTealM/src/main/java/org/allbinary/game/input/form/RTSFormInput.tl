@@ -46,18 +46,18 @@ function RTSFormInput__init_1(this: integer, p_groupInterfaceArray: integer): in
         local l_size: integer = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N83598: boolean = true
+            local jfirst_N84448: boolean = true
             while true do
-                if not jfirst_N83598 then
+                if not jfirst_N84448 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N83598 = false
+                jfirst_N84448 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_index, CollidableDestroyableDamageableLayer__s_getNullInstance_0())
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N83598::
+            ::jcl_N84448::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -77,11 +77,11 @@ function RTSFormInput__new_1(p_groupInterfaceArray: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function RTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
     return 0
 end
-function RTSFormInput__m_processAtPoint_4__pOOOO(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
+function RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -102,13 +102,13 @@ function RTSFormInput__m_processAtPoint_4__pOOOO(this: integer, p_associatedRtsL
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSFormInput__m_process_1__pO(this: integer, p_layerManager: integer): integer
+function RTSFormInput__m_process_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
         jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_layerManager)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
+function RTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -116,7 +116,7 @@ function RTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p_associat
     local l_index: integer = p_index
     return 0
 end
-function RTSFormInput__m_processSticky_4__pOOOO(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
+function RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -138,7 +138,7 @@ function RTSFormInput__m_processSticky_4__pOOOO(this: integer, p_associatedRtsLa
         do return 1 end
     return 0
 end
-function RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
+function RTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -146,7 +146,7 @@ function RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: integer, p_as
     local l_index: integer = p_index
     return 0
 end
-function RTSFormInput__m_getItemAt_2__pOO(this: integer, p_rtsPlayerLayerInterface: integer, p_point: integer): integer
+function RTSFormInput__m_getItemAt_2__pOO__xRTSPlayerLayerInterface_GPoint(this: integer, p_rtsPlayerLayerInterface: integer, p_point: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_point: integer = p_point
         jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"))
@@ -156,7 +156,7 @@ function RTSFormInput__m_getItemAt_2__pOO(this: integer, p_rtsPlayerLayerInterfa
         do return jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point) end
     return 0
 end
-function RTSFormInput__m_getIndexAt_2__pOO(this: integer, p_rtsPlayerLayerInterface: integer, p_point: integer): integer
+function RTSFormInput__m_getIndexAt_2__pOO__xRTSPlayerLayerInterface_GPoint(this: integer, p_rtsPlayerLayerInterface: integer, p_point: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_point: integer = p_point
         jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Point: ")), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str("getItemAt"))
@@ -166,7 +166,7 @@ function RTSFormInput__m_getIndexAt_2__pOO(this: integer, p_rtsPlayerLayerInterf
         do return jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point) end
     return 0
 end
-function RTSFormInput__m_getInstance_3__pOOO(this: integer, p_layerManager: integer, p_aItem: integer, p_geographicMapCellPosition: integer): integer
+function RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition(this: integer, p_layerManager: integer, p_aItem: integer, p_geographicMapCellPosition: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_aItem: integer = p_aItem
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
@@ -187,7 +187,7 @@ function RTSFormInput__m_getSelectedGeographicCellPosition_0(this: integer): int
         do return RTSFormInput__uget_selectedGeographicCellPosition(this) end
     return 0
 end
-function RTSFormInput__m_setSelectedGeographicCellPosition_1__pO(this: integer, p_selectedGeographicCellPosition: integer): integer
+function RTSFormInput__m_setSelectedGeographicCellPosition_1__pO__xGeographicMapCellPosition(this: integer, p_selectedGeographicCellPosition: integer): integer
     local l_selectedGeographicCellPosition: integer = p_selectedGeographicCellPosition
         jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected GeographicMapCellPosition: ")), jm_toString_0(l_selectedGeographicCellPosition))), this, jr_str("setSelectedGeographicCellPosition"))
         if jexc ~= 0 then do return 0 end end
@@ -207,7 +207,7 @@ function RTSFormInput__m_getSelectedStickyItem_0(this: integer): integer
         do return RTSFormInput__uget_selectedStickyItem(this) end
     return 0
 end
-function RTSFormInput__m_setSelectedStickyItem_1__pO(this: integer, p_selectedStickyItem: integer): integer
+function RTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem(this: integer, p_selectedStickyItem: integer): integer
     local l_selectedStickyItem: integer = p_selectedStickyItem
         RTSFormInput__uset_selectedStickyItem(this, l_selectedStickyItem)
     return 0

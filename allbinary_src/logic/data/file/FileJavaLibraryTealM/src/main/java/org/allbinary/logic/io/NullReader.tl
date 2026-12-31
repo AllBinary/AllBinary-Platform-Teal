@@ -52,7 +52,7 @@ function NullReader__m_read_0(this: integer): integer
         do return (-1) end
     return 0
 end
-function NullReader__m_read_3__pAII(this: integer, p_cbuf: integer, p_off: integer, p_len: integer): integer
+function NullReader__m_read_3__pAII__xcharA_int_int(this: integer, p_cbuf: integer, p_off: integer, p_len: integer): integer
     local l_cbuf: integer = p_cbuf
     local l_off: integer = p_off
     local l_len: integer = p_len

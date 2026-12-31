@@ -43,7 +43,7 @@ function Intermission__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Intermission__m_setListener_1__pO(this: integer, p_enableListener: integer): integer
+function Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface(this: integer, p_enableListener: integer): integer
     local l_enableListener: integer = p_enableListener
         Intermission__uset_intermissionEnableListener(this, l_enableListener)
     return 0

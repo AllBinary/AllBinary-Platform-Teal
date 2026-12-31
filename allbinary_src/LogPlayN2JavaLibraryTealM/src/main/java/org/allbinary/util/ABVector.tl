@@ -55,17 +55,17 @@ function ABVector__m_isEmpty_0(this: integer): integer
         do return Vector__m_isEmpty_0(this) end
     return 0
 end
-function ABVector__m_contains_1__pO(this: integer, p_obj: integer): integer
+function ABVector__m_contains_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return Vector__m_contains_1__hO__xAny(this, l_obj) end
     return 0
 end
-function ABVector__m_indexOf_1__pO(this: integer, p_obj: integer): integer
+function ABVector__m_indexOf_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return Vector__m_indexOf_1__hO__xAny(this, l_obj) end
     return 0
 end
-function ABVector__m_lastIndexOf_1__pO(this: integer, p_obj: integer): integer
+function ABVector__m_lastIndexOf_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return Vector__m_lastIndexOf_1__hO__xAny(this, l_obj) end
     return 0
@@ -83,7 +83,7 @@ function ABVector__m_lastElement_0(this: integer): integer
         do return Vector__m_lastElement_0(this) end
     return 0
 end
-function ABVector__m_setElementAt_2__pOI(this: integer, p_obj: integer, p_index: integer): integer
+function ABVector__m_setElementAt_2__pOI__xE_int(this: integer, p_obj: integer, p_index: integer): integer
     local l_obj: integer = p_obj
     local l_index: integer = p_index
         Vector__m_setElementAt_2__hOI__xE_int(this, l_obj, l_index)
@@ -96,20 +96,20 @@ function ABVector__m_removeElementAt_1__pI(this: integer, p_index: integer): int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ABVector__m_addElement_1__pO(this: integer, p_obj: integer): integer
+function ABVector__m_addElement_1__pO__xE(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         Vector__m_addElement_1__hO__xE(this, l_obj)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ABVector__m_insertElementAt_2__pOI(this: integer, p_obj: integer, p_index: integer): integer
+function ABVector__m_insertElementAt_2__pOI__xE_int(this: integer, p_obj: integer, p_index: integer): integer
     local l_obj: integer = p_obj
     local l_index: integer = p_index
         Vector__m_insertElementAt_2__hOI__xE_int(this, l_obj, l_index)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ABVector__m_removeElement_1__pO(this: integer, p_obj: integer): integer
+function ABVector__m_removeElement_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return Vector__m_removeElement_1__hO__xAny(this, l_obj) end
     return 0
@@ -127,23 +127,23 @@ function ABVector__m_toArray_0(this: integer): integer
         do return Vector__m_toArray_0(this) end
     return 0
 end
-function ABVector__m_set_2__pIO(this: integer, p_index: integer, p_element: integer): integer
+function ABVector__m_set_2__pIO__xint_E(this: integer, p_index: integer, p_element: integer): integer
     local l_index: integer = p_index
     local l_element: integer = p_element
         do return Vector__m_set_2__hIO__xint_E(this, l_index, l_element) end
     return 0
 end
-function ABVector__m_add_1__pO(this: integer, p_element: integer): integer
+function ABVector__m_add_1__pO__xE(this: integer, p_element: integer): integer
     local l_element: integer = p_element
         do return Vector__m_add_1__hO__xE(this, l_element) end
     return 0
 end
-function ABVector__m_remove_1__pO(this: integer, p_obj: integer): integer
+function ABVector__m_remove_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return Vector__m_remove_1__hO__xAny(this, l_obj) end
     return 0
 end
-function ABVector__m_add_2__pIO(this: integer, p_index: integer, p_element: integer): integer
+function ABVector__m_add_2__pIO__xint_E(this: integer, p_index: integer, p_element: integer): integer
     local l_index: integer = p_index
     local l_element: integer = p_element
         Vector__m_add_2__hIO__xint_E(this, l_index, l_element)
@@ -160,7 +160,7 @@ function ABVector__m_clear_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ABVector__m_equals_1__pO(this: integer, p_obj: integer): integer
+function ABVector__m_equals_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return Vector__m_equals_1__hO__xAny(this, l_obj) end
     return 0

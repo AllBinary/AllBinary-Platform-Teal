@@ -37,7 +37,7 @@ function BasicGeographicMapFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicGeographicMapFactory__m_getInstance_5__pOOOOO(this: integer, p_raceTrackInfo: integer, p_raceTrackData: integer, p_tiledLayerFactoryInterface: integer, p_geographicMapCellPositionFactoryInterface: integer, p_geographicMapCellTypeFactory: integer): integer
+function BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(this: integer, p_raceTrackInfo: integer, p_raceTrackData: integer, p_tiledLayerFactoryInterface: integer, p_geographicMapCellPositionFactoryInterface: integer, p_geographicMapCellTypeFactory: integer): integer
     local l_raceTrackInfo: integer = p_raceTrackInfo
     local l_raceTrackData: integer = p_raceTrackData
     local l_tiledLayerFactoryInterface: integer = p_tiledLayerFactoryInterface

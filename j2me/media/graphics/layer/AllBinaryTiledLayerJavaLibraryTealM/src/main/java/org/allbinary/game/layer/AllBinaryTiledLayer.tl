@@ -59,7 +59,7 @@ function AllBinaryTiledLayer__new_5(p_dataId: integer, p_width: integer, p_heigh
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryTiledLayer__m_setCells_1__pA(this: integer, p_mapTwoDArray: integer): integer
+function AllBinaryTiledLayer__m_setCells_1__pA__xintAA(this: integer, p_mapTwoDArray: integer): integer
     local l_mapTwoDArray: integer = p_mapTwoDArray
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -87,39 +87,39 @@ function AllBinaryTiledLayer__m_setCells_1__pA(this: integer, p_mapTwoDArray: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_col: integer = 0
-            local jfirst_N70274: boolean = true
+            local jfirst_N70352: boolean = true
             while true do
-                if not jfirst_N70274 then
+                if not jfirst_N70352 then
                     l_col = ji(l_col + 1)
                 end
-                jfirst_N70274 = false
+                jfirst_N70352 = false
                 if not jt(jb(l_col < l_columns)) then break end
                 do
             do
                 local l_row: integer = 0
-                local jfirst_N70282: boolean = true
+                local jfirst_N70360: boolean = true
                 while true do
-                    if not jfirst_N70282 then
+                    if not jfirst_N70360 then
                         l_row = ji(l_row + 1)
                     end
-                    jfirst_N70282 = false
+                    jfirst_N70360 = false
                     if not jt(jb(l_row < l_rows)) then break end
                     do
                 jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70282::
+                ::jcl_N70360::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70274::
+            ::jcl_N70352::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryTiledLayer__m_updateCells_3__pAII(this: integer, p_mapTwoDArray: integer, p_fromTileId: integer, p_toTileId: integer): integer
+function AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int(this: integer, p_mapTwoDArray: integer, p_fromTileId: integer, p_toTileId: integer): integer
     local l_mapTwoDArray: integer = p_mapTwoDArray
     local l_fromTileId: integer = p_fromTileId
     local l_toTileId: integer = p_toTileId
@@ -129,22 +129,22 @@ function AllBinaryTiledLayer__m_updateCells_3__pAII(this: integer, p_mapTwoDArra
         if jexc ~= 0 then do return 0 end end
         do
             local l_col: integer = 0
-            local jfirst_N70632: boolean = true
+            local jfirst_N70710: boolean = true
             while true do
-                if not jfirst_N70632 then
+                if not jfirst_N70710 then
                     l_col = ji(l_col + 1)
                 end
-                jfirst_N70632 = false
+                jfirst_N70710 = false
                 if not jt(jb(l_col < l_columns)) then break end
                 do
             do
                 local l_row: integer = 0
-                local jfirst_N70640: boolean = true
+                local jfirst_N70718: boolean = true
                 while true do
-                    if not jfirst_N70640 then
+                    if not jfirst_N70718 then
                         l_row = ji(l_row + 1)
                     end
-                    jfirst_N70640 = false
+                    jfirst_N70718 = false
                     if not jt(jb(l_row < l_rows)) then break end
                     do
                 if jt(jb(l_fromTileId == jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))) then
@@ -154,26 +154,26 @@ function AllBinaryTiledLayer__m_updateCells_3__pAII(this: integer, p_mapTwoDArra
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70640::
+                ::jcl_N70718::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70632::
+            ::jcl_N70710::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function AllBinaryTiledLayer__m_getName_0(this: integer): integer
-        do return jr_strOf(jr_classNameOf(this)) end
+        do return jr_strOf(Object__m_getClass_0(this)) end
     return 0
 end
-function AllBinaryTiledLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryTiledLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function AllBinaryTiledLayer__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

@@ -75,7 +75,7 @@ function RelativeRelationship__m_getTypesAllowedList_0(this: integer): integer
         do return RelativeRelationship__uget_typesAllowedList(this) end
     return 0
 end
-function RelativeRelationship__m_setTypesAllowedList_1__pO(this: integer, p_typesAllowedList: integer): integer
+function RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList(this: integer, p_typesAllowedList: integer): integer
     local l_typesAllowedList: integer = p_typesAllowedList
         RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList)
     return 0

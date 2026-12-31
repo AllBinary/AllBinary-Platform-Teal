@@ -42,7 +42,7 @@ function HealLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface: in
     if jexc ~= 0 then return 0 end
     return this
 end
-function HealLayerCircularStaticPool__m_visit_1__pO(this: integer, p_sourceLayerInterface: integer): integer
+function HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer(this: integer, p_sourceLayerInterface: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
         local l_healLayer: integer = jm_getNextInstance_0(this)
         if jexc ~= 0 then do return 0 end end

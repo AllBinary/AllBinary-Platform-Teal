@@ -57,11 +57,11 @@ function WeakCrypt__init_1(this: integer, p_key: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     WeakCrypt__initFields(this)
-        while true do
+        do
             jm_init_1__hU(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67343 end
         end
+        ::jtr_N67343::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -82,12 +82,12 @@ function WeakCrypt__new_1(p_key: integer): integer
 end
 function WeakCrypt__m_encrypt_1__pS(this: integer, p_value: integer): integer
     local l_value: integer = p_value
-        while true do
+        do
             local l_crypted: integer = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value))
-            if jexc ~= 0 then do break end end
-            do return DatabaseEncoder__s_encode_1__hA(l_crypted) end
-            break
+            if jexc ~= 0 then goto jtr_N67589 end
+            do local jreturn: integer = DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted) if jexc ~= 0 then goto jtr_N67589 end do return jreturn end end
         end
+        ::jtr_N67589::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -100,12 +100,12 @@ function WeakCrypt__m_encrypt_1__pS(this: integer, p_value: integer): integer
 end
 function WeakCrypt__m_decrypt_1__pS(this: integer, p_value: integer): integer
     local l_value: integer = p_value
-        while true do
-            local l_decrypted: integer = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value))
-            if jexc ~= 0 then do break end end
-            do return jr_newString1(l_decrypted) end
-            break
+        do
+            local l_decrypted: integer = jm_decrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value))
+            if jexc ~= 0 then goto jtr_N67881 end
+            do local jreturn: integer = jr_newString1(l_decrypted) if jexc ~= 0 then goto jtr_N67881 end do return jreturn end end
         end
+        ::jtr_N67881::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

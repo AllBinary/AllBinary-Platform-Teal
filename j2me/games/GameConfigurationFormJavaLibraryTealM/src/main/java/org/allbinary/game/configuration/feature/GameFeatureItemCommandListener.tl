@@ -43,20 +43,20 @@ function GameFeatureItemCommandListener__new_1(p_gameOptionsForm: integer): inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameFeatureItemCommandListener__m_commandAction_2__pOO(this: integer, p_command: integer, p_item: integer): integer
+function GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(this: integer, p_command: integer, p_item: integer): integer
     local l_command: integer = p_command
     local l_item: integer = p_item
-        while true do
+        do
             local l_itemLabel: integer = jm_getLabel_0(l_item)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78494 end
             jm_putF_3__hSOS(GameFeatureItemCommandListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jgetf_COMMAND_ACTION(MidletStrings__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78494 end
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) then
                 jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemCommandListener__uget_gameOptionsForm(this), l_item)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78494 end
             end
-            break
         end
+        ::jtr_N78494::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

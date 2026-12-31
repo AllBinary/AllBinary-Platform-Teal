@@ -139,7 +139,7 @@ end
 function Payment__m_isValid_0(this: integer): integer
         local l_stringUtil: integer = StringUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        local l_aFalse: integer = 0
+        local l_aFalse: integer = Boolean__sget_FALSE()
         if jt(jb(jt(jb(Payment__uget_name(this) == 0)) or jt(jb(jm_compareTo_1__hS(Payment__uget_name(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0)))) then
             do return l_aFalse end
         end
@@ -155,7 +155,7 @@ function Payment__m_isValid_0(this: integer): integer
         if jt(jb(jm_length_0(Payment__uget_number(this)) > CreditCardType__sget_MAXLEN())) then
             do return l_aFalse end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function Payment__m_setTenderType_1__pS(this: integer, p_value: integer): integer
@@ -338,7 +338,7 @@ function Payment__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function Payment__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function Payment__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_hashMap: integer = jm_toHashMap_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -359,7 +359,7 @@ function Payment__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function Payment__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function Payment__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

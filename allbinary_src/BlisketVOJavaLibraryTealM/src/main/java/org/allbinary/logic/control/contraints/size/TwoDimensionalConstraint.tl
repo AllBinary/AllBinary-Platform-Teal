@@ -48,12 +48,12 @@ function TwoDimensionalConstraint__m_getWidth_0(this: integer): integer
         do return TwoDimensionalConstraint__uget_widthSizeConstraintInterface(this) end
     return 0
 end
-function TwoDimensionalConstraint__m_setHeight_1__pO(this: integer, p_heightSizeConstraintInterface: integer): integer
+function TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface(this: integer, p_heightSizeConstraintInterface: integer): integer
     local l_heightSizeConstraintInterface: integer = p_heightSizeConstraintInterface
         TwoDimensionalConstraint__uset_heightSizeConstraintInterface(this, l_heightSizeConstraintInterface)
     return 0
 end
-function TwoDimensionalConstraint__m_setWidth_1__pO(this: integer, p_widthSizeConstraintInterface: integer): integer
+function TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface(this: integer, p_widthSizeConstraintInterface: integer): integer
     local l_widthSizeConstraintInterface: integer = p_widthSizeConstraintInterface
         TwoDimensionalConstraint__uset_widthSizeConstraintInterface(this, l_widthSizeConstraintInterface)
     return 0

@@ -52,20 +52,20 @@ function DownloadItemsRequestHelper__new_2(p_hashMap: integer, p_pageContext: in
     return this
 end
 function DownloadItemsRequestHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_vector: integer = jm_toVector_0(DownloadItemsRequestHelper__uget_downloadableItem(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71946 end
             jm_insert_1__hO__xBasicArrayList(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71946 end
             local l_success: integer = jr_concat(jr_concat(jr_str("Successfully inserted "), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), jr_str(" into downloaditems table"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71946 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71946 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N71946 end do return jreturn end end
         end
+        ::jtr_N71946::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -81,17 +81,17 @@ function DownloadItemsRequestHelper__m_insert_0(this: integer): integer
     return 0
 end
 function DownloadItemsRequestHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             jm_delete_1__hS(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72488 end
             local l_success: integer = jr_str("Successfully deleted")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72488 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N72488 end do return jreturn end end
         end
+        ::jtr_N72488::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -106,19 +106,19 @@ function DownloadItemsRequestHelper__m_delete_0(this: integer): integer
     return 0
 end
 function DownloadItemsRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Update Successful")
             local l_values: integer = jm_toHashMap_0(DownloadItemsRequestHelper__uget_downloadableItem(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72929 end
             jm_update_1__hO__xHashMap(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72929 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), jr_concat(jr_concat(jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success), this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72929 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N72929 end do return jreturn end end
         end
+        ::jtr_N72929::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

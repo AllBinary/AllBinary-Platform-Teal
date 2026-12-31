@@ -61,7 +61,7 @@ function TaxFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TaxFactory__m_getInstance_2__pOO(this: integer, p_abeClientInformation: integer, p_storeFrontInterface: integer): integer
+function TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface(this: integer, p_abeClientInformation: integer, p_storeFrontInterface: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_storeFrontInterface: integer = p_storeFrontInterface
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -94,12 +94,12 @@ function TaxFactory__m_getInstance_2__pOO(this: integer, p_abeClientInformation:
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N73078: boolean = true
+            local jfirst_N74224: boolean = true
             while true do
-                if not jfirst_N73078 then
+                if not jfirst_N74224 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73078 = false
+                jfirst_N74224 = false
                 if not jt(jb(l_index < jm_getLength_0(l_taxNameNodeList))) then break end
                 do
             local l_node: integer = jm_item_1__hI(l_taxNameNodeList, l_index)
@@ -126,7 +126,7 @@ function TaxFactory__m_getInstance_2__pOO(this: integer, p_abeClientInformation:
                 end
             end
                 end
-            ::jcl_N73078::
+            ::jcl_N74224::
             end
         end
         if jexc ~= 0 then do return 0 end end

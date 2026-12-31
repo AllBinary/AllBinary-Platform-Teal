@@ -60,7 +60,7 @@ function DestroyedLayerProcessor__s_getInstance_0(): integer
         do return DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR() end
     return 0
 end
-function DestroyedLayerProcessor__m_process_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         local l_list: integer = jm_getList_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -74,12 +74,12 @@ function DestroyedLayerProcessor__m_process_1__pO(this: integer, p_allBinaryLaye
         local l_layerInterface: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N74046: boolean = true
+            local jfirst_N74092: boolean = true
             while true do
-                if not jfirst_N74046 then
+                if not jfirst_N74092 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74046 = false
+                jfirst_N74092 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_layerInterfaceCanBeNull: integer = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -92,12 +92,14 @@ function DestroyedLayerProcessor__m_process_1__pO(this: integer, p_allBinaryLaye
                 if jexc ~= 0 then do break end end
                 jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
                 if jexc ~= 0 then do break end end
+                jm_release_0(l_layerInterface)
+                if jexc ~= 0 then do break end end
             else
                 local l_commonStrings: integer = CommonStrings__s_getInstance_0()
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N74046::
+            ::jcl_N74092::
             end
         end
         if jexc ~= 0 then do return 0 end end

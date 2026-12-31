@@ -74,12 +74,12 @@ function ResourceUtil__m_getContext_0(this: integer): integer
         do return ResourceUtil__uget_context(this) end
     return 0
 end
-function ResourceUtil__m_setContextFromActivity_1__pO(this: integer, p_activity: integer): integer
+function ResourceUtil__m_setContextFromActivity_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
         ResourceUtil__uset_context(this, l_activity)
     return 0
 end
-function ResourceUtil__m_setContext_1__pO(this: integer, p_aContext: integer): integer
+function ResourceUtil__m_setContext_1__pO__xContext(this: integer, p_aContext: integer): integer
     local l_aContext: integer = p_aContext
         ResourceUtil__uset_context(this, l_aContext)
     return 0
@@ -95,7 +95,7 @@ function ResourceUtil__m_getResourceId_1__pS(this: integer, p_resource: integer)
         do return l_value end
     return 0
 end
-function ResourceUtil__m_addResource_2__pSO(this: integer, p_resource: integer, p_value: integer): integer
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this: integer, p_resource: integer, p_value: integer): integer
     local l_resource: integer = p_resource
     local l_value: integer = p_value
         if jt(jb(DebugFactory__s_getInstance_0() ~= NoDebug__s_getInstance_0())) then
@@ -110,16 +110,16 @@ function ResourceUtil__m_addResource_2__pSO(this: integer, p_resource: integer, 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ResourceUtil__m_containsDuplicate_2__pSO(this: integer, p_resource: integer, p_value: integer): integer
+function ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer(this: integer, p_resource: integer, p_value: integer): integer
     local l_resource: integer = p_resource
     local l_value: integer = p_value
         local l_objectArray: integer = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), ResourceUtil__uget_hashMap(this))
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jr_alen(l_objectArray)
-            local jfirst_N72382: boolean = true
+            local jfirst_N73950: boolean = true
             while true do
-                jfirst_N72382 = false
+                jfirst_N73950 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             local l_integer: integer = jm_get_1__hO__xAny(ResourceUtil__uget_hashMap(this), jr_aget(l_objectArray, l_index))
@@ -132,16 +132,16 @@ function ResourceUtil__m_containsDuplicate_2__pSO(this: integer, p_resource: int
                 end
             end
                 end
-            ::jcl_N72382::
+            ::jcl_N73950::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return 0 end
     return 0
 end
-function ResourceUtil__m_setResources_1__pO(this: integer, p_resources: integer): integer
+function ResourceUtil__m_setResources_1__pO__xResources(this: integer, p_resources: integer): integer
     local l_resources: integer = p_resources
-        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_strOf(jr_classNameOf(l_resources)))), this, jr_str("setResources"))
+        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Resource Loader: ")), jr_strOf(Object__m_getClass_0(l_resources)))), this, jr_str("setResources"))
         if jexc ~= 0 then do return 0 end end
         ResourceUtil__uset_resources(this, l_resources)
     return 0

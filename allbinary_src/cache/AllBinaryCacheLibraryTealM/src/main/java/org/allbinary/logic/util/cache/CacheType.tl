@@ -56,11 +56,11 @@ function CacheType__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str("CacheType: Vendor: "))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getVendor_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getVendor_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" Type: "))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getType_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getType_0(this))
         if jexc ~= 0 then do return 0 end end
         do return jm_toString_0(l_stringBuffer) end
     return 0

@@ -16,6 +16,16 @@
 -- jpackage org.allbinary.business.user.role
 -- jclass UserRoleB extends UserRole
 global UserRoleB__sinit: integer = 0
+global UserRoleB__sv_CLASS_LOCK_OBJECT: integer = 0
+function UserRoleB__sget_CLASS_LOCK_OBJECT(): integer
+    UserRoleB__clinit()
+    return UserRoleB__sv_CLASS_LOCK_OBJECT
+end
+function UserRoleB__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    UserRoleB__clinit()
+    UserRoleB__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global UserRoleB__sv_roleVector: integer = 0
 function UserRoleB__sget_roleVector(): integer
     UserRoleB__clinit()
@@ -30,6 +40,7 @@ function UserRoleB__clinit(): integer
     if UserRoleB__sinit ~= 0 then return 0 end
     UserRoleB__sinit = 1
     UserRole__clinit()
+    UserRoleB__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     UserRoleB__sv_roleVector = BasicArrayListD__new_0()
     return 0
 end
@@ -56,36 +67,38 @@ end
 function UserRoleB__s_getRole_1__pS(p_role: integer): integer
     UserRoleB__clinit()
     local l_role: integer = p_role
-        UserRoleFactory__s_getInstance_0()
-        if jexc ~= 0 then do return 0 end end
-        if jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_role))) then
-            local l_roleVector: integer = UserRoleB__s_getAll_0()
+        do
+            UserRoleFactory__s_getInstance_0()
             if jexc ~= 0 then do return 0 end end
-            local l_size: integer = jm_size_0(l_roleVector)
-            if jexc ~= 0 then do return 0 end end
-            do
-                local l_index: integer = 0
-                local jfirst_N68735: boolean = true
-                while true do
-                    if not jfirst_N68735 then
-                        l_index = ji(l_index + 1)
+            if jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_role))) then
+                local l_roleVector: integer = UserRoleB__s_getAll_0()
+                if jexc ~= 0 then do return 0 end end
+                local l_size: integer = jm_size_0(l_roleVector)
+                if jexc ~= 0 then do return 0 end end
+                do
+                    local l_index: integer = 0
+                    local jfirst_N68853: boolean = true
+                    while true do
+                        if not jfirst_N68853 then
+                            l_index = ji(l_index + 1)
+                        end
+                        jfirst_N68853 = false
+                        if not jt(jb(l_index < l_size)) then break end
+                        do
+                    local l_userRole: integer = jm_get_1__hI(l_roleVector, l_index)
+                    if jexc ~= 0 then do break end end
+                    if jt(jb(jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0)) then
+                        do return l_userRole end
                     end
-                    jfirst_N68735 = false
-                    if not jt(jb(l_index < l_size)) then break end
-                    do
-                local l_userRole: integer = jm_get_1__hI(l_roleVector, l_index)
-                if jexc ~= 0 then do break end end
-                if jt(jb(jm_compareTo_1__hS(l_role, jm_toString_0(l_userRole)) == 0)) then
-                    do return l_userRole end
-                end
+                        end
+                    ::jcl_N68853::
                     end
-                ::jcl_N68735::
                 end
+                if jexc ~= 0 then do return 0 end end
             end
+            jthrow(Exception__new_1(jr_concat(jr_str("Unable to get role - Unknown Role = "), l_role)))
             if jexc ~= 0 then do return 0 end end
         end
-        jthrow(Exception__new_1(jr_concat(jr_str("Unable to get role - Unknown Role = "), l_role)))
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function UserRoleB__s_getAll_0(): integer

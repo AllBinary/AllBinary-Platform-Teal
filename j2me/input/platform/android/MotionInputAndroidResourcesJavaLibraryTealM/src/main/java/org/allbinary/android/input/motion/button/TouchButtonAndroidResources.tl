@@ -66,7 +66,7 @@ function TouchButtonAndroidResources__m_init_0(this: integer): integer
             jr_aset(l_RESOURCE_ARRAY, 8, jgetf_touch_button_strafe_right_arrow_128_by_128(jgetf_raw(l_androidResources)))
             if jexc ~= 0 then do return 0 end end
             if jt(jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))) then
-                jm_addResource_2__hSU(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources))))
+                jm_addResource_2__hSU__xString_Integer(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources))))
                 if jexc ~= 0 then do return 0 end end
             end
         else
@@ -91,18 +91,18 @@ function TouchButtonAndroidResources__m_init_0(this: integer): integer
         end
         do
             local l_index: integer = 0
-            local jfirst_N70302: boolean = true
+            local jfirst_N70454: boolean = true
             while true do
-                if not jfirst_N70302 then
+                if not jfirst_N70454 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70302 = false
+                jfirst_N70454 = false
                 if not jt(jb(l_index < jr_alen(l_RESOURCE_ARRAY))) then break end
                 do
-            jm_addResource_2__hSU(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index)))
+            jm_addResource_2__hSU__xString_Integer(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70302::
+            ::jcl_N70454::
             end
         end
         if jexc ~= 0 then do return 0 end end

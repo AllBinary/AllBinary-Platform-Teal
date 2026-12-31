@@ -45,12 +45,12 @@ function CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList(p_nodeLi
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N68124: boolean = true
+            local jfirst_N69444: boolean = true
             while true do
-                if not jfirst_N68124 then
+                if not jfirst_N69444 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68124 = false
+                jfirst_N69444 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                 do
             local l_node: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -62,7 +62,7 @@ function CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList(p_nodeLi
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N68124::
+            ::jcl_N69444::
             end
         end
         if jexc ~= 0 then do return 0 end end

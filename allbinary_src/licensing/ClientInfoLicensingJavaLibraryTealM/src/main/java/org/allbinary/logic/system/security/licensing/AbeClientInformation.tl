@@ -46,28 +46,28 @@ function AbeClientInformation__new_4(p_name: integer, p_version: integer, p_spec
     return this
 end
 function AbeClientInformation__m_init_0(this: integer): integer
-        while true do
+        do
             jm_setOperatingSystemInterface_1__hU(this, jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69115 end
             local l_licenseInitInfo: integer = jm_read_0(LicenseInitInfoUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69115 end
             jm_setLicenseId_1__hS(this, jm_getLicenseId_0(l_licenseInitInfo))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69115 end
             jm_setLicenseServers_1__hU(this, jm_getServerList_0(l_licenseInitInfo))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69115 end
             local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69115 end
             if jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getLicenseId_0(this))) then
                 local l_NONE: integer = jr_str("No License Id")
                 jm_setLicenseId_1__hS(this, l_NONE)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69115 end
             end
             local l_commonStrings: integer = CommonStrings__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69115 end
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str("Special Name: ")), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69115 end
         end
+        ::jtr_N69115::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

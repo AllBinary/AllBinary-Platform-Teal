@@ -52,7 +52,7 @@ function AdvancedRTSLayerUtil__s_getInstance_0(): integer
         do return AdvancedRTSLayerUtil__sget_instance() end
     return 0
 end
-function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO(this: integer, p_baseRaceTrackGeographicMap: integer): integer
+function AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap(this: integer, p_baseRaceTrackGeographicMap: integer): integer
     local l_baseRaceTrackGeographicMap: integer = p_baseRaceTrackGeographicMap
         local l_hashtable: integer = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap)
         if jexc ~= 0 then do return 0 end end

@@ -53,13 +53,13 @@ function BasicPersitance__new_1(p_recordId: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicPersitance__m_deleteRecoreStore_1__pO(this: integer, p_abeClientInformation: integer): integer
+function BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicPersitance__m_deleteAll_1__pO(this: integer, p_abeClientInformation: integer): integer
+function BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         local l_size: integer = jm_size_0(BasicPersitance__uget_idList(this))
         if jexc ~= 0 then do return 0 end end
@@ -86,25 +86,26 @@ function BasicPersitance__m_deleteAll_1__pO(this: integer, p_abeClientInformatio
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicPersitance__m_delete_2__pOI(this: integer, p_abeClientInformation: integer, p_deleteId: integer): integer
+function BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(this: integer, p_abeClientInformation: integer, p_deleteId: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_deleteId: integer = p_deleteId
         local l_recordStore: integer = NullRecordStore__sget_NULL_RECORD_STORE()
-        while true do
+        do
             jm_putF_3__hSOS(BasicPersitance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this))), l_deleteId)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69820 end
             l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69820 end
             jm_deleteRecord_1__hI(l_recordStore, l_deleteId)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69820 end
         end
+        ::jtr_N69820::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jthrow(l_e)
-            if jexc ~= 0 then do return 0 end end
+            if jexc ~= 0 then goto jfin_N69820 end
         end
+        ::jfin_N69820::
         do
             local jsave_N69820: integer = jexc
             jexc = 0
@@ -119,7 +120,7 @@ function BasicPersitance__m_delete_2__pOI(this: integer, p_abeClientInformation:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicPersitance__m_getRecordId_1__pO(this: integer, p_abeClientInformation: integer): integer
+function BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         do return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this)) end
     return 0

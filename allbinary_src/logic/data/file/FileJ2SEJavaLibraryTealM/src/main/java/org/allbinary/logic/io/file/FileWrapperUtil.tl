@@ -40,9 +40,9 @@ end
 function FileWrapperUtil__s_wrapFiles_1__pA(p_files: integer): integer
     FileWrapperUtil__clinit()
     local l_files: integer = p_files
-        while true do
+        do
             local l_abFileArray: integer = jr_newArray(jr_alen(l_files))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67237 end
             do
                 local l_index: integer = ji(jr_alen(l_files) - 1)
                 local jfirst_N67319: boolean = true
@@ -59,10 +59,10 @@ function FileWrapperUtil__s_wrapFiles_1__pA(p_files: integer): integer
                 ::jcl_N67319::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_abFileArray end
-            break
+            if jexc ~= 0 then goto jtr_N67237 end
+            do local jreturn: integer = l_abFileArray if jexc ~= 0 then goto jtr_N67237 end do return jreturn end end
         end
+        ::jtr_N67237::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -76,10 +76,10 @@ end
 function FileWrapperUtil__s_wrapFile_1__pO(p_file: integer): integer
     FileWrapperUtil__clinit()
     local l_file: integer = p_file
-        while true do
-            do return AbFile__new_1(l_file) end
-            break
+        do
+            do local jreturn: integer = AbFile__new_1(l_file) if jexc ~= 0 then goto jtr_N67670 end do return jreturn end end
         end
+        ::jtr_N67670::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

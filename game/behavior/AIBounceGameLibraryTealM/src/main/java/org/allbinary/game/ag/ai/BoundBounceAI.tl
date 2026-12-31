@@ -47,7 +47,7 @@ function BoundBounceAI__new_4(p_ownerLayerInterface: integer, p_gameInput: integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function BoundBounceAI__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function BoundBounceAI__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_rectange: integer = jm_getRectangleP_0(BoundBounceAI__uget_layerBounds(this))
         if jexc ~= 0 then do return 0 end end
@@ -55,7 +55,7 @@ function BoundBounceAI__m_paint_1__pO(this: integer, p_graphics: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BoundBounceAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         jm_visit_1__hO(BoundBounceAI__uget_layerBounds(this), BoundBounceAI__uget_boundsVisitorInterface(this))
         if jexc ~= 0 then do return 0 end end

@@ -53,7 +53,7 @@ function BlisketServletUtil__s_getInstance_0(): integer
         do return BlisketServletUtil__sget_instance() end
     return 0
 end
-function BlisketServletUtil__m_init_1__pO(this: integer, p_request: integer): integer
+function BlisketServletUtil__m_init_1__pO__xHttpServletRequest(this: integer, p_request: integer): integer
     local l_request: integer = p_request
         local l_urlGlobals: integer = AppUrlGlobals__new_0()
         if jexc ~= 0 then do return 0 end end

@@ -50,22 +50,22 @@ function ABHashtable__m_elements_0(this: integer): integer
         do return Hashtable__m_elements_0(this) end
     return 0
 end
-function ABHashtable__m_contains_1__pO(this: integer, p_value: integer): integer
+function ABHashtable__m_contains_1__pO__xAny(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         do return Hashtable__m_contains_1__hO__xAny(this, l_value) end
     return 0
 end
-function ABHashtable__m_containsValue_1__pO(this: integer, p_value: integer): integer
+function ABHashtable__m_containsValue_1__pO__xAny(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         do return Hashtable__m_containsValue_1__hO__xAny(this, l_value) end
     return 0
 end
-function ABHashtable__m_containsKey_1__pO(this: integer, p_key: integer): integer
+function ABHashtable__m_containsKey_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         do return Hashtable__m_containsKey_1__hO__xAny(this, l_key) end
     return 0
 end
-function ABHashtable__m_get_1__pO(this: integer, p_key: integer): integer
+function ABHashtable__m_get_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         do return Hashtable__m_get_1__hO__xAny(this, l_key) end
     return 0
@@ -83,7 +83,7 @@ function ABHashtable__m_toString_0(this: integer): integer
         do return Hashtable__m_toString_0(this) end
     return 0
 end
-function ABHashtable__m_equals_1__pO(this: integer, p_obj: integer): integer
+function ABHashtable__m_equals_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return Hashtable__m_equals_1__hO__xAny(this, l_obj) end
     return 0

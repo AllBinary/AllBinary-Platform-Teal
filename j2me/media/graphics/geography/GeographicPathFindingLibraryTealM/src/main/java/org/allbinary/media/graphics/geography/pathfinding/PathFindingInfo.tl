@@ -70,19 +70,19 @@ function PathFindingInfo__m_getPathFinder_0(this: integer): integer
         do return PathFindingInfo__uget_pathFinder(this) end
     return 0
 end
-function PathFindingInfo__m_addStartPathFindingNode_1__pO(this: integer, p_startPathFindingNode: integer): integer
+function PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode(this: integer, p_startPathFindingNode: integer): integer
     local l_startPathFindingNode: integer = p_startPathFindingNode
         jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFindingInfo__m_addEndPathFindingNode_1__pO(this: integer, p_endPathFindingNode: integer): integer
+function PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode(this: integer, p_endPathFindingNode: integer): integer
     local l_endPathFindingNode: integer = p_endPathFindingNode
         jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFindingInfo__m_setPathFinder_1__pO(this: integer, p_pathFinder: integer): integer
+function PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase(this: integer, p_pathFinder: integer): integer
     local l_pathFinder: integer = p_pathFinder
         PathFindingInfo__uset_pathFinder(this, l_pathFinder)
     return 0

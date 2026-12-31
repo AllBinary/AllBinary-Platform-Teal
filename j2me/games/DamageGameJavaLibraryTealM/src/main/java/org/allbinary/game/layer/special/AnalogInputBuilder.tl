@@ -53,7 +53,7 @@ function AnalogInputBuilder__s_getInstance_0(): integer
         do return AnalogInputBuilder__sget_instance() end
     return 0
 end
-function AnalogInputBuilder__m_disable_2__pAO(this: integer, p_inputProcessorArray: integer, p_collidableDestroyableDamageableLayer: integer): integer
+function AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(this: integer, p_inputProcessorArray: integer, p_collidableDestroyableDamageableLayer: integer): integer
     local l_inputProcessorArray: integer = p_inputProcessorArray
     local l_collidableDestroyableDamageableLayer: integer = p_collidableDestroyableDamageableLayer
         jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))
@@ -70,7 +70,7 @@ function AnalogInputBuilder__m_disable_2__pAO(this: integer, p_inputProcessorArr
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AnalogInputBuilder__m_enable_2__pAO(this: integer, p_inputProcessorArray: integer, p_collidableDestroyableDamageableLayer: integer): integer
+function AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer(this: integer, p_inputProcessorArray: integer, p_collidableDestroyableDamageableLayer: integer): integer
     local l_inputProcessorArray: integer = p_inputProcessorArray
     local l_collidableDestroyableDamageableLayer: integer = p_collidableDestroyableDamageableLayer
         jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialAnalogUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer))

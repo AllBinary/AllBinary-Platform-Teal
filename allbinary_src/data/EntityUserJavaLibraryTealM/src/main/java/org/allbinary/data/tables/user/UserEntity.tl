@@ -59,17 +59,17 @@ function UserEntity__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UserEntity__m_insert_1__pO(this: integer, p_values: integer): integer
+function UserEntity__m_insert_1__pO__xBasicArrayList(this: integer, p_values: integer): integer
     local l_values: integer = p_values
-        while true do
+        do
             AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78574 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOU(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78574 end
             end
-            break
         end
+        ::jtr_N78574::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -85,7 +85,7 @@ function UserEntity__m_getAdministrators_0(this: integer): integer
         do return jm_getUsersWithRole_1__hU(this, jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0())) end
     return 0
 end
-function UserEntity__m_getStoreManagers_1__pO(this: integer, p_storeFrontInterface: integer): integer
+function UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface(this: integer, p_storeFrontInterface: integer): integer
     local l_storeFrontInterface: integer = p_storeFrontInterface
         local l_keysAndValues: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
@@ -101,12 +101,12 @@ function UserEntity__m_getStoreManagers_1__pO(this: integer, p_storeFrontInterfa
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N79182: boolean = true
+            local jfirst_N79326: boolean = true
             while true do
-                if not jfirst_N79182 then
+                if not jfirst_N79326 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N79182 = false
+                jfirst_N79326 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_userHashMap: integer = jm_get_1__hI(l_usersHashMapVector, l_i)
@@ -116,7 +116,7 @@ function UserEntity__m_getStoreManagers_1__pO(this: integer, p_storeFrontInterfa
             if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N79182::
+            ::jcl_N79326::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -127,7 +127,7 @@ function UserEntity__m_getCustomers_0(this: integer): integer
         do return jm_getUsersWithRole_1__hU(this, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0())) end
     return 0
 end
-function UserEntity__m_getUsersWithRole_1__pO(this: integer, p_userRole: integer): integer
+function UserEntity__m_getUsersWithRole_1__pO__xUserRole(this: integer, p_userRole: integer): integer
     local l_userRole: integer = p_userRole
         local l_keysAndValues: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
@@ -141,12 +141,12 @@ function UserEntity__m_getUsersWithRole_1__pO(this: integer, p_userRole: integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N79792: boolean = true
+            local jfirst_N79936: boolean = true
             while true do
-                if not jfirst_N79792 then
+                if not jfirst_N79936 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N79792 = false
+                jfirst_N79936 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_userHashMap: integer = jm_get_1__hI(l_usersHashMapVector, l_index)
@@ -156,14 +156,14 @@ function UserEntity__m_getUsersWithRole_1__pO(this: integer, p_userRole: integer
             if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N79792::
+            ::jcl_N79936::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_usersVector end
     return 0
 end
-function UserEntity__m_getUsers_1__pO(this: integer, p_storeFrontInterface: integer): integer
+function UserEntity__m_getUsers_1__pO__xStoreFrontInterface(this: integer, p_storeFrontInterface: integer): integer
     local l_storeFrontInterface: integer = p_storeFrontInterface
         local l_keysAndValues: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
@@ -177,12 +177,12 @@ function UserEntity__m_getUsers_1__pO(this: integer, p_storeFrontInterface: inte
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N80319: boolean = true
+            local jfirst_N80463: boolean = true
             while true do
-                if not jfirst_N80319 then
+                if not jfirst_N80463 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N80319 = false
+                jfirst_N80463 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_userHashMap: integer = jm_get_1__hI(l_usersHashMapVector, l_index)
@@ -192,7 +192,7 @@ function UserEntity__m_getUsers_1__pO(this: integer, p_storeFrontInterface: inte
             if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N80319::
+            ::jcl_N80463::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -217,15 +217,15 @@ end
 function UserEntity__m_deleteWhere_2__pSS(this: integer, p_key: integer, p_value: integer): integer
     local l_key: integer = p_key
     local l_value: integer = p_value
-        while true do
+        do
             AbSqlBean__m_deleteWhere_2__hSS(this, l_key, l_value)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81022 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, jr_str("deleteWhere"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81022 end
             end
-            break
         end
+        ::jtr_N81022::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -240,67 +240,67 @@ end
 function UserEntity__m_login_2__pSS(this: integer, p_userName: integer, p_password: integer): integer
     local l_userName: integer = p_userName
     local l_password: integer = p_password
-        while true do
+        do
             local l_isUserNameAndPasswordCorrect: integer = 0
             local l_result: integer = AbSqlBean__m_getField_3__hSSS(this, UserData__sget_USERNAME(), l_userName, UserData__sget_PASSWORD())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81396 end
             local l_encryption: integer = AbSqlBean__m_getField_3__hSSS(this, UserData__sget_USERNAME(), l_userName, jgetf_ENCRYPTION(EntryData__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81396 end
             if jt(jb(jt(jb(l_encryption ~= 0)) and jt(jb(jm_compareTo_1__hS(l_encryption, jgetf_EMPTY_STRING(UserEntity__uget_stringUtil(this))) ~= 0)))) then
                 l_isUserNameAndPasswordCorrect = jm_compareTo_1__hU(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81396 end
             else
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jr_concat(jr_concat(jr_str("Command Success but login failed for user: "), l_userName), jr_str(" because user did not exist")), this, jr_str("login"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                 end
-                do return GLOBALS2__sget_LOGINFAILED() end
+                do local jreturn: integer = GLOBALS2__sget_LOGINFAILED() if jexc ~= 0 then goto jtr_N81396 end do return jreturn end end
             end
             if jt(jb(l_isUserNameAndPasswordCorrect == 0)) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                     local l_stringBuffer: integer = StringMaker__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_COMMAND_SUCCESS_FOR_USER(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, l_userName)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_PASSWORD_LABEL(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, l_password)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_EQUALS(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, l_result)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("login"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                 end
-                do return GLOBALS2__sget_LOGINSUCCESS() end
+                do local jreturn: integer = GLOBALS2__sget_LOGINSUCCESS() if jexc ~= 0 then goto jtr_N81396 end do return jreturn end end
             else
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                     local l_stringBuffer: integer = StringMaker__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_COMMAND_SUCCESS_BUT_LOGIN_FAILED(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, l_userName)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_INVALID_PASSWORD_LABEL(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hU(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_NOT_EQUAL(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, l_result)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_append_1__hS(l_stringBuffer, UserEntity__uget_END_QUOTES(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                     jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("login"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81396 end
                 end
-                do return GLOBALS2__sget_LOGINFAILED() end
+                do local jreturn: integer = GLOBALS2__sget_LOGINFAILED() if jexc ~= 0 then goto jtr_N81396 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N81396::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -313,7 +313,7 @@ function UserEntity__m_login_2__pSS(this: integer, p_userName: integer, p_passwo
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UserEntity__m_update_2__pSO(this: integer, p_userName: integer, p_updatedValues: integer): integer
+function UserEntity__m_update_2__pSO__xString_HashMap(this: integer, p_userName: integer, p_updatedValues: integer): integer
     local l_userName: integer = p_userName
     local l_updatedValues: integer = p_updatedValues
         AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, UserData__sget_USERNAME(), l_userName, l_updatedValues)

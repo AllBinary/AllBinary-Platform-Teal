@@ -32,12 +32,12 @@ function PathParser__s_tokenize_1__pS(p_d: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N67749: boolean = true
+            local jfirst_N67771: boolean = true
             while true do
-                if not jfirst_N67749 then
+                if not jfirst_N67771 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N67749 = false
+                jfirst_N67771 = false
                 if not jt(jb(l_i < jm_length_0(l_d))) then break end
                 do
             local l_c: integer = jm_charAt_1__hI(l_d, l_i)
@@ -63,7 +63,7 @@ function PathParser__s_tokenize_1__pS(p_d: integer): integer
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N67749::
+            ::jcl_N67771::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -73,7 +73,7 @@ function PathParser__s_tokenize_1__pS(p_d: integer): integer
         end
         local l_res: integer = jr_newArray(jm_size_0(l_tokens))
         if jexc ~= 0 then do return 0 end end
-        jm_toArrayType_1__hA(l_tokens, l_res)
+        jm_toArrayType_1__hA__xStringA(l_tokens, l_res)
         if jexc ~= 0 then do return 0 end end
         do return l_res end
     return 0
@@ -171,7 +171,7 @@ function PathParser__s_parsePath_4__pSAAI(p_d: integer, p_outX: integer, p_outY:
                     l_x3 = ji(l_x3 + l_curX)
                     l_y3 = ji(l_y3 + l_curY)
                 end
-                jm_flattenCubicBezier_12__hIIIIIIIIAAAI(PGUtil__s_getInstance_0(), l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints)
+                jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int(PGUtil__s_getInstance_0(), l_curX, l_curY, l_x1, l_y1, l_x2, l_y2, l_x3, l_y3, l_outX, l_outY, l_count, l_maxPoints)
                 if jexc ~= 0 then do break end end
                 l_curX = l_x3
                 l_curY = l_y3
@@ -219,11 +219,11 @@ function PathParser__s_parsePath_4__pSAAI(p_d: integer, p_outX: integer, p_outY:
                     if jexc ~= 0 then do break end end
                 end
                 end
-                ::jcl_N71581::
+                ::jcl_N71603::
             end
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N69030::
+            ::jcl_N69052::
         end
         if jexc ~= 0 then do return 0 end end
         do return jr_aget(l_count, 0) end

@@ -43,14 +43,14 @@ function CompoundComponentView__new_1(p_transformInfoInterface: integer): intege
     return this
 end
 function CompoundComponentView__m_view_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70147 end
             local l_result: integer = jm_translate_1__hS(CompoundTransform__new_1(jm_getTransformInfoInterface_0(this)), l_success)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70147 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70147 end do return jreturn end end
         end
+        ::jtr_N70147::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

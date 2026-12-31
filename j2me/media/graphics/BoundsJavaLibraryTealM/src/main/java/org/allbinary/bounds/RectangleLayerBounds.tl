@@ -39,7 +39,7 @@ function RectangleLayerBounds__new_1(p_rectangle: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RectangleLayerBounds__m_visit_1__pO(this: integer, p_boundsVisitorInterface: integer): integer
+function RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface(this: integer, p_boundsVisitorInterface: integer): integer
     local l_boundsVisitorInterface: integer = p_boundsVisitorInterface
         if jt(jb(jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(RectangleLayerBounds__uget_rectangle(this)))) then
             jm_maxX_0(l_boundsVisitorInterface)

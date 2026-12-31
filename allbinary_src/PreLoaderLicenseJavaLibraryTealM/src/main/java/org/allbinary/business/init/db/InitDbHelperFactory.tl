@@ -57,11 +57,11 @@ function InitDbHelperFactory__s_getInstance_2__pOO(p_abeClientInformation: integ
         if jexc ~= 0 then do return 0 end end
         local l_classes: integer = jr_newArray(1)
         if jexc ~= 0 then do return 0 end end
-        jr_aset(l_classes, 0, jr_str("DatabaseConnectionInfoInterface"))
+        jr_aset(l_classes, 0, jr_classObject(jcid_DatabaseConnectionInfoInterface))
         if jexc ~= 0 then do return 0 end end
         jr_aset(l_params, 0, l_databaseConnectionInfoInterface)
         if jexc ~= 0 then do return 0 end end
-        local l_anyType: integer = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params)
+        local l_anyType: integer = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params)
         if jexc ~= 0 then do return 0 end end
         do return l_anyType end
     return 0

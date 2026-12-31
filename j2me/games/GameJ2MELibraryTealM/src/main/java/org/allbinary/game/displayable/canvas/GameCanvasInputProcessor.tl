@@ -62,28 +62,28 @@ end
 function GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this: integer, p_keyCode: integer, p_deviceId: integer): integer
     local l_keyCode: integer = p_keyCode
     local l_deviceId: integer = p_deviceId
-        while true do
+        do
             local l_gameKey: integer = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this), l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84021 end
             if jt(jb(l_gameKey ~= GameCanvasInputProcessor__uget_NONE(this))) then
                 local l_gameKeyEvent: integer = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this), l_gameKey)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84021 end
                 jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84021 end
                 jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84021 end
             else
                 jm_putF_3__hSOS(GameCanvasInputProcessor__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCanvasInputProcessor__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_ADD_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84021 end
             end
             local l_keyCodeAsInteger: integer = jm_getAtNoThrow_1__hI(GameCanvasInputProcessor__uget_smallIntegerSingletonFactory(this), l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84021 end
             jm_fireEventI_1__hO__xInteger(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_keyCodeAsInteger)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84021 end
             jm_fireEventI_1__hO__xInteger(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_deviceId), l_keyCodeAsInteger)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N84021 end
         end
+        ::jtr_N84021::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -93,7 +93,7 @@ function GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this: integer, p_canvas: integer, p_keyCode: integer, p_deviceId: integer): integer
+function GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this: integer, p_canvas: integer, p_keyCode: integer, p_deviceId: integer): integer
     local l_canvas: integer = p_canvas
     local l_keyCode: integer = p_keyCode
     local l_deviceId: integer = p_deviceId
@@ -101,28 +101,28 @@ function GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this: integer, 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this: integer, p_canvas: integer, p_keyCode: integer, p_deviceId: integer, p_repeated: integer): integer
+function GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean(this: integer, p_canvas: integer, p_keyCode: integer, p_deviceId: integer, p_repeated: integer): integer
     local l_canvas: integer = p_canvas
     local l_keyCode: integer = p_keyCode
     local l_deviceId: integer = p_deviceId
     local l_repeated: integer = p_repeated
-        while true do
+        do
             local l_gameKey: integer = jm_getInstanceForCanvas_2__hOI__xCanvas_int(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), l_canvas, l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84910 end
             if jt(jb(l_gameKey ~= GameCanvasInputProcessor__uget_NONE(this))) then
                 local l_gameKeyEventSourceInterface: integer = l_canvas
                 local l_gameKeyEvent: integer = jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84910 end
                 jm_fireEvent_1__hO__xGameKeyEvent(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84910 end
                 jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84910 end
             else
                 jm_putF_3__hSOS(GameCanvasInputProcessor__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCanvasInputProcessor__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_REMOVE_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84910 end
             end
-            break
         end
+        ::jtr_N84910::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

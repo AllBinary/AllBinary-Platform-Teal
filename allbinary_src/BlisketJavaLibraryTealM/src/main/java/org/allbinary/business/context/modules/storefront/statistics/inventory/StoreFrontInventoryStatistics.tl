@@ -41,12 +41,12 @@ function StoreFrontInventoryStatistics__init_1(this: integer, p_storeFrontInterf
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69906: boolean = true
+            local jfirst_N69933: boolean = true
             while true do
-                if not jfirst_N69906 then
+                if not jfirst_N69933 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69906 = false
+                jfirst_N69933 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_itemInterface: integer = jm_get_1__hI(l_itemVector, l_index)
@@ -61,7 +61,7 @@ function StoreFrontInventoryStatistics__init_1(this: integer, p_storeFrontInterf
             jm_add_1__hS(StoreFrontInventoryStatistics__uget_totalInventorySaleValueMoney(this), jm_toString_0(l_itemPriceMoney))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69906::
+            ::jcl_N69933::
             end
         end
         if jexc ~= 0 then do return 0 end end

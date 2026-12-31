@@ -59,10 +59,10 @@ function BillingAddressesEntityFactory__new_0(): integer
 end
 function BillingAddressesEntityFactory__m_getInstance_1__pS(this: integer, p_userName: integer): integer
     local l_userName: integer = p_userName
-        while true do
-            do return BillingAddressesEntity__new_1(l_userName) end
-            break
+        do
+            do local jreturn: integer = BillingAddressesEntity__new_1(l_userName) if jexc ~= 0 then goto jtr_N71534 end do return jreturn end end
         end
+        ::jtr_N71534::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

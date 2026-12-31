@@ -51,7 +51,7 @@ function ColorCacheable__m_getColor_0(this: integer): integer
         do return ColorCacheable__uget_color(this) end
     return 0
 end
-function ColorCacheable__m_setColor_1__pO(this: integer, p_color: integer): integer
+function ColorCacheable__m_setColor_1__pO__xColor(this: integer, p_color: integer): integer
     local l_color: integer = p_color
         ColorCacheable__uset_color(this, l_color)
     return 0

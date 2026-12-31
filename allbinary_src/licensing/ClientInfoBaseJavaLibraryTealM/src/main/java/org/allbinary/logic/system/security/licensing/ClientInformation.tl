@@ -137,7 +137,7 @@ function ClientInformation__m_isSameId_1__pS(this: integer, p_alicenseId: intege
         end
     return 0
 end
-function ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: integer, p_list: integer): integer
+function ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_size: integer = ji(jm_size_0(l_list) - 1)
         if jexc ~= 0 then do return 0 end end
@@ -148,24 +148,24 @@ function ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: integer,
         end
         do
             local l_index: integer = l_size
-            local jfirst_N89900: boolean = true
+            local jfirst_N89971: boolean = true
             while true do
-                if not jfirst_N89900 then
+                if not jfirst_N89971 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N89900 = false
+                jfirst_N89971 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_newServerName: integer = jr_aget(jgetf_objectArray(l_list), l_index)
             if jexc ~= 0 then do break end end
             do
                 local l_index2: integer = l_currentSize
-                local jfirst_N89982: boolean = true
+                local jfirst_N90053: boolean = true
                 while true do
-                    if not jfirst_N89982 then
+                    if not jfirst_N90053 then
                         l_index2 = ji(l_index2 - 1)
                     end
-                    jfirst_N89982 = false
+                    jfirst_N90053 = false
                     if not jt(jb(l_index2 >= 0)) then break end
                     do
                 local l_nextOldServerName: integer = jr_aget(jgetf_objectArray(ClientInformation__uget_licenseServers(this)), l_index)
@@ -174,12 +174,12 @@ function ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: integer,
                     do return 1 end
                 end
                     end
-                ::jcl_N89982::
+                ::jcl_N90053::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N89900::
+            ::jcl_N89971::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -195,7 +195,7 @@ function ClientInformation__m_isHardSale_0(this: integer): integer
         do return ClientInformation__uget_hardSale(this) end
     return 0
 end
-function ClientInformation__m_setOperatingSystemInterface_1__pO(this: integer, p_operatingSystemInterface: integer): integer
+function ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(this: integer, p_operatingSystemInterface: integer): integer
     local l_operatingSystemInterface: integer = p_operatingSystemInterface
         ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface)
     return 0
@@ -205,7 +205,7 @@ function ClientInformation__m_setLicenseId_1__pS(this: integer, p_licenseId: int
         ClientInformation__uset_licenseId(this, l_licenseId)
     return 0
 end
-function ClientInformation__m_setLicenseServers_1__pO(this: integer, p_licenseServers: integer): integer
+function ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(this: integer, p_licenseServers: integer): integer
     local l_licenseServers: integer = p_licenseServers
         ClientInformation__uset_licenseServers(this, l_licenseServers)
     return 0

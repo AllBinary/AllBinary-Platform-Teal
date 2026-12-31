@@ -83,7 +83,7 @@ function OpenGLCapabilities__m_isInitialized_0(this: integer): integer
         do return 1 end
     return 0
 end
-function OpenGLCapabilities__m_initCapabilities_1__pO(this: integer, p_gl: integer): integer
+function OpenGLCapabilities__m_initCapabilities_1__pO__xAny(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end

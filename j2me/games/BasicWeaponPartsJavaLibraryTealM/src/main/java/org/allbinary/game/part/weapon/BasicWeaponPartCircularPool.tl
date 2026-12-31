@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.part.weapon
 -- jclass BasicWeaponPartCircularPool extends Object
--- jfield BasicWeaponPartCircularPool basicWeaponPart
+-- jfield BasicWeaponPartCircularPool lockObject basicWeaponPart
 global BasicWeaponPartCircularPool__sinit: integer = 0
 global BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL: integer = 0
 function BasicWeaponPartCircularPool__sget_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL(): integer
@@ -35,6 +35,8 @@ function BasicWeaponPartCircularPool__clinit(): integer
     return 0
 end
 function BasicWeaponPartCircularPool__initFields(this: integer): integer
+    BasicWeaponPartCircularPool__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     BasicWeaponPartCircularPool__uset_basicWeaponPart(this, BasicWeaponPart__sget_NULL_BASIC_WEAPON_PART())
     if jexc ~= 0 then return 0 end
     return 0
@@ -51,20 +53,22 @@ function BasicWeaponPartCircularPool__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicWeaponPartCircularPool__m_init_1__pO(this: integer, p_basicWeaponPartFactoryInterface: integer): integer
+function BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface(this: integer, p_basicWeaponPartFactoryInterface: integer): integer
     local l_basicWeaponPartFactoryInterface: integer = p_basicWeaponPartFactoryInterface
         BasicWeaponPartCircularPool__uset_basicWeaponPart(this, jm_getInstance_0(l_basicWeaponPartFactoryInterface))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicWeaponPartCircularPool__m_getInstance_4__pOOOO(this: integer, p_sourceLayerInterface: integer, p_weaponProperties: integer, p_scoreableInterface: integer, p_relativeRelationship: integer): integer
+function BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this: integer, p_sourceLayerInterface: integer, p_weaponProperties: integer, p_scoreableInterface: integer, p_relativeRelationship: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
     local l_weaponProperties: integer = p_weaponProperties
     local l_scoreableInterface: integer = p_scoreableInterface
     local l_relativeRelationship: integer = p_relativeRelationship
-        jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
-        if jexc ~= 0 then do return 0 end end
-        do return BasicWeaponPartCircularPool__uget_basicWeaponPart(this) end
+        do
+            jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+            if jexc ~= 0 then do return 0 end end
+            do return BasicWeaponPartCircularPool__uget_basicWeaponPart(this) end
+        end
     return 0
 end
 

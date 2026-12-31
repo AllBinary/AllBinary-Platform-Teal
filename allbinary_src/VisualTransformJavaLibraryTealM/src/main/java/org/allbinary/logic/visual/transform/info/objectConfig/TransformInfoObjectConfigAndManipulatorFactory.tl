@@ -61,12 +61,12 @@ function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoInterface: integer = p_transformInfoInterface
     local l_objectConfigFileAbPath: integer = p_objectConfigFileAbPath
-        while true do
+        do
             local l_data: integer = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath)
-            if jexc ~= 0 then do break end end
-            do return jm_getInstance_3__hOOU(this, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data)) end
-            break
+            if jexc ~= 0 then goto jtr_N72460 end
+            do local jreturn: integer = jm_getInstance_3__hOOU__xAbeClientInformationInterface_TransformInfoInterface_Document(this, l_abeClientInformation, l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data)) if jexc ~= 0 then goto jtr_N72460 end do return jreturn end end
         end
+        ::jtr_N72460::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -80,19 +80,19 @@ function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer): integer
+function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoInterface: integer = p_transformInfoInterface
-        while true do
+        do
             local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72927 end
             if jt(jb(jt(jb(l_transformInfoInterface ~= 0)) and jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)))))) then
-                do return GenericStoreTransformInfoObjectConfig__new_2(l_abeClientInformation, l_transformInfoInterface) end
+                do local jreturn: integer = GenericStoreTransformInfoObjectConfig__new_2(l_abeClientInformation, l_transformInfoInterface) if jexc ~= 0 then goto jtr_N72927 end do return jreturn end end
             else
-                do return TransformInfoObjectConfig__new_1(l_transformInfoInterface) end
+                do local jreturn: integer = TransformInfoObjectConfig__new_1(l_transformInfoInterface) if jexc ~= 0 then goto jtr_N72927 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N72927::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -115,16 +115,16 @@ function TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoInterface: integer = p_transformInfoInterface
     local l_document: integer = p_document
-        while true do
+        do
             local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73522 end
             if jt(jb(jt(jb(l_transformInfoInterface ~= 0)) and jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, jm_getStoreName_0(l_transformInfoInterface)))))) then
-                do return GenericStoreTransformInfoObjectConfig__new_3(l_abeClientInformation, l_transformInfoInterface, l_document) end
+                do local jreturn: integer = GenericStoreTransformInfoObjectConfig__new_3(l_abeClientInformation, l_transformInfoInterface, l_document) if jexc ~= 0 then goto jtr_N73522 end do return jreturn end end
             else
-                do return TransformInfoObjectConfig__new_2(l_transformInfoInterface, l_document) end
+                do local jreturn: integer = TransformInfoObjectConfig__new_2(l_transformInfoInterface, l_document) if jexc ~= 0 then goto jtr_N73522 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N73522::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

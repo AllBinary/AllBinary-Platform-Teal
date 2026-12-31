@@ -57,15 +57,15 @@ function LockedFeatureNotificationUtil__s_getInstance_0(): integer
     return 0
 end
 function LockedFeatureNotificationUtil__m_fire_0(this: integer): integer
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LockedFeatureNotificationUtil__m_fireWithColor_1__pO(this: integer, p_basicColor: integer): integer
+function LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor)
         if jexc ~= 0 then do return 0 end end

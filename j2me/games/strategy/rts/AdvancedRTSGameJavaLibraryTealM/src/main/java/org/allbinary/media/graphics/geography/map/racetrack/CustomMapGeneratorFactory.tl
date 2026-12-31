@@ -37,7 +37,7 @@ function CustomMapGeneratorFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CustomMapGeneratorFactory__m_create_1__pO(this: integer, p_raceTrackGeographicMap: integer): integer
+function CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap(this: integer, p_raceTrackGeographicMap: integer): integer
     local l_raceTrackGeographicMap: integer = p_raceTrackGeographicMap
         do return CustomMapGenerator__new_1(l_raceTrackGeographicMap) end
     return 0

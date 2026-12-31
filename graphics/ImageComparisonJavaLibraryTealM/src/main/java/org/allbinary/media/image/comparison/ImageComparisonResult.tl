@@ -105,7 +105,7 @@ function ImageComparisonResult__m_getMatchingPercent_0(this: integer): integer
         do return ImageComparisonResult__uget_matchingPercent(this) end
     return 0
 end
-function ImageComparisonResult__m_add_1__pO(this: integer, p_pixel: integer): integer
+function ImageComparisonResult__m_add_1__pO__xPixelDelta(this: integer, p_pixel: integer): integer
     local l_pixel: integer = p_pixel
         jm_add_1__hO__xPixelDelta(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel)
         if jexc ~= 0 then do return 0 end end

@@ -65,12 +65,12 @@ function TestInputAutomationActionWorker__m_process_0(this: integer): integer
         local l_size: integer = jr_alen(l_inputTypeNameArray)
         do
             local l_index: integer = 0
-            local jfirst_N71549: boolean = true
+            local jfirst_N71610: boolean = true
             while true do
-                if not jfirst_N71549 then
+                if not jfirst_N71610 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71549 = false
+                jfirst_N71610 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_inputTypeNameString: integer = jr_aget(l_inputTypeNameArray, l_index)
@@ -82,7 +82,7 @@ function TestInputAutomationActionWorker__m_process_0(this: integer): integer
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N71549::
+            ::jcl_N71610::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -71,13 +71,13 @@ function ImageTool_1__m_run_0(this: integer): integer
                 if jexc ~= 0 then do return 0 end end
                 local l_commonStrings: integer = CommonStrings__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), this, jgetf_RUN(l_commonStrings))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N68118 end
                     jm_setVisible_1__hZ(ImageToolJFrame__new_0(), 1)
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N68118 end
                 end
+                ::jtr_N68118::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0

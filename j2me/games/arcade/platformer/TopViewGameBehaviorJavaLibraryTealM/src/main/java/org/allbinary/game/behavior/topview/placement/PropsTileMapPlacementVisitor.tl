@@ -42,7 +42,7 @@ function PropsTileMapPlacementVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PropsTileMapPlacementVisitor__m_visit_2__pOA(this: integer, p_lastMap: integer, p_mapData: integer): integer
+function PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this: integer, p_lastMap: integer, p_mapData: integer): integer
     local l_lastMap: integer = p_lastMap
     local l_mapData: integer = p_mapData
         local l_layerIndex: integer = 0
@@ -55,27 +55,27 @@ function PropsTileMapPlacementVisitor__m_visit_2__pOA(this: integer, p_lastMap: 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70340: boolean = true
+            local jfirst_N70322: boolean = true
             while true do
-                if not jfirst_N70340 then
+                if not jfirst_N70322 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70340 = false
+                jfirst_N70322 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             do
                 local l_index2: integer = 0
-                local jfirst_N70348: boolean = true
+                local jfirst_N70330: boolean = true
                 while true do
-                    if not jfirst_N70348 then
+                    if not jfirst_N70330 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N70348 = false
+                    jfirst_N70330 = false
                     if not jt(jb(l_index2 < l_size2)) then break end
                     do
                 if jt(jb(jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 14)) then
                 else
-                    jm_visit2_4__hAAII(this, l_mapArray, l_mapData, l_index, l_index2)
+                    jm_visit2_4__hAAII__xintAA_intAA_int_int(this, l_mapArray, l_mapData, l_index, l_index2)
                     if jexc ~= 0 then do break end end
                 end
                 if jt(jb(jirem(l_index, 7) == 0)) then
@@ -127,18 +127,18 @@ function PropsTileMapPlacementVisitor__m_visit_2__pOA(this: integer, p_lastMap: 
                     end
                 end
                     end
-                ::jcl_N70348::
+                ::jcl_N70330::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70340::
+            ::jcl_N70322::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this: integer, p_mapArray: integer, p_mapData: integer, p_index: integer, p_index2: integer): integer
+function PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int(this: integer, p_mapArray: integer, p_mapData: integer, p_index: integer, p_index2: integer): integer
     local l_mapArray: integer = p_mapArray
     local l_mapData: integer = p_mapData
     local l_index: integer = p_index
@@ -150,12 +150,12 @@ function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this: integer, p_mapArr
         local l_index3: integer = ji(l_index - 1)
         do
             local l_index4: integer = ji(l_index2 - 1)
-            local jfirst_N71962: boolean = true
+            local jfirst_N71944: boolean = true
             while true do
-                if not jfirst_N71962 then
+                if not jfirst_N71944 then
                     l_index4 = ji(l_index4 - 1)
                 end
-                jfirst_N71962 = false
+                jfirst_N71944 = false
                 if not jt(jb(l_index4 > 0)) then break end
                 do
             l_index3 = ji(l_index3 - 1)
@@ -166,34 +166,34 @@ function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this: integer, p_mapArr
                 if jt(jb(jt(jb(l_countX > 10)) and jt(jb(l_countY > 10)))) then
                     do
                         local l_index5: integer = ji(l_index3 + 1)
-                        local jfirst_N72182: boolean = true
+                        local jfirst_N72164: boolean = true
                         while true do
-                            if not jfirst_N72182 then
+                            if not jfirst_N72164 then
                                 l_index5 = ji(l_index5 + 1)
                             end
-                            jfirst_N72182 = false
+                            jfirst_N72164 = false
                             if not jt(jb(l_index5 < ji(l_index - 1))) then break end
                             do
                         do
                             local l_index6: integer = ji(l_index4 + 1)
-                            local jfirst_N72190: boolean = true
+                            local jfirst_N72172: boolean = true
                             while true do
-                                if not jfirst_N72190 then
+                                if not jfirst_N72172 then
                                     l_index6 = ji(l_index6 + 1)
                                 end
-                                jfirst_N72190 = false
+                                jfirst_N72172 = false
                                 if not jt(jb(l_index6 < ji(l_index2 - 1))) then break end
                                 do
                             if jt(jb(jt(jb(jr_aget(jr_aget(l_mapArray, l_index5), l_index6) ~= 14)) or jt(jb(jr_aget(jr_aget(l_mapData, l_index5), l_index6) ~= 0)))) then
                                 do return 0 end
                             end
                                 end
-                            ::jcl_N72190::
+                            ::jcl_N72172::
                             end
                         end
                         if jexc ~= 0 then do break end end
                             end
-                        ::jcl_N72182::
+                        ::jcl_N72164::
                         end
                     end
                     if jexc ~= 0 then do break end end
@@ -207,7 +207,7 @@ function PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this: integer, p_mapArr
             l_countY = ji(l_countY + 1)
             l_countX = ji(l_countX + 1)
                 end
-            ::jcl_N71962::
+            ::jcl_N71944::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -59,12 +59,12 @@ function BasicStoreFrontFactory__new_0(): integer
 end
 function BasicStoreFrontFactory__m_getInstance_1__pS(this: integer, p_storeName: integer): integer
     local l_storeName: integer = p_storeName
-        while true do
+        do
             local l_storeFronts: integer = BasicStoreFrontsEntity__new_0()
-            if jexc ~= 0 then do break end end
-            do return jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName) end
-            break
+            if jexc ~= 0 then goto jtr_N70911 end
+            do local jreturn: integer = jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName) if jexc ~= 0 then goto jtr_N70911 end do return jreturn end end
         end
+        ::jtr_N70911::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

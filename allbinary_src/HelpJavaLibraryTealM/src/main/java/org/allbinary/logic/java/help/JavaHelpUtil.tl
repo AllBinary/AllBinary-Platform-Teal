@@ -67,14 +67,14 @@ function JavaHelpUtil__new_0(): integer
 end
 function JavaHelpUtil__m_getHelpSet_1__pS(this: integer, p_filePath: integer): integer
     local l_filePath: integer = p_filePath
-        while true do
+        do
             local l_helpSetURI: integer = jm_toURI_0(File__new_1(l_filePath))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69021 end
             local l_helpSetURL: integer = jm_toURL_0(l_helpSetURI)
-            if jexc ~= 0 then do break end end
-            do return jm_getHelpSet_1__hO__xURL(this, l_helpSetURL) end
-            break
+            if jexc ~= 0 then goto jtr_N69021 end
+            do local jreturn: integer = jm_getHelpSet_1__hO__xURL(this, l_helpSetURL) if jexc ~= 0 then goto jtr_N69021 end do return jreturn end end
         end
+        ::jtr_N69021::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -85,12 +85,12 @@ function JavaHelpUtil__m_getHelpSet_1__pS(this: integer, p_filePath: integer): i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JavaHelpUtil__m_getHelpSet_1__pO(this: integer, p_url: integer): integer
+function JavaHelpUtil__m_getHelpSet_1__pO__xURL(this: integer, p_url: integer): integer
     local l_url: integer = p_url
-        while true do
-            do return HelpSet__new_2(0, l_url) end
-            break
+        do
+            do local jreturn: integer = HelpSet__new_2(0, l_url) if jexc ~= 0 then goto jtr_N69312 end do return jreturn end end
         end
+        ::jtr_N69312::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -101,21 +101,21 @@ function JavaHelpUtil__m_getHelpSet_1__pO(this: integer, p_url: integer): intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JavaHelpUtil__m_show_1__pO(this: integer, p_helpSet: integer): integer
+function JavaHelpUtil__m_show_1__pO__xHelpSet(this: integer, p_helpSet: integer): integer
     local l_helpSet: integer = p_helpSet
-        while true do
+        do
             local l_helpBroker: integer = jm_createHelpBroker_0(l_helpSet)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69506 end
             jm_setLocation_1__hO(l_helpBroker, JavaHelpUtil__uget_point(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69506 end
             jm_setSize_1__hO(l_helpBroker, JavaHelpUtil__uget_dimension(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69506 end
             jm_actionPerformed_1__hO(DisplayHelpFromSource__new_1(l_helpBroker), JavaHelpUtil__uget_contextSensitiveHelpActionEvent(this))
-            if jexc ~= 0 then do break end end
-            jm_putF_3__hSOS(JavaHelpUtil__uget_logUtil(this), jr_str("CSH Action"), JavaHelpUtil__s_getInstance_0(), jr_str("show"))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69506 end
+            jm_putF_3__hSOS__xString_JavaHelpUtil_String(JavaHelpUtil__uget_logUtil(this), jr_str("CSH Action"), JavaHelpUtil__s_getInstance_0(), jr_str("show"))
+            if jexc ~= 0 then goto jtr_N69506 end
         end
+        ::jtr_N69506::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -128,13 +128,13 @@ end
 function JavaHelpUtil__s_main_1__pA(p_args: integer): integer
     JavaHelpUtil__clinit()
     local l_args: integer = p_args
-        while true do
+        do
             local l_javaHelpUtil: integer = JavaHelpUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69868 end
             jm_show_1__hO(l_javaHelpUtil, jm_getHelpSet_1__hS(l_javaHelpUtil, jr_str("G:/mnt/bc/mydev/working/automation/InputAutomationJavaApplication/AllBinaryInputAutomationHelp/AllBinaryInputAutomation.hs")))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69868 end
         end
+        ::jtr_N69868::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

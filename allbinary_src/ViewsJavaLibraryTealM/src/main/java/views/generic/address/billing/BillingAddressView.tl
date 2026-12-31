@@ -48,16 +48,16 @@ function BillingAddressView__m_getRequest_0(this: integer): integer
         do return BillingAddressView__uget_request(this) end
     return 0
 end
-function BillingAddressView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function BillingAddressView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_formNode: integer = jm_createElement_1__hS(l_document, StreetAddressData__sget_FORM())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71780 end
             jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO__xDocument(BillingAddressView__uget_streetAddress(this), l_document))
-            if jexc ~= 0 then do break end end
-            do return l_formNode end
-            break
+            if jexc ~= 0 then goto jtr_N71780 end
+            do local jreturn: integer = l_formNode if jexc ~= 0 then goto jtr_N71780 end do return jreturn end end
         end
+        ::jtr_N71780::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -79,12 +79,12 @@ function BillingAddressView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function BillingAddressView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N72244 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N72244 end do return jreturn end end
         end
+        ::jtr_N72244::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

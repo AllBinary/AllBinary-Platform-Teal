@@ -43,7 +43,7 @@ function HtmlMetaAttributeData__new_2(p_id: integer, p_value: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HtmlMetaAttributeData__m_equals_1__pO(this: integer, p_htmlMetaAttributeData: integer): integer
+function HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData(this: integer, p_htmlMetaAttributeData: integer): integer
     local l_htmlMetaAttributeData: integer = p_htmlMetaAttributeData
         if jt(jb(jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this))) then
             do return 1 end

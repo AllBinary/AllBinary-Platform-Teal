@@ -43,7 +43,7 @@ function MotionRectanglesImageInputOutput__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MotionRectanglesImageInputOutput__m_save_1__pO(this: integer, p_frame: integer): integer
+function MotionRectanglesImageInputOutput__m_save_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -72,7 +72,7 @@ function MotionRectanglesImageInputOutput__m_save_1__pO(this: integer, p_frame: 
         end
     return 0
 end
-function MotionRectanglesImageInputOutput__m_save_2__pOO(this: integer, p_motionRectangles: integer, p_frame: integer): integer
+function MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long(this: integer, p_motionRectangles: integer, p_frame: integer): integer
     local l_motionRectangles: integer = p_motionRectangles
     local l_frame: integer = p_frame
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
@@ -127,18 +127,18 @@ function MotionRectanglesImageInputOutput__m_save_2__pOO(this: integer, p_motion
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N72815: boolean = true
+            local jfirst_N72858: boolean = true
             while true do
-                if not jfirst_N72815 then
+                if not jfirst_N72858 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72815 = false
+                jfirst_N72858 = false
                 if not jt(jb(l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) then break end
                 do
             jr_aset(l_bufferedImageCacheables, l_index, jm_remove_1__hO__xBufferedImageInfo(l_poolInterface, l_bufferedImageInfo))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72815::
+            ::jcl_N72858::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -153,18 +153,18 @@ function MotionRectanglesImageInputOutput__m_save_2__pOO(this: integer, p_motion
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N73216: boolean = true
+            local jfirst_N73259: boolean = true
             while true do
-                if not jfirst_N73216 then
+                if not jfirst_N73259 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73216 = false
+                jfirst_N73259 = false
                 if not jt(jb(l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) then break end
                 do
             jr_aset(l_bufferedImageGraphicsArray, l_index, jm_getGraphics_0(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, l_index))))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73216::
+            ::jcl_N73259::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -174,12 +174,12 @@ function MotionRectanglesImageInputOutput__m_save_2__pOO(this: integer, p_motion
         if jexc ~= 0 then do return 0 end end
         do
             local l_index2: integer = 0
-            local jfirst_N73454: boolean = true
+            local jfirst_N73497: boolean = true
             while true do
-                if not jfirst_N73454 then
+                if not jfirst_N73497 then
                     l_index2 = ji(l_index2 + 1)
                 end
-                jfirst_N73454 = false
+                jfirst_N73497 = false
                 if not jt(jb(l_index2 < l_size)) then break end
                 do
             local l_motionRectangle: integer = jm_get_1__hI(l_rectangelList, l_index2)
@@ -188,12 +188,12 @@ function MotionRectanglesImageInputOutput__m_save_2__pOO(this: integer, p_motion
             if jexc ~= 0 then do break end end
             do
                 local l_index: integer = 0
-                local jfirst_N73571: boolean = true
+                local jfirst_N73614: boolean = true
                 while true do
-                    if not jfirst_N73571 then
+                    if not jfirst_N73614 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73571 = false
+                    jfirst_N73614 = false
                     if not jt(jb(l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) then break end
                     do
                 jm_setColor_1__hU(jr_aget(l_bufferedImageGraphicsArray, l_index), Color__sget_ORANGE())
@@ -201,12 +201,12 @@ function MotionRectanglesImageInputOutput__m_save_2__pOO(this: integer, p_motion
                 jm_drawRect_4__hIIII(jr_aget(l_bufferedImageGraphicsArray, l_index), jgetf_x(l_rectangle), jgetf_y(l_rectangle), jgetf_width(l_rectangle), jgetf_height(l_rectangle))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N73571::
+                ::jcl_N73614::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73454::
+            ::jcl_N73497::
             end
         end
         if jexc ~= 0 then do return 0 end end

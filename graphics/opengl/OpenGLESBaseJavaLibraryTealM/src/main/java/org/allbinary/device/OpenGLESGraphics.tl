@@ -29,11 +29,11 @@ function OpenGLESGraphics__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLESGraphics__m_updateGL_1__pO(this: integer, p_gl: integer): integer
+function OpenGLESGraphics__m_updateGL_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end
-function OpenGLESGraphics__m_set_1__pO(this: integer, p_gl: integer): integer
+function OpenGLESGraphics__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end
@@ -53,7 +53,7 @@ function OpenGLESGraphics__m_getGl10_0(this: integer): integer
         do return OpenGLESGraphics__uget_gl(this) end
     return 0
 end
-function OpenGLESGraphics__m_setFontDebug_2__pOO(this: integer, p_font: integer, p_fontDebug: integer): integer
+function OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase(this: integer, p_font: integer, p_fontDebug: integer): integer
     local l_font: integer = p_font
     local l_fontDebug: integer = p_fontDebug
         jthrow(RuntimeException__new_0())

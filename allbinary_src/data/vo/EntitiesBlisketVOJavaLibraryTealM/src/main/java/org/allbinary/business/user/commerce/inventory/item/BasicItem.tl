@@ -260,7 +260,7 @@ function BasicItem__m_setLastModified_1__pS(this: integer, p_value: integer): in
         BasicItem__uset_lastModified(this, l_value)
     return 0
 end
-function BasicItem__m_setPrice_1__pO(this: integer, p_value: integer): integer
+function BasicItem__m_setPrice_1__pO__xMoney(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         BasicItem__uset_price(this, l_value)
     return 0

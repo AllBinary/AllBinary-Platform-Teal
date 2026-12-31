@@ -49,10 +49,10 @@ function StoreFrontComponent__new_1(p_transformInfoInterface: integer): integer
     return this
 end
 function StoreFrontComponent__m_view_0(this: integer): integer
-        while true do
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+        do
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N71224 end do return jreturn end end
         end
+        ::jtr_N71224::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

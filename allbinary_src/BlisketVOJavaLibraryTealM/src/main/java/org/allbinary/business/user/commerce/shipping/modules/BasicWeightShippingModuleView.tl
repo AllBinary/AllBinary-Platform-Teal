@@ -49,7 +49,7 @@ function BasicWeightShippingModuleView__m_toValidationInfoDoc_0(this: integer): 
         do return 0 end
     return 0
 end
-function BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function BasicWeightShippingModuleView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
@@ -58,18 +58,18 @@ function BasicWeightShippingModuleView__m_validationInfo_0(this: integer): integ
         do return 0 end
     return 0
 end
-function BasicWeightShippingModuleView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function BasicWeightShippingModuleView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_shippingMethodNode: integer = jm_createElement_1__hS(l_document, ShippingMethodData__sget_NAME())
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)))
-            if jexc ~= 0 then do break end end
-            do return l_shippingMethodNode end
-            break
+            if jexc ~= 0 then goto jtr_N70726 end
+            jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)))
+            if jexc ~= 0 then goto jtr_N70726 end
+            jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)))
+            if jexc ~= 0 then goto jtr_N70726 end
+            do local jreturn: integer = l_shippingMethodNode if jexc ~= 0 then goto jtr_N70726 end do return jreturn end end
         end
+        ::jtr_N70726::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -83,12 +83,12 @@ function BasicWeightShippingModuleView__m_toXmlNode_1__pO(this: integer, p_docum
     return 0
 end
 function BasicWeightShippingModuleView__m_toXmlDoc_0(this: integer): integer
-        while true do
+        do
             local l_document: integer = DomDocumentHelper__s_create_0()
-            if jexc ~= 0 then do break end end
-            do return l_document end
-            break
+            if jexc ~= 0 then goto jtr_N71179 end
+            do local jreturn: integer = l_document if jexc ~= 0 then goto jtr_N71179 end do return jreturn end end
         end
+        ::jtr_N71179::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -102,10 +102,10 @@ function BasicWeightShippingModuleView__m_toXmlDoc_0(this: integer): integer
     return 0
 end
 function BasicWeightShippingModuleView__m_view_0(this: integer): integer
-        while true do
-            do return jgetf_NOT_IMPLEMENTED(BasicWeightShippingModuleView__uget_commonStrings(this)) end
-            break
+        do
+            do local jreturn: integer = jgetf_NOT_IMPLEMENTED(BasicWeightShippingModuleView__uget_commonStrings(this)) if jexc ~= 0 then goto jtr_N71443 end do return jreturn end end
         end
+        ::jtr_N71443::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

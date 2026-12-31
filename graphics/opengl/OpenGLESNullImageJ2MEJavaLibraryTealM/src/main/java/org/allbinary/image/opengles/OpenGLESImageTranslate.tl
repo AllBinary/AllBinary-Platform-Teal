@@ -53,14 +53,14 @@ function OpenGLESImageTranslate__s_getInstance_0(): integer
         do return OpenGLESImageTranslate__sget_instance() end
     return 0
 end
-function OpenGLESImageTranslate__m_translate_4__pOODD(this: integer, p_gl: integer, p_openGLESImage: integer, p_x: integer, p_y: integer): integer
+function OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(this: integer, p_gl: integer, p_openGLESImage: integer, p_x: integer, p_y: integer): integer
     local l_gl: integer = p_gl
     local l_openGLESImage: integer = p_openGLESImage
     local l_x: integer = p_x
     local l_y: integer = p_y
     return 0
 end
-function OpenGLESImageTranslate__m_translate2_2__pOO(this: integer, p_gl: integer, p_openGLESImage: integer): integer
+function OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(this: integer, p_gl: integer, p_openGLESImage: integer): integer
     local l_gl: integer = p_gl
     local l_openGLESImage: integer = p_openGLESImage
     return 0

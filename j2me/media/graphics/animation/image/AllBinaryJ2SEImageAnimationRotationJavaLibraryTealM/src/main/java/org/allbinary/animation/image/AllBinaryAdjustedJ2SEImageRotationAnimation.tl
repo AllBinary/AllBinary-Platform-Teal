@@ -73,7 +73,7 @@ function AllBinaryAdjustedJ2SEImageRotationAnimation__m_getDy_0(this: integer): 
         do return AllBinaryAdjustedJ2SEImageRotationAnimation__uget_dy(this) end
     return 0
 end
-function AllBinaryAdjustedJ2SEImageRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function AllBinaryAdjustedJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

@@ -65,16 +65,16 @@ function PickupBehavior__new_2(p_ownerLayerInterface: integer, p_countedIndex: i
     if jexc ~= 0 then return 0 end
     return this
 end
-function PickupBehavior__m_doPickup_1__pO(this: integer, p_pickupProcessorInterface: integer): integer
+function PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface(this: integer, p_pickupProcessorInterface: integer): integer
     local l_pickupProcessorInterface: integer = p_pickupProcessorInterface
-        while true do
+        do
             local l_healthInterfaceCompositeInterface: integer = PickupBehavior__uget_ownerLayerInterface(this)
             if jt(jm_isAlive_0(jm_getHealthInterface_0(l_healthInterfaceCompositeInterface))) then
                 jm_process_1__hO(l_pickupProcessorInterface, PickupBehavior__uget_ownerLayerInterface(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72935 end
             end
-            break
         end
+        ::jtr_N72935::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -86,32 +86,32 @@ function PickupBehavior__m_doPickup_1__pO(this: integer, p_pickupProcessorInterf
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PickupBehavior__m_doPickupLayer_1__pO(this: integer, p_pickupLayerInterface: integer): integer
+function PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface(this: integer, p_pickupLayerInterface: integer): integer
     local l_pickupLayerInterface: integer = p_pickupLayerInterface
-        while true do
+        do
             local l_pickedUpLayerInterfaceFactoryInterface: integer = jm_getPickedUpLayerInterfaceFactoryInterface_0(l_pickupLayerInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73285 end
             local l_pickedUpLayerType: integer = jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73285 end
             local l_pickedUpLayerTypeFactory: integer = PickedUpLayerTypeFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73285 end
             if jt(jb(jt(jb(jt(jb(jt(jb(l_pickedUpLayerType == jgetf_BEAM(l_pickedUpLayerTypeFactory))) or jt(jb(l_pickedUpLayerType == jgetf_MINE(l_pickedUpLayerTypeFactory))))) or jt(jb(l_pickedUpLayerType == jgetf_PROJECTILE(l_pickedUpLayerTypeFactory))))) or jt(jb(l_pickedUpLayerType == jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory))))) then
                 jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73285 end
             elseif jt(jb(jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) == jgetf_PART(l_pickedUpLayerTypeFactory))) then
                 local l_collidableDestroyableDamageableLayer: integer = PickupBehavior__uget_ownerLayerInterface(this)
                 jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73285 end
             elseif jt(jb(l_pickedUpLayerType == jgetf_NONE(l_pickedUpLayerTypeFactory))) then
             else
                 local l_pickupProcessorInterface: integer = l_pickedUpLayerInterfaceFactoryInterface
                 jm_doPickup_1__hO__xPickupProcessorInterface(this, l_pickupProcessorInterface)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73285 end
             end
             jm_setPickedUp_0(l_pickupLayerInterface)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N73285 end
         end
+        ::jtr_N73285::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -123,7 +123,7 @@ function PickupBehavior__m_doPickupLayer_1__pO(this: integer, p_pickupLayerInter
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PickupBehavior__m_add_1__pO(this: integer, p_countedPickedUpLayerInterfaceFactoryInterface: integer): integer
+function PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface(this: integer, p_countedPickedUpLayerInterfaceFactoryInterface: integer): integer
     local l_countedPickedUpLayerInterfaceFactoryInterface: integer = p_countedPickedUpLayerInterfaceFactoryInterface
         local l_partIndex: integer = ji(jm_getId_0(l_countedPickedUpLayerInterfaceFactoryInterface) + PickupBehavior__uget_countedIndex(this))
         if jexc ~= 0 then do return 0 end end
@@ -131,7 +131,7 @@ function PickupBehavior__m_add_1__pO(this: integer, p_countedPickedUpLayerInterf
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PickupBehavior__m_addAt_2__pOI(this: integer, p_countedPickedUpLayerInterfaceFactoryInterface: integer, p_partIndex: integer): integer
+function PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this: integer, p_countedPickedUpLayerInterfaceFactoryInterface: integer, p_partIndex: integer): integer
     local l_countedPickedUpLayerInterfaceFactoryInterface: integer = p_countedPickedUpLayerInterfaceFactoryInterface
     local l_partIndex: integer = p_partIndex
         local l_collidableDestroyableDamageableLayer: integer = PickupBehavior__uget_ownerLayerInterface(this)
@@ -141,7 +141,7 @@ function PickupBehavior__m_addAt_2__pOI(this: integer, p_countedPickedUpLayerInt
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this: integer, p_pickedUpLayerTypeArray: integer): integer
+function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA(this: integer, p_pickedUpLayerTypeArray: integer): integer
     local l_pickedUpLayerTypeArray: integer = p_pickedUpLayerTypeArray
         local l_collidableDestroyableDamageableLayer: integer = PickupBehavior__uget_ownerLayerInterface(this)
         local l_partInterfaceArray: integer = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer)
@@ -151,12 +151,12 @@ function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(t
         local l_countedPickedUpLayerInterfaceFactory: integer = 0
         do
             local l_index: integer = PickupBehavior__uget_countedIndex(this)
-            local jfirst_N74677: boolean = true
+            local jfirst_N74720: boolean = true
             while true do
-                if not jfirst_N74677 then
+                if not jfirst_N74720 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74677 = false
+                jfirst_N74720 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index)
@@ -165,9 +165,9 @@ function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(t
             if jexc ~= 0 then do break end end
             do
                 local l_index2: integer = jr_alen(l_pickedUpLayerTypeArray)
-                local jfirst_N74775: boolean = true
+                local jfirst_N74818: boolean = true
                 while true do
-                    jfirst_N74775 = false
+                    jfirst_N74818 = false
                     if not jt(jb((function(): integer l_index2 = ji(l_index2 - 1) return l_index2 end)() >= 0)) then break end
                     do
                 if jt(jb(jm_getPickedUpLayerType_0(l_countedPickedUpLayerInterfaceFactory) == jr_aget(l_pickedUpLayerTypeArray, l_index2))) then
@@ -176,12 +176,12 @@ function PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(t
                     end
                 end
                     end
-                ::jcl_N74775::
+                ::jcl_N74818::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74677::
+            ::jcl_N74720::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -198,12 +198,12 @@ function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this: in
         local l_nextCountedLayerInterfaceFactory: integer = 0
         do
             local l_index: integer = PickupBehavior__uget_countedIndex(this)
-            local jfirst_N75310: boolean = true
+            local jfirst_N75353: boolean = true
             while true do
-                if not jfirst_N75310 then
+                if not jfirst_N75353 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75310 = false
+                jfirst_N75353 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_nextCountedLayerInterfaceFactory = jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer), l_index)
@@ -216,7 +216,7 @@ function PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this: in
                 end
             end
                 end
-            ::jcl_N75310::
+            ::jcl_N75353::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -53,7 +53,7 @@ function DisposalUtil__s_getInstance_0(): integer
         do return DisposalUtil__sget_instance() end
     return 0
 end
-function DisposalUtil__m_dispose_1__pO(this: integer, p_resource: integer): integer
+function DisposalUtil__m_dispose_1__pO__xResource(this: integer, p_resource: integer): integer
     local l_resource: integer = p_resource
         if jt(jnot(jm_isDisposed_0(l_resource))) then
             jm_dispose_0(l_resource)

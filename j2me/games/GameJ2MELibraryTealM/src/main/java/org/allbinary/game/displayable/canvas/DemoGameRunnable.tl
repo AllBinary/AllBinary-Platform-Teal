@@ -46,13 +46,13 @@ function DemoGameRunnable__new_1(p_demoCanvas: integer): integer
     return this
 end
 function DemoGameRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(DemoGameRunnable__uget_demoCanvas(this)), jm_setStartTime_0(DemoGameRunnable__uget_gameTickTimeDelayHelper(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82264 end
             jm_processGame_0(DemoGameRunnable__uget_demoCanvas(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N82264 end
         end
+        ::jtr_N82264::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

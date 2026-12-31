@@ -141,21 +141,21 @@ function CanvasImageJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CanvasImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CanvasImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function CanvasImageJPanel__m_generateJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CanvasImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_process_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CanvasImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CanvasImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function CanvasImageJPanel__m_widthReductionTextField1ActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CanvasImageJPanel__m_widthReductionTextField1ActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
@@ -163,12 +163,12 @@ function CanvasImageJPanel__m_getImageProcessorInput_0(this: integer): integer
         do return CanvasImageJPanel__uget_imageProcessorInput(this) end
     return 0
 end
-function CanvasImageJPanel__m_setImageProcessorInput_1__pO(this: integer, p_imageProcessorInput: integer): integer
+function CanvasImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(this: integer, p_imageProcessorInput: integer): integer
     local l_imageProcessorInput: integer = p_imageProcessorInput
         CanvasImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
     return 0
 end
-function CanvasImageJPanel__m_visit_3__pOSI(this: integer, p_generatedBufferedImage: integer, p_name: integer, p_index: integer): integer
+function CanvasImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int(this: integer, p_generatedBufferedImage: integer, p_name: integer, p_index: integer): integer
     local l_generatedBufferedImage: integer = p_generatedBufferedImage
     local l_name: integer = p_name
     local l_index: integer = p_index
@@ -216,28 +216,28 @@ end
 function CanvasImageJPanel_1__m_run_0(this: integer): integer
                 local l_logUtil: integer = LogUtil__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     local l_canvasTrimUtil: integer = CanvasTrimUtil__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71826 end
                     local l_canvasExpandUtil: integer = CanvasExpandUtil__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71826 end
                     local l_leftReduction: integer = Integer__s_valueOf_1__hU(jm_getText_0(CanvasImageJPanel_1__uget_widthReductionTextField1(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71826 end
                     local l_topReduction: integer = Integer__s_valueOf_1__hU(jm_getText_0(CanvasImageJPanel_1__uget_heightReductionTextField1(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71826 end
                     local l_widthReduction: integer = Integer__s_valueOf_1__hU(jm_getText_0(CanvasImageJPanel_1__uget_widthReductionTextField(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71826 end
                     local l_heightReduction: integer = Integer__s_valueOf_1__hU(jm_getText_0(CanvasImageJPanel_1__uget_heightReductionTextField(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71826 end
                     if jt(jb(jt(jb(jt(jb(jt(jb(l_leftReduction <= 0)) or jt(jb(l_topReduction <= 0)))) or jt(jb(l_widthReduction <= 0)))) or jt(jb(l_heightReduction <= 0)))) then
                         jm_process_6__hUIIIIO(l_canvasTrimUtil, jm_getImageProcessorInput_0(CanvasImageJPanel_1__uget_jouter(this)), ji(0 - l_leftReduction), ji(0 - l_topReduction), ji(0 - l_widthReduction), ji(0 - l_heightReduction), CanvasImageJPanel_1__uget_jouter(this))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71826 end
                     else
                         jm_process_4__hUIIO(l_canvasExpandUtil, jm_getImageProcessorInput_0(CanvasImageJPanel_1__uget_jouter(this)), l_leftReduction, l_topReduction, CanvasImageJPanel_1__uget_jouter(this))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71826 end
                     end
-                    break
                 end
+                ::jtr_N71826::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0
@@ -265,7 +265,7 @@ function CanvasImageJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CanvasImageJPanel_2__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function CanvasImageJPanel_2__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
                 if jt(jb(CanvasImageJPanel_2__uget_result(this) ~= 0)) then
                     jm_drawImage_6__hUIIUUN(l_graphics, CanvasImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(CanvasImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(CanvasImageJPanel_2__uget_result(this), 0), 0)
@@ -291,9 +291,9 @@ function CanvasImageJPanel_3__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CanvasImageJPanel_3__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CanvasImageJPanel_3__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                CanvasImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU(this, l_evt)
+                CanvasImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -315,9 +315,9 @@ function CanvasImageJPanel_4__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CanvasImageJPanel_4__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CanvasImageJPanel_4__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                CanvasImageJPanel_4__u_generateJButtonActionPerformed_1__hU(this, l_evt)
+                CanvasImageJPanel_4__u_generateJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -339,9 +339,9 @@ function CanvasImageJPanel_5__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CanvasImageJPanel_5__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CanvasImageJPanel_5__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                CanvasImageJPanel_5__u_widthReductionTextFieldActionPerformed_1__hU(this, l_evt)
+                CanvasImageJPanel_5__u_widthReductionTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -363,9 +363,9 @@ function CanvasImageJPanel_6__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CanvasImageJPanel_6__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CanvasImageJPanel_6__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                CanvasImageJPanel_6__u_widthReductionTextField1ActionPerformed_1__hU(this, l_evt)
+                CanvasImageJPanel_6__u_widthReductionTextField1ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

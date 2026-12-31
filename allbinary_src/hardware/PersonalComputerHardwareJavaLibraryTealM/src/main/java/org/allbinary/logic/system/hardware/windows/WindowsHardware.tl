@@ -36,37 +36,37 @@ function WindowsHardware__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     WindowsHardware__initFields(this)
-        while true do
+        do
             WindowsHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_videoInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_hardDriveControllerInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_cpuInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_usbInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_ethernetInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_multimediaInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_fireWireInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_bridgeInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_hardDriveInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_macInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             WindowsHardware__uset_monitorInterfaceVector(this, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             if jt(jb(jm_size_0(WindowsHardware__uget_componentInterfaceVector(this)) < WindowsHardware__uget_MINHARDWARE(this))) then
                 jthrow(Exception__new_1(jr_str("Not Enough Data For A Valid License On Windows")))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69658 end
             end
-            break
         end
+        ::jtr_N69658::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -171,12 +171,12 @@ function WindowsHardware__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N72061: boolean = true
+            local jfirst_N72126: boolean = true
             while true do
-                if not jfirst_N72061 then
+                if not jfirst_N72126 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72061 = false
+                jfirst_N72126 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_componentInterface: integer = jm_get_1__hI(WindowsHardware__uget_componentInterfaceVector(this), l_index)
@@ -186,19 +186,19 @@ function WindowsHardware__m_toString_0(this: integer): integer
             jm_append_1__hS(l_hardwareBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72061::
+            ::jcl_N72126::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return jm_toString_0(l_hardwareBuffer) end
     return 0
 end
-function WindowsHardware__m_compareTo_1__pO(this: integer, p_hardwareInterface: integer): integer
+function WindowsHardware__m_compareTo_1__pO__xHardwareInterface(this: integer, p_hardwareInterface: integer): integer
     local l_hardwareInterface: integer = p_hardwareInterface
         do return 1 end
     return 0
 end
-function WindowsHardware__m_difference_1__pO(this: integer, p_hardwareInterface: integer): integer
+function WindowsHardware__m_difference_1__pO__xHardwareInterface(this: integer, p_hardwareInterface: integer): integer
     local l_hardwareInterface: integer = p_hardwareInterface
         do return jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) end
     return 0

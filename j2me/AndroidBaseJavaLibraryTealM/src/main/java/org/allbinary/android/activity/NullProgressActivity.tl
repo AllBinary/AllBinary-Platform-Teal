@@ -48,7 +48,7 @@ function NullProgressActivity__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullProgressActivity__m_runOnUiThread_1__pO(this: integer, p_action: integer): integer
+function NullProgressActivity__m_runOnUiThread_1__pO__xRunnable(this: integer, p_action: integer): integer
     local l_action: integer = p_action
     return 0
 end

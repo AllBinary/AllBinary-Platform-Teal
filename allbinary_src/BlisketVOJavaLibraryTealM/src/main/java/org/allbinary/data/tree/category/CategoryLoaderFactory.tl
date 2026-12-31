@@ -43,10 +43,10 @@ function CategoryLoaderFactory__s_getInstance_1__pO(p_categoryFactoryInterface: 
     local l_categoryFactoryInterface: integer = p_categoryFactoryInterface
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
-            do return CategoryLoader__new_1(l_categoryFactoryInterface) end
-            break
+        do
+            do local jreturn: integer = CategoryLoader__new_1(l_categoryFactoryInterface) if jexc ~= 0 then goto jtr_N69042 end do return jreturn end end
         end
+        ::jtr_N69042::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -54,66 +54,66 @@ function UpdateFileValidationView__new_1(p_transformInfoInterface: integer): int
     return this
 end
 function UpdateFileValidationView__m_isValid_0(this: integer): integer
-        while true do
+        do
             local l_command: integer = jm_get_1__hS(jm_getRequestHashMap_0(this), GLOBALS2__sget_ADMINCOMMAND())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             if jt(jb(jt(jb(l_command == 0)) or jt(jb(jm_compareTo_1__hS(l_command, UpdateFileValidationView__sget_UPDATEPRODUCT()) ~= 0)))) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str("Invalid AdminCommand="), l_command), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N78883 end
                 end
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N78883 end do return jreturn end end
             end
-            if jt(jb(jm_isValid_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this))) == 0)) then
+            if jt(jb(jm_isValid_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this))) == Boolean__sget_FALSE())) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_str("BasicItem is not valid"), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N78883 end
                 end
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N78883 end do return jreturn end end
             end
             local l_storeFrontInterface: integer = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             jm_append_1__hS(l_stringBuffer, jm_getCurrentHostNamePath_0(l_storeFrontInterface))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             jm_append_1__hS(l_stringBuffer, jm_getCategory_0(UpdateFileValidationView__uget_itemInterface(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             local l_fullCategory: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             local l_categoryFile: integer = AbFile__s_createAbFile_1__hS(l_fullCategory)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             if jt(jnot(jm_isDirectory_0(l_categoryFile))) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str("Category Does Not Exist: "), l_fullCategory), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N78883 end
                 end
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N78883 end do return jreturn end end
             end
             local l_inventoryEntity: integer = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             if jt(jb(jm_getItem_1__hS(l_inventoryEntity, jm_getId_0(UpdateFileValidationView__uget_itemInterface(this))) == 0)) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N78883 end do return jreturn end end
             end
             local l_anyType: integer = jm_get_1__hS(jm_getRequestHashMap_0(this), jgetf_IMAGE(UpdateFileValidationView__uget_basicItemData(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78883 end
             if jt(jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_anyType)) then
                 local l_fileItem: integer = l_anyType
                 local l_size: integer = jm_getSize_0(l_fileItem)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78883 end
                 local l_fileName: integer = jm_getName_0(l_fileItem)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78883 end
                 HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem)
-                if jexc ~= 0 then do break end end
-                if jt(jb(jm_isValid_2__hSL(this, l_fileName, l_size) == 0)) then
-                    do return 0 end
+                if jexc ~= 0 then goto jtr_N78883 end
+                if jt(jb(jm_isValid_2__hSL(this, l_fileName, l_size) == Boolean__sget_FALSE())) then
+                    do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N78883 end do return jreturn end end
                 end
             end
-            do return 1 end
-            break
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N78883 end do return jreturn end end
         end
+        ::jtr_N78883::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -121,7 +121,7 @@ function UpdateFileValidationView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(UpdateFileValidationView__uget_logUtil(this), jr_str("Exception in validation"), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -130,7 +130,7 @@ function UpdateFileValidationView__m_toValidationInfoDoc_0(this: integer): integ
         do return 0 end
     return 0
 end
-function UpdateFileValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function UpdateFileValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
@@ -153,13 +153,13 @@ function UpdateFileValidationView__m_validationInfo_0(this: integer): integer
             jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_str("Category: "), l_fullCategory), this, jr_str("validationInfo()"))
             if jexc ~= 0 then do return 0 end end
         end
-        while true do
+        do
             if jt(jb(jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jm_getId_0(UpdateFileValidationView__uget_itemInterface(this))) == 0)) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Item does not exist.<br>"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81254 end
             end
-            break
         end
+        ::jtr_N81254::
         if jexc ~= 0 and (jr_catch(jcid_MoneyException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -193,7 +193,7 @@ function UpdateFileValidationView__m_isValid_2__pSL(this: integer, p_fileName: i
         if jt(jb(l_size > jgetf_MINIMAGEFILESIZE(l_fileData))) then
             if jt(jb(l_size < jgetf_MAXIMAGEFILESIZE(l_fileData))) then
                 if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)))) then
-                    do return 0 end
+                    do return Boolean__sget_FALSE() end
                 end
             else
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
@@ -210,15 +210,15 @@ function UpdateFileValidationView__m_isValid_2__pSL(this: integer, p_fileName: i
                     jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)))
                     if jexc ~= 0 then do return 0 end end
                 end
-                do return 0 end
+                do return Boolean__sget_FALSE() end
             end
             jm_processImageFiles_0(this)
             if jexc ~= 0 then do return 0 end end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
-function UpdateFileValidationView__m_validationInfo_4__pOSSL(this: integer, p_stringBuffer: integer, p_fileName: integer, p_fileItemFieldName: integer, p_size: integer): integer
+function UpdateFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_long(this: integer, p_stringBuffer: integer, p_fileName: integer, p_fileItemFieldName: integer, p_size: integer): integer
     local l_stringBuffer: integer = p_stringBuffer
     local l_fileName: integer = p_fileName
     local l_fileItemFieldName: integer = p_fileItemFieldName

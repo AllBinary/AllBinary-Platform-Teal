@@ -66,7 +66,7 @@ function PointsDomUtil__s_getInstance_0(): integer
         do return PointsDomUtil__sget_instance() end
     return 0
 end
-function PointsDomUtil__m_toDom_2__pOO(this: integer, p_canvasDom: integer, p_pointVector: integer): integer
+function PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList(this: integer, p_canvasDom: integer, p_pointVector: integer): integer
     local l_canvasDom: integer = p_canvasDom
     local l_pointVector: integer = p_pointVector
         local l_tempPointVector: integer = jm_doTransforms_3__hOOU(PointsUtil__s_getInstance_0(), l_pointVector, Double__new_1(jm_getAngle_0(l_canvasDom)), jm_createXY_2__hUU(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom))))
@@ -119,13 +119,13 @@ function PointsDomUtil__m_toDom_2__pOO(this: integer, p_canvasDom: integer, p_po
             if jexc ~= 0 then do break end end
             l_index = ji(l_index + 1)
             end
-            ::jcl_N70454::
+            ::jcl_N71623::
         end
         if jexc ~= 0 then do return 0 end end
         do return l_linesNode end
     return 0
 end
-function PointsDomUtil__m_getPointNode_2__pOS(this: integer, p_point: integer, p_pointName: integer): integer
+function PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String(this: integer, p_point: integer, p_pointName: integer): integer
     local l_point: integer = p_point
     local l_pointName: integer = p_pointName
         local l_document: integer = WorkAreaJPanel__s_getDocument_0()

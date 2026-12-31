@@ -160,9 +160,9 @@ function ImageToolJFrame__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(ImageToolJFrame__uget_analysisActionJDialog(this)), l_analysisActionJDialogLayout)
         if jexc ~= 0 then do return 0 end end
-        jm_setHorizontalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout)), jm_add_2__hUU(jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_add_3__hIII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this)), ImageToolJFrame__uget_greenJLabel(this)), ImageToolJFrame__uget_redJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this))), 29, 29, 29), jm_add_1__hU(jm_add_5__hUOUII(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minJLabel(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 58, Short__sget_MAX_VALUE()), jm_add_2__hUO(jm_add_5__hUOUII(jm_add_2__hUO(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minBlueJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minGreenJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minRedJTextField(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 42, Short__sget_MAX_VALUE()), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_okJButton(this)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_5__hUOUII(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addPreferredGap_3__hUII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_2__hUU(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxRedJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_1__hU(jm_add_3__hIII(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), 1, 1, 1), jm_add_4__hOUIU(jm_add_1__hO__xJTextField(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this)), ImageToolJFrame__uget_maxGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 43, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop()))), 17, Short__sget_MAX_VALUE())), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxJLabel(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 61, Short__sget_MAX_VALUE())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_3__hIII(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), 25, 25, 25)))))
+        jm_setHorizontalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_LEADING()), jm_add_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout)), jm_add_2__hUU(jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_LEADING()), jm_addContainerGap_0(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_add_3__hIII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_LEADING()), ImageToolJFrame__uget_blueJLabel(this)), ImageToolJFrame__uget_greenJLabel(this)), ImageToolJFrame__uget_redJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this))), 29, 29, 29), jm_add_1__hU(jm_add_5__hUOUII(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_LEADING()), GroupLayout__sget_TRAILING(), ImageToolJFrame__uget_minJLabel(this), GroupLayout__sget_DEFAULT_SIZE(), 58, Short__sget_MAX_VALUE()), jm_add_2__hUO(jm_add_5__hUOUII(jm_add_2__hUO(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, GroupLayout__sget_TRAILING(), 0), GroupLayout__sget_LEADING(), ImageToolJFrame__uget_minBlueJTextField(this)), GroupLayout__sget_LEADING(), ImageToolJFrame__uget_minGreenJTextField(this)), GroupLayout__sget_LEADING(), ImageToolJFrame__uget_minRedJTextField(this), GroupLayout__sget_DEFAULT_SIZE(), 42, Short__sget_MAX_VALUE()), GroupLayout__sget_LEADING(), ImageToolJFrame__uget_okJButton(this)))), LayoutStyle__sget_RELATED()), jm_add_5__hUOUII(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_TRAILING()), GroupLayout__sget_LEADING(), jm_addPreferredGap_3__hUII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_2__hUU(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, GroupLayout__sget_TRAILING(), 0), GroupLayout__sget_LEADING(), ImageToolJFrame__uget_maxRedJTextField(this)), GroupLayout__sget_LEADING(), jm_add_1__hU(jm_add_3__hIII(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), 1, 1, 1), jm_add_4__hOUIU(jm_add_1__hO__xJTextField(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_LEADING()), ImageToolJFrame__uget_maxBlueJTextField(this)), ImageToolJFrame__uget_maxGreenJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), 43, GroupLayout__sget_PREFERRED_SIZE())))), LayoutStyle__sget_RELATED(), 17, Short__sget_MAX_VALUE())), GroupLayout__sget_LEADING(), ImageToolJFrame__uget_maxJLabel(this), GroupLayout__sget_DEFAULT_SIZE(), 61, Short__sget_MAX_VALUE())))), GroupLayout__sget_TRAILING(), jm_add_3__hIII(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), 25, 25, 25)))))
         if jexc ~= 0 then do return 0 end end
-        jm_setVerticalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO__xJButton(jm_add_3__hIII(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this)), ImageToolJFrame__uget_maxJLabel(this))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_redJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minRedJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxRedJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_greenJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minBlueJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), 16, 16, 16), ImageToolJFrame__uget_okJButton(this)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
+        jm_setVerticalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_LEADING()), jm_addContainerGap_2__hUI(jm_add_1__hO__xJButton(jm_add_3__hIII(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), LayoutStyle__sget_RELATED()), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_BASELINE()), ImageToolJFrame__uget_minJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this)), ImageToolJFrame__uget_maxJLabel(this))), LayoutStyle__sget_RELATED()), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_TRAILING()), ImageToolJFrame__uget_redJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_BASELINE()), ImageToolJFrame__uget_minRedJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ImageToolJFrame__uget_maxRedJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))), LayoutStyle__sget_RELATED()), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_TRAILING()), ImageToolJFrame__uget_greenJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_BASELINE()), ImageToolJFrame__uget_minGreenJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ImageToolJFrame__uget_maxGreenJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))), LayoutStyle__sget_RELATED()), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_TRAILING()), ImageToolJFrame__uget_blueJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, GroupLayout__sget_BASELINE()), ImageToolJFrame__uget_minBlueJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()), ImageToolJFrame__uget_maxBlueJTextField(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))), 16, 16, 16), ImageToolJFrame__uget_okJButton(this)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
         if jexc ~= 0 then do return 0 end end
         ImageToolJFrame__u_setDefaultCloseOperation_1__hU(this, WindowConstants__sget_EXIT_ON_CLOSE())
         if jexc ~= 0 then do return 0 end end
@@ -256,20 +256,20 @@ function ImageToolJFrame__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             local l_imageUnifierJPanel: integer = ImageUnifierJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78868 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78868 end
             jm_add_1__hO__xImageUnifierJPanel(ImageToolJFrame__uget_jPanel1(this), l_imageUnifierJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78868 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78868 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_imageUnifierJPanel)
-            break
         end
+        ::jtr_N78868::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -279,24 +279,24 @@ function ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO(this:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_okJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str("Starting"), this, jr_str("okJButtonActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79203 end
             local l_imageAnalysisResultsArray: integer = jm_process_2__hUO(ImageAnalysis__s_getInstance_0(), jm_getBufferedImageArray_0(ImageToolJFrame__uget_imageProcessorInput(this)), jm_getColorRangeInterface_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79203 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79203 end
             jm_add_1__hO__xImageAnalysisResultsJPanel(ImageToolJFrame__uget_jPanel1(this), ImageAnalysisResultsJPanel__new_1(l_imageAnalysisResultsArray))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79203 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79203 end
             jm_setVisible_1__hZ(ImageToolJFrame__uget_analysisActionJDialog(this), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79203 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(0)
-            break
         end
+        ::jtr_N79203::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -306,19 +306,19 @@ function ImageToolJFrame__m_okJButtonActionPerformed_1__pO(this: integer, p_evt:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_processingJMenuActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str("Starting"), this, jr_str("openImageJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79717 end
             jm_setVisible_1__hZ(ImageToolJFrame__uget_fileJDialog(this), 1)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N79717 end
         end
+        ::jtr_N79717::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -328,23 +328,23 @@ function ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO(this: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_onFiles_1__pA(this: integer, p_files: integer): integer
+function ImageToolJFrame__m_onFiles_1__pA__xFileA(this: integer, p_files: integer): integer
     local l_files: integer = p_files
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_str("Reading "), jr_strOfLong(jr_alen(l_files))), jr_str(" files.")), this, jr_str("onFiles"))
-            if jexc ~= 0 then do break end end
-            Arrays__s_sort_2__hAO(l_files, ImageToolJFrame_15__new_1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79953 end
+            Arrays__s_sort_2__hAO__xFileA_Comparator(l_files, ImageToolJFrame_15__new_1(this))
+            if jexc ~= 0 then goto jtr_N79953 end
             local l_bufferedImageArray: integer = jr_newArray(jr_alen(l_files))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79953 end
             do
                 local l_index: integer = 0
-                local jfirst_N82111: boolean = true
+                local jfirst_N80769: boolean = true
                 while true do
-                    if not jfirst_N82111 then
+                    if not jfirst_N80769 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N82111 = false
+                    jfirst_N80769 = false
                     if not jt(jb(l_index < jr_alen(l_files))) then break end
                     do
                 jr_aset(l_bufferedImageArray, l_index, ImageIO__s_read_1__hO(jr_aget(l_files, l_index)))
@@ -354,20 +354,20 @@ function ImageToolJFrame__m_onFiles_1__pA(this: integer, p_files: integer): inte
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N82111::
+                ::jcl_N80769::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79953 end
             ImageToolJFrame__uset_imageProcessorInput(this, ImageProcessorInput__new_2(l_files, l_bufferedImageArray))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79953 end
             jm_setVisible_1__hZ(ImageToolJFrame__uget_fileJDialog(this), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79953 end
             if jt(jb(ImageToolJFrame__sget_imageProcessorInputCompositeInterface() ~= 0)) then
                 jm_setImageProcessorInput_1__hO(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), ImageToolJFrame__uget_imageProcessorInput(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N79953 end
             end
-            break
         end
+        ::jtr_N79953::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -377,19 +377,19 @@ function ImageToolJFrame__m_onFiles_1__pA(this: integer, p_files: integer): inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_fileJMenuActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str("Starting"), this, jr_str("analyzeJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81375 end
             jm_setVisible_1__hZ(ImageToolJFrame__uget_analysisActionJDialog(this), 1)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N81375 end
         end
+        ::jtr_N81375::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -399,22 +399,22 @@ function ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO(this: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str("Starting"), this, jr_str("generateRotationSpriteJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81611 end
             local l_spriteImageJPanel: integer = RotationSpriteImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81611 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81611 end
             jm_add_1__hO__xRotationSpriteImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_spriteImageJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81611 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81611 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_spriteImageJPanel)
-            break
         end
+        ::jtr_N81611::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -424,22 +424,22 @@ function ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str("Starting"), this, jr_str("generateRotationSpriteJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81983 end
             local l_imageJPanel: integer = SpriteSplitterImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81983 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81983 end
             jm_add_1__hO__xSpriteSplitterImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_imageJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81983 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81983 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_imageJPanel)
-            break
         end
+        ::jtr_N81983::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -449,22 +449,22 @@ function ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO(
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str("Starting"), this, jr_str("generateRotationSpriteJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82355 end
             local l_rotationImageJPanel: integer = RotationImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82355 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82355 end
             jm_add_1__hO__xRotationImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_rotationImageJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82355 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82355 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_rotationImageJPanel)
-            break
         end
+        ::jtr_N82355::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -474,22 +474,22 @@ function ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO(this: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_str("scaleImagesJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82727 end
             local l_resizeImageJPanel: integer = ResizeImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82727 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82727 end
             jm_add_1__hO__xResizeImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_resizeImageJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82727 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82727 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_resizeImageJPanel)
-            break
         end
+        ::jtr_N82727::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -499,22 +499,22 @@ function ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO(this: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_str("createIconsJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83107 end
             local l_createIconImagesJPanel: integer = CreateIconImagesJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83107 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83107 end
             jm_add_1__hO__xCreateIconImagesJPanel(ImageToolJFrame__uget_jPanel1(this), l_createIconImagesJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83107 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83107 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_createIconImagesJPanel)
-            break
         end
+        ::jtr_N83107::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -524,22 +524,22 @@ function ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO(this: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_str("canvasImagesJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83487 end
             local l_resizeImageJPanel: integer = CanvasImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83487 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83487 end
             jm_add_1__hO__xCanvasImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_resizeImageJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83487 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83487 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_resizeImageJPanel)
-            break
         end
+        ::jtr_N83487::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -549,22 +549,22 @@ function ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO(this: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str("Starting"), this, jr_str("generateMirrorSpriteJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83867 end
             local l_spriteImageJPanel: integer = MirrorSpriteImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83867 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83867 end
             jm_add_1__hO__xMirrorSpriteImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_spriteImageJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83867 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83867 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_spriteImageJPanel)
-            break
         end
+        ::jtr_N83867::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -574,22 +574,22 @@ function ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO(th
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_str("Starting"), this, jr_str("generateMirrorJMenuItemActionPerformed"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84221 end
             local l_mirrorImageJPanel: integer = MirrorImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84221 end
             jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84221 end
             jm_add_1__hO__xMirrorImageJPanel(ImageToolJFrame__uget_jPanel1(this), l_mirrorImageJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84221 end
             jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84221 end
             ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_mirrorImageJPanel)
-            break
         end
+        ::jtr_N84221::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -621,7 +621,7 @@ function ImageToolJFrame__m_getMaxBlueJTextField_0(this: integer): integer
         do return ImageToolJFrame__uget_maxBlueJTextField(this) end
     return 0
 end
-function ImageToolJFrame__m_setMaxBlueJTextField_1__pO(this: integer, p_maxBlueJTextField: integer): integer
+function ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField(this: integer, p_maxBlueJTextField: integer): integer
     local l_maxBlueJTextField: integer = p_maxBlueJTextField
         ImageToolJFrame__uset_maxBlueJTextField(this, ImageToolJFrame__uget_maxBlueJTextField(this))
     return 0
@@ -630,7 +630,7 @@ function ImageToolJFrame__m_getMaxGreenJTextField_0(this: integer): integer
         do return ImageToolJFrame__uget_maxGreenJTextField(this) end
     return 0
 end
-function ImageToolJFrame__m_setMaxGreenJTextField_1__pO(this: integer, p_maxGreenJTextField: integer): integer
+function ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField(this: integer, p_maxGreenJTextField: integer): integer
     local l_maxGreenJTextField: integer = p_maxGreenJTextField
         ImageToolJFrame__uset_maxGreenJTextField(this, ImageToolJFrame__uget_maxGreenJTextField(this))
     return 0
@@ -639,7 +639,7 @@ function ImageToolJFrame__m_getMaxRedJTextField_0(this: integer): integer
         do return ImageToolJFrame__uget_maxRedJTextField(this) end
     return 0
 end
-function ImageToolJFrame__m_setMaxRedJTextField_1__pO(this: integer, p_maxRedJTextField: integer): integer
+function ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField(this: integer, p_maxRedJTextField: integer): integer
     local l_maxRedJTextField: integer = p_maxRedJTextField
         ImageToolJFrame__uset_maxRedJTextField(this, ImageToolJFrame__uget_maxRedJTextField(this))
     return 0
@@ -648,7 +648,7 @@ function ImageToolJFrame__m_getMinBlueJTextField_0(this: integer): integer
         do return ImageToolJFrame__uget_minBlueJTextField(this) end
     return 0
 end
-function ImageToolJFrame__m_setMinBlueJTextField_1__pO(this: integer, p_minBlueJTextField: integer): integer
+function ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField(this: integer, p_minBlueJTextField: integer): integer
     local l_minBlueJTextField: integer = p_minBlueJTextField
         ImageToolJFrame__uset_minBlueJTextField(this, ImageToolJFrame__uget_minBlueJTextField(this))
     return 0
@@ -657,7 +657,7 @@ function ImageToolJFrame__m_getMinGreenJTextField_0(this: integer): integer
         do return ImageToolJFrame__uget_minGreenJTextField(this) end
     return 0
 end
-function ImageToolJFrame__m_setMinGreenJTextField_1__pO(this: integer, p_minGreenJTextField: integer): integer
+function ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField(this: integer, p_minGreenJTextField: integer): integer
     local l_minGreenJTextField: integer = p_minGreenJTextField
         ImageToolJFrame__uset_minGreenJTextField(this, ImageToolJFrame__uget_minGreenJTextField(this))
     return 0
@@ -666,7 +666,7 @@ function ImageToolJFrame__m_getMinRedJTextField_0(this: integer): integer
         do return ImageToolJFrame__uget_minRedJTextField(this) end
     return 0
 end
-function ImageToolJFrame__m_setMinRedJTextField_1__pO(this: integer, p_minRedJTextField: integer): integer
+function ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField(this: integer, p_minRedJTextField: integer): integer
     local l_minRedJTextField: integer = p_minRedJTextField
         ImageToolJFrame__uset_minRedJTextField(this, ImageToolJFrame__uget_minRedJTextField(this))
     return 0
@@ -689,9 +689,9 @@ function ImageToolJFrame_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -713,9 +713,9 @@ function ImageToolJFrame_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -737,9 +737,9 @@ function ImageToolJFrame_3__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_3__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -761,9 +761,9 @@ function ImageToolJFrame_4__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_4__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -785,9 +785,9 @@ function ImageToolJFrame_5__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_5__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -809,9 +809,9 @@ function ImageToolJFrame_6__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_6__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -833,9 +833,9 @@ function ImageToolJFrame_7__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_7__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -857,9 +857,9 @@ function ImageToolJFrame_8__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_8__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -881,9 +881,9 @@ function ImageToolJFrame_9__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_9__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -905,9 +905,9 @@ function ImageToolJFrame_10__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_10__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -929,9 +929,9 @@ function ImageToolJFrame_11__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_11__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -953,9 +953,9 @@ function ImageToolJFrame_12__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_12__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -977,9 +977,9 @@ function ImageToolJFrame_13__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_13__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -1001,9 +1001,9 @@ function ImageToolJFrame_14__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_14__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU(this, l_evt)
+                ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -1025,7 +1025,7 @@ function ImageToolJFrame_15__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToolJFrame_15__m_compare_2__pOO(this: integer, p_file1: integer, p_file2: integer): integer
+function ImageToolJFrame_15__m_compare_2__pOO__xFile_File(this: integer, p_file1: integer, p_file2: integer): integer
     local l_file1: integer = p_file1
     local l_file2: integer = p_file2
                     local l_fileNameIndexValue1: integer = ImageToolJFrame_15__u_extractIndexNumberIfAnyFromFileName_1__hS(this, jm_getName_0(l_file1))
@@ -1038,17 +1038,17 @@ end
 function ImageToolJFrame_15__m_extractIndexNumberIfAnyFromFileName_1__pS(this: integer, p_name: integer): integer
     local l_name: integer = p_name
                     local l_i: integer = 0
-                    while true do
+                    do
                         local l_start: integer = ji(String__m_lastIndexOfChar_1(l_name, 95) + 1)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N80342 end
                         local l_end: integer = String__m_lastIndexOfChar_1(l_name, 46)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N80342 end
                         local l_number: integer = jm_substring_2__hII(l_name, l_start, l_end)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N80342 end
                         l_i = Integer__s_parseInt_1__hS(l_number)
-                        if jexc ~= 0 then do break end end
-                        break
+                        if jexc ~= 0 then goto jtr_N80342 end
                     end
+                    ::jtr_N80342::
                     if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                         local l_e: integer = jexc
                         jexc = 0

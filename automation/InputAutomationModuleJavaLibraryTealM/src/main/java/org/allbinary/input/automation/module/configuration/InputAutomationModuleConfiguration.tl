@@ -89,7 +89,7 @@ function InputAutomationModuleConfiguration__init_1(this: integer, p_inputAutoma
     InputAutomationModuleConfiguration__initFields(this)
         jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this, l_inputAutomationModuleInterface)
         if jexc ~= 0 then do return 0 end end
-        jm_setClassName_1__hS(this, jr_strOf(jr_classNameOf(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this))))
+        jm_setClassName_1__hS(this, jr_strOf(Object__m_getClass_0(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this))))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -100,7 +100,7 @@ function InputAutomationModuleConfiguration__new_1(p_inputAutomationModuleInterf
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputAutomationModuleConfiguration__m_init_2__pOO(this: integer, p_abeClientInformation: integer, p_node: integer): integer
+function InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterface_Node(this: integer, p_abeClientInformation: integer, p_node: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_node: integer = p_node
         local l_nodeList: integer = jm_getChildNodes_0(l_node)
@@ -123,17 +123,17 @@ function InputAutomationModuleConfiguration__m_init_2__pOO(this: integer, p_abeC
         end
     return 0
 end
-function InputAutomationModuleConfiguration__m_init_1__pO(this: integer, p_abeClientInformation: integer): integer
+function InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
-        while true do
+        do
             jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("Name: "), InputAutomationModuleConfiguration__u_getName_0(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71870 end
             jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("ClassName: "), InputAutomationModuleConfiguration__uget_className(this)), this, jgetf_INIT(InputAutomationModuleConfiguration__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
-            jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this, jm_getInstance_2__hOO(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71870 end
+            jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this, jm_getInstance_2__hOO__xAbeClientInformationInterface_String(jm_getInstance_0(AbeFactory__s_getInstance_0()), l_abeClientInformation, InputAutomationModuleConfiguration__u_getClassName_0(this)))
+            if jexc ~= 0 then goto jtr_N71870 end
         end
+        ::jtr_N71870::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -145,7 +145,7 @@ function InputAutomationModuleConfiguration__m_init_1__pO(this: integer, p_abeCl
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputAutomationModuleConfiguration__m_toDomNode_1__pO(this: integer, p_document: integer): integer
+function InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, InputAutomationModuleData__sget_NAME())
         if jexc ~= 0 then do return 0 end end
@@ -182,7 +182,7 @@ function InputAutomationModuleConfiguration__m_getInputAutomationModuleInterface
         do return InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this) end
     return 0
 end
-function InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO(this: integer, p_inputAutomationModuleInterface: integer): integer
+function InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__xInputAutomationModuleFactoryInterface(this: integer, p_inputAutomationModuleInterface: integer): integer
     local l_inputAutomationModuleInterface: integer = p_inputAutomationModuleInterface
         jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str("InputAutomationModuleFactoryInterface : "), jr_strOf(l_inputAutomationModuleInterface)), this, jr_str("setInputAutomationModuleInterface"))
         if jexc ~= 0 then do return 0 end end

@@ -60,7 +60,7 @@ function SearchParams__init_1(this: integer, p_request: integer): integer
             l_columnValue = jm_getParameter_1__hS(l_request, jr_concat(jr_concat(jr_concat(SearchData__sget_COLUMNVALUE(), jr_str("[")), jr_strOfLong(l_index)), jr_str("]")))
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N68897::
+            ::jcl_N70217::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -152,7 +152,7 @@ function SearchParams__m_getEndPageInt_0(this: integer): integer
         end
     return 0
 end
-function SearchParams__m_getParamsNode_1__pO(this: integer, p_document: integer): integer
+function SearchParams__m_getParamsNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_paramsNode: integer = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_PARAMS(), SearchData__sget_PARAMS())
         if jexc ~= 0 then do return 0 end end
@@ -167,7 +167,7 @@ function SearchParams__m_getParamsNode_1__pO(this: integer, p_document: integer)
         do return l_paramsNode end
     return 0
 end
-function SearchParams__m_getFieldsNode_1__pO(this: integer, p_document: integer): integer
+function SearchParams__m_getFieldsNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_fieldsNode: integer = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_FIELDS(), jm_toString_0(Integer__new_1(jm_size_0(SearchParams__uget_columnsAndSearchValues(this)))))
         if jexc ~= 0 then do return 0 end end
@@ -178,39 +178,39 @@ function SearchParams__m_getFieldsNode_1__pO(this: integer, p_document: integer)
         local l_size: integer = jr_alen(l_searchValueArray)
         do
             local l_index: integer = 0
-            local jfirst_N70871: boolean = true
+            local jfirst_N72191: boolean = true
             while true do
-                if not jfirst_N70871 then
+                if not jfirst_N72191 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70871 = false
+                jfirst_N72191 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_key: integer = jr_aget(l_searchValueArray, l_index)
             if jexc ~= 0 then do break end end
             local l_searchValue: integer = jm_get_1__hS(SearchParams__uget_columnsAndSearchValues(this), l_key)
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue)))
+            jm_appendChild_1__hU__xNode(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70871::
+            ::jcl_N72191::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_fieldsNode end
     return 0
 end
-function SearchParams__m_getOrderNode_1__pO(this: integer, p_document: integer): integer
+function SearchParams__m_getOrderNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this))) end
     return 0
 end
-function SearchParams__m_getSortByNode_1__pO(this: integer, p_document: integer): integer
+function SearchParams__m_getSortByNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this))) end
     return 0
 end
-function SearchParams__m_getLengthNode_1__pO(this: integer, p_document: integer): integer
+function SearchParams__m_getLengthNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this))) end
     return 0

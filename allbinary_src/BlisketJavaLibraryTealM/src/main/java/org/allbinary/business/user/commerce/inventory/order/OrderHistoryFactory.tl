@@ -46,12 +46,12 @@ function OrderHistoryFactory__s_getInstance_1__pS(p_id: integer): integer
     local l_id: integer = p_id
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_orderHistoryEntityInterface: integer = OrderHistoryEntity__new_0()
-            if jexc ~= 0 then do break end end
-            do return jm_getOrder_1__hS(l_orderHistoryEntityInterface, l_id) end
-            break
+            if jexc ~= 0 then goto jtr_N73178 end
+            do local jreturn: integer = jm_getOrder_1__hS(l_orderHistoryEntityInterface, l_id) if jexc ~= 0 then goto jtr_N73178 end do return jreturn end end
         end
+        ::jtr_N73178::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

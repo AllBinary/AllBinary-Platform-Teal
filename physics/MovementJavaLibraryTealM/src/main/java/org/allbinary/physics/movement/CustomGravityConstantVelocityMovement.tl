@@ -44,7 +44,7 @@ function CustomGravityConstantVelocityMovement__new_2(p_speedBasicDecimal: integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function CustomGravityConstantVelocityMovement__m_process_1__pO(this: integer, p_layer: integer): integer
+function CustomGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: integer, p_layer: integer): integer
     local l_layer: integer = p_layer
         BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)
         if jexc ~= 0 then do return 0 end end

@@ -103,11 +103,11 @@ function ImageCache__m_firstProcess_0(this: integer): integer
             if jexc ~= 0 then do return 0 end end
             ImageCache__uset_endProcessor(this, NotHTMLEndProcessor__new_1(this))
             if jexc ~= 0 then do return 0 end end
-            while true do
+            do
                 jm_runTask_0(this)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N94258 end
             end
+            ::jtr_N94258::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -118,7 +118,7 @@ function ImageCache__m_firstProcess_0(this: integer): integer
         end
     return 0
 end
-function ImageCache__m_addListener_1__pO(this: integer, p_renderer: integer): integer
+function ImageCache__m_addListener_1__pO__xAny(this: integer, p_renderer: integer): integer
     local l_renderer: integer = p_renderer
     return 0
 end
@@ -132,7 +132,7 @@ function ImageCache__m_waitForLoadNow_0(this: integer): integer
                 Thread__s_sleep_1__hI(120)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N94391::
+                ::jcl_N94666::
             end
             if jexc ~= 0 then do return 0 end end
             ImageCache__uset_firstTime(this, 0)
@@ -216,7 +216,7 @@ function ImageCache__m_loadImages_0(this: integer): integer
             jm_loadNextImage_0(this)
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N95855::
+            ::jcl_N96130::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -227,7 +227,7 @@ function ImageCache__m_loadImageForAnimations_0(this: integer): integer
             jm_loadImageForAnimation_0(this)
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N95993::
+            ::jcl_N96268::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -240,7 +240,7 @@ function ImageCache__m_loadRemainingAnimations_0(this: integer): integer
                 jm_loadImageForAnimation_0(this)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N96091::
+                ::jcl_N96366::
             end
             if jexc ~= 0 then do break end end
             local l_lazyImageRotationAnimation: integer = 0
@@ -255,12 +255,12 @@ function ImageCache__m_loadRemainingAnimations_0(this: integer): integer
                 if jexc ~= 0 then do break end end
             end
             end
-            ::jcl_N96083::
+            ::jcl_N96358::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageCache__m_loadImageForLazyAnimation_1__pO(this: integer, p_lazyImageRotationAnimation: integer): integer
+function ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation(this: integer, p_lazyImageRotationAnimation: integer): integer
     local l_lazyImageRotationAnimation: integer = p_lazyImageRotationAnimation
         local l_image: integer = jm_getImage_0(jgetf_animationInterfaceFactoryInterface(l_lazyImageRotationAnimation))
         if jexc ~= 0 then do return 0 end end
@@ -285,7 +285,7 @@ function ImageCache__m_loadNextImage_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageCache__m_loadImage_1__pO(this: integer, p_image: integer): integer
+function ImageCache__m_loadImage_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         if jt(jm_isReady_0(l_image)) then
             do return 1 end
@@ -315,7 +315,7 @@ function ImageCache__m_loadImage_1__pO(this: integer, p_image: integer): integer
         do return 0 end
     return 0
 end
-function ImageCache__m_init_2__pOO(this: integer, p_image: integer, p_image2: integer): integer
+function ImageCache__m_init_2__pOO__xImage_Image(this: integer, p_image: integer, p_image2: integer): integer
     local l_image: integer = p_image
     local l_image2: integer = p_image2
         jm_init_1__hU(l_image, jm_getImage_0(l_image2))
@@ -366,17 +366,17 @@ function ImageCache__m_get_3__pSII(this: integer, p_caller: integer, p_width: in
         do return l_image end
     return 0
 end
-function ImageCache__m_getWithKey_1__pO(this: integer, p_key: integer): integer
+function ImageCache__m_getWithKey_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         local l_image: integer = jm_getImage_1__hO__xAny(this, l_key)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_image == NullImage__sget_NULL_IMAGE())) then
             local l_inputStream: integer = 0
-            while true do
+            do
                 l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N98841 end
             end
+            ::jtr_N98841::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -402,7 +402,7 @@ function ImageCache__m_getWithKey_1__pO(this: integer, p_key: integer): integer
         do return l_image end
     return 0
 end
-function ImageCache__m_getIndex_1__pO(this: integer, p_key: integer): integer
+function ImageCache__m_getIndex_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         local l_gdResources: integer = GDResources__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -410,19 +410,19 @@ function ImageCache__m_getIndex_1__pO(this: integer, p_key: integer): integer
         local l_size: integer = jr_alen(l_resourceStringArray)
         do
             local l_index: integer = 0
-            local jfirst_N99331: boolean = true
+            local jfirst_N99606: boolean = true
             while true do
-                if not jfirst_N99331 then
+                if not jfirst_N99606 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N99331 = false
+                jfirst_N99606 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jr_aget(l_resourceStringArray, l_index) == l_key)) then
                 do return l_index end
             end
                 end
-            ::jcl_N99331::
+            ::jcl_N99606::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -432,7 +432,7 @@ function ImageCache__m_getIndex_1__pO(this: integer, p_key: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageCache__m_createImageFromInputStream_2__pOO(this: integer, p_key: integer, p_inputStream: integer): integer
+function ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: integer, p_key: integer, p_inputStream: integer): integer
     local l_key: integer = p_key
     local l_inputStream: integer = p_inputStream
         local l_gdLazyResources: integer = GDLazyResources__s_getInstance_0()
@@ -441,19 +441,19 @@ function ImageCache__m_createImageFromInputStream_2__pOO(this: integer, p_key: i
         local l_size: integer = jr_alen(l_resourceStringArray)
         do
             local l_index: integer = 0
-            local jfirst_N99803: boolean = true
+            local jfirst_N100078: boolean = true
             while true do
-                if not jfirst_N99803 then
+                if not jfirst_N100078 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N99803 = false
+                jfirst_N100078 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(l_key == jr_aget(l_resourceStringArray, l_index))) then
                 do return jm_creatImage_1__hO__xString(this, l_key) end
             end
                 end
-            ::jcl_N99803::
+            ::jcl_N100078::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -481,7 +481,7 @@ function ImageCache__m_createImageLater_3__pSII(this: integer, p_key: integer, p
         do return Image__s_createImageLater_3__hSII(l_key, l_width, l_height) end
     return 0
 end
-function ImageCache__m_getAssociated_1__pO(this: integer, p_lazyImageRotationAnimation: integer): integer
+function ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation(this: integer, p_lazyImageRotationAnimation: integer): integer
     local l_lazyImageRotationAnimation: integer = p_lazyImageRotationAnimation
         local l_list: integer = BasicArrayListD__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -491,12 +491,12 @@ function ImageCache__m_getAssociated_1__pO(this: integer, p_lazyImageRotationAni
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N100697: boolean = true
+                local jfirst_N100972: boolean = true
                 while true do
-                    if not jfirst_N100697 then
+                    if not jfirst_N100972 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N100697 = false
+                    jfirst_N100972 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_lazyImageRotationAnimation2 = jm_get_1__hI(ImageCache__uget_loadAfterList(this), l_index)
@@ -506,7 +506,7 @@ function ImageCache__m_getAssociated_1__pO(this: integer, p_lazyImageRotationAni
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N100697::
+                ::jcl_N100972::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -514,18 +514,18 @@ function ImageCache__m_getAssociated_1__pO(this: integer, p_lazyImageRotationAni
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N100955: boolean = true
+                local jfirst_N101230: boolean = true
                 while true do
-                    if not jfirst_N100955 then
+                    if not jfirst_N101230 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N100955 = false
+                    jfirst_N101230 = false
                     if not jt(jb(l_index < l_size2)) then break end
                     do
                 jm_remove_1__hU(ImageCache__uget_loadAfterList(this), jm_get_1__hI(l_list, l_index))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N100955::
+                ::jcl_N101230::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -533,7 +533,7 @@ function ImageCache__m_getAssociated_1__pO(this: integer, p_lazyImageRotationAni
         do return l_list end
     return 0
 end
-function ImageCache__m_add_1__pO(this: integer, p_lazyImageRotationAnimation: integer): integer
+function ImageCache__m_add_1__pO__xLazyImageRotationAnimation(this: integer, p_lazyImageRotationAnimation: integer): integer
     local l_lazyImageRotationAnimation: integer = p_lazyImageRotationAnimation
         do
             jm_add_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadAfterList(this), l_lazyImageRotationAnimation)
@@ -541,7 +541,7 @@ function ImageCache__m_add_1__pO(this: integer, p_lazyImageRotationAnimation: in
         end
     return 0
 end
-function ImageCache__m_insertFirst_1__pO(this: integer, p_lazyImageRotationAnimation: integer): integer
+function ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation(this: integer, p_lazyImageRotationAnimation: integer): integer
     local l_lazyImageRotationAnimation: integer = p_lazyImageRotationAnimation
         if jt(jm_contains_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation)) then
         else

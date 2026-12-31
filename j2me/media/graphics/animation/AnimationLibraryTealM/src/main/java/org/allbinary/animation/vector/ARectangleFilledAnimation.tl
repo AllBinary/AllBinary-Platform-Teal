@@ -28,7 +28,7 @@ end
 function ARectangleFilledAnimation__m_nextFrame_0(this: integer): integer
     return 0
 end
-function ARectangleFilledAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_unusedX: integer, p_unusedY: integer): integer
+function ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_unusedX: integer, p_unusedY: integer): integer
     local l_graphics: integer = p_graphics
     local l_unusedX: integer = p_unusedX
     local l_unusedY: integer = p_unusedY

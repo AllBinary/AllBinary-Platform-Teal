@@ -56,21 +56,21 @@ function BasicGameResources__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicGameResources__m_init_2__pSA(this: integer, p_ROOT: integer, p_SIZE: integer): integer
+function BasicGameResources__m_init_2__pSA__xString_StringA(this: integer, p_ROOT: integer, p_SIZE: integer): integer
     local l_ROOT: integer = p_ROOT
     local l_SIZE: integer = p_SIZE
-        while true do
+        do
             local l_scale: integer = jm_intValue_0(jm_getValue_0(jgetf_SCALE(GameConfigurationCentral__s_getInstance_0())))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68063 end
             if jt(jb(jt(jb(l_scale > 1)) and jt(jb(ji(l_scale - 1) < jr_alen(l_SIZE))))) then
                 jm_append_2__hSS(this, l_ROOT, jr_aget(l_SIZE, ji(l_scale - 1)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68063 end
             else
                 jthrow(Exception__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Invalid Value: ")), l_scale))))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68063 end
             end
-            break
         end
+        ::jtr_N68063::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

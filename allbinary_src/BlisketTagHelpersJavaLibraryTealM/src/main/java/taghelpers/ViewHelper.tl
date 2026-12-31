@@ -56,16 +56,16 @@ function ViewHelper__m_getTypeId_0(this: integer): integer
     return 0
 end
 function ViewHelper__m_view_0(this: integer): integer
-        while true do
-            do return jm_view_0(ViewHelper__uget_componentInterface(this)) end
-            break
+        do
+            do local jreturn: integer = jm_view_0(ViewHelper__uget_componentInterface(this)) if jexc ~= 0 then goto jtr_N71865 end do return jreturn end end
         end
+        ::jtr_N71865::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             local l_error: integer = jr_str("Failed to View: ")
             if jt(jb(ViewHelper__uget_componentInterface(this) ~= 0)) then
-                l_error = jr_concat(l_error, jr_strOf(jr_classNameOf(ViewHelper__uget_componentInterface(this))))
+                l_error = jr_concat(l_error, jr_strOf(Object__m_getClass_0(ViewHelper__uget_componentInterface(this))))
             if jexc ~= 0 then do return 0 end end
             else
                 l_error = jr_concat(l_error, jr_str("Unknown"))
@@ -81,17 +81,17 @@ function ViewHelper__m_view_0(this: integer): integer
     return 0
 end
 function ViewHelper__m_toXmlDoc_0(this: integer): integer
-        while true do
+        do
             jthrow(Exception__new_1(jr_concat(jr_str("Hmm: "), jr_strOf(jm_getDoc_0(jm_getTransformDocumentInterface_0(ViewHelper__uget_componentInterface(this)))))))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72224 end
         end
+        ::jtr_N72224::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             local l_error: integer = jr_str("Failed to View: ")
             if jt(jb(ViewHelper__uget_componentInterface(this) ~= 0)) then
-                l_error = jr_concat(l_error, jr_strOf(jr_classNameOf(ViewHelper__uget_componentInterface(this))))
+                l_error = jr_concat(l_error, jr_strOf(Object__m_getClass_0(ViewHelper__uget_componentInterface(this))))
             if jexc ~= 0 then do return 0 end end
             else
                 l_error = jr_concat(l_error, jr_str("Unknown"))
@@ -118,7 +118,7 @@ function ViewHelper__m_getTransformDocumentInterface_0(this: integer): integer
         do return 0 end
     return 0
 end
-function ViewHelper__m_setTransformDocumentInterface_1__pO(this: integer, p_viewDocumentInterface: integer): integer
+function ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this: integer, p_viewDocumentInterface: integer): integer
     local l_viewDocumentInterface: integer = p_viewDocumentInterface
         do return 0 end
     return 0

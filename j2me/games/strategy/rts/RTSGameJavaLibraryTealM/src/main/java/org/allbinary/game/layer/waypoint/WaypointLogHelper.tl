@@ -53,30 +53,30 @@ function WaypointLogHelper__s_getInstance_0(): integer
         do return WaypointLogHelper__sget_instance() end
     return 0
 end
-function WaypointLogHelper__m_onWaypointEvent_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_advancedRTSGameLayer: integer): integer
+function WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_advancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_advancedRTSGameLayer: integer = p_advancedRTSGameLayer
     return 0
 end
-function WaypointLogHelper__m_addWaypointFromBuilding_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_advancedRTSGameLayer: integer): integer
+function WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_advancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_advancedRTSGameLayer: integer = p_advancedRTSGameLayer
     return 0
 end
-function WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_advancedRTSGameLayer: integer, p_list: integer): integer
+function WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_advancedRTSGameLayer: integer, p_list: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_advancedRTSGameLayer: integer = p_advancedRTSGameLayer
     local l_list: integer = p_list
     return 0
 end
-function WaypointLogHelper__m_insertWaypoint_4__pOIOS(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_index: integer, p_rtsLayer: integer, p_waypointName: integer): integer
+function WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_index: integer, p_rtsLayer: integer, p_waypointName: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_index: integer = p_index
     local l_rtsLayer: integer = p_rtsLayer
     local l_waypointName: integer = p_waypointName
     return 0
 end
-function WaypointLogHelper__m_insertWaypointList_5__pOIOSO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_index: integer, p_rtsLayer: integer, p_waypointName: integer, p_list: integer): integer
+function WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_index: integer, p_rtsLayer: integer, p_waypointName: integer, p_list: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_index: integer = p_index
     local l_rtsLayer: integer = p_rtsLayer
@@ -84,31 +84,31 @@ function WaypointLogHelper__m_insertWaypointList_5__pOIOSO(this: integer, p_asso
     local l_list: integer = p_list
     return 0
 end
-function WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_pathsList: integer): integer
+function WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_pathsList: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_pathsList: integer = p_pathsList
     return 0
 end
-function WaypointLogHelper__m_moveAwayFromBuilding_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function WaypointLogHelper__m_needToMove_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_unitWaypointBehavior: integer): integer
+function WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_unitWaypointBehavior: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_unitWaypointBehavior: integer = p_unitWaypointBehavior
     return 0
 end
-function WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_existingCurrentPathGeographicMapCellPosition: integer, p_currentPathGeographicMapCellPosition: integer): integer
+function WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_existingCurrentPathGeographicMapCellPosition: integer, p_currentPathGeographicMapCellPosition: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_existingCurrentPathGeographicMapCellPosition: integer = p_existingCurrentPathGeographicMapCellPosition
     local l_currentPathGeographicMapCellPosition: integer = p_currentPathGeographicMapCellPosition
     return 0
 end
-function WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_existingNextUnvisitedPathGeographicMapCellPosition: integer, p_nextUnvisitedPathGeographicMapCellPosition: integer): integer
+function WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_existingNextUnvisitedPathGeographicMapCellPosition: integer, p_nextUnvisitedPathGeographicMapCellPosition: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_existingNextUnvisitedPathGeographicMapCellPosition: integer = p_existingNextUnvisitedPathGeographicMapCellPosition
     local l_nextUnvisitedPathGeographicMapCellPosition: integer = p_nextUnvisitedPathGeographicMapCellPosition

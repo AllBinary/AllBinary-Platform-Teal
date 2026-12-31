@@ -50,27 +50,27 @@ end
 function SmallDelete__m_deleteAtStart_2__pSS(this: integer, p_start: integer, p_end: integer): integer
     local l_start: integer = p_start
     local l_end: integer = p_end
-        while true do
+        do
             local l_beginIndex: integer = 0
             local l_endIndex: integer = 0
             l_beginIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69053 end
             l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69053 end
             if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_endIndex > l_beginIndex)) and jt(jb(l_beginIndex >= 0)))) and jt(jb(l_endIndex >= 0)))) and jt(jb(l_beginIndex < 10)))) and jt(jb(l_endIndex < 525)))) then
                 local l_text: integer = jm_substring_2__hII(SmallDelete__uget_string(this), l_endIndex, jm_length_0(SmallDelete__uget_string(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69053 end
                 local l_idFile: integer = FileOutputStream__new_1(SmallDelete__uget_fileName(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69053 end
                 local l_idOutData: integer = DataOutputStream__new_1(l_idFile)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69053 end
                 jm_writeBytes_1__hS(l_idOutData, l_text)
-                if jexc ~= 0 then do break end end
-                do return 1 end
+                if jexc ~= 0 then goto jtr_N69053 end
+                do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N69053 end do return jreturn end end
             end
-            do return 0 end
-            break
+            do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N69053 end do return jreturn end end
         end
+        ::jtr_N69053::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -87,29 +87,29 @@ function SmallDelete__m_deleteBetween_3__pSSS(this: integer, p_start: integer, p
     local l_start: integer = p_start
     local l_end: integer = p_end
     local l_newText: integer = p_newText
-        while true do
+        do
             local l_beginIndex: integer = 0
             local l_endIndex: integer = 0
             l_beginIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69778 end
             l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69778 end
             if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_endIndex > l_beginIndex)) and jt(jb(l_beginIndex >= 0)))) and jt(jb(l_endIndex >= 0)))) and jt(jb(l_beginIndex < 50)))) and jt(jb(l_endIndex < 425)))) then
                 local l_newStart: integer = jm_substring_2__hII(SmallDelete__uget_string(this), 0, l_beginIndex)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69778 end
                 local l_text: integer = jm_substring_2__hII(SmallDelete__uget_string(this), ji(l_endIndex + jm_length_0(l_end)), jm_length_0(SmallDelete__uget_string(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69778 end
                 local l_idFile: integer = FileOutputStream__new_1(SmallDelete__uget_fileName(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69778 end
                 local l_idOutData: integer = DataOutputStream__new_1(l_idFile)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69778 end
                 jm_writeBytes_1__hS(l_idOutData, jr_concat(jr_concat(l_newStart, l_newText), l_text))
-                if jexc ~= 0 then do break end end
-                do return 1 end
+                if jexc ~= 0 then goto jtr_N69778 end
+                do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N69778 end do return jreturn end end
             end
-            do return 0 end
-            break
+            do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N69778 end do return jreturn end end
         end
+        ::jtr_N69778::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

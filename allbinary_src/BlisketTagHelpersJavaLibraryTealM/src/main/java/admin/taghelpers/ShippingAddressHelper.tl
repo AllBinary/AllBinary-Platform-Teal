@@ -65,16 +65,16 @@ function ShippingAddressHelper__m_getAddressForm_0(this: integer): integer
     return 0
 end
 function ShippingAddressHelper__m_drop_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_drop_0(ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(ShippingAddressHelper__uget_stringUtil(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74083 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ShippingAddressHelper__uget_logUtil(this), l_success, this, jgetf_DROP(ShippingAddressHelper__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74083 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N74083 end do return jreturn end end
         end
+        ::jtr_N74083::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -89,16 +89,16 @@ function ShippingAddressHelper__m_drop_0(this: integer): integer
     return 0
 end
 function ShippingAddressHelper__m_create_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_createTable_0(ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(ShippingAddressHelper__uget_stringUtil(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74534 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ShippingAddressHelper__uget_logUtil(this), l_success, this, jr_str("create()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74534 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N74534 end do return jreturn end end
         end
+        ::jtr_N74534::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -113,17 +113,17 @@ function ShippingAddressHelper__m_create_0(this: integer): integer
     return 0
 end
 function ShippingAddressHelper__m_restore_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_result: integer = jm_restoreTable_2__hOO__xShippingAddressesEntity_Portion(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), ShippingAddressHelper__uget_portion(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74955 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ShippingAddressHelper__uget_logUtil(this), l_success, this, jr_str("restore()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74955 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N74955 end do return jreturn end end
         end
+        ::jtr_N74955::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -138,17 +138,17 @@ function ShippingAddressHelper__m_restore_0(this: integer): integer
     return 0
 end
 function ShippingAddressHelper__m_backup_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Backup Successful")
             local l_result: integer = jm_backupTable_1__hO__xShippingAddressesEntity(AbSqlTableUtil__s_getInstance_0(), ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75453 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ShippingAddressHelper__uget_logUtil(this), l_success, this, jr_str("backup()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75453 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N75453 end do return jreturn end end
         end
+        ::jtr_N75453::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -163,17 +163,17 @@ function ShippingAddressHelper__m_backup_0(this: integer): integer
     return 0
 end
 function ShippingAddressHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Added Shipping Address")
             jm_add_1__hO(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), ShippingAddressHelper__uget_streetAddress(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75943 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ShippingAddressHelper__uget_logUtil(this), l_success, this, jr_str("insert"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75943 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N75943 end do return jreturn end end
         end
+        ::jtr_N75943::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -188,17 +188,17 @@ function ShippingAddressHelper__m_insert_0(this: integer): integer
     return 0
 end
 function ShippingAddressHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Updated Shipping Address")
             jm_update_1__hO(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), ShippingAddressHelper__uget_streetAddress(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76398 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ShippingAddressHelper__uget_logUtil(this), jr_str("Successfull update of a Users Shipping Address table"), this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76398 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N76398 end do return jreturn end end
         end
+        ::jtr_N76398::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -213,18 +213,18 @@ function ShippingAddressHelper__m_update_0(this: integer): integer
     return 0
 end
 function ShippingAddressHelper__m_setToBillingAddress_0(this: integer): integer
-        while true do
+        do
             local l_streetAddress: integer = jm_getDefault_0(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76849 end
             if jt(jb(l_streetAddress ~= 0)) then
                 jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), l_streetAddress)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76849 end
             else
-                do return jr_str("No Billing Address") end
+                do local jreturn: integer = jr_str("No Billing Address") if jexc ~= 0 then goto jtr_N76849 end do return jreturn end end
             end
-            do return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) end
-            break
+            do local jreturn: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) if jexc ~= 0 then goto jtr_N76849 end do return jreturn end end
         end
+        ::jtr_N76849::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -239,17 +239,17 @@ function ShippingAddressHelper__m_setToBillingAddress_0(this: integer): integer
     return 0
 end
 function ShippingAddressHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Removed Shipping Address")
             jm_remove_1__hO__xInteger(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), Integer__new_1(jm_getId_0(ShippingAddressHelper__uget_streetAddress(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77306 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ShippingAddressHelper__uget_logUtil(this), l_success, this, jr_str("remove()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77306 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N77306 end do return jreturn end end
         end
+        ::jtr_N77306::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -264,17 +264,17 @@ function ShippingAddressHelper__m_delete_0(this: integer): integer
     return 0
 end
 function ShippingAddressHelper__m_set_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Set Shipping Address")
             jm_setDefault_1__hS(jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(ShippingAddressHelper__uget_weblisketSession(this))), jm_getId_0(ShippingAddressHelper__uget_streetAddress(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77784 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ShippingAddressHelper__uget_logUtil(this), l_success, this, jr_str("set()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77784 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N77784 end do return jreturn end end
         end
+        ::jtr_N77784::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

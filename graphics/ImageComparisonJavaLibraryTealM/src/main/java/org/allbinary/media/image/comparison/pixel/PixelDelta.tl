@@ -62,7 +62,7 @@ function PixelDelta__m_getPoint_0(this: integer): integer
         do return PixelDelta__uget_point(this) end
     return 0
 end
-function PixelDelta__m_setPoint_1__pO(this: integer, p_point: integer): integer
+function PixelDelta__m_setPoint_1__pO__xGPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         PixelDelta__uset_point(this, l_point)
     return 0
@@ -71,7 +71,7 @@ function PixelDelta__m_getColorDelta_0(this: integer): integer
         do return PixelDelta__uget_colorDelta(this) end
     return 0
 end
-function PixelDelta__m_setColorDelta_1__pO(this: integer, p_colorDelta: integer): integer
+function PixelDelta__m_setColorDelta_1__pO__xColorDelta(this: integer, p_colorDelta: integer): integer
     local l_colorDelta: integer = p_colorDelta
         PixelDelta__uset_colorDelta(this, l_colorDelta)
     return 0

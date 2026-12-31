@@ -70,16 +70,16 @@ function StoreFrontsHelper__new_2(p_hashMap: integer, p_pageContext: integer): i
     return this
 end
 function StoreFrontsHelper__m_drop_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_dropTable_0(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70775 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jgetf_DROP(StoreFrontsHelper__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70775 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N70775 end do return jreturn end end
         end
+        ::jtr_N70775::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -94,16 +94,16 @@ function StoreFrontsHelper__m_drop_0(this: integer): integer
     return 0
 end
 function StoreFrontsHelper__m_create_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_createTable_0(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71216 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("create()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71216 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N71216 end do return jreturn end end
         end
+        ::jtr_N71216::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -118,17 +118,17 @@ function StoreFrontsHelper__m_create_0(this: integer): integer
     return 0
 end
 function StoreFrontsHelper__m_restore_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_result: integer = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), StoreFrontsHelper__uget_portion(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71624 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("restore()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71624 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N71624 end do return jreturn end end
         end
+        ::jtr_N71624::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -143,17 +143,17 @@ function StoreFrontsHelper__m_restore_0(this: integer): integer
     return 0
 end
 function StoreFrontsHelper__m_backup_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_result: integer = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72107 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("backup()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72107 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N72107 end do return jreturn end end
         end
+        ::jtr_N72107::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -168,25 +168,25 @@ function StoreFrontsHelper__m_backup_0(this: integer): integer
     return 0
 end
 function StoreFrontsHelper__m_generateSelect_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jgetf_SPACE(CommonSeps__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72713 end
             local l_storeNamesVector: integer = jm_getStoreFrontNames_0(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72713 end
             local l_storeSelect: integer = HtmlSelect__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_ONE(StoreFrontsHelper__uget_commonPhoneStrings(this)), jgetf_SELECTSTORENAME(StoreFrontData__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72713 end
             jm_addAttribute_2__hSS(l_storeSelect, StoreFrontsHelper__sget_CLASS(), StoreFrontsHelper__sget_TEXT())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72713 end
             local l_size: integer = jm_size_0(l_storeNamesVector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72713 end
             do
                 local l_index: integer = 0
-                local jfirst_N73050: boolean = true
+                local jfirst_N73065: boolean = true
                 while true do
-                    if not jfirst_N73050 then
+                    if not jfirst_N73065 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73050 = false
+                    jfirst_N73065 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_storeName: integer = jm_get_1__hI(l_storeNamesVector, l_index)
@@ -194,18 +194,18 @@ function StoreFrontsHelper__m_generateSelect_0(this: integer): integer
                 jm_addOption_1__hS(l_storeSelect, l_storeName)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N73050::
+                ::jcl_N73065::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72713 end
             l_success = jr_concat(l_success, jr_strOf(l_storeSelect))
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreFrontsHelper__uget_logUtil(this), l_success, this, jr_str("generateSelect()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72713 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N72713 end do return jreturn end end
         end
+        ::jtr_N72713::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

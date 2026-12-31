@@ -58,13 +58,13 @@ function UserTag__m_setEnable_1__pS(this: integer, p_value: integer): integer
     return 0
 end
 function UserTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_isEnabled_0(this)) then
-                do return TableTag__m_doStartTag_0(this) end
+                do local jreturn: integer = TableTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N67539 end do return jreturn end end
             end
-            do return UserTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = UserTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N67539 end do return jreturn end end
         end
+        ::jtr_N67539::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

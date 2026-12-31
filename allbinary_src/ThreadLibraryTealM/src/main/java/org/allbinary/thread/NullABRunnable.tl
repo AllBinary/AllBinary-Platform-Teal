@@ -54,7 +54,9 @@ function NullABRunnable__s_getInstance_0(): integer
     return 0
 end
 function NullABRunnable__m_isRunning_0(this: integer): integer
-        do return 0 end
+        do
+            do return 0 end
+        end
     return 0
 end
 

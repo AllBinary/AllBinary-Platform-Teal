@@ -48,78 +48,78 @@ function BasicItemValidation__new_1(p_itemInterface: integer): integer
     return this
 end
 function BasicItemValidation__m_isValid_0(this: integer): integer
-        while true do
+        do
             if jt(jb(jt(jb(jt(jb(jm_getId_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71217 end
             if jt(jb(jt(jb(jm_getId_0(BasicItemValidation__uget_itemInterface(this)) ~= 0)) and jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this))))))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) ~= 0)) and jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))))))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) ~= 0)) and jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))))))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) > BasicItemValidation__uget_MAXWEIGHT(this))))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) ~= 0)) and jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))))))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXBLOB())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getType_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jnot(jm_isValid_0(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this))))))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
             if jt(jb(jt(jb(jt(jb(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
             end
-            do return 1 end
-            break
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N71217 end do return jreturn end end
         end
+        ::jtr_N71217::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -127,108 +127,108 @@ function BasicItemValidation__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(BasicItemValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(BasicItemValidation__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function BasicItemValidation__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74604 end
             if jt(jb(jt(jb(jt(jb(jm_getId_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Id is invalid. Must be number < "), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74604 end
             if jt(jb(jt(jb(jm_getId_0(BasicItemValidation__uget_itemInterface(this)) ~= 0)) and jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this))))))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Id is invalid. Must be > 0.<br />"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Number of items is invalid. Must be number < "), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) ~= 0)) and jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))))))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Number of items value is not a valid number.<br />"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Number in baskets is invalid. Must be < "), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) ~= 0)) and jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))))))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("In Baskets value is not a valid number.<br />"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) > BasicItemValidation__uget_MAXWEIGHT(this))))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Weight value is invalid. Must be < "), jr_strOfLong(BasicItemValidation__uget_MAXWEIGHT(this))), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) ~= 0)) and jt(jnot(jm_isNumber_1__hS(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))))))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Weight value is not a valid number.<br />"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("For Sale value is invalid. Must be < "), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("New Or Used value is invalid. Must be < "), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Summary value is invalid. Must be < "), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXBLOB())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Description value is invalid. Must be < "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" and > 0 characters long.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Keywords value is invalid. Must be < "), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Category value is invalid. Must be < "), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getType_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Type value is invalid. Must be < "), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(" and > 0 characters long.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jnot(jm_isValid_0(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this))))))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Price value is invalid. Must be < "), jr_strOfLong(BasicItemValidation__uget_MAXPRICE(this))), jr_str(" and > 0 in length.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Custom items value is invalid. Must be number < "), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Downloadable item value is invalid. Must be number < "), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Group item value is invalid. Must be number < "), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Option item value is invalid. Must be number < "), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Permission item value is invalid. Must be number < "), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
             if jt(jb(jt(jb(jt(jb(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this)) == 0)) or jt(jb(jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) < 1)))) or jt(jb(jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Special item value is invalid. Must be number < "), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(" and > 0 digits.<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74604 end
             end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N74604 end do return jreturn end end
         end
+        ::jtr_N74604::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -245,7 +245,7 @@ function BasicItemValidation__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function BasicItemValidation__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function BasicItemValidation__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

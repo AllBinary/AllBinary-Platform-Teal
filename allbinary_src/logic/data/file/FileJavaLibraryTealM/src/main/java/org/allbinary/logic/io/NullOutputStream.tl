@@ -52,7 +52,7 @@ function NullOutputStream__m_write_1__pI(this: integer, p_b: integer): integer
     local l_b: integer = p_b
     return 0
 end
-function NullOutputStream__m_write_3__pAII(this: integer, p_b: integer, p_off: integer, p_len: integer): integer
+function NullOutputStream__m_write_3__pAII__xbyteA_int_int(this: integer, p_b: integer, p_off: integer, p_len: integer): integer
     local l_b: integer = p_b
     local l_off: integer = p_off
     local l_len: integer = p_len

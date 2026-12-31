@@ -46,16 +46,16 @@ function OrderHistoryHelper__new_2(p_hashMap: integer, p_pageContext: integer): 
     return this
 end
 function OrderHistoryHelper__m_drop_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_dropTable_0(OrderHistoryEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70906 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderHistoryHelper__uget_logUtil(this), l_success, this, jgetf_DROP(OrderHistoryHelper__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70906 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N70906 end do return jreturn end end
         end
+        ::jtr_N70906::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -70,16 +70,16 @@ function OrderHistoryHelper__m_drop_0(this: integer): integer
     return 0
 end
 function OrderHistoryHelper__m_create_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_createTable_0(OrderHistoryEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71339 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderHistoryHelper__uget_logUtil(this), l_success, this, jr_str("create()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71339 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N71339 end do return jreturn end end
         end
+        ::jtr_N71339::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -94,17 +94,17 @@ function OrderHistoryHelper__m_create_0(this: integer): integer
     return 0
 end
 function OrderHistoryHelper__m_restore_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_result: integer = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), OrderHistoryEntityFactory__s_getInstance_0(), OrderHistoryHelper__uget_portion(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71742 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderHistoryHelper__uget_logUtil(this), l_success, this, jr_str("restore()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71742 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N71742 end do return jreturn end end
         end
+        ::jtr_N71742::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -119,17 +119,17 @@ function OrderHistoryHelper__m_restore_0(this: integer): integer
     return 0
 end
 function OrderHistoryHelper__m_backup_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
-            local l_result: integer = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), OrderHistoryEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            local l_result: integer = jm_backupTable_1__hU__xOrderHistoryEntity(AbSqlTableUtil__s_getInstance_0(), OrderHistoryEntityFactory__s_getInstance_0())
+            if jexc ~= 0 then goto jtr_N72220 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderHistoryHelper__uget_logUtil(this), l_success, this, jr_str("backup()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72220 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N72220 end do return jreturn end end
         end
+        ::jtr_N72220::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

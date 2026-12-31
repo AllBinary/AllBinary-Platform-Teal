@@ -42,40 +42,40 @@ function MiniBasketView__new_1(p_transformInfoInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MiniBasketView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function MiniBasketView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_basketInterface: integer = jm_getBasket_0(jm_getOrder_0(jm_getWeblisketSession_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             local l_basketNode: integer = jm_createElement_1__hS(l_document, BasketData__sget_BASKET())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             local l_totalNumberNode: integer = jm_createElement_1__hS(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             local l_totalNumberTextNode: integer = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getNumberOfItems_0(l_basketInterface)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             jm_appendChild_1__hO__xNode(l_totalNumberNode, l_totalNumberTextNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             local l_totalWeightNode: integer = jm_createElement_1__hS(l_document, BasketData__sget_TOTALWEIGHT())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             local l_totalWeightTextNode: integer = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getTotalWeight_0(l_basketInterface)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             jm_appendChild_1__hO__xNode(l_totalWeightNode, l_totalWeightTextNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             local l_subTotalNode: integer = jm_createElement_1__hS(l_document, BasketData__sget_SUBTOTAL())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             local l_subTotalTextNode: integer = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getSubTotal_0(l_basketInterface)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             jm_appendChild_1__hO__xNode(l_subTotalNode, l_subTotalTextNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             jm_appendChild_1__hO__xNode(l_basketNode, l_totalNumberNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             jm_appendChild_1__hO__xNode(l_basketNode, l_totalWeightNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71734 end
             jm_appendChild_1__hO__xNode(l_basketNode, l_subTotalNode)
-            if jexc ~= 0 then do break end end
-            do return l_basketNode end
-            break
+            if jexc ~= 0 then goto jtr_N71734 end
+            do local jreturn: integer = l_basketNode if jexc ~= 0 then goto jtr_N71734 end do return jreturn end end
         end
+        ::jtr_N71734::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -95,12 +95,12 @@ function MiniBasketView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function MiniBasketView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N72743 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N72743 end do return jreturn end end
         end
+        ::jtr_N72743::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

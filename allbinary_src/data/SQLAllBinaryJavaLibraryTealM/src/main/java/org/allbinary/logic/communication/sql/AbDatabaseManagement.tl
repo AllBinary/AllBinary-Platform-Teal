@@ -87,12 +87,12 @@ function AbDatabaseManagement__new_b_1(p_connectionInfo: integer): integer
     return this
 end
 function AbDatabaseManagement__m_getHostName_0(this: integer): integer
-        while true do
+        do
             local l_addr: integer = InetAddress__s_getLocalHost_0()
-            if jexc ~= 0 then do break end end
-            do return jm_getHostName_0(l_addr) end
-            break
+            if jexc ~= 0 then goto jtr_N71405 end
+            do local jreturn: integer = jm_getHostName_0(l_addr) if jexc ~= 0 then goto jtr_N71405 end do return jreturn end end
         end
+        ::jtr_N71405::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -143,18 +143,18 @@ function AbDatabaseManagement__m_addDbUser_3__pSSS(this: integer, p_db: integer,
     local l_db: integer = p_db
     local l_userName: integer = p_userName
     local l_password: integer = p_password
-        while true do
+        do
             jm_addDbUser_4__hSSSS(this, AbDatabaseManagement__uget_AT_LOCALHOST(this), l_db, l_userName, l_password)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72207 end
             local l_hostName: integer = jm_getHostName_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72207 end
             if jt(jb(l_hostName ~= 0)) then
                 jm_addDbUser_4__hSSSS(this, l_hostName, l_db, l_userName, l_password)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72207 end
             end
-            do return 1 end
-            break
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N72207 end do return jreturn end end
         end
+        ::jtr_N72207::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -167,23 +167,23 @@ function AbDatabaseManagement__m_addDbUser_3__pSSS(this: integer, p_db: integer,
 end
 function AbDatabaseManagement__m_addDb_1__pS(this: integer, p_db: integer): integer
     local l_db: integer = p_db
-        while true do
+        do
             local l_sqlStatement: integer = jr_concat(jgetf_CREATE_DATABASE(AbDatabaseManagement__uget_sqlStrings(this)), l_db)
             jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72585 end
             jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), jgetf_NEW_LINE(AbDatabaseManagement__uget_commonSeps(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72585 end
             AbSqlBean__m_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N72585 end
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N72585 end do return jreturn end end
         end
+        ::jtr_N72585::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jm_put_4__hSOSU(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_DATABASE(this), l_db), this, AbDatabaseManagement__uget_METHOD_ADD_DB(this), l_e)
             if jexc ~= 0 then do return 0 end end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

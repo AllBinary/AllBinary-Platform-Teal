@@ -47,7 +47,7 @@ function GeographicMapCellPositionTracking__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this: integer, p_geographicMap: integer): integer
+function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap(this: integer, p_geographicMap: integer): integer
     local l_geographicMap: integer = p_geographicMap
         local l_geographicMapCellPosition: integer = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)
         if jt(jb(l_geographicMapCellPosition ~= GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this))) then
@@ -57,7 +57,7 @@ function GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this:
         do return GeographicMapCellPositionTracking__uget_currentCellType(this) end
     return 0
 end
-function GeographicMapCellPositionTracking__m_updateStart_2__pOO(this: integer, p_gameCanvasInterface: integer, p_layer: integer): integer
+function GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer(this: integer, p_gameCanvasInterface: integer, p_layer: integer): integer
     local l_gameCanvasInterface: integer = p_gameCanvasInterface
     local l_layer: integer = p_layer
         if jt(jb(l_gameCanvasInterface ~= SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) then

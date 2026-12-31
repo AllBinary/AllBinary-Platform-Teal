@@ -57,7 +57,7 @@ function CustomizerUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO(this: integer, p_customizerTransformInfoInterface: integer, p_transformInfoInterface: integer): integer
+function CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface(this: integer, p_customizerTransformInfoInterface: integer, p_transformInfoInterface: integer): integer
     local l_customizerTransformInfoInterface: integer = p_customizerTransformInfoInterface
     local l_transformInfoInterface: integer = p_transformInfoInterface
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
@@ -74,7 +74,7 @@ function CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO(this: int
         do return l_customizedTransformInfoInterface end
     return 0
 end
-function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO(this: integer, p_customizerTransformInfoInterface: integer, p_transformInfoInterface: integer): integer
+function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface(this: integer, p_customizerTransformInfoInterface: integer, p_transformInfoInterface: integer): integer
     local l_customizerTransformInfoInterface: integer = p_customizerTransformInfoInterface
     local l_transformInfoInterface: integer = p_transformInfoInterface
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
@@ -91,7 +91,7 @@ function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize
         do return jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface(this, l_customizedTransformInfoInterface) end
     return 0
 end
-function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO(this: integer, p_transformInfoInterface: integer): integer
+function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface(this: integer, p_transformInfoInterface: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
             jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getTransformInfoObjectConfigComponentNodes()"))
@@ -102,7 +102,7 @@ function CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO(this
         do return jm_getTransforms_0(l_transformInfoObjectConfigInterface) end
     return 0
 end
-function CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO(this: integer, p_transformInfoInterface: integer): integer
+function CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface(this: integer, p_transformInfoInterface: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
             jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getTransformInfoObjectConfigComponentNodes()"))
@@ -113,7 +113,7 @@ function CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO
         do return jm_getGroupTransforms_0(l_transformInfoObjectConfigInterface) end
     return 0
 end
-function CustomizerUtil__m_insert_2__pOO(this: integer, p_transformInfoInterface: integer, p_domNodeInterface: integer): integer
+function CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface(this: integer, p_transformInfoInterface: integer, p_domNodeInterface: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
     local l_domNodeInterface: integer = p_domNodeInterface
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
@@ -150,12 +150,12 @@ function CustomizerUtil__m_insert_2__pOO(this: integer, p_transformInfoInterface
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N75553: boolean = true
+            local jfirst_N76701: boolean = true
             while true do
-                if not jfirst_N75553 then
+                if not jfirst_N76701 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75553 = false
+                jfirst_N76701 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_transformInfo: integer = jm_get_1__hI(l_allViewsToBeModified, l_index)
@@ -217,13 +217,13 @@ function CustomizerUtil__m_insert_2__pOO(this: integer, p_transformInfoInterface
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N75553::
+            ::jcl_N76701::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CustomizerUtil__m_write_2__pOS(this: integer, p_specifiedTransformInfoInterface: integer, p_documentString: integer): integer
+function CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String(this: integer, p_specifiedTransformInfoInterface: integer, p_documentString: integer): integer
     local l_specifiedTransformInfoInterface: integer = p_specifiedTransformInfoInterface
     local l_documentString: integer = p_documentString
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
@@ -238,7 +238,7 @@ function CustomizerUtil__m_write_2__pOS(this: integer, p_specifiedTransformInfoI
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO(this: integer, p_transformInfoInterface: integer): integer
+function CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface(this: integer, p_transformInfoInterface: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
             jm_putF_3__hSOS(CustomizerUtil__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("getViewDataForComponentsInObjectConfig()"))
@@ -254,12 +254,12 @@ function CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO(this: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N77610: boolean = true
+            local jfirst_N78758: boolean = true
             while true do
-                if not jfirst_N77610 then
+                if not jfirst_N78758 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77610 = false
+                jfirst_N78758 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_nextTransformInfoInterface: integer = jm_get_1__hI(l_allViewsToBeModified, l_index)
@@ -271,7 +271,7 @@ function CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO(this: in
             if jexc ~= 0 then do break end end
             do return jm_getDataDocument_0(l_specifiedTransformInfoInterface) end
                 end
-            ::jcl_N77610::
+            ::jcl_N78758::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -45,7 +45,7 @@ function ImageColorRangeResults__m_getColorRangeInterface_0(this: integer): inte
         do return ImageColorRangeResults__uget_colorRangeInterface(this) end
     return 0
 end
-function ImageColorRangeResults__m_setColorRangeInterface_1__pO(this: integer, p_colorRangeInterface: integer): integer
+function ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface(this: integer, p_colorRangeInterface: integer): integer
     local l_colorRangeInterface: integer = p_colorRangeInterface
         ImageColorRangeResults__uset_colorRangeInterface(this, l_colorRangeInterface)
     return 0

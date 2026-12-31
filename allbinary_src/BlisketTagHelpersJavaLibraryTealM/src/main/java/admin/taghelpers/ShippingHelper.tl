@@ -62,19 +62,19 @@ function ShippingHelper__m_getFormData_0(this: integer): integer
     return 0
 end
 function ShippingHelper__m_setShippingType_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Set Shipping Type")
             local l_order: integer = jm_getOrder_0(ShippingHelper__uget_weblisketSession(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71256 end
             jm_setShippingMethod_1__hS(l_order, ShippingHelper__uget_shippingType(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71256 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ShippingHelper__uget_logUtil(this), l_success, this, jr_str("setShippingType()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71256 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N71256 end do return jreturn end end
         end
+        ::jtr_N71256::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

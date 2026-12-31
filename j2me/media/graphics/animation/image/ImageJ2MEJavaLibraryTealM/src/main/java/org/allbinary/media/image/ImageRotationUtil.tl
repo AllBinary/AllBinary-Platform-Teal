@@ -57,7 +57,7 @@ function ImageRotationUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this: integer, p_originalImage: integer, p_rotationInDegrees: integer): integer
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: integer, p_originalImage: integer, p_rotationInDegrees: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_rotationInDegrees: integer = p_rotationInDegrees
         do return l_originalImage end

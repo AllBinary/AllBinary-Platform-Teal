@@ -50,23 +50,23 @@ function AdminConfigurationRequestHelper__new_2(p_hashMap: integer, p_pageContex
     return this
 end
 function AdminConfigurationRequestHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AdminConfigurationRequestHelper__uget_logUtil(this), jgetf_START(AdminConfigurationRequestHelper__uget_commonStrings(this)), this, jr_str("insert()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68813 end
             end
             local l_success: integer = jr_str("Successfully inserted AdminConfiguration")
             local l_adminConfigurationInterface: integer = AdminConfiguration__new_1(AdminConfigurationRequestHelper__uget_request(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68813 end
             jm_write_0(l_adminConfigurationInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68813 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AdminConfigurationRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68813 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N68813 end do return jreturn end end
         end
+        ::jtr_N68813::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -81,15 +81,15 @@ function AdminConfigurationRequestHelper__m_insert_0(this: integer): integer
     return 0
 end
 function AdminConfigurationRequestHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully deleted AdminConfiguration")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AdminConfigurationRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69395 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N69395 end do return jreturn end end
         end
+        ::jtr_N69395::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -104,17 +104,17 @@ function AdminConfigurationRequestHelper__m_delete_0(this: integer): integer
     return 0
 end
 function AdminConfigurationRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Updated AdminConfiguration Successful")
             local l_adminConfigurationInterface: integer = AdminConfiguration__new_1(AdminConfigurationRequestHelper__uget_request(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69778 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AdminConfigurationRequestHelper__uget_logUtil(this), l_success, this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69778 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N69778 end do return jreturn end end
         end
+        ::jtr_N69778::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -59,12 +59,12 @@ function ImageActionScriptOutputProcessor__s_process_2__pOO(p_imageActionScriptO
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N68658: boolean = true
+            local jfirst_N68760: boolean = true
             while true do
-                if not jfirst_N68658 then
+                if not jfirst_N68760 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68658 = false
+                jfirst_N68760 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_imageType: integer = jm_get_1__hI(l_vector, l_index)
@@ -74,7 +74,7 @@ function ImageActionScriptOutputProcessor__s_process_2__pOO(p_imageActionScriptO
             jm_save_1__hO__xLong(l_imageIOInterface, l_frame)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68658::
+            ::jcl_N68760::
             end
         end
         if jexc ~= 0 then do return 0 end end

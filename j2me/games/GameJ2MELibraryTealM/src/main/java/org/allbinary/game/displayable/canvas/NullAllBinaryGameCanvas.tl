@@ -53,7 +53,7 @@ function NullAllBinaryGameCanvas__m_getLayerManager_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullAllBinaryGameCanvas__m_addCommand_1__pO(this: integer, p_cmd: integer): integer
+function NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand(this: integer, p_cmd: integer): integer
     local l_cmd: integer = p_cmd
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -69,13 +69,13 @@ function NullAllBinaryGameCanvas__m_getWidth_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullAllBinaryGameCanvas__m_removeCommand_1__pO(this: integer, p_cmd: integer): integer
+function NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand(this: integer, p_cmd: integer): integer
     local l_cmd: integer = p_cmd
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullAllBinaryGameCanvas__m_setCommandListener_1__pO(this: integer, p_l: integer): integer
+function NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener(this: integer, p_l: integer): integer
     local l_l: integer = p_l
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

@@ -65,13 +65,13 @@ end
 function CommandFormInputProcessor__m_processInput_1__pI(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         if jt(jb(jt(jb(jt(jb(jt(jb(l_key == Canvas__sget_LEFT())) or jt(jb(l_key == Canvas__sget_RIGHT())))) or jt(jb(l_key == Canvas__sget_UP())))) or jt(jb(l_key == Canvas__sget_DOWN())))) then
-            jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+            jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             jm_processInputKey_1__hI(CommandFormInputProcessor__uget_form(this), l_key)
             if jexc ~= 0 then do return 0 end end
             do return 1 end
         elseif jt(jb(l_key == Canvas__sget_FIRE())) then
-            jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+            jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             do return jm_processCommand_0(this) end
         end
@@ -103,23 +103,23 @@ function CommandFormInputProcessor__m_processCommand_0(this: integer): integer
     return 0
 end
 function CommandFormInputProcessor__m_processInputList_0(this: integer): integer
-        while true do
+        do
             local l_motionInputsIndex: integer = jm_processMotionInputs_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83610 end
             local l_list: integer = jm_getGameKeyEventList_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83610 end
             local l_size: integer = jm_size_0(l_list)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83610 end
             local l_key: integer = 0
             local l_gameKeyEvent: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N83522: boolean = true
+                local jfirst_N83808: boolean = true
                 while true do
-                    if not jfirst_N83522 then
+                    if not jfirst_N83808 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N83522 = false
+                    jfirst_N83808 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -132,19 +132,19 @@ function CommandFormInputProcessor__m_processInputList_0(this: integer): integer
                     end
                 end
                     end
-                ::jcl_N83522::
+                ::jcl_N83808::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83610 end
             jm_clear_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83610 end
             if jt(jb(jt(jb(l_size > 0)) or jt(jb(l_motionInputsIndex >= 0)))) then
-                do return 1 end
+                do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N83610 end do return jreturn end end
             else
-                do return (-1) end
+                do local jreturn: integer = (-1) if jexc ~= 0 then goto jtr_N83610 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N83610::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -169,7 +169,7 @@ function CommandFormInputProcessor__m_processMotionInputs_0(this: integer): inte
         do return l_lastIndex end
     return 0
 end
-function CommandFormInputProcessor__m_processMotionInput_1__pO(this: integer, p_motionGestureEvent: integer): integer
+function CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: integer, p_motionGestureEvent: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
         local l_touchMotionGestureFactory: integer = TouchMotionGestureFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -182,7 +182,7 @@ function CommandFormInputProcessor__m_processMotionInput_1__pO(this: integer, p_
                 local l_index: integer = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)
                 if jexc ~= 0 then do return 0 end end
                 if jt(jb(l_index ~= (-1))) then
-                    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
                     if jexc ~= 0 then do return 0 end end
                     if jt(jb(l_index == jm_getSelectedIndex_0(CommandFormInputProcessor__uget_form(this)))) then
                         if jt(jm_isTimeTNT_0(CommandFormInputProcessor__uget_clickTimeHelper(this))) then

@@ -37,7 +37,7 @@ function DemoSetup__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DemoSetup__m_init_1__pO(this: integer, p_gameMidlet: integer): integer
+function DemoSetup__m_init_1__pO__xGameMidlet(this: integer, p_gameMidlet: integer): integer
     local l_gameMidlet: integer = p_gameMidlet
     return 0
 end

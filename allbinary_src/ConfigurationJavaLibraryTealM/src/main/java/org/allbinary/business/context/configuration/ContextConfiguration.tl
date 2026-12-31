@@ -69,7 +69,7 @@ function ContextConfiguration__m_getEmailServerConfigurationInterface_0(this: in
         do return ContextConfiguration__uget_emailServerConfigurationInterface(this) end
     return 0
 end
-function ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO(this: integer, p_emailServerConfigurationInterface: integer): integer
+function ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface(this: integer, p_emailServerConfigurationInterface: integer): integer
     local l_emailServerConfigurationInterface: integer = p_emailServerConfigurationInterface
         ContextConfiguration__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface)
     return 0

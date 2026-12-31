@@ -56,7 +56,7 @@ function AuthenticationHelperUtil__s_getInstance_0(): integer
         do return AuthenticationHelperUtil__sget_instance() end
     return 0
 end
-function AuthenticationHelperUtil__m_isAuthorized_2__pOS(this: integer, p_authenticationHelper: integer, p_filePath: integer): integer
+function AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String(this: integer, p_authenticationHelper: integer, p_filePath: integer): integer
     local l_authenticationHelper: integer = p_authenticationHelper
     local l_filePath: integer = p_filePath
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) then

@@ -45,13 +45,13 @@ function TouchScreenFactory__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     TouchScreenFactory__initFields(this)
-        while true do
+        do
             jm_setTouch_1__hZ(this, 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67752 end
             jm_setMultiTouch_1__hZ(this, 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67752 end
         end
+        ::jtr_N67752::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -102,7 +102,7 @@ function TouchScreenFactory__m_isMultiTouchDistinct_0(this: integer): integer
         do return TouchScreenFactory__uget_multiTouchDistinct(this) end
     return 0
 end
-function TouchScreenFactory__m_setTouchScreenType_1__pO(this: integer, p_touchScreenType: integer): integer
+function TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType(this: integer, p_touchScreenType: integer): integer
     local l_touchScreenType: integer = p_touchScreenType
         TouchScreenFactory__uset_touchScreenType(this, l_touchScreenType)
     return 0

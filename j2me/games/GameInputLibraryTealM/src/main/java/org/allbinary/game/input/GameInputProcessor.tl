@@ -54,28 +54,28 @@ function GameInputProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameInputProcessor__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function GameInputProcessor__m_processReleasedEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     return 0
 end
-function GameInputProcessor__m_processAnalog_3__pOOI(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer, p_analogValue: integer): integer
+function GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer, p_analogValue: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     local l_analogValue: integer = p_analogValue
     return 0
 end
-function GameInputProcessor__m_process_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_keyAsInteger: integer): integer
+function GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer(this: integer, p_allbinaryLayerManager: integer, p_keyAsInteger: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_keyAsInteger: integer = p_keyAsInteger
     return 0
 end
-function GameInputProcessor__m_processReleased_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_keyAsInteger: integer): integer
+function GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer(this: integer, p_allbinaryLayerManager: integer, p_keyAsInteger: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_keyAsInteger: integer = p_keyAsInteger
     return 0

@@ -126,12 +126,12 @@ function InventoryItemView__m_addDomNodeInterfaces_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N76517: boolean = true
+            local jfirst_N76646: boolean = true
             while true do
-                if not jfirst_N76517 then
+                if not jfirst_N76646 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N76517 = false
+                jfirst_N76646 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_downloadableItem = jm_get_1__hI(InventoryItemView__uget_downloadableItemVector(this), l_index)
@@ -139,7 +139,7 @@ function InventoryItemView__m_addDomNodeInterfaces_0(this: integer): integer
             jm_add_1__hO__xDownloadableItemView(l_vector, DownloadableItemView__new_1(l_downloadableItem))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N76517::
+            ::jcl_N76646::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -152,12 +152,12 @@ function InventoryItemView__m_getItemInterface_0(this: integer): integer
     return 0
 end
 function InventoryItemView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N76947 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N76947 end do return jreturn end end
         end
+        ::jtr_N76947::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -179,12 +179,12 @@ function InventoryItemView__m_processImageFiles_0(this: integer): integer
         local l_size: integer = jr_alen(l_fieldNameArray)
         do
             local l_index: integer = 0
-            local jfirst_N77216: boolean = true
+            local jfirst_N77345: boolean = true
             while true do
-                if not jfirst_N77216 then
+                if not jfirst_N77345 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77216 = false
+                jfirst_N77345 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_fieldName: integer = jr_aget(l_fieldNameArray, l_index)
@@ -200,13 +200,13 @@ function InventoryItemView__m_processImageFiles_0(this: integer): integer
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N77216::
+            ::jcl_N77345::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InventoryItemView__m_setRequestHashMap_1__pO(this: integer, p_requestHashMap: integer): integer
+function InventoryItemView__m_setRequestHashMap_1__pO__xHashMap(this: integer, p_requestHashMap: integer): integer
     local l_requestHashMap: integer = p_requestHashMap
         InventoryItemView__uset_requestHashMap(this, l_requestHashMap)
     return 0

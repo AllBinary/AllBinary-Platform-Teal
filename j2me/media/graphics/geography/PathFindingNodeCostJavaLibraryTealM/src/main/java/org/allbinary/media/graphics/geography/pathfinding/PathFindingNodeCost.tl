@@ -68,12 +68,12 @@ function PathFindingNodeCost__m_getPathFindingNodeCostInfo_0(this: integer): int
         do return PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this) end
     return 0
 end
-function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO(this: integer, p_pathFindingNodeCostInfo: integer): integer
+function PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo(this: integer, p_pathFindingNodeCostInfo: integer): integer
     local l_pathFindingNodeCostInfo: integer = p_pathFindingNodeCostInfo
         PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this, l_pathFindingNodeCostInfo)
     return 0
 end
-function PathFindingNodeCost__m_compareTo_1__pO(this: integer, p_pathFindingNodeCost: integer): integer
+function PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost(this: integer, p_pathFindingNodeCost: integer): integer
     local l_pathFindingNodeCost: integer = p_pathFindingNodeCost
         do return jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost)) end
     return 0
@@ -81,7 +81,7 @@ end
 function PathFindingNodeCost__m_toString_0(this: integer): integer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(this)))
+        jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(this)))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end

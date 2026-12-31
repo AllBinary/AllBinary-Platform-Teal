@@ -42,7 +42,7 @@ function AffiliateUserFactory__m_getInstance_0(this: integer): integer
         do return AffiliateUser__new_0() end
     return 0
 end
-function AffiliateUserFactory__m_getInstance_1__pO(this: integer, p_hashMap: integer): integer
+function AffiliateUserFactory__m_getInstance_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         do return AffiliateUser__new_1(l_hashMap) end
     return 0

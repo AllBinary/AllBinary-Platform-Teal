@@ -53,7 +53,7 @@ function ActivityFractureUtilAPI16__s_getInstance_0(): integer
         do return ActivityFractureUtilAPI16__sget_instance16() end
     return 0
 end
-function ActivityFractureUtilAPI16__m_setFullScreen_1__pO(this: integer, p_activity: integer): integer
+function ActivityFractureUtilAPI16__m_setFullScreen_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
         local l_decorView: integer = jm_getDecorView_0(jm_getWindow_0(l_activity))
         if jexc ~= 0 then do return 0 end end

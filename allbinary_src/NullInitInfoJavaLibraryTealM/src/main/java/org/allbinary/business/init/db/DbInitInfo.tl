@@ -15,6 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.business.init.db
 -- jclass DbInitInfo extends DbConnectionInfo
+-- jfield DbInitInfo lockObject
 global DbInitInfo__sinit: integer = 0
 function DbInitInfo__clinit(): integer
     if DbInitInfo__sinit ~= 0 then return 0 end
@@ -23,6 +24,8 @@ function DbInitInfo__clinit(): integer
     return 0
 end
 function DbInitInfo__initFields(this: integer): integer
+    DbInitInfo__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     return 0
 end
 function DbInitInfo__init_2(this: integer, p_initFileName: integer, p_read: integer): integer
@@ -49,13 +52,19 @@ function DbInitInfo__m_getUrl_0(this: integer): integer
     return 0
 end
 function DbInitInfo__m_write_0(this: integer): integer
+        do
+        end
     return 0
 end
 function DbInitInfo__m_load_0(this: integer): integer
+        do
+        end
     return 0
 end
 function DbInitInfo__m_setHasRead_1__pZ(this: integer, p_value: integer): integer
     local l_value: integer = p_value
+        do
+        end
     return 0
 end
 

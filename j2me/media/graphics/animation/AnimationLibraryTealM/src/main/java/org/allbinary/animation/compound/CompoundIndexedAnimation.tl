@@ -71,7 +71,7 @@ function CompoundIndexedAnimation__m_previousFrame_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CompoundIndexedAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function CompoundIndexedAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -84,7 +84,7 @@ function CompoundIndexedAnimation__m_nextFrame_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CompoundIndexedAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function CompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -92,7 +92,7 @@ function CompoundIndexedAnimation__m_paintXY_3__pOII(this: integer, p_graphics: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -137,24 +137,24 @@ function CompoundIndexedAnimation__m_getAnimationInterfaceArray_0(this: integer)
         do return CompoundIndexedAnimation__uget_animationInterfaceArray(this) end
     return 0
 end
-function CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(this: integer, p_animationInterfaceArray: integer): integer
+function CompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA(this: integer, p_animationInterfaceArray: integer): integer
     local l_animationInterfaceArray: integer = p_animationInterfaceArray
         CompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     return 0
 end
-function CompoundIndexedAnimation__m_set_1__pO(this: integer, p_gl: integer): integer
+function CompoundIndexedAnimation__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         do
             local l_index: integer = jr_alen(CompoundIndexedAnimation__uget_animationInterfaceArray(this))
-            local jfirst_N70214: boolean = true
+            local jfirst_N70292: boolean = true
             while true do
-                jfirst_N70214 = false
+                jfirst_N70292 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_set_1__hO__xGL(jr_aget(CompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70214::
+            ::jcl_N70292::
             end
         end
         if jexc ~= 0 then do return 0 end end

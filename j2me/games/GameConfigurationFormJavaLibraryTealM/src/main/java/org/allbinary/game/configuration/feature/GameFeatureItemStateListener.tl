@@ -81,29 +81,29 @@ function GameFeatureItemStateListener__s_add_1__pO(p_gameFeature: integer): inte
         end
     return 0
 end
-function GameFeatureItemStateListener__m_itemStateChanged_1__pO(this: integer, p_item: integer): integer
+function GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
-        while true do
+        do
             local l_itemLabel: integer = jm_getLabel_0(l_item)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80735 end
             jm_putF_3__hSOS(GameFeatureItemStateListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_itemLabel)), this, jr_str("itemStateChanged"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80735 end
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) then
                 jm_change_2__hOO(GameConfigurationUtil__s_getInstance_0(), GameFeatureItemStateListener__uget_gameOptionsForm(this), l_item)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80735 end
             elseif jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup))) then
                 local l_gameFeatureUtil: integer = GameFeatureUtil__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80735 end
                 if jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) then
                     jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80735 end
                 else
                     jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80735 end
                 end
             end
-            break
         end
+        ::jtr_N80735::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

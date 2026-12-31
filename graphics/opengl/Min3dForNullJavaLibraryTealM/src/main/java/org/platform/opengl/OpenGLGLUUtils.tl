@@ -39,7 +39,7 @@ function OpenGLGLUUtils__s_getInstance_0(): integer
         do return OpenGLGLUUtils__sget_instance() end
     return 0
 end
-function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this: integer, p_bmp: integer, p_flip: integer): integer
+function OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean(this: integer, p_bmp: integer, p_flip: integer): integer
     local l_bmp: integer = p_bmp
     local l_flip: integer = p_flip
         jthrow(RuntimeException__new_0())

@@ -48,7 +48,7 @@ function GameAdStateFactory__m_getCurrentInstance_0(this: integer): integer
         do return GameAdStateFactory__uget_gameAdState(this) end
     return 0
 end
-function GameAdStateFactory__m_getInstanceForApp_1__pO(this: integer, p_softwareInformation: integer): integer
+function GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(this: integer, p_softwareInformation: integer): integer
     local l_softwareInformation: integer = p_softwareInformation
         GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0))
         if jexc ~= 0 then do return 0 end end

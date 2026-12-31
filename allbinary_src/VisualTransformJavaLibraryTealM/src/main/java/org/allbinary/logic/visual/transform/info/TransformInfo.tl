@@ -93,7 +93,7 @@ function TransformInfo__new_5(p_name: integer, p_objectFileName: integer, p_obje
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformInfo__m_override_1__pO(this: integer, p_hashMap: integer): integer
+function TransformInfo__m_override_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         local l_transformInfoData: integer = TransformInfoData__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -246,7 +246,7 @@ function TransformInfo__m_override_1__pO(this: integer, p_hashMap: integer): int
             if jexc ~= 0 then do return 0 end end
             jm_append_1__hS(l_stringBuffer, jr_str("\nObjectFile: "))
             if jexc ~= 0 then do return 0 end end
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectFile_0(this)))
+            jm_append_1__hO(l_stringBuffer, jm_getObjectFile_0(this))
             if jexc ~= 0 then do return 0 end end
             jm_append_1__hS(l_stringBuffer, jr_str("->TransformInfo"))
             if jexc ~= 0 then do return 0 end end
@@ -272,7 +272,7 @@ function TransformInfo__m_log_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str("\nObject Config File Path: "))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectConfigFile_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getObjectConfigFile_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str("\nTemplate File: "))
         if jexc ~= 0 then do return 0 end end
@@ -288,7 +288,7 @@ function TransformInfo__m_log_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectFile_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getObjectFile_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str("->TransformInfo"))
         if jexc ~= 0 then do return 0 end end
@@ -311,7 +311,7 @@ function TransformInfo__m_getStoreName_0(this: integer): integer
         do return TransformInfo__uget_storeName(this) end
     return 0
 end
-function TransformInfo__m_setObject_1__pO(this: integer, p_anyType: integer): integer
+function TransformInfo__m_setObject_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         TransformInfo__uset_anyType(this, l_anyType)
     return 0
@@ -403,18 +403,18 @@ function TransformInfo__m_getData_0(this: integer): integer
         local l_dataFileString: integer = jm_getDataFile_0(this)
         if jexc ~= 0 then do return 0 end end
         if jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, l_dataFileString))) then
-            while true do
+            do
                 local l_fileData: integer = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoDataData__s_getInstance_0())), jm_getDataFilePath_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N82898 end
                 if jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this)))) then
                     if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                         jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Data File overriding existing data: "), jr_strOf(jm_getDataFilePath_0(this))), this, jr_str("getData()"))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N82898 end
                     end
                 end
                 TransformInfo__uset_data(this, l_fileData)
-                break
             end
+            ::jtr_N82898::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -425,36 +425,36 @@ function TransformInfo__m_getData_0(this: integer): integer
             end
             if jexc ~= 0 then do return 0 end end
         end
-        while true do
+        do
             if jt(jnot(jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this)))) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) then
-                    jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Data: "), XmlDocumentHelper__s_toString_1__hU(DomDocumentHelper__s_create_1__hS(TransformInfo__uget_data(this)))), this, jr_str("getData()"))
-                    if jexc ~= 0 then do break end end
+                    jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str("Data: "), XmlDocumentHelper__s_toString_1__hU__xDocument(DomDocumentHelper__s_create_1__hS(TransformInfo__uget_data(this)))), this, jr_str("getData()"))
+                    if jexc ~= 0 then goto jtr_N83367 end
                 end
             else
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) then
                     local l_stringBuffer: integer = StringMaker__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N83367 end
                     jm_append_1__hS(l_stringBuffer, jr_str("Name: "))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N83367 end
                     jm_append_1__hS(l_stringBuffer, TransformInfo__uget_name(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N83367 end
                     jm_append_1__hS(l_stringBuffer, jr_str("\nEmpty Data For: "))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N83367 end
                     jm_append_1__hS(l_stringBuffer, l_dataFileString)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N83367 end
                     jm_append_1__hS(l_stringBuffer, jr_str("\nPath: "))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N83367 end
                     jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(jm_getDataFilePath_0(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N83367 end
                     if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) then
                         jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("getData()"))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N83367 end
                     end
                 end
             end
-            break
         end
+        ::jtr_N83367::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -573,7 +573,7 @@ function TransformInfo__m_getObjectConfigInterface_0(this: integer): integer
         do return TransformInfo__uget_objectConfigInterface(this) end
     return 0
 end
-function TransformInfo__m_setObjectConfigInterface_1__pO(this: integer, p_objectConfigInterface: integer): integer
+function TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(this: integer, p_objectConfigInterface: integer): integer
     local l_objectConfigInterface: integer = p_objectConfigInterface
         TransformInfo__uset_objectConfigInterface(this, l_objectConfigInterface)
     return 0

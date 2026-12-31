@@ -38,7 +38,7 @@ function CollidableAlwaysPickupNeverCollideBehavior__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO(this: integer, p_layerInterface: integer): integer
+function CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         do return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0()) end
     return 0

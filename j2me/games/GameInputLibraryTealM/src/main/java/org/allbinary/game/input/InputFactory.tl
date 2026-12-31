@@ -91,7 +91,7 @@ function InputFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputFactory__m_add_2__pIO(this: integer, p_id: integer, p_input: integer): integer
+function InputFactory__m_add_2__pIO__xint_Input(this: integer, p_id: integer, p_input: integer): integer
     local l_id: integer = p_id
     local l_input: integer = p_input
         jr_aset(InputFactory__uget_inputIntegerArray(this), l_id, l_input)
@@ -99,7 +99,7 @@ function InputFactory__m_add_2__pIO(this: integer, p_id: integer, p_input: integ
     return 0
 end
 function InputFactory__m_getInstanceById_1__pI(this: integer, p_id: integer): integer
-    local l_id: integer = p_id
+    local l_id: integer = p_id p_id = 0
         if jt(jb(l_id < 0)) then
             l_id = ji(0 - l_id)
         end

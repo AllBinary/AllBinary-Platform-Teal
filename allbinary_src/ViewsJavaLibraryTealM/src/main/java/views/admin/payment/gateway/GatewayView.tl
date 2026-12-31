@@ -42,7 +42,7 @@ function GatewayView__new_1(p_transformInfoInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GatewayView__m_getFormData_1__pO(this: integer, p_request: integer): integer
+function GatewayView__m_getFormData_1__pO__xHttpServletRequest(this: integer, p_request: integer): integer
     local l_request: integer = p_request
         PaymentGatewayViewAbstract__m_getFormData_1__hO__xHttpServletRequest(this, l_request)
         if jexc ~= 0 then do return 0 end end
@@ -53,12 +53,12 @@ function GatewayView__m_getFormData_1__pO(this: integer, p_request: integer): in
     return 0
 end
 function GatewayView__m_view_0(this: integer): integer
-        while true do
+        do
             local l_paymentGatewayInterface: integer = jm_getPaymentGatewayInterface_2__hSU(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this))))
-            if jexc ~= 0 then do break end end
-            do return jm_view_0(PaymentGatewayComponent__new_2(jm_getTransformInfoInterface_0(this), l_paymentGatewayInterface)) end
-            break
+            if jexc ~= 0 then goto jtr_N71574 end
+            do local jreturn: integer = jm_view_0(PaymentGatewayComponent__new_2(jm_getTransformInfoInterface_0(this), l_paymentGatewayInterface)) if jexc ~= 0 then goto jtr_N71574 end do return jreturn end end
         end
+        ::jtr_N71574::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

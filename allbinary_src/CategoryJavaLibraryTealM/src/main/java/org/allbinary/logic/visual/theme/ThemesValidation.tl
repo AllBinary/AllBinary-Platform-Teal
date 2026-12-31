@@ -70,7 +70,7 @@ function ThemesValidation__new_b_1(p_hashMap: integer): integer
     return this
 end
 function ThemesValidation__m_isValid_0(this: integer): integer
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function ThemesValidation__m_validationInfo_0(this: integer): integer
@@ -81,12 +81,12 @@ function ThemesValidation__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function ThemesValidation__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function ThemesValidation__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
 end
-function ThemesValidation__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ThemesValidation__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, jgetf_NAME(ThemesData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
@@ -94,12 +94,12 @@ function ThemesValidation__m_toXmlNode_1__pO(this: integer, p_document: integer)
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N68921: boolean = true
+            local jfirst_N70241: boolean = true
             while true do
-                if not jfirst_N68921 then
+                if not jfirst_N70241 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N68921 = false
+                jfirst_N70241 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_themeDomNodeInterface: integer = jm_get_1__hI(ThemesValidation__uget_themeVector(this), l_i)
@@ -107,7 +107,7 @@ function ThemesValidation__m_toXmlNode_1__pO(this: integer, p_document: integer)
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_themeDomNodeInterface, l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68921::
+            ::jcl_N70241::
             end
         end
         if jexc ~= 0 then do return 0 end end

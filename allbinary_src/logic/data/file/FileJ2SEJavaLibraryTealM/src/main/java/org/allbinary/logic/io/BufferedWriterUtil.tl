@@ -95,7 +95,7 @@ function BufferedWriterUtil__m_overwrite_2__pSS(this: integer, p_path: integer, 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BufferedWriterUtil__m_overwrite_2__pOS(this: integer, p_abFile: integer, p_data: integer): integer
+function BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String(this: integer, p_abFile: integer, p_data: integer): integer
     local l_abFile: integer = p_abFile
     local l_data: integer = p_data
         if jt(jm_exists_0(l_abFile)) then
@@ -126,7 +126,7 @@ function BufferedWriterUtil__m_overwrite_2__pOS(this: integer, p_abFile: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BufferedWriterUtil__m_write_2__pOS(this: integer, p_abFile: integer, p_data: integer): integer
+function BufferedWriterUtil__m_write_2__pOS__xAbFile_String(this: integer, p_abFile: integer, p_data: integer): integer
     local l_abFile: integer = p_abFile
     local l_data: integer = p_data
         local l_fileOut: integer = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)))

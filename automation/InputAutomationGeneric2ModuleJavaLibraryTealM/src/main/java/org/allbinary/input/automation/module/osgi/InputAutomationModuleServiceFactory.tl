@@ -43,7 +43,7 @@ function InputAutomationModuleServiceFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputAutomationModuleServiceFactory__m_getService_2__pOO(this: integer, p_bundle: integer, p_registration: integer): integer
+function InputAutomationModuleServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(this: integer, p_bundle: integer, p_registration: integer): integer
     local l_bundle: integer = p_bundle
     local l_registration: integer = p_registration
         jm_putF_3__hSOS(InputAutomationModuleServiceFactory__uget_logUtil(this), jgetf_START(InputAutomationModuleServiceFactory__uget_commonStrings(this)), this, jr_str("getService"))
@@ -51,7 +51,7 @@ function InputAutomationModuleServiceFactory__m_getService_2__pOO(this: integer,
         do return InputAutomationModuleService__new_1(jm_getInputAutomationModuleInterfaceArray_0(this)) end
     return 0
 end
-function InputAutomationModuleServiceFactory__m_ungetService_3__pOOO(this: integer, p_bundle: integer, p_registration: integer, p_service: integer): integer
+function InputAutomationModuleServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(this: integer, p_bundle: integer, p_registration: integer, p_service: integer): integer
     local l_bundle: integer = p_bundle
     local l_registration: integer = p_registration
     local l_service: integer = p_service
@@ -61,7 +61,7 @@ function InputAutomationModuleServiceFactory__m_getInputAutomationModuleInterfac
         do return InputAutomationModuleServiceFactory__uget_inputAutomationModuleInterfaceArray(this) end
     return 0
 end
-function InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA(this: integer, p_inputAutomationModuleInterfaceArray: integer): integer
+function InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA(this: integer, p_inputAutomationModuleInterfaceArray: integer): integer
     local l_inputAutomationModuleInterfaceArray: integer = p_inputAutomationModuleInterfaceArray
         InputAutomationModuleServiceFactory__uset_inputAutomationModuleInterfaceArray(this, l_inputAutomationModuleInterfaceArray)
     return 0

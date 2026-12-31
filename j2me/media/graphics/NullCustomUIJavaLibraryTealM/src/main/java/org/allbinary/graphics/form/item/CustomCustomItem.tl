@@ -32,7 +32,7 @@ function CustomCustomItem__new_3(p_label: integer, p_backgroundBasicColor: integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function CustomCustomItem__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function CustomCustomItem__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

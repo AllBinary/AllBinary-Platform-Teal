@@ -84,7 +84,7 @@ function IndexedAnimation__m_isLastFrame_0(this: integer): integer
         end
     return 0
 end
-function IndexedAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function IndexedAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -92,7 +92,7 @@ function IndexedAnimation__m_getSequence_0(this: integer): integer
         do return PrimitiveIntUtil__s_getArrayInstance_0() end
     return 0
 end
-function IndexedAnimation__m_setState_1__pO(this: integer, p_indexedAnimation: integer): integer
+function IndexedAnimation__m_setState_1__pO__xIndexedAnimation(this: integer, p_indexedAnimation: integer): integer
     local l_indexedAnimation: integer = p_indexedAnimation
         jm_setFrame_1__hI(this, jm_getFrame_0(l_indexedAnimation))
         if jexc ~= 0 then do return 0 end end

@@ -57,7 +57,7 @@ function TransformsGeneratorUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer, p_group: integer): integer
+function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer, p_group: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoInterface: integer = p_transformInfoInterface
     local l_group: integer = p_group
@@ -76,7 +76,7 @@ function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(t
         do return l_result end
     return 0
 end
-function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(this: integer, p_abeClientInformation: integer, p_transformInfoObjectConfigInterface: integer, p_transformInfoInterface: integer, p_group: integer): integer
+function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String(this: integer, p_abeClientInformation: integer, p_transformInfoObjectConfigInterface: integer, p_transformInfoInterface: integer, p_group: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoObjectConfigInterface: integer = p_transformInfoObjectConfigInterface
     local l_transformInfoInterface: integer = p_transformInfoInterface
@@ -109,12 +109,12 @@ function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70642: boolean = true
+            local jfirst_N70749: boolean = true
             while true do
-                if not jfirst_N70642 then
+                if not jfirst_N70749 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70642 = false
+                jfirst_N70749 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_transformInfoObjectConfigComponent: integer = jm_get_1__hI(l_transformInfoObjectConfigComponentVector, l_index)
@@ -122,7 +122,7 @@ function TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(
             jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_transformInfoObjectConfigComponent, l_transformInfoInterface)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70642::
+            ::jcl_N70749::
             end
         end
         if jexc ~= 0 then do return 0 end end

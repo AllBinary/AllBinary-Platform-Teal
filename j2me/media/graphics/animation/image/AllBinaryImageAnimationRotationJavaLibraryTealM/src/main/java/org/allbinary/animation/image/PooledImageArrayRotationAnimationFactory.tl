@@ -84,7 +84,7 @@ function PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI(this: int
         do return AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU(PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo(this), jm_getOrCreateInstance_0(PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this))) end
     return 0
 end
-function PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

@@ -64,7 +64,7 @@ function AppRendererShaderUpdaterFactory__m_getTestShaders_0(this: integer): int
         do return AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray(this) end
     return 0
 end
-function AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO(this: integer, p_object3d: integer): integer
+function AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny(this: integer, p_object3d: integer): integer
     local l_object3d: integer = p_object3d
     return 0
 end

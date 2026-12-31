@@ -41,12 +41,12 @@ function LayerManager__new_1(p_layerManagerLogging: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LayerManager__m_contains_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManager__m_contains_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         do return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface) end
     return 0
 end
-function LayerManager__m_update_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManager__m_update_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         local l_had: integer = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -56,12 +56,12 @@ function LayerManager__m_update_1__pO(this: integer, p_layerInterface: integer):
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N71513: boolean = true
+                local jfirst_N71550: boolean = true
                 while true do
-                    if not jfirst_N71513 then
+                    if not jfirst_N71550 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71513 = false
+                    jfirst_N71550 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index)
@@ -72,7 +72,7 @@ function LayerManager__m_update_1__pO(this: integer, p_layerInterface: integer):
                     do return 0 end
                 end
                     end
-                ::jcl_N71513::
+                ::jcl_N71550::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -81,19 +81,19 @@ function LayerManager__m_update_1__pO(this: integer, p_layerInterface: integer):
         end
     return 0
 end
-function LayerManager__m_insert_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManager__m_insert_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         local l_nextLayerInterface: integer = 0
         local l_size: integer = jm_size_0(LayerManager__uget_list(this))
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71915: boolean = true
+            local jfirst_N71952: boolean = true
             while true do
-                if not jfirst_N71915 then
+                if not jfirst_N71952 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71915 = false
+                jfirst_N71952 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index)
@@ -104,7 +104,7 @@ function LayerManager__m_insert_1__pO(this: integer, p_layerInterface: integer):
                 do return 0 end
             end
                 end
-            ::jcl_N71915::
+            ::jcl_N71952::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -112,7 +112,7 @@ function LayerManager__m_insert_1__pO(this: integer, p_layerInterface: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerManager__m_append_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManager__m_append_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -120,7 +120,7 @@ function LayerManager__m_append_1__pO(this: integer, p_layerInterface: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerManager__m_appendAt_2__pOI(this: integer, p_layerInterface: integer, p_index: integer): integer
+function LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this: integer, p_layerInterface: integer, p_index: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_index: integer = p_index
         jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
@@ -129,7 +129,7 @@ function LayerManager__m_appendAt_2__pOI(this: integer, p_layerInterface: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerManager__m_remove_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManager__m_remove_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         do
             jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
@@ -163,7 +163,7 @@ function LayerManager__m_cleanup_0(this: integer): integer
         end
     return 0
 end
-function LayerManager__m_paint_3__pOII(this: integer, p_g: integer, p_x: integer, p_y: integer): integer
+function LayerManager__m_paint_3__pOII__xGraphics_int_int(this: integer, p_g: integer, p_x: integer, p_y: integer): integer
     local l_g: integer = p_g
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -171,9 +171,9 @@ function LayerManager__m_paint_3__pOII(this: integer, p_g: integer, p_x: integer
             local l_comp: integer = 0
             do
                 local l_index: integer = jm_size_0(LayerManager__uget_list(this))
-                local jfirst_N73086: boolean = true
+                local jfirst_N73123: boolean = true
                 while true do
-                    jfirst_N73086 = false
+                    jfirst_N73123 = false
                     if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                     do
                 l_comp = jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index)
@@ -183,7 +183,7 @@ function LayerManager__m_paint_3__pOII(this: integer, p_g: integer, p_x: integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N73086::
+                ::jcl_N73123::
                 end
             end
             if jexc ~= 0 then do return 0 end end

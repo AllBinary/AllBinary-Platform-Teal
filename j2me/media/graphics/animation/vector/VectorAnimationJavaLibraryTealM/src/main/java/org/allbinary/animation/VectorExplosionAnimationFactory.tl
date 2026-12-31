@@ -48,7 +48,7 @@ function VectorExplosionAnimationFactory__new_2(p_basicColor: integer, p_animati
     if jexc ~= 0 then return 0 end
     return this
 end
-function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this: integer, p_animationInterface: integer): integer
+function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         local l_vectorRotationAnimationInterface: integer = l_animationInterface
         local l_frame: integer = jm_getFrame_0(l_vectorRotationAnimationInterface)
@@ -60,7 +60,7 @@ function VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this: int
         do return VectorRotationAnimation__new_3(l_points, jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorExplosionAnimationFactory__uget_animationBehaviorFactory(this))) end
     return 0
 end
-function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         VectorExplosionAnimationFactory__uset_basicColor(this, l_basicColor)
     return 0

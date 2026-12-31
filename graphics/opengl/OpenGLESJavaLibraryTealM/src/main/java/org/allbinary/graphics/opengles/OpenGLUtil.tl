@@ -64,16 +64,16 @@ function OpenGLUtil__s_getInstance_0(): integer
         do return OpenGLUtil__sget_instance() end
     return 0
 end
-function OpenGLUtil__m_onSurfaceCreated_1__pO(this: integer, p_gl: integer): integer
+function OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
-        while true do
+        do
             if jt(jnot(OpenGLUtil__uget_created(this))) then
                 OpenGLUtil__uset_created(this, 1)
                 PreLogUtil__s_put_3__hSOS(jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jm_toString_0(OpenGLCapabilities__s_getInstance_0())), this, jgetf_ON_SURFACE_CREATED(OpenGLUtil__uget_renderStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N87424 end
             end
-            break
         end
+        ::jtr_N87424::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -83,16 +83,16 @@ function OpenGLUtil__m_onSurfaceCreated_1__pO(this: integer, p_gl: integer): int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLUtil__m_onSurfaceCreated_2__pOO(this: integer, p_gl: integer, p_loadTextures: integer): integer
+function OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures(this: integer, p_gl: integer, p_loadTextures: integer): integer
     local l_gl: integer = p_gl
     local l_loadTextures: integer = p_loadTextures
-        while true do
+        do
             jm_load_1__hO__xGL10(l_loadTextures, l_gl)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N87742 end
             jm_logError_1__hO__xGL10(OpenGLLogUtil__s_getInstance_0(), l_gl)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N87742 end
         end
+        ::jtr_N87742::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -102,7 +102,7 @@ function OpenGLUtil__m_onSurfaceCreated_2__pOO(this: integer, p_gl: integer, p_l
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLUtil__m_onSurfaceChanged_2__pOO(this: integer, p_gl: integer, p_graphics: integer): integer
+function OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics(this: integer, p_gl: integer, p_graphics: integer): integer
     local l_gl: integer = p_gl
     local l_graphics: integer = p_graphics
         if jt(jnot(OpenGLUtil__uget_surfaceCreatedAndInitialized(this))) then
@@ -124,7 +124,7 @@ function OpenGLUtil__m_onSurfaceChanged_2__pOO(this: integer, p_gl: integer, p_g
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLUtil__m_addImage_1__pO(this: integer, p_image: integer): integer
+function OpenGLUtil__m_addImage_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         local l_encapsulateImage: integer = jm_encapsulate_1__hO__xImage(OpenGLUtil__uget_preResourceImageUtil(this), l_image)
         if jexc ~= 0 then do return 0 end end
@@ -145,7 +145,7 @@ function OpenGLUtil__m_clear_0(this: integer): integer
         end
     return 0
 end
-function OpenGLUtil__m_addRunnable_1__pO(this: integer, p_runnable: integer): integer
+function OpenGLUtil__m_addRunnable_1__pO__xRunnable(this: integer, p_runnable: integer): integer
     local l_runnable: integer = p_runnable
         do
             if jt(jnot(jm_contains_1__hO__xRunnable(OpenGLUtil__uget_runnableList(this), l_runnable))) then
@@ -164,12 +164,12 @@ function OpenGLUtil__m_processRunnables_0(this: integer): integer
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N88818: boolean = true
+                local jfirst_N89008: boolean = true
                 while true do
-                    if not jfirst_N88818 then
+                    if not jfirst_N89008 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N88818 = false
+                    jfirst_N89008 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_runnable = jm_get_1__hI(OpenGLUtil__uget_runnableList(this), l_index)
@@ -177,7 +177,7 @@ function OpenGLUtil__m_processRunnables_0(this: integer): integer
                 jm_run_0(l_runnable)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N88818::
+                ::jcl_N89008::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -186,19 +186,19 @@ function OpenGLUtil__m_processRunnables_0(this: integer): integer
         end
     return 0
 end
-function OpenGLUtil__m_set_1__pO(this: integer, p_gl: integer): integer
+function OpenGLUtil__m_set_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         local l_size: integer = jm_size_0(OpenGLUtil__uget_list(this))
         if jexc ~= 0 then do return 0 end end
         local l_image: integer = 0
         do
             local l_index2: integer = 0
-            local jfirst_N89117: boolean = true
+            local jfirst_N89307: boolean = true
             while true do
-                if not jfirst_N89117 then
+                if not jfirst_N89307 then
                     l_index2 = ji(l_index2 + 1)
                 end
-                jfirst_N89117 = false
+                jfirst_N89307 = false
                 if not jt(jb(l_index2 < l_size)) then break end
                 do
             l_image = jm_get_1__hI(OpenGLUtil__uget_list(this), l_index2)
@@ -206,7 +206,7 @@ function OpenGLUtil__m_set_1__pO(this: integer, p_gl: integer): integer
             jm_set_1__hO__xGL10(l_image, l_gl)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N89117::
+            ::jcl_N89307::
             end
         end
         if jexc ~= 0 then do return 0 end end

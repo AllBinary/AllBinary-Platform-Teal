@@ -57,48 +57,48 @@ function TransformInfoObjectFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformInfoObjectFactory__m_getInstance_2__pOO(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer): integer
+function TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoInterface: integer = p_transformInfoInterface
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) then
                 local l_commonStrings: integer = CommonStrings__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70265 end
                 jm_putF_3__hSOS(TransformInfoObjectFactory__uget_logUtil(this), jr_concat(jr_str("Creating View: "), jm_getName_0(l_transformInfoInterface)), this, jgetf_GET_INSTANCE(l_commonStrings))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70265 end
             end
             local l_params: integer = jr_newArray(1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70265 end
             local l_classes: integer = jr_newArray(1)
-            if jexc ~= 0 then do break end end
-            jr_aset(l_classes, 0, jr_str("TransformInfoInterface"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70265 end
+            jr_aset(l_classes, 0, jr_classObject(jcid_TransformInfoInterface))
+            if jexc ~= 0 then goto jtr_N70265 end
             jr_aset(l_params, 0, l_transformInfoInterface)
-            if jexc ~= 0 then do break end end
-            local l_anyType: integer = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70265 end
+            local l_anyType: integer = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getObjectFile_0(l_transformInfoInterface), l_classes, l_params)
+            if jexc ~= 0 then goto jtr_N70265 end
             if jt(jb(l_anyType == 0)) then
                 if jt(jb(l_transformInfoInterface ~= 0)) then
                     local l_stringBuffer: integer = StringMaker__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70265 end
                     jm_append_1__hS(l_stringBuffer, jr_str("\nNo Such View Name: "))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70265 end
                     jm_append_1__hS(l_stringBuffer, jm_getName_0(l_transformInfoInterface))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70265 end
                     jm_append_1__hS(l_stringBuffer, jr_str("\nNo Such View Object: "))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70265 end
                     jm_append_1__hS(l_stringBuffer, jm_getObjectFile_0(l_transformInfoInterface))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70265 end
                     jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70265 end
                 else
                     jthrow(Exception__new_1(jr_str("No Such View Object since transformInfo is null")))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70265 end
                 end
             end
-            do return l_anyType end
-            break
+            do local jreturn: integer = l_anyType if jexc ~= 0 then goto jtr_N70265 end do return jreturn end end
         end
+        ::jtr_N70265::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

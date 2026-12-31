@@ -55,7 +55,7 @@ function HtmlRow__new_2(p_before: integer, p_after: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HtmlRow__m_addCell_1__pO(this: integer, p_htmlCell: integer): integer
+function HtmlRow__m_addCell_1__pO__xHtmlCell(this: integer, p_htmlCell: integer): integer
     local l_htmlCell: integer = p_htmlCell
         jm_add_1__hO__xHtmlCell(HtmlRow__uget_htmlCellsVector(this), l_htmlCell)
         if jexc ~= 0 then do return 0 end end
@@ -80,12 +80,12 @@ function HtmlRow__m_toString_0(this: integer): integer
         l_result = jr_concat(l_result, jr_str(" "))
         do
             local l_i: integer = 0
-            local jfirst_N68501: boolean = true
+            local jfirst_N68523: boolean = true
             while true do
-                if not jfirst_N68501 then
+                if not jfirst_N68523 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N68501 = false
+                jfirst_N68523 = false
                 if not jt(jb(l_i < l_attributeSize)) then break end
                 do
             local l_key: integer = jr_aget(l_attributeKeys, l_i)
@@ -99,26 +99,26 @@ function HtmlRow__m_toString_0(this: integer): integer
                 l_result = jr_concat(l_result, jr_str("\" "))
             end
                 end
-            ::jcl_N68501::
+            ::jcl_N68523::
             end
         end
         if jexc ~= 0 then do return 0 end end
         l_result = jr_concat(l_result, HtmlRow__uget_END(this))
         do
             local l_i: integer = 0
-            local jfirst_N68896: boolean = true
+            local jfirst_N68918: boolean = true
             while true do
-                if not jfirst_N68896 then
+                if not jfirst_N68918 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N68896 = false
+                jfirst_N68918 = false
                 if not jt(jb(l_i < l_cellSize)) then break end
                 do
             l_result = jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlRow__uget_htmlCellsVector(this), l_i)))
             if jexc ~= 0 then do break end end
             l_result = jr_concat(l_result, jr_str(" "))
                 end
-            ::jcl_N68896::
+            ::jcl_N68918::
             end
         end
         if jexc ~= 0 then do return 0 end end

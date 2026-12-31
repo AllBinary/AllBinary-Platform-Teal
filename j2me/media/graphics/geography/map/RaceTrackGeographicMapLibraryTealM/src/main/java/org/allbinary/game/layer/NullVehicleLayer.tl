@@ -185,7 +185,7 @@ function NullVehicleLayer__m_getRotationAnimationInterface_0(this: integer): int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullVehicleLayer__m_setRotationAnimationInterface_1__pO(this: integer, p_animationInterface: integer): integer
+function NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -221,17 +221,17 @@ function NullVehicleLayer__m_getGeographicMapCellHistoryArray_0(this: integer): 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA(this: integer, p_geographicMapCellHistory: integer): integer
+function NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA(this: integer, p_geographicMapCellHistory: integer): integer
     local l_geographicMapCellHistory: integer = p_geographicMapCellHistory
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullVehicleLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function NullVehicleLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
-function NullVehicleLayer__m_paintThreed_1__pO(this: integer, p_graphics: integer): integer
+function NullVehicleLayer__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

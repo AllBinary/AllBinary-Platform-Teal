@@ -41,19 +41,19 @@ function ReleaseHelper__new_1(p_touchButtonRecognizer: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ReleaseHelper__m_release_2__pOI(this: integer, p_touchButtonInput: integer, p_deviceId: integer): integer
+function ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(this: integer, p_touchButtonInput: integer, p_deviceId: integer): integer
     local l_touchButtonInput: integer = p_touchButtonInput
     local l_deviceId: integer = p_deviceId
         local l_nextTouchButtonInput: integer = 0
         local l_gameKeyEvent: integer = 0
         do
             local l_index: integer = ji(jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(ReleaseHelper__uget_touchButtonRecognizer(this))) - 1)
-            local jfirst_N67207: boolean = true
+            local jfirst_N67225: boolean = true
             while true do
-                if not jfirst_N67207 then
+                if not jfirst_N67225 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N67207 = false
+                jfirst_N67225 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_nextTouchButtonInput = jm_get_1__hI(jgetf_currentlyPressedTouchButtonSingleton(ReleaseHelper__uget_touchButtonRecognizer(this)), l_index)
@@ -67,7 +67,7 @@ function ReleaseHelper__m_release_2__pOI(this: integer, p_touchButtonInput: inte
             jm_removeAt_1__hI(jgetf_currentlyPressedTouchButtonSingleton(ReleaseHelper__uget_touchButtonRecognizer(this)), l_index)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67207::
+            ::jcl_N67225::
             end
         end
         if jexc ~= 0 then do return 0 end end

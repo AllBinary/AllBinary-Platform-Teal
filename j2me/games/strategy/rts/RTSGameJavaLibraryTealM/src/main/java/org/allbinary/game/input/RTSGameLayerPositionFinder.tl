@@ -54,7 +54,7 @@ function RTSGameLayerPositionFinder__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         do return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition) end
     return 0

@@ -52,18 +52,18 @@ function OrderTag__m_setStoreName_1__pS(this: integer, p_value: integer): intege
     return 0
 end
 function OrderTag__m_process_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(OrderHelperFactory__new_0(), OrderTag__uget_propertiesHashMap(this), OrderTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_helperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71562 end
+            local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N71562 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(OrderTag__uget_commonStrings(this)), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71562 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N71562 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N71562 end do return jreturn end end
         end
+        ::jtr_N71562::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -83,18 +83,18 @@ function OrderTag__m_process_0(this: integer): integer
     return 0
 end
 function OrderTag__m_setPaymentGateway_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(OrderHelperFactory__new_0(), OrderTag__uget_propertiesHashMap(this), OrderTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72126 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N72126 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("setPaymentGateway"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72126 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N72126 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N72126 end do return jreturn end end
         end
+        ::jtr_N72126::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -108,30 +108,30 @@ function OrderTag__m_setPaymentGateway_0(this: integer): integer
                 jm_put_4__hSOSU(OrderTag__uget_logUtil(this), jgetf_EXCEPTION(OrderTag__uget_commonStrings(this)), this, jr_str("setPaymentGateway()"), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function OrderTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jb(OrderTag__uget_command(this) ~= 0)) then
                 OrderTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72671 end
                 jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72671 end
                 if jt(jb(jm_compareTo_1__hS(OrderTag__uget_command(this), GLOBALS2__sget_PROCESS()) == 0)) then
                     jm_process_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N72671 end
                 elseif jt(jb(jm_compareTo_1__hS(OrderTag__uget_command(this), jm_toString_0(PaymentGatewayData__sget_NAME())) == 0)) then
-                    if jt(jb(jm_setPaymentGateway_0(this) == 1)) then
-                        do return TagSupport__sget_EVAL_BODY_INCLUDE() end
+                    if jt(jb(jm_setPaymentGateway_0(this) == Boolean__sget_TRUE())) then
+                        do local jreturn: integer = TagSupport__sget_EVAL_BODY_INCLUDE() if jexc ~= 0 then goto jtr_N72671 end do return jreturn end end
                     end
                 end
             end
-            do return TagSupport__sget_SKIP_BODY() end
-            break
+            do local jreturn: integer = TagSupport__sget_SKIP_BODY() if jexc ~= 0 then goto jtr_N72671 end do return jreturn end end
         end
+        ::jtr_N72671::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

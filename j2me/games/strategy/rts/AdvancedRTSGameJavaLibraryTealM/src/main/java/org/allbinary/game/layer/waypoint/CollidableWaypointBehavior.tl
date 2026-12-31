@@ -39,24 +39,24 @@ function CollidableWaypointBehavior__new_1(p_collidable: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableWaypointBehavior__m_isCollision_2__pOO(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
+function CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collisionLayer: integer = p_collisionLayer
         do return 0 end
     return 0
 end
-function CollidableWaypointBehavior__m_collide_2__pOO(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
+function CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collisionLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collisionLayer: integer = p_collisionLayer
     return 0
 end
-function CollidableWaypointBehavior__m_isCollisionInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterface: integer): integer
+function CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterface: integer = p_collidableInterface
         do return 0 end
     return 0
 end
-function CollidableWaypointBehavior__m_collideInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterface: integer): integer
+function CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterface: integer = p_collidableInterface
     return 0

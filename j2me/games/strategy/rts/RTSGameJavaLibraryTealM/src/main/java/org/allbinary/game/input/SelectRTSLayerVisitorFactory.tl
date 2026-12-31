@@ -54,7 +54,7 @@ function SelectRTSLayerVisitorFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SelectRTSLayerVisitorFactory__m_create_1__pO(this: integer, p_selectedRTSLayersPlayerGameInput: integer): integer
+function SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput(this: integer, p_selectedRTSLayersPlayerGameInput: integer): integer
     local l_selectedRTSLayersPlayerGameInput: integer = p_selectedRTSLayersPlayerGameInput
         do return SelectRTSLayerVisitor__new_0() end
     return 0

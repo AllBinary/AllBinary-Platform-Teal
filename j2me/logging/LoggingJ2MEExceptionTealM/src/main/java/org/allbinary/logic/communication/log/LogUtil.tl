@@ -59,7 +59,7 @@ function LogUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LogUtil__m_putL_1__pO(this: integer, p_log: integer): integer
+function LogUtil__m_putL_1__pO__xLog(this: integer, p_log: integer): integer
     local l_log: integer = p_log
         if jt(jb(l_log == LogFactory__sget_LOG())) then
             do return 0 end
@@ -79,7 +79,7 @@ function LogUtil__m_putL_1__pO(this: integer, p_log: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LogUtil__m_putF_3__pSOS(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer): integer
+function LogUtil__m_putF_3__pSOS__xString_Any_String(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer): integer
     local l_specialMessage: integer = p_specialMessage
     local l_anyType: integer = p_anyType
     local l_functionName: integer = p_functionName
@@ -91,15 +91,15 @@ function LogUtil__m_putFS_3__pSSS(this: integer, p_specialMessage: integer, p_cl
     local l_functionName: integer = p_functionName
     return 0
 end
-function LogUtil__m_put_4__pSOSO(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer, p_exception: integer): integer
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer, p_exception: integer): integer
     local l_specialMessage: integer = p_specialMessage
     local l_anyType: integer = p_anyType
     local l_functionName: integer = p_functionName
     local l_exception: integer = p_exception
         local l_className: integer = jgetf_EMPTY(CommonStrings__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        if jt(jb(jr_strOf(jr_classNameOf(l_anyType)) ~= 0)) then
-            l_className = jr_newString1(jr_strOf(jr_classNameOf(l_anyType)))
+        if jt(jb(jr_strOf(Object__m_getClass_0(l_anyType)) ~= 0)) then
+            l_className = jr_newString1(jr_strOf(Object__m_getClass_0(l_anyType)))
             if jexc ~= 0 then do return 0 end end
         end
         local l_message: integer = jm_get_4__hSSSO__xString_String_String_Any(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage, l_exception)

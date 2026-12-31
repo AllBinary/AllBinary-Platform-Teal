@@ -34,7 +34,7 @@ function NullCommandListener__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullCommandListener__m_commandAction_2__pOO(this: integer, p_c: integer, p_d: integer): integer
+function NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable(this: integer, p_c: integer, p_d: integer): integer
     local l_c: integer = p_c
     local l_d: integer = p_d
     return 0

@@ -54,7 +54,7 @@ function ImageMiniMapLayer__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageMiniMapLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function ImageMiniMapLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this))
         if jexc ~= 0 then do return 0 end end

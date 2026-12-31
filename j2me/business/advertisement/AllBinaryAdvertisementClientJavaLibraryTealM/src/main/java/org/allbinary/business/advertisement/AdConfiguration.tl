@@ -50,7 +50,7 @@ function AdConfiguration__m_getValidAdSpots_0(this: integer): integer
         do return jr_newArray(0) end
     return 0
 end
-function AdConfiguration__m_process_1__pO(this: integer, p_gameState: integer): integer
+function AdConfiguration__m_process_1__pO__xGameState(this: integer, p_gameState: integer): integer
     local l_gameState: integer = p_gameState
     return 0
 end

@@ -70,7 +70,7 @@ function HighScoreUtil__new_7(p_highScoresFactoryInterface: integer, p_highScore
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoreUtil__m_setHighScoresArray_1__pA(this: integer, p_highScoresArray: integer): integer
+function HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA(this: integer, p_highScoresArray: integer): integer
     local l_highScoresArray: integer = p_highScoresArray
         HighScoreUtil__uset_highScoresArray(this, l_highScoresArray)
         HighScoreUtil__uset_firstTime(this, 0)
@@ -101,12 +101,12 @@ function HighScoreUtil__m_saveHighScore_0(this: integer): integer
         local l_highScoresAsString: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N80081: boolean = true
+            local jfirst_N80207: boolean = true
             while true do
-                if not jfirst_N80081 then
+                if not jfirst_N80207 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N80081 = false
+                jfirst_N80207 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_highScores = jr_aget(HighScoreUtil__uget_highScoresArray(this), l_index)
@@ -118,7 +118,7 @@ function HighScoreUtil__m_saveHighScore_0(this: integer): integer
             jm_putF_3__hSOS(HighScoreUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Added/Adding Score: ")), l_highScoresAsString)), this, jr_str("saveHighScore"))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N80081::
+            ::jcl_N80207::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -126,7 +126,7 @@ function HighScoreUtil__m_saveHighScore_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoreUtil__m_submit_1__pO(this: integer, p_myCanvas: integer): integer
+function HighScoreUtil__m_submit_1__pO__xMyCanvas(this: integer, p_myCanvas: integer): integer
     local l_myCanvas: integer = p_myCanvas
         local l_commandListener: integer = jm_getCustomCommandListener_0(l_myCanvas)
         if jexc ~= 0 then do return 0 end end

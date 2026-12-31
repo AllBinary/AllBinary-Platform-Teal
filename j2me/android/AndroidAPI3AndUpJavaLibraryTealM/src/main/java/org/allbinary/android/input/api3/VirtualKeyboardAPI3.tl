@@ -73,13 +73,13 @@ function VirtualKeyboardAPI3__new_1(p_activity: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function VirtualKeyboardAPI3__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO(this: integer, p_virtualKeyboardEvent: integer): integer
+function VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this: integer, p_virtualKeyboardEvent: integer): integer
     local l_virtualKeyboardEvent: integer = p_virtualKeyboardEvent
         local l_isShow: integer = jm_getSource_0(l_virtualKeyboardEvent)
         if jexc ~= 0 then do return 0 end end

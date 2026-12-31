@@ -139,7 +139,7 @@ function FeaturedResourceFactory__m_clear_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function FeaturedResourceFactory__m_add_1__pO(this: integer, p_featureInterface: integer): integer
+function FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface(this: integer, p_featureInterface: integer): integer
     local l_featureInterface: integer = p_featureInterface
         jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end

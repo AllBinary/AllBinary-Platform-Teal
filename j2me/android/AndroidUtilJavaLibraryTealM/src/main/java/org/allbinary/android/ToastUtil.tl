@@ -42,7 +42,7 @@ function ToastUtil__s_getInstance_0(): integer
         do return ToastUtil__sget_instance() end
     return 0
 end
-function ToastUtil__m_makeToast_4__pOOSI(this: integer, p_view: integer, p_context: integer, p_message: integer, p_time: integer): integer
+function ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int(this: integer, p_view: integer, p_context: integer, p_message: integer, p_time: integer): integer
     local l_view: integer = p_view
     local l_context: integer = p_context
     local l_message: integer = p_message
@@ -86,11 +86,11 @@ end
 function MakeToast__m_run_0(this: integer): integer
             local l_logUtil: integer = LogUtil__s_getInstance_0()
             if jexc ~= 0 then do return 0 end end
-            while true do
+            do
                 jm_show_0(Toast__s_makeText_3__hOSI(MakeToast__uget_context(this), MakeToast__uget_string(this), MakeToast__uget_time(this)))
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N69520 end
             end
+            ::jtr_N69520::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

@@ -86,7 +86,7 @@ function CreateIconImagesJPanel__m_getImageProcessorInput_0(this: integer): inte
         do return CreateIconImagesJPanel__uget_imageProcessorInput(this) end
     return 0
 end
-function CreateIconImagesJPanel__m_setImageProcessorInput_1__pO(this: integer, p_imageProcessorInput: integer): integer
+function CreateIconImagesJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(this: integer, p_imageProcessorInput: integer): integer
     local l_imageProcessorInput: integer = p_imageProcessorInput
         CreateIconImagesJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
     return 0
@@ -108,7 +108,7 @@ function CreateIconImagesJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_process_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -135,27 +135,27 @@ end
 function CreateIconImagesJPanel_1__m_run_0(this: integer): integer
                 local l_logUtil: integer = LogUtil__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     local l_imageUtil: integer = ImageUtil__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     local l_stringMaker: integer = StringMaker__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     local l_imageProcessorInput: integer = jm_getImageProcessorInput_0(CreateIconImagesJPanel_1__uget_jouter(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     local l_files: integer = jm_getFiles_0(l_imageProcessorInput)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     local l_iconWidthList: integer = BasicArrayListD__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     local l_iconHeightList: integer = BasicArrayListD__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     jm_add_1__hI(l_iconWidthList, 864)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     jm_add_1__hI(l_iconHeightList, 864)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     local l_ANDROID: integer = jr_str("android-icon-")
                     local l_IOS: integer = jr_str("ios-icon-")
                     local l_size: integer = jm_size_0(l_iconWidthList)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     local l_width: integer = 0
                     local l_height: integer = 0
                     do
@@ -217,11 +217,11 @@ function CreateIconImagesJPanel_1__m_run_0(this: integer): integer
                         ::jcl_N73960::
                         end
                     end
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73421 end
                     jm_repaint_0(jm_getParent_0(CreateIconImagesJPanel_1__uget_jouter(this)))
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N73421 end
                 end
+                ::jtr_N73421::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0
@@ -249,9 +249,9 @@ function CreateIconImagesJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CreateIconImagesJPanel_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function CreateIconImagesJPanel_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU(this, l_evt)
+                CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

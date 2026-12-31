@@ -43,7 +43,7 @@ function CommonGameInitialization__new_2(p_resourceInitializationArray: integer,
     if jexc ~= 0 then return 0 end
     return this
 end
-function CommonGameInitialization__m_init_3__pOOI(this: integer, p_abeClientInformation: integer, p_commandListener: integer, p_level: integer): integer
+function CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this: integer, p_abeClientInformation: integer, p_commandListener: integer, p_level: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_commandListener: integer = p_commandListener
     local l_level: integer = p_level

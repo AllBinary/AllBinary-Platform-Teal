@@ -40,7 +40,7 @@ function ToDomHelper__new_0(): integer
 end
 function ToDomHelper__s_convertNull_1__pS(p_value: integer): integer
     ToDomHelper__clinit()
-    local l_value: integer = p_value
+    local l_value: integer = p_value p_value = 0
         if jt(jb(l_value == 0)) then
             l_value = jgetf_NULL_STRING(StringUtil__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end

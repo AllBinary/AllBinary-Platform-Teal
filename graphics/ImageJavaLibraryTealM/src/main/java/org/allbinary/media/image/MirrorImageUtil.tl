@@ -59,8 +59,8 @@ function MirrorImageUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MirrorImageUtil__m_getImage_3__pOZZ(this: integer, p_bufferedImage: integer, p_verticle: integer, p_horizontal: integer): integer
-    local l_bufferedImage: integer = p_bufferedImage
+function MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean(this: integer, p_bufferedImage: integer, p_verticle: integer, p_horizontal: integer): integer
+    local l_bufferedImage: integer = p_bufferedImage p_bufferedImage = 0
     local l_verticle: integer = p_verticle
     local l_horizontal: integer = p_horizontal
         jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_str("Starting"), this, jr_str("getImage"))
@@ -96,7 +96,7 @@ function MirrorImageUtil__m_getImage_3__pOZZ(this: integer, p_bufferedImage: int
         do return l_newBufferedImage end
     return 0
 end
-function MirrorImageUtil__m_getImages_3__pOZZ(this: integer, p_bufferedImage: integer, p_verticle: integer, p_horizontal: integer): integer
+function MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean(this: integer, p_bufferedImage: integer, p_verticle: integer, p_horizontal: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_verticle: integer = p_verticle
     local l_horizontal: integer = p_horizontal

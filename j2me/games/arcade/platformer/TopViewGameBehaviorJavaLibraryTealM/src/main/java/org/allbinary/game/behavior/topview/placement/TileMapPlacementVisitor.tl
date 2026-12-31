@@ -37,7 +37,7 @@ function TileMapPlacementVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TileMapPlacementVisitor__m_visit_2__pOA(this: integer, p_lastMap: integer, p_mapData: integer): integer
+function TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this: integer, p_lastMap: integer, p_mapData: integer): integer
     local l_lastMap: integer = p_lastMap
     local l_mapData: integer = p_mapData
     return 0

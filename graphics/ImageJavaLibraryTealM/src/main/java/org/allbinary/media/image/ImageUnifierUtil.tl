@@ -67,7 +67,7 @@ function ImageUnifierUtil__m_getDefaultConfiguration_0(this: integer): integer
         do return jm_getDefaultConfiguration_0(l_gd) end
     return 0
 end
-function ImageUnifierUtil__m_getImage_2__pAO(this: integer, p_bufferedImageArray: integer, p_imageUnifierProperties: integer): integer
+function ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties(this: integer, p_bufferedImageArray: integer, p_imageUnifierProperties: integer): integer
     local l_bufferedImageArray: integer = p_bufferedImageArray
     local l_imageUnifierProperties: integer = p_imageUnifierProperties
         local l_newBufferedImage: integer = jm_create_2__hII(ImageUnifierUtil__uget_imageUtil(this), jm_getWidth_0(l_imageUnifierProperties), jm_getHeight_0(l_imageUnifierProperties))

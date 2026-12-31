@@ -52,21 +52,21 @@ function InventoryRequestHelper__new_2(p_propertiesHashMap: integer, p_pageConte
     return this
 end
 function InventoryRequestHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_dataMappingInterface: integer = jm_getItemInterface_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72055 end
             local l_values: integer = jm_toVector_0(l_dataMappingInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72055 end
             jm_insert_1__hO__xBasicArrayList(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72055 end
             local l_success: integer = jr_str("Successfully Added Product")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72055 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N72055 end do return jreturn end end
         end
+        ::jtr_N72055::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -81,34 +81,34 @@ function InventoryRequestHelper__m_insert_0(this: integer): integer
     return 0
 end
 function InventoryRequestHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             local l_dataMappingInterface: integer = jm_getItemInterface_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             local l_id: integer = jm_getKey_0(l_dataMappingInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             jm_deleteWhere_2__hSS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jgetf_ID(InventoryRequestHelper__uget_basicItemData(this)), l_id)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             jm_append_1__hS(l_stringBuffer, jr_str("Successfully Removed the item with "))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             jm_append_1__hS(l_stringBuffer, jgetf_ID(InventoryRequestHelper__uget_basicItemData(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             jm_append_1__hS(l_stringBuffer, jr_str("="))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             jm_append_1__hS(l_stringBuffer, l_id)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             jm_append_1__hS(l_stringBuffer, jr_str(" from to the Inventory table"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             local l_success: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72589 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(this), l_success, this, jgetf_DO_START_TAG(InventoryRequestHelper__uget_tagStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72589 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N72589 end do return jreturn end end
         end
+        ::jtr_N72589::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -123,19 +123,19 @@ function InventoryRequestHelper__m_delete_0(this: integer): integer
     return 0
 end
 function InventoryRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             jm_delete_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73366 end
             jm_insert_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73366 end
             local l_success: integer = jr_str("Item Successfully Updated")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(this), l_success, this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73366 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N73366 end do return jreturn end end
         end
+        ::jtr_N73366::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

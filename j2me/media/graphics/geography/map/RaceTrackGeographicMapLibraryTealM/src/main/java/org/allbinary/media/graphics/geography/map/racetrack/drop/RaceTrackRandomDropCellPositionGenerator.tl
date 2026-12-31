@@ -65,7 +65,7 @@ function RaceTrackRandomDropCellPositionGenerator__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
+function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
     local l_geographicMapInterface: integer = p_geographicMapInterface
         RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, l_allBinaryGameLayerManager, l_geographicMapInterface)
@@ -78,7 +78,7 @@ function RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this: integer, p_allBinaryLayerManager: integer, p_index: integer): integer
+function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this: integer, p_allBinaryLayerManager: integer, p_index: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     local l_index: integer = p_index
         local l_geographicMapCellPosition: integer = jm_get_1__hI(RaceTrackRandomDropCellPositionGenerator__uget_list(this), l_index)
@@ -103,7 +103,7 @@ function RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this: integer, 
         if jexc ~= 0 then do return 0 end end
         jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer, l_tiledLayer)
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_allBinaryLayerManager, jr_strOf(l_pickupLayer))
+        jm_append_1__hO__xRaceTrackPickupLayer(l_allBinaryLayerManager, l_pickupLayer)
         if jexc ~= 0 then do return 0 end end
     return 0
 end

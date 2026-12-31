@@ -52,7 +52,7 @@ function WebStoreAdminUser__new_1(p_userHashMap: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function WebStoreAdminUser__m_validateSession_1__pO(this: integer, p_weblisketSession: integer): integer
+function WebStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface(this: integer, p_weblisketSession: integer): integer
     local l_weblisketSession: integer = p_weblisketSession
         User__m_validateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession)
         if jexc ~= 0 then do return 0 end end
@@ -60,7 +60,7 @@ function WebStoreAdminUser__m_validateSession_1__pO(this: integer, p_weblisketSe
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WebStoreAdminUser__m_updateSession_1__pO(this: integer, p_weblisketSession: integer): integer
+function WebStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface(this: integer, p_weblisketSession: integer): integer
     local l_weblisketSession: integer = p_weblisketSession
         jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(this))
         if jexc ~= 0 then do return 0 end end

@@ -58,30 +58,30 @@ function TransformHttpRequestDocument__init_2(this: integer, p_pageContext: inte
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     TransformHttpRequestDocument__initFields(this)
-        while true do
+        do
             local l_contentType: integer = jm_get_1__hO__xHttpServletRequest(AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72023 end
             TransformHttpRequestDocument__uset_document(this, DomDocumentHelper__s_create_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72023 end
             local l_contentTypeNode: integer = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), l_contentType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72023 end
             local l_languageTypeNode: integer = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), TransformHttpRequestDocument__uget_language(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72023 end
             local l_localTypeNode: integer = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), TransformHttpRequestDocument__uget_local(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72023 end
             TransformHttpRequestDocument__uset_baseNode(this, l_localTypeNode)
             jm_appendChild_1__hO__xNode(l_languageTypeNode, l_localTypeNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72023 end
             jm_appendChild_1__hO__xNode(l_contentTypeNode, l_languageTypeNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72023 end
             jm_appendChild_1__hO__xNode(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72023 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hOOS(TransformHttpRequestDocument__uget_logUtil(this), jm_log_0(this), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72023 end
             end
-            break
         end
+        ::jtr_N72023::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -107,26 +107,26 @@ function TransformHttpRequestDocument__init_1(this: integer, p_searchRequest: in
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     TransformHttpRequestDocument__initFields(this)
-        while true do
+        do
             local l_contentType: integer = jm_getContentType_0(l_searchRequest)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72818 end
             TransformHttpRequestDocument__uset_document(this, DomDocumentHelper__s_create_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72818 end
             local l_contentTypeNode: integer = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), l_contentType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72818 end
             local l_languageTypeNode: integer = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), TransformHttpRequestDocument__uget_language(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72818 end
             local l_localTypeNode: integer = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), TransformHttpRequestDocument__uget_local(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72818 end
             TransformHttpRequestDocument__uset_baseNode(this, l_localTypeNode)
             jm_appendChild_1__hO__xNode(l_languageTypeNode, l_localTypeNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72818 end
             jm_appendChild_1__hO__xNode(l_contentTypeNode, l_languageTypeNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72818 end
             jm_appendChild_1__hO__xNode(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72818 end
         end
+        ::jtr_N72818::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

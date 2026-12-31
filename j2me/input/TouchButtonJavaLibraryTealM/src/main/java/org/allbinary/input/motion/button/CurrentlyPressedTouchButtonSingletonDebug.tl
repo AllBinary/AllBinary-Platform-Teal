@@ -72,7 +72,7 @@ function CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0(): integer
         do return CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC() end
     return 0
 end
-function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO(this: integer, p_append: integer, p_touchButtonInput: integer): integer
+function CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput(this: integer, p_append: integer, p_touchButtonInput: integer): integer
     local l_append: integer = p_append
     local l_touchButtonInput: integer = p_touchButtonInput
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -111,31 +111,31 @@ function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0(this:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO(this: integer, p_touchButtonInput: integer): integer
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput(this: integer, p_touchButtonInput: integer): integer
     local l_touchButtonInput: integer = p_touchButtonInput
         jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this), l_touchButtonInput)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO(this: integer, p_touchButtonInput: integer): integer
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput(this: integer, p_touchButtonInput: integer): integer
     local l_touchButtonInput: integer = p_touchButtonInput
         jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this), l_touchButtonInput)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO(this: integer, p_touchButtonInput: integer): integer
+function CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput(this: integer, p_touchButtonInput: integer): integer
     local l_touchButtonInput: integer = p_touchButtonInput
         jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this), l_touchButtonInput)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO(this: integer, p_touchButtonInput: integer): integer
+function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput(this: integer, p_touchButtonInput: integer): integer
     local l_touchButtonInput: integer = p_touchButtonInput
         jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this), l_touchButtonInput)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO(this: integer, p_touchButtonInput: integer): integer
+function CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput(this: integer, p_touchButtonInput: integer): integer
     local l_touchButtonInput: integer = p_touchButtonInput
         jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this, CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this), l_touchButtonInput)
         if jexc ~= 0 then do return 0 end end
@@ -152,7 +152,7 @@ function CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI(this: integ
         do return l_touchButtonInput end
     return 0
 end
-function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this: integer, p_touchButtonInput: integer): integer
+function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput(this: integer, p_touchButtonInput: integer): integer
     local l_touchButtonInput: integer = p_touchButtonInput
         local l_isRemoved: integer = CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this, l_touchButtonInput)
         if jexc ~= 0 then do return 0 end end
@@ -163,7 +163,7 @@ function CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO(this: integer
         do return l_isRemoved end
     return 0
 end
-function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO(this: integer, p_touchButtonInput: integer): integer
+function CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput(this: integer, p_touchButtonInput: integer): integer
     local l_touchButtonInput: integer = p_touchButtonInput
         CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this, l_touchButtonInput)
         if jexc ~= 0 then do return 0 end end

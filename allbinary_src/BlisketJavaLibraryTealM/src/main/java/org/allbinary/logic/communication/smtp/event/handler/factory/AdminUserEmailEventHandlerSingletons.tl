@@ -65,7 +65,7 @@ function AdminUserEmailEventHandlerSingletons__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO(this: integer, p_abeClientInformation: integer, p_userEmailEventNameData: integer): integer
+function AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO__xAbeClientInformationInterface_UserEmailEventNameData(this: integer, p_abeClientInformation: integer, p_userEmailEventNameData: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_userEmailEventNameData: integer = p_userEmailEventNameData
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then

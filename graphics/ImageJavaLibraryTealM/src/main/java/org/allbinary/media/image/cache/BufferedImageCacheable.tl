@@ -51,7 +51,7 @@ function BufferedImageCacheable__m_getBufferedImage_0(this: integer): integer
         do return BufferedImageCacheable__uget_bufferedImage(this) end
     return 0
 end
-function BufferedImageCacheable__m_setBufferedImage_1__pO(this: integer, p_bufferedImage: integer): integer
+function BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage(this: integer, p_bufferedImage: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
         BufferedImageCacheable__uset_bufferedImage(this, l_bufferedImage)
     return 0
@@ -59,7 +59,7 @@ end
 function BufferedImageCacheable__m_toString_0(this: integer): integer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(this)))
+        jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(this)))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" "))
         if jexc ~= 0 then do return 0 end end

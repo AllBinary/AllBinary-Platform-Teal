@@ -50,7 +50,7 @@ function Waypoint__new_2(p_ownerLayer: integer, p_sound: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Waypoint__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function Waypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -74,16 +74,16 @@ end
 function Waypoint__m_releaseCachedPaths_0(this: integer): integer
         do
             local l_columnIndex: integer = jr_alen(Waypoint__uget_paths(this))
-            local jfirst_N80662: boolean = true
+            local jfirst_N80705: boolean = true
             while true do
-                jfirst_N80662 = false
+                jfirst_N80705 = false
                 if not jt(jb((function(): integer l_columnIndex = ji(l_columnIndex - 1) return l_columnIndex end)() >= 0)) then break end
                 do
             do
                 local l_rowIndex: integer = jr_alen(Waypoint__uget_paths(this))
-                local jfirst_N80670: boolean = true
+                local jfirst_N80713: boolean = true
                 while true do
-                    jfirst_N80670 = false
+                    jfirst_N80713 = false
                     if not jt(jb((function(): integer l_rowIndex = ji(l_rowIndex - 1) return l_rowIndex end)() >= 0)) then break end
                     do
                 local l_pathsList: integer = jr_aget(jr_aget(Waypoint__uget_paths(this), l_columnIndex), l_rowIndex)
@@ -93,23 +93,23 @@ function Waypoint__m_releaseCachedPaths_0(this: integer): integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N80670::
+                ::jcl_N80713::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N80662::
+            ::jcl_N80705::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint__m_getPathsListFromCacheOnly_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function Waypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         do return jr_aget(jr_aget(Waypoint__uget_paths(this), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition)) end
     return 0
 end
-function Waypoint__m_getPathsListRunnable_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function Waypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_pathsList: integer = jr_aget(jr_aget(Waypoint__uget_paths(this), jm_getColumn_0(l_geographicMapCellPosition)), jm_getRow_0(l_geographicMapCellPosition))
         if jexc ~= 0 then do return 0 end end
@@ -122,19 +122,19 @@ function Waypoint__m_getPathsListRunnable_1__pO(this: integer, p_geographicMapCe
         do return l_pathsList end
     return 0
 end
-function Waypoint__m_getEndGeographicMapCellPosition_1__pO(this: integer, p_startGeographicMapCellPosition: integer): integer
+function Waypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: integer, p_startGeographicMapCellPosition: integer): integer
     local l_startGeographicMapCellPosition: integer = p_startGeographicMapCellPosition
         local l_endGeographicMapCellPosition: integer = jm_getRandom_1__hO(Waypoint__uget_basicArrayListUtil(this), Waypoint__uget_endList(this))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_startGeographicMapCellPosition == l_endGeographicMapCellPosition)) then
             do
                 local l_index: integer = ji(jm_size_0(Waypoint__uget_endList(this)) - 1)
-                local jfirst_N81540: boolean = true
+                local jfirst_N81583: boolean = true
                 while true do
-                    if not jfirst_N81540 then
+                    if not jfirst_N81583 then
                         l_index = ji(l_index - 1)
                     end
-                    jfirst_N81540 = false
+                    jfirst_N81583 = false
                     if not jt(jb(l_index >= 0)) then break end
                     do
                 l_endGeographicMapCellPosition = jm_get_1__hI(Waypoint__uget_endList(this), l_index)
@@ -143,7 +143,7 @@ function Waypoint__m_getEndGeographicMapCellPosition_1__pO(this: integer, p_star
                     do break end
                 end
                     end
-                ::jcl_N81540::
+                ::jcl_N81583::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -151,7 +151,7 @@ function Waypoint__m_getEndGeographicMapCellPosition_1__pO(this: integer, p_star
         do return l_endGeographicMapCellPosition end
     return 0
 end
-function Waypoint__m_createPaths_1__pO(this: integer, p_startGeographicMapCellPosition: integer): integer
+function Waypoint__m_createPaths_1__pO__xGeographicMapCellPosition(this: integer, p_startGeographicMapCellPosition: integer): integer
     local l_startGeographicMapCellPosition: integer = p_startGeographicMapCellPosition
         if jt(jb(jm_size_0(Waypoint__uget_endList(this)) == 0)) then
             do return jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this)) end
@@ -185,7 +185,7 @@ function Waypoint__m_createPaths_1__pO(this: integer, p_startGeographicMapCellPo
         if jexc ~= 0 then do return 0 end end
         jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_endGeographicMapCellPosition)), jm_getColumn_0(l_endGeographicMapCellPosition), jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory))
         if jexc ~= 0 then do return 0 end end
-        local l_pathFindingInfo: integer = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
+        local l_pathFindingInfo: integer = jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
         if jexc ~= 0 then do return 0 end end
         local l_list: integer = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
         if jexc ~= 0 then do return 0 end end
@@ -196,13 +196,13 @@ function Waypoint__m_createPaths_1__pO(this: integer, p_startGeographicMapCellPo
         do return l_list end
     return 0
 end
-function Waypoint__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function Waypoint__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint__m_onBuildingEvent_1__pO(this: integer, p_event: integer): integer
+function Waypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(this: integer, p_event: integer): integer
     local l_event: integer = p_event
         jm_clearPaths_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -211,27 +211,27 @@ end
 function Waypoint__m_clearPaths_0(this: integer): integer
         do
             local l_columnIndex: integer = jr_alen(Waypoint__uget_paths(this))
-            local jfirst_N83161: boolean = true
+            local jfirst_N83204: boolean = true
             while true do
-                jfirst_N83161 = false
+                jfirst_N83204 = false
                 if not jt(jb((function(): integer l_columnIndex = ji(l_columnIndex - 1) return l_columnIndex end)() >= 0)) then break end
                 do
             do
                 local l_rowIndex: integer = jr_alen(Waypoint__uget_paths(this))
-                local jfirst_N83169: boolean = true
+                local jfirst_N83212: boolean = true
                 while true do
-                    jfirst_N83169 = false
+                    jfirst_N83212 = false
                     if not jt(jb((function(): integer l_rowIndex = ji(l_rowIndex - 1) return l_rowIndex end)() >= 0)) then break end
                     do
                 jr_aset(jr_aget(Waypoint__uget_paths(this), l_columnIndex), l_rowIndex, jm_getImmutableInstance_0(Waypoint__uget_basicArrayListUtil(this)))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N83169::
+                ::jcl_N83212::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N83161::
+            ::jcl_N83204::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -244,7 +244,7 @@ function Waypoint__m_reset_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint__m_visit_1__pO(this: integer, p_unitLayer: integer): integer
+function Waypoint__m_visit_1__pO__xPathFindingLayerInterface(this: integer, p_unitLayer: integer): integer
     local l_unitLayer: integer = p_unitLayer
         if jt(jb(jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) ~= jr_aget(jm_getGroupInterface_0(Waypoint__uget_ownerLayer(this)), 0))) then
             do return 0 end
@@ -269,7 +269,7 @@ function Waypoint__m_visit_1__pO(this: integer, p_unitLayer: integer): integer
                     do break end
                 end
                 end
-                ::jcl_N83681::
+                ::jcl_N83724::
             end
             if jexc ~= 0 then do return 0 end end
         end

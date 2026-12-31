@@ -57,7 +57,7 @@ function AllBinarySpriteRotationAnimation__m_previousRotation_0(this: integer): 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this: integer, p_direction: integer): integer
+function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: integer, p_direction: integer): integer
     local l_direction: integer = p_direction
         local l_angle: integer = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction)
         if jexc ~= 0 then do return 0 end end
@@ -65,7 +65,7 @@ function AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(this: integer, p_angle: integer): integer
+function AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: integer, p_angle: integer): integer
     local l_angle: integer = p_angle
         jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle)
         if jexc ~= 0 then do return 0 end end
@@ -79,7 +79,7 @@ function AllBinarySpriteRotationAnimation__m_setFrame_1__pI(this: integer, p_ind
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO(this: integer, p_angle: integer): integer
+function AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: integer, p_angle: integer): integer
     local l_angle: integer = p_angle
         jm_adjustFrame_1__hI(this, jm_getValue_0(l_angle))
         if jexc ~= 0 then do return 0 end end

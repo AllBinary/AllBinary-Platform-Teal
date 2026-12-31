@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.util.cache
 -- jclass BaseCircularPool extends Object
--- jfield BaseCircularPool circularIndexUtil OBJECT_ARRAY
+-- jfield BaseCircularPool lockObject circularIndexUtil OBJECT_ARRAY
 global BaseCircularPool__sinit: integer = 0
 function BaseCircularPool__clinit(): integer
     if BaseCircularPool__sinit ~= 0 then return 0 end
@@ -24,6 +24,8 @@ function BaseCircularPool__clinit(): integer
     return 0
 end
 function BaseCircularPool__initFields(this: integer): integer
+    BaseCircularPool__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     BaseCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL())
     if jexc ~= 0 then return 0 end
     BaseCircularPool__uset_OBJECT_ARRAY(this, jgetf_NULL_OBJECT_ARRAY(NullUtil__s_getInstance_0()))
@@ -43,14 +45,16 @@ function BaseCircularPool__new_0(): integer
     return this
 end
 function BaseCircularPool__m_getNextInstance_0(this: integer): integer
-        local l_anyType: integer = jr_aget(BaseCircularPool__uget_OBJECT_ARRAY(this), jm_getIndex_0(BaseCircularPool__uget_circularIndexUtil(this)))
-        if jexc ~= 0 then do return 0 end end
-        jm_next_0(BaseCircularPool__uget_circularIndexUtil(this))
-        if jexc ~= 0 then do return 0 end end
-        do return l_anyType end
+        do
+            local l_anyType: integer = jr_aget(BaseCircularPool__uget_OBJECT_ARRAY(this), jm_getIndex_0(BaseCircularPool__uget_circularIndexUtil(this)))
+            if jexc ~= 0 then do return 0 end end
+            jm_next_0(BaseCircularPool__uget_circularIndexUtil(this))
+            if jexc ~= 0 then do return 0 end end
+            do return l_anyType end
+        end
     return 0
 end
-function BaseCircularPool__m_init_1__pO(this: integer, p_allBinaryObjectFactoryInterface: integer): integer
+function BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(this: integer, p_allBinaryObjectFactoryInterface: integer): integer
     local l_allBinaryObjectFactoryInterface: integer = p_allBinaryObjectFactoryInterface
         jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0)
         if jexc ~= 0 then do return 0 end end
@@ -58,18 +62,18 @@ function BaseCircularPool__m_init_1__pO(this: integer, p_allBinaryObjectFactoryI
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N66710: boolean = true
+            local jfirst_N66779: boolean = true
             while true do
-                if not jfirst_N66710 then
+                if not jfirst_N66779 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N66710 = false
+                jfirst_N66779 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(BaseCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryObjectFactoryInterface))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N66710::
+            ::jcl_N66779::
             end
         end
         if jexc ~= 0 then do return 0 end end

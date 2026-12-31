@@ -63,15 +63,15 @@ function HealthBarThreedAnimation__m_updateColor_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = l_size
-            local jfirst_N73483: boolean = true
+            local jfirst_N73532: boolean = true
             while true do
-                jfirst_N73483 = false
+                jfirst_N73532 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_set_2__hIU(l_colorBufferList, l_index, HealthBarThreedAnimation__uget_basicColor(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73483::
+            ::jcl_N73532::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -93,33 +93,33 @@ function HealthBarThreedAnimation__m_updateSize_0(this: integer): integer
         local l_index: integer = 0
         do
             l_row = 0
-            local jfirst_N74046: boolean = true
+            local jfirst_N74095: boolean = true
             while true do
-                if not jfirst_N74046 then
+                if not jfirst_N74095 then
                     l_row = ji(l_row + 1)
                 end
-                jfirst_N74046 = false
+                jfirst_N74095 = false
                 if not jt(jb(l_row <= l_segsH)) then break end
                 do
             do
                 l_col = 0
-                local jfirst_N74054: boolean = true
+                local jfirst_N74103: boolean = true
                 while true do
-                    if not jfirst_N74054 then
+                    if not jfirst_N74103 then
                         l_col = ji(l_col + 1)
                     end
-                    jfirst_N74054 = false
+                    jfirst_N74103 = false
                     if not jt(jb(l_col <= l_segsW)) then break end
                     do
                 jm_set_4__hIDDD(l_number3dBufferList, (function(): integer local jold: integer = l_index l_index = ji(jold + 1) return jold end)(), jd2f(jd(jf(jd2f(jd(jf(jd2f(jl2d(l_col))) * jf(l_w)))) - jf(l_width5))), jd2f(jd(jf(jd2f(jd(jf(jd2f(jl2d(l_row))) * jf(l_h)))) - jf(l_height5))), jd(0.0))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N74054::
+                ::jcl_N74103::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74046::
+            ::jcl_N74095::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -135,7 +135,7 @@ function HealthBarThreedAnimation__m_onHealthChange_1__pI(this: integer, p_newX2
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

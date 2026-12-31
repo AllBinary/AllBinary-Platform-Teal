@@ -41,17 +41,17 @@ function GLHolder__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GLHolder__m_runOnSurfaceCreated_1__pO(this: integer, p_renderer: integer): integer
+function GLHolder__m_runOnSurfaceCreated_1__pO__xAny(this: integer, p_renderer: integer): integer
     local l_renderer: integer = p_renderer
     return 0
 end
-function GLHolder__m_runOnSurfaceChanged_3__pOII(this: integer, p_renderer: integer, p_width: integer, p_height: integer): integer
+function GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int(this: integer, p_renderer: integer, p_width: integer, p_height: integer): integer
     local l_renderer: integer = p_renderer
     local l_width: integer = p_width
     local l_height: integer = p_height
     return 0
 end
-function GLHolder__m_run_1__pO(this: integer, p_renderer: integer): integer
+function GLHolder__m_run_1__pO__xAny(this: integer, p_renderer: integer): integer
     local l_renderer: integer = p_renderer
     return 0
 end

@@ -49,7 +49,7 @@ function MultiSelectPaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MultiSelectPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -61,7 +61,7 @@ function MultiSelectPaintable__m_updateMeasurement_1__pO(this: integer, p_graphi
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MultiSelectPaintable__m_update_1__pO(this: integer, p_list: integer): integer
+function MultiSelectPaintable__m_update_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         jm_clear_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -71,12 +71,12 @@ function MultiSelectPaintable__m_update_1__pO(this: integer, p_list: integer): i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)
-            local jfirst_N77804: boolean = true
+            local jfirst_N77913: boolean = true
             while true do
-                if not jfirst_N77804 then
+                if not jfirst_N77913 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N77804 = false
+                jfirst_N77913 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_rtsLayer: integer = jm_get_1__hI(l_list, l_index)
@@ -86,7 +86,7 @@ function MultiSelectPaintable__m_update_1__pO(this: integer, p_list: integer): i
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N77804::
+            ::jcl_N77913::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -96,12 +96,12 @@ function MultiSelectPaintable__m_update_1__pO(this: integer, p_list: integer): i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1)
-            local jfirst_N78161: boolean = true
+            local jfirst_N78270: boolean = true
             while true do
-                if not jfirst_N78161 then
+                if not jfirst_N78270 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N78161 = false
+                jfirst_N78270 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_rootName: integer = jm_get_1__hI(MultiSelectPaintable__uget_rootNameList(this), l_index)
@@ -113,7 +113,7 @@ function MultiSelectPaintable__m_update_1__pO(this: integer, p_list: integer): i
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N78161::
+            ::jcl_N78270::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -126,7 +126,7 @@ function MultiSelectPaintable__m_clear_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MultiSelectPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function MultiSelectPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_setColor_1__hI(l_graphics, MultiSelectPaintable__uget_backgroundColor(this))
         if jexc ~= 0 then do return 0 end end

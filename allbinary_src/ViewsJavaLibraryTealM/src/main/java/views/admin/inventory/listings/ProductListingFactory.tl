@@ -43,10 +43,10 @@ function ProductListingFactory__s_getInstance_1__pO(p_searchRequest: integer): i
     local l_searchRequest: integer = p_searchRequest
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
-            do return ProductListing__new_1(l_searchRequest) end
-            break
+        do
+            do local jreturn: integer = ProductListing__new_1(l_searchRequest) if jexc ~= 0 then goto jtr_N70624 end do return jreturn end end
         end
+        ::jtr_N70624::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -86,7 +86,7 @@ function PersistentInputMapping__m_getDefault_0(this: integer): integer
         do return InputToGameKeyMapping__s_getNullInstance_0() end
     return 0
 end
-function PersistentInputMapping__m_setDefault_1__pO(this: integer, p_abeClientInformation: integer): integer
+function PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         jm_removeAll_0(jm_getInputMapping_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -96,7 +96,7 @@ function PersistentInputMapping__m_setDefault_1__pO(this: integer, p_abeClientIn
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PersistentInputMapping__m_update_1__pO(this: integer, p_abeClientInformation: integer): integer
+function PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
         if jexc ~= 0 then do return 0 end end
@@ -104,7 +104,7 @@ function PersistentInputMapping__m_update_1__pO(this: integer, p_abeClientInform
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PersistentInputMapping__m_save_1__pO(this: integer, p_abeClientInformation: integer): integer
+function PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
         if jexc ~= 0 then do return 0 end end
@@ -116,15 +116,15 @@ function PersistentInputMapping__m_save_1__pO(this: integer, p_abeClientInformat
         end
     return 0
 end
-function PersistentInputMapping__m_init_1__pO(this: integer, p_abeClientInformation: integer): integer
+function PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             jm_loadAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71575 end
         end
+        ::jtr_N71575::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -149,12 +149,12 @@ function PersistentInputMapping__m_init_1__pO(this: integer, p_abeClientInformat
         local l_gameActionInput: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N72051: boolean = true
+            local jfirst_N72094: boolean = true
             while true do
-                if not jfirst_N72051 then
+                if not jfirst_N72094 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72051 = false
+                jfirst_N72094 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_hashtable = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -171,11 +171,11 @@ function PersistentInputMapping__m_init_1__pO(this: integer, p_abeClientInformat
                 jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this), l_gameActionInput, l_mappedToInput)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N72172::
+                ::jcl_N72215::
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72051::
+            ::jcl_N72094::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -193,7 +193,7 @@ function PersistentInputMapping__m_init_1__pO(this: integer, p_abeClientInformat
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(this: integer, p_inputMappingEventListenerInterface: integer): integer
+function PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface(this: integer, p_inputMappingEventListenerInterface: integer): integer
     local l_inputMappingEventListenerInterface: integer = p_inputMappingEventListenerInterface
         PersistentInputMapping__uset_inputMappingEventListenerInterface(this, l_inputMappingEventListenerInterface)
     return 0
@@ -206,13 +206,13 @@ function PersistentInputMapping__m_getInputMapping_0(this: integer): integer
         do return PersistentInputMapping__uget_inputMapping(this) end
     return 0
 end
-function PersistentInputMapping__m_isDelete_1__pO(this: integer, p_input: integer): integer
+function PersistentInputMapping__m_isDelete_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PersistentInputMapping__m_isSystemInput_1__pO(this: integer, p_input: integer): integer
+function PersistentInputMapping__m_isSystemInput_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end

@@ -82,7 +82,7 @@ function BaseImageAnimationFactory__m_getSequenceArray_0(this: integer): integer
         do return BaseImageAnimationFactory__uget_sequenceArray(this) end
     return 0
 end
-function BaseImageAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
         BaseImageAnimationFactory__uset_scaleProperties(this, l_scaleProperties)
         if jt(jgetf_shouldScale(BaseImageAnimationFactory__uget_scaleProperties(this))) then

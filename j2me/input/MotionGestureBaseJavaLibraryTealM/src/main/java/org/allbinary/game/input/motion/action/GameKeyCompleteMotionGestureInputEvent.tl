@@ -60,13 +60,13 @@ function GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0(this: integer):
     return 0
 end
 function GameKeyCompleteMotionGestureInputEvent__m_update_0(this: integer): integer
-        while true do
+        do
             jm_setGameKey_1__hU(this, jm_getInstance_1__hI(GameKeyCompleteMotionGestureInputEvent__uget_inputToGameKeyMapping(this), jm_getId_0(jm_getMotionGestureInput_0(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68477 end
             jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEventFactory(this), this, jm_getGameKey_0(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68477 end
         end
+        ::jtr_N68477::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -78,7 +78,7 @@ function GameKeyCompleteMotionGestureInputEvent__m_update_0(this: integer): inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
         GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent)
     return 0
@@ -87,7 +87,7 @@ function GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(this: integ
         do return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this) end
     return 0
 end
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this: integer, p_gameKey: integer): integer
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(this: integer, p_gameKey: integer): integer
     local l_gameKey: integer = p_gameKey
         GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey)
     return 0

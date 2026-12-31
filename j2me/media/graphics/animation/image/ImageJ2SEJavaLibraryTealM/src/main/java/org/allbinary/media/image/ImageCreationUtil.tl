@@ -57,7 +57,7 @@ end
 function ImageCreationUtil__m_createImageWH_2__pII(this: integer, p_width: integer, p_height: integer): integer
     local l_width: integer = p_width
     local l_height: integer = p_height
-        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(jr_classNameOf(this)), l_width, l_height)
+        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(Object__m_getClass_0(this)), l_width, l_height)
         if jexc ~= 0 then do return 0 end end
         do return l_image end
     return 0
@@ -67,7 +67,7 @@ function ImageCreationUtil__m_createImage_4__pIIDD(this: integer, p_width: integ
     local l_height: integer = p_height
     local l_maxScaleX: integer = p_maxScaleX
     local l_maxScaleY: integer = p_maxScaleY
-        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(jr_classNameOf(this)), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX))))) + 1), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY))))) + 1))
+        local l_image: integer = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_strOf(Object__m_getClass_0(this)), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX))))) + 1), ji(jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY))))) + 1))
         if jexc ~= 0 then do return 0 end end
         do return l_image end
     return 0

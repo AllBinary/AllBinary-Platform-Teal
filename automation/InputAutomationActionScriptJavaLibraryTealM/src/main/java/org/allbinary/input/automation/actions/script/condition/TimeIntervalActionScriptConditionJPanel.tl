@@ -69,7 +69,7 @@ function TimeIntervalActionScriptConditionJPanel__m_getTimeIntervalJTextField_0(
         do return TimeIntervalActionScriptConditionJPanel__uget_timeIntervalJTextField(this) end
     return 0
 end
-function TimeIntervalActionScriptConditionJPanel__m_setTimeIntervalJTextField_1__pO(this: integer, p_timeIntervalJTextField: integer): integer
+function TimeIntervalActionScriptConditionJPanel__m_setTimeIntervalJTextField_1__pO__xJTextField(this: integer, p_timeIntervalJTextField: integer): integer
     local l_timeIntervalJTextField: integer = p_timeIntervalJTextField
         TimeIntervalActionScriptConditionJPanel__uset_timeIntervalJTextField(this, l_timeIntervalJTextField)
     return 0
@@ -78,7 +78,7 @@ function TimeIntervalActionScriptConditionJPanel__m_getTimeIntervalActionJDialog
         do return TimeIntervalActionScriptConditionJPanel__uget_timeIntervalActionJDialog(this) end
     return 0
 end
-function TimeIntervalActionScriptConditionJPanel__m_setTimeIntervalActionJDialog_1__pO(this: integer, p_timeIntervalActionJDialog: integer): integer
+function TimeIntervalActionScriptConditionJPanel__m_setTimeIntervalActionJDialog_1__pO__xJDialog(this: integer, p_timeIntervalActionJDialog: integer): integer
     local l_timeIntervalActionJDialog: integer = p_timeIntervalActionJDialog
         TimeIntervalActionScriptConditionJPanel__uset_timeIntervalActionJDialog(this, l_timeIntervalActionJDialog)
     return 0
@@ -134,7 +134,7 @@ function TimeIntervalActionScriptConditionJPanel__m_initComponents_0(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TimeIntervalActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function TimeIntervalActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_update_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -142,7 +142,7 @@ function TimeIntervalActionScriptConditionJPanel__m_okJButtonActionPerformed_1__
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TimeIntervalActionScriptConditionJPanel__m_timeIntervalActionJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function TimeIntervalActionScriptConditionJPanel__m_timeIntervalActionJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setVisible_1__hZ(jm_getTimeIntervalActionJDialog_0(this), 1)
         if jexc ~= 0 then do return 0 end end
@@ -166,9 +166,9 @@ function TimeIntervalActionScriptConditionJPanel_1__new_1(p_jouter: integer): in
     if jexc ~= 0 then return 0 end
     return this
 end
-function TimeIntervalActionScriptConditionJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function TimeIntervalActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                TimeIntervalActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU(this, l_evt)
+                TimeIntervalActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -190,9 +190,9 @@ function TimeIntervalActionScriptConditionJPanel_2__new_1(p_jouter: integer): in
     if jexc ~= 0 then return 0 end
     return this
 end
-function TimeIntervalActionScriptConditionJPanel_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function TimeIntervalActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                TimeIntervalActionScriptConditionJPanel_2__u_timeIntervalActionJButtonActionPerformed_1__hU(this, l_evt)
+                TimeIntervalActionScriptConditionJPanel_2__u_timeIntervalActionJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

@@ -67,7 +67,7 @@ function AbeLicenseInterfaceFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO(this: integer, p_abeClientInformation: integer): integer
+function AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         if jt(AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(this)) then
             do return jm_get_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation) end
@@ -76,24 +76,24 @@ function AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO(this: integer, p
         end
     return 0
 end
-function AbeLicenseInterfaceFactory__m_get_1__pO(this: integer, p_abeClientInformation: integer): integer
+function AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
-        while true do
+        do
             jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_str("Getting Keys"), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69331 end
             AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, AbeNoLicense__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69331 end
             local l_licenseClient: integer = AbeLicenseClient__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69331 end
             AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this, jm_get_1__hO__xAbeClientInformationInterface(l_licenseClient, l_abeClientInformation))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69331 end
             if jt(jb(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) ~= 0)) then
                 jm_putF_3__hSOS(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_concat(jr_str("Default Key: "), jm_getKey_1__hS(AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this), jgetf_KEY(AbeClientInformationData__s_getInstance_0()))), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69331 end
             end
-            do return AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) end
-            break
+            do local jreturn: integer = AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this) if jexc ~= 0 then goto jtr_N69331 end do return jreturn end end
         end
+        ::jtr_N69331::
         if jexc ~= 0 and (jr_catch(jcid_IOException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -106,7 +106,7 @@ function AbeLicenseInterfaceFactory__m_get_1__pO(this: integer, p_abeClientInfor
             jexc = 0
             jm_put_4__hSOSU(AbeLicenseInterfaceFactory__uget_logUtil(this), jr_str("Licensing Failure"), this, jgetf_GET(AbeLicenseInterfaceFactory__uget_commonStrings(this)), l_e)
             if jexc ~= 0 then do return 0 end end
-            jthrow(LicensingException__new_1(jr_concat(jr_str("Unknown License Failure: "), jr_strOf(jr_classNameOf(this)))))
+            jthrow(LicensingException__new_1(jr_concat(jr_str("Unknown License Failure: "), jr_strOf(Object__m_getClass_0(this)))))
             if jexc ~= 0 then do return 0 end end
         end
         if jexc ~= 0 then do return 0 end end

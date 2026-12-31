@@ -42,7 +42,7 @@ function HighScoresHelper2__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoresHelper2__m_setSelectedHighScores_1__pO(this: integer, p_selectedHighScores: integer): integer
+function HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores(this: integer, p_selectedHighScores: integer): integer
     local l_selectedHighScores: integer = p_selectedHighScores
         HighScoresHelper2__uset_selectedHighScores(this, l_selectedHighScores)
     return 0
@@ -51,9 +51,9 @@ function HighScoresHelper2__m_getSelectedHighScores_0(this: integer): integer
         do return HighScoresHelper2__uget_selectedHighScores(this) end
     return 0
 end
-function HighScoresHelper2__m_setHighScoresArray_1__pA(this: integer, p_highScoresArrayP: integer): integer
+function HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA(this: integer, p_highScoresArrayP: integer): integer
     local l_highScoresArrayP: integer = p_highScoresArrayP
-        HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
+        HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP)
         if jexc ~= 0 then do return 0 end end
         jm_setSize_1__hI(HighScoresHelper2__uget_circularIndexUtil(this), jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)))
         if jexc ~= 0 then do return 0 end end
@@ -63,7 +63,7 @@ function HighScoresHelper2__m_setHighScoresArray_1__pA(this: integer, p_highScor
 end
 function HighScoresHelper2__m_selectHighScores_0(this: integer): integer
         if jt(jb(jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0)) then
-            jm_setSelectedHighScores_1__hU(this, NullHighScoresSingletonFactory__s_getInstance_0())
+            jm_setSelectedHighScores_1__hU__xHighScores(this, NullHighScoresSingletonFactory__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             do return 0 end
         end

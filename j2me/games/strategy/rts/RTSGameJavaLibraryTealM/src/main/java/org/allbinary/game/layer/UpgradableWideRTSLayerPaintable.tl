@@ -42,7 +42,7 @@ function UpgradableWideRTSLayerPaintable__new_1(p_upgradableRTSLayerHudPaintable
     if jexc ~= 0 then return 0 end
     return this
 end
-function UpgradableWideRTSLayerPaintable__m_update_1__pO(this: integer, p_rtsLayer: integer): integer
+function UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this, l_rtsLayer)
         if jexc ~= 0 then do return 0 end end
@@ -50,7 +50,7 @@ function UpgradableWideRTSLayerPaintable__m_update_1__pO(this: integer, p_rtsLay
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UpgradableWideRTSLayerPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_drawString_4__hOIII(l_graphics, jm_getCost_0(this), jgetf_textX(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), jgetf_costY(UpgradableWideRTSLayerPaintable__uget_upgradableRTSLayerHudPaintable(this)), 0)
         if jexc ~= 0 then do return 0 end end

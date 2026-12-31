@@ -63,7 +63,7 @@ function GeographicMapCellPosition__m_getMidPoint_0(this: integer): integer
         do return GeographicMapCellPosition__uget_midPoint(this) end
     return 0
 end
-function GeographicMapCellPosition__m_setMidPoint_1__pO(this: integer, p_midPoint: integer): integer
+function GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint(this: integer, p_midPoint: integer): integer
     local l_midPoint: integer = p_midPoint
         GeographicMapCellPosition__uset_midPoint(this, l_midPoint)
     return 0

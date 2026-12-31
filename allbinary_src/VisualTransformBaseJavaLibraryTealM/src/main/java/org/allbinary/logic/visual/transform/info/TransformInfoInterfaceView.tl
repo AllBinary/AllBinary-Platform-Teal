@@ -41,7 +41,7 @@ function TransformInfoInterfaceView__new_1(p_transformInfoInterface: integer): i
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformInfoInterfaceView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function TransformInfoInterfaceView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_toHashMap_0(TransformInfoInterfaceView__uget_transformInfoInterface(this))) end
     return 0

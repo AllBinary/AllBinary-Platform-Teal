@@ -46,19 +46,19 @@ function TransformInfoRequestHelper__new_2(p_propertiesHashMap: integer, p_pageC
     return this
 end
 function TransformInfoRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Updated Successfully")
             local l_hashMapData: integer = jm_toHashMap_0(TransformInfoRequestHelper__uget_transformInfoInterface(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70869 end
             jm_update_1__hO__xHashMap(TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70869 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(TransformInfoRequestHelper__uget_logUtil(this), l_success, this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70869 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N70869 end do return jreturn end end
         end
+        ::jtr_N70869::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -73,19 +73,19 @@ function TransformInfoRequestHelper__m_update_0(this: integer): integer
     return 0
 end
 function TransformInfoRequestHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Added TransformInfo Successfully")
             local l_values: integer = jm_toVector_0(TransformInfoRequestHelper__uget_transformInfoInterface(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71337 end
             jm_insert_1__hO__xBasicArrayList(TransformInfoEntityBuilder__s_getInstance_0(), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71337 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(TransformInfoRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71337 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N71337 end do return jreturn end end
         end
+        ::jtr_N71337::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -100,17 +100,17 @@ function TransformInfoRequestHelper__m_insert_0(this: integer): integer
     return 0
 end
 function TransformInfoRequestHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Delete Successfully")
             jm_delete_1__hO__xString(TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71805 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(TransformInfoRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71805 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N71805 end do return jreturn end end
         end
+        ::jtr_N71805::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

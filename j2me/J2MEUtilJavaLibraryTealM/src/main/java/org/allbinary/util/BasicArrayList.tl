@@ -52,7 +52,7 @@ function BasicArrayList__m_addAt_2__pIO__xint_Any(this: integer, p_index: intege
             if jexc ~= 0 then do return 0 end end
             jm_appendint_1__hI(l_stringBuffer, l_index)
             if jexc ~= 0 then do return 0 end end
-            jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE())
+            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
             if jexc ~= 0 then do return 0 end end
             jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(this))
             if jexc ~= 0 then do return 0 end end
@@ -86,7 +86,7 @@ function BasicArrayList__m_removeAt_1__pI(this: integer, p_index: integer): inte
             if jexc ~= 0 then do return 0 end end
             jm_appendint_1__hI(l_stringBuffer, l_index)
             if jexc ~= 0 then do return 0 end end
-            jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE())
+            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
             if jexc ~= 0 then do return 0 end end
             jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(this))
             if jexc ~= 0 then do return 0 end end
@@ -110,12 +110,12 @@ function BasicArrayList__m_remove_1__pO__xAny(this: integer, p_anyType: integer)
         if jt(jb(l_anyType == 0)) then
             do
                 local l_index: integer = 0
-                local jfirst_N68532: boolean = true
+                local jfirst_N69308: boolean = true
                 while true do
-                    if not jfirst_N68532 then
+                    if not jfirst_N69308 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N68532 = false
+                    jfirst_N69308 = false
                     if not jt(jb(l_index < BasicArrayList__uget_currentIndex(this))) then break end
                     do
                 if jt(jb(jr_aget(BasicArrayList__uget_objectArray(this), l_index) == 0)) then
@@ -129,19 +129,19 @@ function BasicArrayList__m_remove_1__pO__xAny(this: integer, p_anyType: integer)
                     do return 1 end
                 end
                     end
-                ::jcl_N68532::
+                ::jcl_N69308::
                 end
             end
             if jexc ~= 0 then do return 0 end end
         else
             do
                 local l_index: integer = 0
-                local jfirst_N68130: boolean = true
+                local jfirst_N68906: boolean = true
                 while true do
-                    if not jfirst_N68130 then
+                    if not jfirst_N68906 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N68130 = false
+                    jfirst_N68906 = false
                     if not jt(jb(l_index < BasicArrayList__uget_currentIndex(this))) then break end
                     do
                 if jt(jb(jt(jb(l_anyType == jr_aget(BasicArrayList__uget_objectArray(this), l_index))) or jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_index))))) then
@@ -155,7 +155,7 @@ function BasicArrayList__m_remove_1__pO__xAny(this: integer, p_anyType: integer)
                     do return 1 end
                 end
                     end
-                ::jcl_N68130::
+                ::jcl_N68906::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -170,12 +170,12 @@ function BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(this: integer, p_li
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69019: boolean = true
+            local jfirst_N69795: boolean = true
             while true do
-                if not jfirst_N69019 then
+                if not jfirst_N69795 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69019 = false
+                jfirst_N69795 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index))) then
@@ -183,7 +183,7 @@ function BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(this: integer, p_li
                 l_result = 0
             end
                 end
-            ::jcl_N69019::
+            ::jcl_N69795::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -197,18 +197,18 @@ function BasicArrayList__m_addAll2_1__pO__xBasicArrayList(this: integer, p_list:
         local l_listSize: integer = jgetf_currentIndex(l_list)
         do
             local l_index: integer = 0
-            local jfirst_N69334: boolean = true
+            local jfirst_N70110: boolean = true
             while true do
-                if not jfirst_N69334 then
+                if not jfirst_N70110 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69334 = false
+                jfirst_N70110 = false
                 if not jt(jb(l_index < l_listSize)) then break end
                 do
             jr_aset(BasicArrayList__uget_objectArray(this), ji(BasicArrayList__uset_currentIndex(this, ji(BasicArrayList__uget_currentIndex(this) + 1)) - 1), jr_aget(jgetf_objectArray(l_list), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69334::
+            ::jcl_N70110::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -259,38 +259,38 @@ function BasicArrayList__m_indexOf_1__pO__xAny(this: integer, p_anyType: integer
         if jt(jb(l_anyType == 0)) then
             do
                 local l_i: integer = 0
-                local jfirst_N70645: boolean = true
+                local jfirst_N71421: boolean = true
                 while true do
-                    if not jfirst_N70645 then
+                    if not jfirst_N71421 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N70645 = false
+                    jfirst_N71421 = false
                     if not jt(jb(l_i < BasicArrayList__uget_currentIndex(this))) then break end
                     do
                 if jt(jb(jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0)) then
                     do return l_i end
                 end
                     end
-                ::jcl_N70645::
+                ::jcl_N71421::
                 end
             end
             if jexc ~= 0 then do return 0 end end
         else
             do
                 local l_i: integer = 0
-                local jfirst_N70496: boolean = true
+                local jfirst_N71272: boolean = true
                 while true do
-                    if not jfirst_N70496 then
+                    if not jfirst_N71272 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N70496 = false
+                    jfirst_N71272 = false
                     if not jt(jb(l_i < BasicArrayList__uget_currentIndex(this))) then break end
                     do
                 if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) then
                     do return l_i end
                 end
                     end
-                ::jcl_N70496::
+                ::jcl_N71272::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -303,38 +303,38 @@ function BasicArrayList__m_lastIndexOf_1__pO__xAny(this: integer, p_anyType: int
         if jt(jb(l_anyType == 0)) then
             do
                 local l_i: integer = ji(BasicArrayList__uget_currentIndex(this) - 1)
-                local jfirst_N71038: boolean = true
+                local jfirst_N71814: boolean = true
                 while true do
-                    if not jfirst_N71038 then
+                    if not jfirst_N71814 then
                         l_i = ji(l_i - 1)
                     end
-                    jfirst_N71038 = false
+                    jfirst_N71814 = false
                     if not jt(jb(l_i >= 0)) then break end
                     do
                 if jt(jb(jr_aget(BasicArrayList__uget_objectArray(this), l_i) == 0)) then
                     do return l_i end
                 end
                     end
-                ::jcl_N71038::
+                ::jcl_N71814::
                 end
             end
             if jexc ~= 0 then do return 0 end end
         else
             do
                 local l_i: integer = ji(BasicArrayList__uget_currentIndex(this) - 1)
-                local jfirst_N70880: boolean = true
+                local jfirst_N71656: boolean = true
                 while true do
-                    if not jfirst_N70880 then
+                    if not jfirst_N71656 then
                         l_i = ji(l_i - 1)
                     end
-                    jfirst_N70880 = false
+                    jfirst_N71656 = false
                     if not jt(jb(l_i >= 0)) then break end
                     do
                 if jt(jm_equals_1__hO(l_anyType, jr_aget(BasicArrayList__uget_objectArray(this), l_i))) then
                     do return l_i end
                 end
                     end
-                ::jcl_N70880::
+                ::jcl_N71656::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -351,7 +351,7 @@ function BasicArrayList__m_get_1__pI(this: integer, p_index: integer): integer
             if jexc ~= 0 then do return 0 end end
             jm_appendint_1__hI(l_stringBuffer, l_index)
             if jexc ~= 0 then do return 0 end end
-            jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE())
+            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
             if jexc ~= 0 then do return 0 end end
             jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(this))
             if jexc ~= 0 then do return 0 end end
@@ -371,7 +371,7 @@ function BasicArrayList__m_set_2__pIO__xint_Any(this: integer, p_index: integer,
             if jexc ~= 0 then do return 0 end end
             jm_appendint_1__hI(l_stringBuffer, l_index)
             if jexc ~= 0 then do return 0 end end
-            jm_append_1__hO(l_stringBuffer, BasicArrayList__sget_SIZE())
+            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
             if jexc ~= 0 then do return 0 end end
             jm_appendint_1__hI(l_stringBuffer, BasicArrayList__uget_currentIndex(this))
             if jexc ~= 0 then do return 0 end end
@@ -388,18 +388,18 @@ end
 function BasicArrayList__m_clear_0(this: integer): integer
         do
             local l_i: integer = 0
-            local jfirst_N72080: boolean = true
+            local jfirst_N72856: boolean = true
             while true do
-                if not jfirst_N72080 then
+                if not jfirst_N72856 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N72080 = false
+                jfirst_N72856 = false
                 if not jt(jb(l_i < BasicArrayList__uget_currentIndex(this))) then break end
                 do
             jr_aset(BasicArrayList__uget_objectArray(this), l_i, 0)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72080::
+            ::jcl_N72856::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -445,12 +445,12 @@ function BasicArrayList__m_clone_0(this: integer): integer
         local l_anyType: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N73019: boolean = true
+            local jfirst_N73795: boolean = true
             while true do
-                if not jfirst_N73019 then
+                if not jfirst_N73795 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73019 = false
+                jfirst_N73795 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_anyType = jr_aget(BasicArrayList__uget_objectArray(this), l_index)
@@ -458,7 +458,7 @@ function BasicArrayList__m_clone_0(this: integer): integer
             jm_add_1__hO__xAny(l_list, l_anyType)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73019::
+            ::jcl_N73795::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -472,12 +472,12 @@ function BasicArrayList__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N73321: boolean = true
+            local jfirst_N74097: boolean = true
             while true do
-                if not jfirst_N73321 then
+                if not jfirst_N74097 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73321 = false
+                jfirst_N74097 = false
                 if not jt(jb(l_index < BasicArrayList__uget_currentIndex(this))) then break end
                 do
             jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(BasicArrayList__uget_objectArray(this), l_index)))
@@ -485,7 +485,7 @@ function BasicArrayList__m_toString_0(this: integer): integer
             jm_append_1__hS(l_stringBuffer, l_COMMA_SEP)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73321::
+            ::jcl_N74097::
             end
         end
         if jexc ~= 0 then do return 0 end end

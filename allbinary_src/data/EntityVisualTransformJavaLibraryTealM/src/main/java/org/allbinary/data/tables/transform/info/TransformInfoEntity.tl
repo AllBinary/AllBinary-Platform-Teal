@@ -53,17 +53,17 @@ function TransformInfoEntity__new_3(p_transformInfoObjectConfigGeneratorFactoryI
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformInfoEntity__m_insert_1__pO(this: integer, p_values: integer): integer
+function TransformInfoEntity__m_insert_1__pO__xBasicArrayList(this: integer, p_values: integer): integer
     local l_values: integer = p_values
-        while true do
+        do
             AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75159 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOU(TransformInfoEntity__uget_logUtil(this), jgetf_SUCCESS(TransformInfoEntity__uget_commonStrings(this)), this, TransformInfoEntity__uget_INSERT(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75159 end
             end
-            break
         end
+        ::jtr_N75159::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -77,15 +77,15 @@ function TransformInfoEntity__m_insert_1__pO(this: integer, p_values: integer): 
 end
 function TransformInfoEntity__m_delete_1__pS(this: integer, p_value: integer): integer
     local l_value: integer = p_value
-        while true do
+        do
             AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_NAME(TransformInfoData__s_getInstance_0()), l_value)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75516 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(TransformInfoEntity__uget_logUtil(this), jgetf_SUCCESS(TransformInfoEntity__uget_commonStrings(this)), this, jgetf_delete(TransformInfoEntity__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75516 end
             end
-            break
         end
+        ::jtr_N75516::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -97,7 +97,7 @@ function TransformInfoEntity__m_delete_1__pS(this: integer, p_value: integer): i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TransformInfoEntity__m_get_3__pSOO(this: integer, p_name: integer, p_propertiesHashMap: integer, p_pageContext: integer): integer
+function TransformInfoEntity__m_get_3__pSOO__xString_HashMap_PageContext(this: integer, p_name: integer, p_propertiesHashMap: integer, p_pageContext: integer): integer
     local l_name: integer = p_name
     local l_propertiesHashMap: integer = p_propertiesHashMap
     local l_pageContext: integer = p_pageContext
@@ -140,12 +140,12 @@ function TransformInfoEntity__m_getObjectConfigs_1__pS(this: integer, p_storeNam
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N76768: boolean = true
+            local jfirst_N76912: boolean = true
             while true do
-                if not jfirst_N76768 then
+                if not jfirst_N76912 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N76768 = false
+                jfirst_N76912 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_objectConfigString: integer = jm_get_1__hI(l_objectConfigColumnVector, l_i)
@@ -155,7 +155,7 @@ function TransformInfoEntity__m_getObjectConfigs_1__pS(this: integer, p_storeNam
             jm_add_1__hU(l_objectConfigVector, jm_getInstance_3__hOOU(TransformInfoEntity__uget_transformInfoObjectConfigAndManipulatorFactoryInterface(this), TransformInfoEntity__uget_abeClientInformation(this), this, DomDocumentHelper__s_create_1__hS(l_objectConfigString)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N76768::
+            ::jcl_N76912::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -172,12 +172,12 @@ function TransformInfoEntity__m_getNames_1__pS(this: integer, p_storeName: integ
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N77317: boolean = true
+            local jfirst_N77461: boolean = true
             while true do
-                if not jfirst_N77317 then
+                if not jfirst_N77461 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N77317 = false
+                jfirst_N77461 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_viewNameString: integer = jm_get_1__hI(l_columnVector, l_i)
@@ -185,7 +185,7 @@ function TransformInfoEntity__m_getNames_1__pS(this: integer, p_storeName: integ
             jm_add_1__hS(l_viewNameVector, l_viewNameString)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77317::
+            ::jcl_N77461::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -262,7 +262,7 @@ function TransformInfoEntity__m_createTable_0(this: integer): integer
         do return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this)) end
     return 0
 end
-function TransformInfoEntity__m_update_1__pO(this: integer, p_updatedValues: integer): integer
+function TransformInfoEntity__m_update_1__pO__xHashMap(this: integer, p_updatedValues: integer): integer
     local l_updatedValues: integer = p_updatedValues
         AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(TransformInfoData__s_getInstance_0())), l_updatedValues)
         if jexc ~= 0 then do return 0 end end

@@ -73,12 +73,12 @@ function StylesValidationFactory__m_getInstance_1__pO__xDocument(this: integer, 
         end
         do
             local l_index: integer = 0
-            local jfirst_N70095: boolean = true
+            local jfirst_N71233: boolean = true
             while true do
-                if not jfirst_N70095 then
+                if not jfirst_N71233 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70095 = false
+                jfirst_N71233 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                 do
             local l_stylesNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -91,12 +91,12 @@ function StylesValidationFactory__m_getInstance_1__pO__xDocument(this: integer, 
             end
             do
                 local l_styleNodesIndex: integer = 0
-                local jfirst_N70379: boolean = true
+                local jfirst_N71517: boolean = true
                 while true do
-                    if not jfirst_N70379 then
+                    if not jfirst_N71517 then
                         l_styleNodesIndex = ji(l_styleNodesIndex + 1)
                     end
-                    jfirst_N70379 = false
+                    jfirst_N71517 = false
                     if not jt(jb(l_styleNodesIndex < jm_size_0(l_styleNodeList))) then break end
                     do
                 local l_styleNode: integer = jm_get_1__hI(l_styleNodeList, l_styleNodesIndex)
@@ -109,12 +109,12 @@ function StylesValidationFactory__m_getInstance_1__pO__xDocument(this: integer, 
                 end
                 do return CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeList) end
                     end
-                ::jcl_N70379::
+                ::jcl_N71517::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70095::
+            ::jcl_N71233::
             end
         end
         if jexc ~= 0 then do return 0 end end

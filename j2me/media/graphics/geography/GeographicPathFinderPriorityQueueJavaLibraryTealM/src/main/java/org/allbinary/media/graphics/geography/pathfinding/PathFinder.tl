@@ -52,7 +52,7 @@ function PathFinder__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathFinder__m_init_1__pO(this: integer, p_geographicMapInterface: integer): integer
+function PathFinder__m_init_1__pO__xBasicGeographicMap(this: integer, p_geographicMapInterface: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
         PathFinder__uset_geographicMapInterface(this, l_geographicMapInterface)
         local l_tiledLayer: integer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
@@ -67,22 +67,22 @@ function PathFinder__m_init_1__pO(this: integer, p_geographicMapInterface: integ
         if jexc ~= 0 then do return 0 end end
         do
             local l_column: integer = 0
-            local jfirst_N71817: boolean = true
+            local jfirst_N71829: boolean = true
             while true do
-                if not jfirst_N71817 then
+                if not jfirst_N71829 then
                     l_column = ji(l_column + 1)
                 end
-                jfirst_N71817 = false
+                jfirst_N71829 = false
                 if not jt(jb(l_column < l_sizeX)) then break end
                 do
             do
                 local l_row: integer = 0
-                local jfirst_N71825: boolean = true
+                local jfirst_N71837: boolean = true
                 while true do
-                    if not jfirst_N71825 then
+                    if not jfirst_N71837 then
                         l_row = ji(l_row + 1)
                     end
-                    jfirst_N71825 = false
+                    jfirst_N71837 = false
                     if not jt(jb(l_row < l_sizeY)) then break end
                     do
                 local l_geographicMapCellType: integer = jm_getCellTypeAt_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row))
@@ -93,25 +93,25 @@ function PathFinder__m_init_1__pO(this: integer, p_geographicMapInterface: integ
                 jr_aset(jr_aget(PathFinder__uget_costArray(this), l_column), l_row, l_node)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71825::
+                ::jcl_N71837::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71817::
+            ::jcl_N71829::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinder__m_searchTotalPath_3__pOOI(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_totalPaths: integer): integer
+function PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_totalPaths: integer): integer
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
     local l_totalPaths: integer = p_totalPaths
-        while true do
-            do return jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0)) end
-            break
+        do
+            do local jreturn: integer = jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0)) if jexc ~= 0 then goto jtr_N72381 end do return jreturn end end
         end
+        ::jtr_N72381::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -124,7 +124,7 @@ function PathFinder__m_searchTotalPath_3__pOOI(this: integer, p_startPathFinding
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinder__m_searchTotalPathN_4__pOOIO(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_totalPaths: integer, p_multipassState: integer): integer
+function PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_totalPaths: integer, p_multipassState: integer): integer
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
     local l_totalPaths: integer = p_totalPaths
@@ -140,7 +140,7 @@ function PathFinder__m_searchTotalPathN_4__pOOIO(this: integer, p_startPathFindi
         do return jm_getImmutableInstance_0(PathFinder__uget_basicArrayListUtil(this)) end
     return 0
 end
-function PathFinder__m_search_2__pOO(this: integer, p_startPathFindingNode: integer, p_endPathFindingNode: integer): integer
+function PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode(this: integer, p_startPathFindingNode: integer, p_endPathFindingNode: integer): integer
     local l_startPathFindingNode: integer = p_startPathFindingNode
     local l_endPathFindingNode: integer = p_endPathFindingNode
         local l_list: integer = jm_findPath_2__hUU(this, jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode))
@@ -152,7 +152,7 @@ function PathFinder__m_search_2__pOO(this: integer, p_startPathFindingNode: inte
         do return l_pathList end
     return 0
 end
-function PathFinder__m_searchStart_3__pOOO(this: integer, p_startPathFindingNode: integer, p_endPathFindingNode: integer, p_multipassState: integer): integer
+function PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(this: integer, p_startPathFindingNode: integer, p_endPathFindingNode: integer, p_multipassState: integer): integer
     local l_startPathFindingNode: integer = p_startPathFindingNode
     local l_endPathFindingNode: integer = p_endPathFindingNode
     local l_multipassState: integer = p_multipassState
@@ -160,7 +160,7 @@ function PathFinder__m_searchStart_3__pOOO(this: integer, p_startPathFindingNode
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinder__m_searchN_3__pOOO(this: integer, p_startPathFindingNode: integer, p_endPathFindingNode: integer, p_multipassState: integer): integer
+function PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(this: integer, p_startPathFindingNode: integer, p_endPathFindingNode: integer, p_multipassState: integer): integer
     local l_startPathFindingNode: integer = p_startPathFindingNode
     local l_endPathFindingNode: integer = p_endPathFindingNode
     local l_multipassState: integer = p_multipassState
@@ -178,7 +178,7 @@ function PathFinder__m_searchN_3__pOOO(this: integer, p_startPathFindingNode: in
         do return l_pathList end
     return 0
 end
-function PathFinder__m_findPath_2__pOO(this: integer, p_start: integer, p_target: integer): integer
+function PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_start: integer, p_target: integer): integer
     local l_start: integer = p_start
     local l_target: integer = p_target
         jm_clear_0(PathFinder__uget_openPriorityQueue(this))
@@ -196,22 +196,22 @@ function PathFinder__m_findPath_2__pOO(this: integer, p_start: integer, p_target
         if jexc ~= 0 then do return 0 end end
         do
             local l_column: integer = 0
-            local jfirst_N74381: boolean = true
+            local jfirst_N74393: boolean = true
             while true do
-                if not jfirst_N74381 then
+                if not jfirst_N74393 then
                     l_column = ji(l_column + 1)
                 end
-                jfirst_N74381 = false
+                jfirst_N74393 = false
                 if not jt(jb(l_column < l_sizeX)) then break end
                 do
             do
                 local l_row: integer = 0
-                local jfirst_N74389: boolean = true
+                local jfirst_N74401: boolean = true
                 while true do
-                    if not jfirst_N74389 then
+                    if not jfirst_N74401 then
                         l_row = ji(l_row + 1)
                     end
-                    jfirst_N74389 = false
+                    jfirst_N74401 = false
                     if not jt(jb(l_row < l_sizeY)) then break end
                     do
                 l_discoveryCalculation = jladd(jm_abs_1__hI(PathFinder__uget_mathUtil(this), ji(l_column - l_targetColumn)), jm_abs_1__hI(PathFinder__uget_mathUtil(this), ji(l_row - l_targetRow)))
@@ -221,12 +221,12 @@ function PathFinder__m_findPath_2__pOO(this: integer, p_start: integer, p_target
                 jsetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_node), 0)
                 jsetf_costToEndP(jgetf_pathFindingNodeCostInfoP(l_node), l_discoveryCalculation)
                     end
-                ::jcl_N74389::
+                ::jcl_N74401::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74381::
+            ::jcl_N74393::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -242,10 +242,10 @@ function PathFinder__m_findPath_2__pOO(this: integer, p_start: integer, p_target
         local l_targetNode: integer = jr_aget(jr_aget(PathFinder__uget_costArray(this), jm_getColumn_0(l_target)), jm_getRow_0(l_target))
         if jexc ~= 0 then do return 0 end end
         local l_current: integer = 0
-        local jfirst_N75163: boolean = true
+        local jfirst_N75175: boolean = true
         while true do
-            if not jfirst_N75163 and not jt(jnot(jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)))) then break end
-            jfirst_N75163 = false
+            if not jfirst_N75175 and not jt(jnot(jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)))) then break end
+            jfirst_N75175 = false
             do
             l_current = jm_poll_0(PathFinder__uget_openPriorityQueue(this))
             if jexc ~= 0 then do break end end
@@ -259,29 +259,29 @@ function PathFinder__m_findPath_2__pOO(this: integer, p_start: integer, p_target
             local l_calculatedCost: integer = 0
             do
                 local l_column: integer = ji(jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) - 1)
-                local jfirst_N75390: boolean = true
+                local jfirst_N75402: boolean = true
                 while true do
-                    if not jfirst_N75390 then
+                    if not jfirst_N75402 then
                         l_column = ji(l_column + 1)
                     end
-                    jfirst_N75390 = false
+                    jfirst_N75402 = false
                     if not jt(jb(l_column < ji(jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2))) then break end
                     do
                 do
                     local l_row: integer = ji(jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) - 1)
-                    local jfirst_N75398: boolean = true
+                    local jfirst_N75410: boolean = true
                     while true do
-                        if not jfirst_N75398 then
+                        if not jfirst_N75410 then
                             l_row = ji(l_row + 1)
                         end
-                        jfirst_N75398 = false
+                        jfirst_N75410 = false
                         if not jt(jb(l_row < ji(jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2))) then break end
                         do
                     if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_column > 0)) and jt(jb(l_row > 0)))) and jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer))))) and jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer))))) and jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row))))) then
                         l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row)
                         if jexc ~= 0 then do break end end
                         if jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor)) then
-                            goto jcl_N75398
+                            goto jcl_N75410
                         end
                         l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor)
                         l_calculatedCost = jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)))
@@ -297,24 +297,24 @@ function PathFinder__m_findPath_2__pOO(this: integer, p_start: integer, p_target
                         end
                     end
                         end
-                    ::jcl_N75398::
+                    ::jcl_N75410::
                     end
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N75390::
+                ::jcl_N75402::
                 end
             end
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N75163::
+            ::jcl_N75175::
         end
         if jexc ~= 0 then do return 0 end end
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinder__m_findPathStart_3__pOOO(this: integer, p_start: integer, p_target: integer, p_multipassState: integer): integer
+function PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(this: integer, p_start: integer, p_target: integer, p_multipassState: integer): integer
     local l_start: integer = p_start
     local l_target: integer = p_target
     local l_multipassState: integer = p_multipassState
@@ -333,22 +333,22 @@ function PathFinder__m_findPathStart_3__pOOO(this: integer, p_start: integer, p_
         if jexc ~= 0 then do return 0 end end
         do
             local l_column: integer = 0
-            local jfirst_N76756: boolean = true
+            local jfirst_N76768: boolean = true
             while true do
-                if not jfirst_N76756 then
+                if not jfirst_N76768 then
                     l_column = ji(l_column + 1)
                 end
-                jfirst_N76756 = false
+                jfirst_N76768 = false
                 if not jt(jb(l_column < l_sizeX)) then break end
                 do
             do
                 local l_row: integer = 0
-                local jfirst_N76764: boolean = true
+                local jfirst_N76776: boolean = true
                 while true do
-                    if not jfirst_N76764 then
+                    if not jfirst_N76776 then
                         l_row = ji(l_row + 1)
                     end
-                    jfirst_N76764 = false
+                    jfirst_N76776 = false
                     if not jt(jb(l_row < l_sizeY)) then break end
                     do
                 l_discoveryCalculation = jladd(jm_abs_1__hI(PathFinder__uget_mathUtil(this), ji(l_column - l_targetColumn)), jm_abs_1__hI(PathFinder__uget_mathUtil(this), ji(l_row - l_targetRow)))
@@ -358,12 +358,12 @@ function PathFinder__m_findPathStart_3__pOOO(this: integer, p_start: integer, p_
                 jsetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_node), 0)
                 jsetf_costToEndP(jgetf_pathFindingNodeCostInfoP(l_node), l_discoveryCalculation)
                     end
-                ::jcl_N76764::
+                ::jcl_N76776::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N76756::
+            ::jcl_N76768::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -374,7 +374,7 @@ function PathFinder__m_findPathStart_3__pOOO(this: integer, p_start: integer, p_
         jsetf_step(l_multipassState, ji(jgetf_step(l_multipassState) + 1))
     return 0
 end
-function PathFinder__m_findPathEnd_3__pOOO(this: integer, p_start: integer, p_target: integer, p_multipassState: integer): integer
+function PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(this: integer, p_start: integer, p_target: integer, p_multipassState: integer): integer
     local l_start: integer = p_start
     local l_target: integer = p_target
     local l_multipassState: integer = p_multipassState
@@ -387,10 +387,10 @@ function PathFinder__m_findPathEnd_3__pOOO(this: integer, p_start: integer, p_ta
         if jexc ~= 0 then do return 0 end end
         local l_current: integer = 0
         local l_total: integer = 0
-        local jfirst_N77709: boolean = true
+        local jfirst_N77721: boolean = true
         while true do
-            if not jfirst_N77709 and not jt(jnot(jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)))) then break end
-            jfirst_N77709 = false
+            if not jfirst_N77721 and not jt(jnot(jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)))) then break end
+            jfirst_N77721 = false
             do
             l_current = jm_poll_0(PathFinder__uget_openPriorityQueue(this))
             if jexc ~= 0 then do break end end
@@ -404,29 +404,29 @@ function PathFinder__m_findPathEnd_3__pOOO(this: integer, p_start: integer, p_ta
             local l_calculatedCost: integer = 0
             do
                 local l_column: integer = ji(jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) - 1)
-                local jfirst_N77936: boolean = true
+                local jfirst_N77948: boolean = true
                 while true do
-                    if not jfirst_N77936 then
+                    if not jfirst_N77948 then
                         l_column = ji(l_column + 1)
                     end
-                    jfirst_N77936 = false
+                    jfirst_N77948 = false
                     if not jt(jb(l_column < ji(jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2))) then break end
                     do
                 do
                     local l_row: integer = ji(jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) - 1)
-                    local jfirst_N77944: boolean = true
+                    local jfirst_N77956: boolean = true
                     while true do
-                        if not jfirst_N77944 then
+                        if not jfirst_N77956 then
                             l_row = ji(l_row + 1)
                         end
-                        jfirst_N77944 = false
+                        jfirst_N77956 = false
                         if not jt(jb(l_row < ji(jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2))) then break end
                         do
                     if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(l_column > 0)) and jt(jb(l_row > 0)))) and jt(jb(l_column < jm_getColumns_0(l_allBinaryTiledLayer))))) and jt(jb(l_row < jm_getRows_0(l_allBinaryTiledLayer))))) and jt(jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row))))) then
                         l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row)
                         if jexc ~= 0 then do break end end
                         if jt(jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_closedSet(this), l_neighbor)) then
-                            goto jcl_N77944
+                            goto jcl_N77956
                         end
                         l_neighborInfo = jgetf_pathFindingNodeCostInfoP(l_neighbor)
                         l_calculatedCost = jladd(jladd(jgetf_costToEndP(l_neighborInfo), jgetf_costFromStartP(l_neighborInfo)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current)))
@@ -442,12 +442,12 @@ function PathFinder__m_findPathEnd_3__pOOO(this: integer, p_start: integer, p_ta
                         end
                     end
                         end
-                    ::jcl_N77944::
+                    ::jcl_N77956::
                     end
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N77936::
+                ::jcl_N77948::
                 end
             end
             if jexc ~= 0 then do break end end
@@ -456,16 +456,16 @@ function PathFinder__m_findPathEnd_3__pOOO(this: integer, p_start: integer, p_ta
                 do return jm_getImmutableInstance_0(PathFinder__uget_basicArrayListUtil(this)) end
             end
             end
-            ::jcl_N77709::
+            ::jcl_N77721::
         end
         if jexc ~= 0 then do return 0 end end
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinder__m_extractPath_2__pOO(this: integer, p_start: integer, p_current: integer): integer
+function PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost(this: integer, p_start: integer, p_current: integer): integer
     local l_start: integer = p_start
-    local l_current: integer = p_current
+    local l_current: integer = p_current p_current = 0
         local l_path: integer = BasicArrayListD__new_0()
         if jexc ~= 0 then do return 0 end end
         while jt(jb(jgetf_parent(l_current) ~= jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) do
@@ -474,7 +474,7 @@ function PathFinder__m_extractPath_2__pOO(this: integer, p_start: integer, p_cur
             if jexc ~= 0 then do break end end
             l_current = jgetf_parent(l_current)
             end
-            ::jcl_N79146::
+            ::jcl_N79158::
         end
         if jexc ~= 0 then do return 0 end end
         jm_add_1__hO__xGeographicMapCellPosition(l_path, l_start)

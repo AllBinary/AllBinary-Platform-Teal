@@ -37,11 +37,11 @@ function ActivityFractureUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ActivityFractureUtil__m_process_1__pO(this: integer, p_activity: integer): integer
+function ActivityFractureUtil__m_process_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
     return 0
 end
-function ActivityFractureUtil__m_setFullScreen_1__pO(this: integer, p_activity: integer): integer
+function ActivityFractureUtil__m_setFullScreen_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
     return 0
 end

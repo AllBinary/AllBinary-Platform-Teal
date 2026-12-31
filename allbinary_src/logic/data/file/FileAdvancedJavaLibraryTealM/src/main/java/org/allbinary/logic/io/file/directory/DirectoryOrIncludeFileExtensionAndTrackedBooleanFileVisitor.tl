@@ -61,19 +61,19 @@ function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2(p_fi
     if jexc ~= 0 then return 0 end
     return this
 end
-function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO(this: integer, p_file: integer): integer
+function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         if jt(jm_isDirectory_0(l_file)) then
-            do return 1 end
+            do return Boolean__sget_TRUE() end
         end
         if jt(jb(jt(jb(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this) == 0)) or jt(jb(jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this)) >= 0)))) then
             do return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file) end
         else
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
     return 0
 end
-function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS(this: integer, p_file: integer, p_fileNameString: integer): integer
+function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String(this: integer, p_file: integer, p_fileNameString: integer): integer
     local l_file: integer = p_file
     local l_fileNameString: integer = p_fileNameString
         local l_filePath: integer = jm_getPath_0(l_file)
@@ -82,7 +82,7 @@ function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2_
             if jt(jnot((jb(jt(jb(jt(jm_contains_1__hS(l_filePath, jgetf_APPLICATION(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))) or jt(jm_contains_1__hS(l_filePath, jgetf_APP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))))) or jt(jm_contains_1__hS(l_filePath, jgetf_HTML_TEMP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))))))) then
                 if jt(jnot((jb(jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_WINDOWS(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))) or jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_UNIX(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))))))) then
                     if jt(jm_isTracked_1__hO__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file)) then
-                        do return 1 end
+                        do return Boolean__sget_TRUE() end
                     else
                     end
                 else
@@ -90,7 +90,7 @@ function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2_
             else
             end
         end
-        do return 0 end
+        do return Boolean__sget_FALSE() end
     return 0
 end
 function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pA(p_args: integer): integer
@@ -103,7 +103,7 @@ function DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__
         jm_add_1__hS(l_list, jgetf_JAVA(l_commonFileStrings))
         if jexc ~= 0 then do return 0 end end
         local l_filePath: integer = jr_str("G:\\mnt\\bc\\mydev\\games\\ZeptoRacer\\platform\\j2se\\ZeptoRacerStaticPathsJ2SEM\\target\\dependency\\org\\allbinary\\logic\\system\\security\\licensing\\ZeptoRacerPCClientInformation.java")
-        local l_result: integer = jm_visit_1__hU(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath))
+        local l_result: integer = jm_visit_1__hU__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath))
         if jexc ~= 0 then do return 0 end end
         jr_println(jr_concat(jr_concat(l_filePath, jr_str(" is Tracked: ")), jr_strOfBool(l_result)))
         if jexc ~= 0 then do return 0 end end

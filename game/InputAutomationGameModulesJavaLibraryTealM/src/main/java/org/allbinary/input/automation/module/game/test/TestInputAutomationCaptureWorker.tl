@@ -74,12 +74,12 @@ function TestInputAutomationCaptureWorker__m_processDataWorkerResults_0(this: in
             local l_size: integer = jr_alen(l_actionNameArray)
             do
                 local l_index: integer = 0
-                local jfirst_N71987: boolean = true
+                local jfirst_N72107: boolean = true
                 while true do
-                    if not jfirst_N71987 then
+                    if not jfirst_N72107 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71987 = false
+                    jfirst_N72107 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_actionNameString: integer = jr_aget(l_actionNameArray, l_index)
@@ -91,7 +91,7 @@ function TestInputAutomationCaptureWorker__m_processDataWorkerResults_0(this: in
                 local l_vector: integer = jm_getProfileActionConditionInterfaceVector_0(l_genericProfileActionScript)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71987::
+                ::jcl_N72107::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -116,7 +116,7 @@ function TestInputAutomationCaptureWorker__m_getGenericProfileActions_0(this: in
         do return TestInputAutomationCaptureWorker__uget_genericProfileActions(this) end
     return 0
 end
-function TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO(this: integer, p_genericProfileActions: integer): integer
+function TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions(this: integer, p_genericProfileActions: integer): integer
     local l_genericProfileActions: integer = p_genericProfileActions
         TestInputAutomationCaptureWorker__uset_genericProfileActions(this, l_genericProfileActions)
     return 0

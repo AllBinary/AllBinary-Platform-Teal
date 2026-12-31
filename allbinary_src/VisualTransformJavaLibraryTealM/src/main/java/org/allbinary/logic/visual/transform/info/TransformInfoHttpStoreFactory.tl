@@ -54,7 +54,7 @@ function TransformInfoHttpStoreFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformInfoHttpStoreFactory__m_getInstance_3__pOOO(this: integer, p_databaseHashMap: integer, p_propertiesHashMap: integer, p_pageContext: integer): integer
+function TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext(this: integer, p_databaseHashMap: integer, p_propertiesHashMap: integer, p_pageContext: integer): integer
     local l_databaseHashMap: integer = p_databaseHashMap
     local l_propertiesHashMap: integer = p_propertiesHashMap
     local l_pageContext: integer = p_pageContext

@@ -1,0 +1,12 @@
+-- Generated Code Do Not Modify
+-- jpackage org.allbinary.graphics.opengles
+-- jinterface RenderQualitySource
+-- jabstract RenderQualitySource scene_0
+-- jabstract RenderQualitySource targetMs_0
+global RenderQualitySource__sinit: integer = 0
+function RenderQualitySource__clinit(): integer
+    if RenderQualitySource__sinit ~= 0 then return 0 end
+    RenderQualitySource__sinit = 1
+    return 0
+end
+

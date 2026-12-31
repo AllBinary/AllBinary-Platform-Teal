@@ -37,7 +37,7 @@ function UpDownVectorAIFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UpDownVectorAIFactory__m_getInstance_3__pOOO(this: integer, p_hashtable: integer, p_ownerLayerInterface: integer, p_gameInput: integer): integer
+function UpDownVectorAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this: integer, p_hashtable: integer, p_ownerLayerInterface: integer, p_gameInput: integer): integer
     local l_hashtable: integer = p_hashtable
     local l_ownerLayerInterface: integer = p_ownerLayerInterface
     local l_gameInput: integer = p_gameInput

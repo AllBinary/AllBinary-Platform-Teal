@@ -85,7 +85,7 @@ function RequestParams__new_b_1(p_pageContext: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RequestParams__m_setMap_1__pO(this: integer, p_map: integer): integer
+function RequestParams__m_setMap_1__pO__xMap(this: integer, p_map: integer): integer
     local l_map: integer = p_map
         RequestParams__uset_map(this, l_map)
     return 0
@@ -94,26 +94,26 @@ function RequestParams__m_getMap_0(this: integer): integer
         do return RequestParams__uget_map(this) end
     return 0
 end
-function RequestParams__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function RequestParams__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_node: integer = jm_createElement_1__hS(l_document, RequestData__sget_REQUEST())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71417 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71417 end
             local l_keys: integer = jm_keySet_0(RequestParams__uget_map(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71417 end
             local l_keyArray: integer = jm_toArray_0(l_keys)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71417 end
             local l_size: integer = jr_alen(l_keyArray)
             do
                 local l_i: integer = 0
-                local jfirst_N70374: boolean = true
+                local jfirst_N71694: boolean = true
                 while true do
-                    if not jfirst_N70374 then
+                    if not jfirst_N71694 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N70374 = false
+                    jfirst_N71694 = false
                     if not jt(jb(l_i < l_size)) then break end
                     do
                 local l_key: integer = jr_aget(l_keyArray, l_i)
@@ -132,16 +132,16 @@ function RequestParams__m_toXmlNode_1__pO(this: integer, p_document: integer): i
                 if jexc ~= 0 then do break end end
                 jm_putF_3__hSOS(RequestParams__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("toXmlNode(document)"))
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))))
+                jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70374::
+                ::jcl_N71694::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_node end
-            break
+            if jexc ~= 0 then goto jtr_N71417 end
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N71417 end do return jreturn end end
         end
+        ::jtr_N71417::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -164,12 +164,12 @@ function RequestParams__m_toHashMap_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N71326: boolean = true
+            local jfirst_N72646: boolean = true
             while true do
-                if not jfirst_N71326 then
+                if not jfirst_N72646 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N71326 = false
+                jfirst_N72646 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_key: integer = jr_aget(l_keyArray, l_i)
@@ -179,7 +179,7 @@ function RequestParams__m_toHashMap_0(this: integer): integer
             jm_put_2__hOO__xString_String(l_hashMap, jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71326::
+            ::jcl_N72646::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -85,7 +85,7 @@ function InGameOptionsForm__new_4(p_commandListener: integer, p_title: integer, 
     if jexc ~= 0 then return 0 end
     return this
 end
-function InGameOptionsForm__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function InGameOptionsForm__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_removeAllCommands_0(this)
         if jexc ~= 0 then do return 0 end end

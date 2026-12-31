@@ -52,7 +52,7 @@ function RaceTrackPickupLayer__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RaceTrackPickupLayer__m_setTiledLayer_1__pO(this: integer, p_tiledLayer: integer): integer
+function RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(this: integer, p_tiledLayer: integer): integer
     local l_tiledLayer: integer = p_tiledLayer
         local l_viewPosition: integer = jm_getViewPosition_0(this)
         if jexc ~= 0 then do return 0 end end

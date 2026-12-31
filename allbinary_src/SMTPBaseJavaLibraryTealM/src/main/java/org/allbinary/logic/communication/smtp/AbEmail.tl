@@ -69,7 +69,7 @@ function AbEmail__m_toHashMap_0(this: integer): integer
         do return jm_toHashMap_0(AbEmail__uget_email(this)) end
     return 0
 end
-function AbEmail__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function AbEmail__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return jm_toXmlNode_1__hO__xDocument(AbEmail__uget_email(this), l_document) end
     return 0

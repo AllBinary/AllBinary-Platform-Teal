@@ -58,11 +58,11 @@ function ImageModifierUtil__s_getInstanceOrCreate_0(): integer
         do return ImageModifierUtil__sget_instance() end
     return 0
 end
-function ImageModifierUtil__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
     return 0
 end
-function ImageModifierUtil__m_setColor_4__pOOIO(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_basicColor: integer): integer
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_basicColor: integer): integer
     local l_unusedOriginalImage: integer = p_unusedOriginalImage
     local l_image: integer = p_image
     local l_imageIndex: integer = p_imageIndex
@@ -84,22 +84,22 @@ function ImageModifierUtil__m_setColor_4__pOOIO(this: integer, p_unusedOriginalI
         local l_bx: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N72282: boolean = true
+            local jfirst_N72349: boolean = true
             while true do
-                if not jfirst_N72282 then
+                if not jfirst_N72349 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72282 = false
+                jfirst_N72349 = false
                 if not jt(jb(l_index < l_width)) then break end
                 do
             do
                 local l_index2: integer = 0
-                local jfirst_N72290: boolean = true
+                local jfirst_N72357: boolean = true
                 while true do
-                    if not jfirst_N72290 then
+                    if not jfirst_N72357 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N72290 = false
+                    jfirst_N72357 = false
                     if not jt(jb(l_index2 < l_height)) then break end
                     do
                 l_colorModel = jm_getColorModel_0(l_newBufferedImage)
@@ -119,18 +119,18 @@ function ImageModifierUtil__m_setColor_4__pOOIO(this: integer, p_unusedOriginalI
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N72290::
+                ::jcl_N72357::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72282::
+            ::jcl_N72349::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageModifierUtil__m_changeColor_4__pOOIO(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_basicColor: integer): integer
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_basicColor: integer): integer
     local l_unusedOriginalImage: integer = p_unusedOriginalImage
     local l_image: integer = p_image
     local l_imageIndex: integer = p_imageIndex
@@ -153,22 +153,22 @@ function ImageModifierUtil__m_changeColor_4__pOOIO(this: integer, p_unusedOrigin
         local l_bx: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N73576: boolean = true
+            local jfirst_N73643: boolean = true
             while true do
-                if not jfirst_N73576 then
+                if not jfirst_N73643 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73576 = false
+                jfirst_N73643 = false
                 if not jt(jb(l_index < l_width)) then break end
                 do
             do
                 local l_index2: integer = 0
-                local jfirst_N73584: boolean = true
+                local jfirst_N73651: boolean = true
                 while true do
-                    if not jfirst_N73584 then
+                    if not jfirst_N73651 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N73584 = false
+                    jfirst_N73651 = false
                     if not jt(jb(l_index2 < l_height)) then break end
                     do
                 l_colorModel = jm_getColorModel_0(l_newBufferedImage)
@@ -189,18 +189,18 @@ function ImageModifierUtil__m_changeColor_4__pOOIO(this: integer, p_unusedOrigin
                 jm_setRGB_3__hIII(l_newBufferedImage, l_index, l_index2, ((((jishl(l_ax, 24)) | (jishl(l_rx, 16))) | (jishl(l_gx, 8))) | (l_bx)))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N73584::
+                ::jcl_N73651::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73576::
+            ::jcl_N73643::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageModifierUtil__m_setAlpha_4__pOOII(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_alphaInt: integer): integer
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_alphaInt: integer): integer
     local l_unusedOriginalImage: integer = p_unusedOriginalImage
     local l_image: integer = p_image
     local l_imageIndex: integer = p_imageIndex
@@ -216,22 +216,22 @@ function ImageModifierUtil__m_setAlpha_4__pOOII(this: integer, p_unusedOriginalI
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N74573: boolean = true
+            local jfirst_N74640: boolean = true
             while true do
-                if not jfirst_N74573 then
+                if not jfirst_N74640 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74573 = false
+                jfirst_N74640 = false
                 if not jt(jb(l_index < l_width)) then break end
                 do
             do
                 local l_index2: integer = 0
-                local jfirst_N74581: boolean = true
+                local jfirst_N74648: boolean = true
                 while true do
-                    if not jfirst_N74581 then
+                    if not jfirst_N74648 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N74581 = false
+                    jfirst_N74648 = false
                     if not jt(jb(l_index2 < l_height)) then break end
                     do
                 jm_getPixel_3__hIIA(l_raster, l_index, l_index2, ImageModifierUtil__uget_colorArray(this))
@@ -241,32 +241,32 @@ function ImageModifierUtil__m_setAlpha_4__pOOII(this: integer, p_unusedOriginalI
                 jm_setPixel_3__hIIA(l_raster, l_index, l_index2, ImageModifierUtil__uget_colorArray(this))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N74581::
+                ::jcl_N74648::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74573::
+            ::jcl_N74640::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageModifierUtil__m_getImageArray_1__pA(this: integer, p_originalImageArray: integer): integer
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(this: integer, p_originalImageArray: integer): integer
     local l_originalImageArray: integer = p_originalImageArray
-        while true do
+        do
             local l_newImageArray: integer = jr_newArray(jr_alen(l_originalImageArray))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75068 end
             local l_size: integer = jr_alen(l_newImageArray)
             local l_originalImage: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N75156: boolean = true
+                local jfirst_N75223: boolean = true
                 while true do
-                    if not jfirst_N75156 then
+                    if not jfirst_N75223 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N75156 = false
+                    jfirst_N75223 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_originalImage = jr_aget(l_originalImageArray, l_index)
@@ -278,13 +278,13 @@ function ImageModifierUtil__m_getImageArray_1__pA(this: integer, p_originalImage
                 jr_aset(l_newImageArray, l_index, l_image)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N75156::
+                ::jcl_N75223::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_newImageArray end
-            break
+            if jexc ~= 0 then goto jtr_N75068 end
+            do local jreturn: integer = l_newImageArray if jexc ~= 0 then goto jtr_N75068 end do return jreturn end end
         end
+        ::jtr_N75068::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -297,7 +297,7 @@ function ImageModifierUtil__m_getImageArray_1__pA(this: integer, p_originalImage
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageModifierUtil__m_handleImage_3__pAIO(this: integer, p_imageArray: integer, p_index: integer, p_image: integer): integer
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this: integer, p_imageArray: integer, p_index: integer, p_image: integer): integer
     local l_imageArray: integer = p_imageArray
     local l_index: integer = p_index
     local l_image: integer = p_image

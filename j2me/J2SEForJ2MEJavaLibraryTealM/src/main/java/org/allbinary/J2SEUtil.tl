@@ -53,21 +53,21 @@ function J2SEUtil__s_getInstance_0(): integer
         do return J2SEUtil__sget_instance() end
     return 0
 end
-function J2SEUtil__m_getHashMapAsArray_1__pO(this: integer, p_hashMap: integer): integer
+function J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         local l_objectArray: integer = jm_toArray_0(jm_keySet_0(l_hashMap))
         if jexc ~= 0 then do return 0 end end
         do return l_objectArray end
     return 0
 end
-function J2SEUtil__m_getMapAsArray_1__pO(this: integer, p_map: integer): integer
+function J2SEUtil__m_getMapAsArray_1__pO__xMap(this: integer, p_map: integer): integer
     local l_map: integer = p_map
         local l_objectArray: integer = jm_toArray_0(jm_keySet_0(l_map))
         if jexc ~= 0 then do return 0 end end
         do return l_objectArray end
     return 0
 end
-function J2SEUtil__m_getSetAsArray_1__pO(this: integer, p_set: integer): integer
+function J2SEUtil__m_getSetAsArray_1__pO__xSet(this: integer, p_set: integer): integer
     local l_set: integer = p_set
         local l_objectArray: integer = jm_toArray_0(l_set)
         if jexc ~= 0 then do return 0 end end

@@ -42,7 +42,7 @@ function CollidableVehicleBehavior__new_1(p_collidable: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableVehicleBehavior__m_collide_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         local l_collisionTypeFactory: integer = CollisionTypeFactory__s_getInstance_0()
@@ -62,14 +62,14 @@ function CollidableVehicleBehavior__m_collide_2__pOO(this: integer, p_ownerLayer
         end
     return 0
 end
-function CollidableVehicleBehavior__m_collideInterface_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         ForcedLogUtil__s_log_2__hSO(jr_str("Don't Use Interface Version It Is Slower"), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CollidableVehicleBehavior__m_collideVehicle_2__pOO(this: integer, p_ownerLayer: integer, p_vehiclePropertiesCompositeInterface: integer): integer
+function CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(this: integer, p_ownerLayer: integer, p_vehiclePropertiesCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_vehiclePropertiesCompositeInterface: integer = p_vehiclePropertiesCompositeInterface
         local l_ownerVehicleLayerInterface: integer = (l_ownerLayer)
@@ -104,7 +104,7 @@ function CollidableVehicleBehavior__m_collideVehicle_2__pOO(this: integer, p_own
         CollidableVehicleBehavior__uset_totalImpactVelocity(this, jladd(l_impactVelocityX, l_impactVelocityY))
     return 0
 end
-function CollidableVehicleBehavior__m_collideFriction_1__pO(this: integer, p_vehiclePropertiesCompositeInterface: integer): integer
+function CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface(this: integer, p_vehiclePropertiesCompositeInterface: integer): integer
     local l_vehiclePropertiesCompositeInterface: integer = p_vehiclePropertiesCompositeInterface
         local l_vehicleFrictionProperties: integer = jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(l_vehiclePropertiesCompositeInterface))
         if jexc ~= 0 then do return 0 end end

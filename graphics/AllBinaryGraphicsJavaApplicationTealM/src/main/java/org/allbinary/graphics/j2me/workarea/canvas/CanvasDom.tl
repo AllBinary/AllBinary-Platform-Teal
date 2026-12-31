@@ -295,7 +295,7 @@ function CanvasDom__m_setGrid_2__pII(this: integer, p_gridX: integer, p_gridY: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CanvasDom__m_getPointNode_2__pOS(this: integer, p_point: integer, p_pointName: integer): integer
+function CanvasDom__m_getPointNode_2__pOS__xGPoint_String(this: integer, p_point: integer, p_pointName: integer): integer
     local l_point: integer = p_point
     local l_pointName: integer = p_pointName
         local l_document: integer = WorkAreaJPanel__s_getDocument_0()
@@ -401,12 +401,12 @@ function CanvasDom__m_toDom_0(this: integer): integer
         local l_size: integer = jr_alen(l_graphicItemArray)
         do
             local l_index: integer = 0
-            local jfirst_N78430: boolean = true
+            local jfirst_N79809: boolean = true
             while true do
-                if not jfirst_N78430 then
+                if not jfirst_N79809 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78430 = false
+                jfirst_N79809 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jm_get_1__hO(CanvasDom__uget_graphicItemHashMap(this), jr_aget(l_graphicItemArray, l_index))
@@ -418,7 +418,7 @@ function CanvasDom__m_toDom_0(this: integer): integer
                 end
             end
                 end
-            ::jcl_N78430::
+            ::jcl_N79809::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -431,7 +431,7 @@ function CanvasDom__m_getDimension_0(this: integer): integer
         do return CanvasDom__uget_dimension(this) end
     return 0
 end
-function CanvasDom__m_setDimension_1__pO(this: integer, p_dimension: integer): integer
+function CanvasDom__m_setDimension_1__pO__xIntegerDimension(this: integer, p_dimension: integer): integer
     local l_dimension: integer = p_dimension
         CanvasDom__uset_dimension(this, l_dimension)
     return 0

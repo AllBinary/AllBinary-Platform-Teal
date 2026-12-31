@@ -79,18 +79,18 @@ function AndroidBasicTitleProgressBar__init_3(this: integer, p_title: integer, p
         local l_size: integer = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this))
         do
             local l_index: integer = 0
-            local jfirst_N86435: boolean = true
+            local jfirst_N86782: boolean = true
             while true do
-                if not jfirst_N86435 then
+                if not jfirst_N86782 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N86435 = false
+                jfirst_N86782 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, NullImage__sget_NULL_IMAGE())
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N86435::
+            ::jcl_N86782::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -104,17 +104,17 @@ function AndroidBasicTitleProgressBar__new_3(p_title: integer, p_backgroundBasic
     return this
 end
 function AndroidBasicTitleProgressBar__m_init_0(this: integer): integer
-        while true do
+        do
             if jt(jb(AndroidBasicTitleProgressBar__sget_background() ~= 0)) then
                 jm_addResource_2__hSO__xString_Integer(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background()))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N86977 end
                 GameFeatureImageCacheFactory__s_init_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N86977 end
                 AndroidBasicTitleProgressBar__uset_image(this, jm_getWithKey_1__hS(ImageCacheFactory__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE()))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N86977 end
             end
-            break
         end
+        ::jtr_N86977::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -124,26 +124,26 @@ function AndroidBasicTitleProgressBar__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AndroidBasicTitleProgressBar__m_initActivity_1__pO(this: integer, p_activity: integer): integer
+function AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
-        while true do
+        do
             if jt(jb(AndroidBasicTitleProgressBar__uget_midletActivity(this) ~= l_activity)) then
                 AndroidBasicTitleProgressBar__uset_midletActivity(this, l_activity)
                 AndroidBasicTitleProgressBar__uset_showTitleProgressBarRunnable(this, ShowTitleProgressBarRunnable__new_2(AndroidBasicTitleProgressBar__uget_midletActivity(this), this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N87316 end
                 AndroidBasicTitleProgressBar__uset_dismissTitleProgressBarRunnable(this, DismissTitleProgressBarRunnable__new_2(AndroidBasicTitleProgressBar__uget_midletActivity(this), this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N87316 end
                 AndroidBasicTitleProgressBar__uset_titleProgressDialogSetProgressRunnable(this, TitleProgressBarSetProgressRunnable__new_2(AndroidBasicTitleProgressBar__uget_midletActivity(this), this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N87316 end
                 AndroidBasicTitleProgressBar__uset_titleProgressDialogPortionSetProgressRunnable(this, TitleProgressBarPortionSetProgressRunnable__new_2(AndroidBasicTitleProgressBar__uget_midletActivity(this), this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N87316 end
                 jm_loadProgressImages_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N87316 end
             end
             jm_updateCurrent_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N87316 end
         end
+        ::jtr_N87316::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -154,31 +154,31 @@ function AndroidBasicTitleProgressBar__m_initActivity_1__pO(this: integer, p_act
     return 0
 end
 function AndroidBasicTitleProgressBar__m_updateCurrent_0(this: integer): integer
-        while true do
+        do
             if jt(jnot(jm_isBackground_0(this))) then
                 AndroidBasicTitleProgressBar__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N87767 end
             elseif jt(jb(AndroidBasicTitleProgressBar__sget_background() ~= 0)) then
                 local l_displayInfo: integer = DisplayInfoSingleton__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N87767 end
                 local l_currentImage: integer = 0
                 if jt(jm_isPortrait_0(l_displayInfo)) then
                     l_currentImage = jm_getImage_1__hI(this, 0)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N87767 end
                 else
                     l_currentImage = jm_getImage_1__hI(this, 2)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N87767 end
                 end
                 if jt(jb(l_currentImage == 0)) then
                     AndroidBasicTitleProgressBar__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N87767 end
                 else
                     AndroidBasicTitleProgressBar__uset_animation(this, ImageAnimation__new_2(l_currentImage, AnimationBehavior__s_getInstance_0()))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N87767 end
                 end
             end
-            break
         end
+        ::jtr_N87767::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -188,21 +188,21 @@ function AndroidBasicTitleProgressBar__m_updateCurrent_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AndroidBasicTitleProgressBar__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO(this: integer, p_displayChangeEvent: integer): integer
+function AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
-        while true do
+        do
             jm_loadProgressImages_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N88447 end
             jm_updateCurrent_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N88447 end
         end
+        ::jtr_N88447::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -215,22 +215,22 @@ function AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO(this: intege
     return 0
 end
 function AndroidBasicTitleProgressBar__m_loadProgressImages_0(this: integer): integer
-        while true do
+        do
             local l_displayInfo: integer = DisplayInfoSingleton__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N88733 end
             local l_lastWidth: integer = jm_getLastWidth_0(l_displayInfo)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N88733 end
             local l_lastHeight: integer = jm_getLastHeight_0(l_displayInfo)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N88733 end
             if jt(jm_isPortraitWH_2__hII(l_displayInfo, l_lastWidth, l_lastHeight)) then
                 jm_setImages_3__hIII(this, 0, l_lastWidth, l_lastHeight)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N88733 end
             else
                 jm_setImages_3__hIII(this, 2, l_lastWidth, l_lastHeight)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N88733 end
             end
-            break
         end
+        ::jtr_N88733::
         if jexc ~= 0 and (jr_catch(jcid_IllegalArgumentException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -258,15 +258,15 @@ function AndroidBasicTitleProgressBar__m_isInitialized_0(this: integer): integer
     return 0
 end
 function AndroidBasicTitleProgressBar__m_start_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N89445 end
             ProgressCanvas__m_start_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N89445 end
             jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_showTitleProgressBarRunnable(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N89445 end
         end
+        ::jtr_N89445::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -277,15 +277,15 @@ function AndroidBasicTitleProgressBar__m_start_0(this: integer): integer
     return 0
 end
 function AndroidBasicTitleProgressBar__m_end_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N89717 end
             jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_dismissTitleProgressBarRunnable(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N89717 end
             ProgressCanvas__m_end_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N89717 end
         end
+        ::jtr_N89717::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -299,16 +299,16 @@ function AndroidBasicTitleProgressBar__m_addEarlyPortion_3__pISI(this: integer, 
     local l_value: integer = p_value
     local l_text: integer = p_text
     local l_index: integer = p_index
-        while true do
+        do
             AndroidBasicTitleProgressBar__uset_portion(this, l_value)
             ProgressCanvas__m_addEarlyPortion_3__hISI(this, l_value, l_text, l_index)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N89989 end
             if jt(jb(AndroidBasicTitleProgressBar__uget_midletActivity(this) ~= AndroidUtil__sget_NULL_ACTIVITY())) then
                 jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_titleProgressDialogPortionSetProgressRunnable(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N89989 end
             end
-            break
         end
+        ::jtr_N89989::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -322,14 +322,14 @@ function AndroidBasicTitleProgressBar__m_addPortion_3__pISI(this: integer, p_val
     local l_value: integer = p_value
     local l_text: integer = p_text
     local l_index: integer = p_index
-        while true do
+        do
             AndroidBasicTitleProgressBar__uset_portion(this, l_value)
             ProgressCanvas__m_addPortion_3__hISI(this, l_value, l_text, l_index)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N90334 end
             jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_titleProgressDialogPortionSetProgressRunnable(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N90334 end
         end
+        ::jtr_N90334::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -342,14 +342,14 @@ end
 function AndroidBasicTitleProgressBar__m_addNormalPortion_2__pIS(this: integer, p_value: integer, p_text: integer): integer
     local l_value: integer = p_value
     local l_text: integer = p_text
-        while true do
+        do
             AndroidBasicTitleProgressBar__uset_portion(this, l_value)
             ProgressCanvas__m_addNormalPortion_2__hIS(this, l_value, l_text)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N90636 end
             jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_titleProgressDialogPortionSetProgressRunnable(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N90636 end
         end
+        ::jtr_N90636::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -361,13 +361,13 @@ function AndroidBasicTitleProgressBar__m_addNormalPortion_2__pIS(this: integer, 
 end
 function AndroidBasicTitleProgressBar__m_setValue_1__pI(this: integer, p_value: integer): integer
     local l_value: integer = p_value
-        while true do
+        do
             ProgressCanvas__m_setValue_1__hI(this, l_value)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N90917 end
             jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_titleProgressDialogSetProgressRunnable(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N90917 end
         end
+        ::jtr_N90917::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -388,20 +388,20 @@ function AndroidBasicTitleProgressBar__m_setImages_3__pIII(this: integer, p_inde
         if jt(jb(l_image ~= NullImage__sget_NULL_IMAGE())) then
             if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))) then
                 if jt(jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) == NullImage__sget_NULL_IMAGE())) then
-                    jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd(jf(jd2f(jl2d(l_lastHeight))) - jf(jd(20.0)))), jd2f(jl2d(jm_getHeight_0(l_image))), 0))
+                    jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd(jf(jd2f(jl2d(l_lastHeight))) - jf(jd(20.0)))), jd2f(jl2d(jm_getHeight_0(l_image))), 0))
                     if jexc ~= 0 then do return 0 end end
                 end
             else
                 local l_nextIndex: integer = ji(l_index + 1)
                 if jt(jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex) == NullImage__sget_NULL_IMAGE())) then
-                    jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd(jf(jd2f(jl2d(l_lastHeight))) - jf(jd(28.0)))), jd2f(jl2d(jm_getHeight_0(l_image))), 0))
+                    jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex, jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_lastWidth)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jd(jf(jd2f(jl2d(l_lastHeight))) - jf(jd(28.0)))), jd2f(jl2d(jm_getHeight_0(l_image))), 0))
                     if jexc ~= 0 then do return 0 end end
                 end
             end
         end
     return 0
 end
-function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(this: integer, p_graphics: integer): integer
+function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
@@ -412,12 +412,12 @@ function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(this: integer, p_graph
         local l_size: integer = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this))
         do
             local l_index: integer = 0
-            local jfirst_N91761: boolean = true
+            local jfirst_N92108: boolean = true
             while true do
-                if not jfirst_N91761 then
+                if not jfirst_N92108 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N91761 = false
+                jfirst_N92108 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) ~= NullImage__sget_NULL_IMAGE())) then
@@ -425,7 +425,7 @@ function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(this: integer, p_graph
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N91761::
+            ::jcl_N92108::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -433,7 +433,7 @@ function AndroidBasicTitleProgressBar__m_initOpenGL_1__pO(this: integer, p_graph
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AndroidBasicTitleProgressBar__m_update_1__pO(this: integer, p_graphics: integer): integer
+function AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
@@ -446,12 +446,12 @@ function AndroidBasicTitleProgressBar__m_update_1__pO(this: integer, p_graphics:
         local l_size: integer = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this))
         do
             local l_index: integer = 0
-            local jfirst_N92276: boolean = true
+            local jfirst_N92623: boolean = true
             while true do
-                if not jfirst_N92276 then
+                if not jfirst_N92623 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N92276 = false
+                jfirst_N92623 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) ~= NullImage__sget_NULL_IMAGE())) then
@@ -459,7 +459,7 @@ function AndroidBasicTitleProgressBar__m_update_1__pO(this: integer, p_graphics:
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N92276::
+            ::jcl_N92623::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -478,15 +478,15 @@ function AndroidBasicTitleProgressBar__m_getImage_1__pI(this: integer, p_index: 
         do return l_image end
     return 0
 end
-function AndroidBasicTitleProgressBar__m_paint2_1__pO(this: integer, p_graphics: integer): integer
+function AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
-        while true do
+        do
             jm_paintXY_3__hOII__xGraphics_int_int(AndroidBasicTitleProgressBar__uget_animation(this), l_graphics, 0, 20)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N93143 end
             ProgressCanvas__m_paint2_1__hO__xGraphics(this, l_graphics)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N93143 end
         end
+        ::jtr_N93143::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

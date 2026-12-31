@@ -53,7 +53,7 @@ function NullParcelable__m_describeContents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullParcelable__m_writeToParcel_2__pOI(this: integer, p_dest: integer, p_flags: integer): integer
+function NullParcelable__m_writeToParcel_2__pOI__xParcel_int(this: integer, p_dest: integer, p_flags: integer): integer
     local l_dest: integer = p_dest
     local l_flags: integer = p_flags
     return 0

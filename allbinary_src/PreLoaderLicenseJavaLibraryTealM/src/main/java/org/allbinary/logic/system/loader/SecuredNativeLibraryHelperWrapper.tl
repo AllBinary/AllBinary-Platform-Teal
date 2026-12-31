@@ -41,7 +41,7 @@ function SecuredNativeLibraryHelperWrapper__new_1(p_securedNativeLibraryInterfac
     if jexc ~= 0 then return 0 end
     return this
 end
-function SecuredNativeLibraryHelperWrapper__m_unlock_1__pO(this: integer, p_abeClientInformation: integer): integer
+function SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         do return jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this), jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this)))) end
     return 0

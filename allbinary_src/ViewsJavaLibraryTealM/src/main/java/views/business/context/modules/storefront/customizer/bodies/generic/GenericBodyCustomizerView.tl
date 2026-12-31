@@ -60,7 +60,7 @@ function GenericBodyCustomizerView__m_addDomNodeInterfaces_0(this: integer): int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericBodyCustomizerView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function GenericBodyCustomizerView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_pageName: integer = jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), jm_getName_0(jm_getTransformInfoInterface_0(this)), jm_getStoreName_0(jm_getWeblisketSession_0(this)))
         if jexc ~= 0 then do return 0 end end
@@ -71,16 +71,16 @@ function GenericBodyCustomizerView__m_toXmlNode_1__pO(this: integer, p_document:
     return 0
 end
 function GenericBodyCustomizerView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73186 end
             local l_success: integer = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73186 end
             local l_result: integer = jm_translate_1__hS(StoreTransformer__new_2(GenericBodyCustomizerView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success)
-            if jexc ~= 0 then do break end end
-            do return StringEscapeUtils__s_unescapeHtml3_1__hS(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N73186 end
+            do local jreturn: integer = StringEscapeUtils__s_unescapeHtml3_1__hS(l_result) if jexc ~= 0 then goto jtr_N73186 end do return jreturn end end
         end
+        ::jtr_N73186::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

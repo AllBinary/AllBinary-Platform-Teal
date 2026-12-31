@@ -56,7 +56,7 @@ function AlwaysRepaintBehavior__s_getInstance_0(): integer
         do return AlwaysRepaintBehavior__sget_instanceC() end
     return 0
 end
-function AlwaysRepaintBehavior__m_repaint_1__pO(this: integer, p_canvas: integer): integer
+function AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas(this: integer, p_canvas: integer): integer
     local l_canvas: integer = p_canvas
         local l_features: integer = Features__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -73,7 +73,7 @@ function AlwaysRepaintBehavior__m_repaint_1__pO(this: integer, p_canvas: integer
         end
     return 0
 end
-function AlwaysRepaintBehavior__m_onChangeRepaint_1__pO(this: integer, p_canvas: integer): integer
+function AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(this: integer, p_canvas: integer): integer
     local l_canvas: integer = p_canvas
     return 0
 end

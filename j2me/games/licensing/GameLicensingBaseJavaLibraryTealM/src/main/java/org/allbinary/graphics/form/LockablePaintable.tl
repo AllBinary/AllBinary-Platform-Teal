@@ -43,7 +43,7 @@ function LockablePaintable__new_1(p_lockedIndex: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LockablePaintable__m_paint_4__pOIII(this: integer, p_graphics: integer, p_currentIndex: integer, p_x: integer, p_y: integer): integer
+function LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_currentIndex: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_currentIndex: integer = p_currentIndex
     local l_x: integer = p_x

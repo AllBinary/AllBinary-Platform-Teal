@@ -55,7 +55,7 @@ function MotionGestureConfiguration__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this: integer, p_list: integer, p_commandAction: integer): integer
+function MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(this: integer, p_list: integer, p_commandAction: integer): integer
     local l_list: integer = p_list
     local l_commandAction: integer = p_commandAction
         jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction))
@@ -120,7 +120,7 @@ function MotionGestureConfiguration__m_getColor_0(this: integer): integer
         do return MotionGestureConfiguration__uget_color(this) end
     return 0
 end
-function MotionGestureConfiguration__m_setColor_1__pO(this: integer, p_color: integer): integer
+function MotionGestureConfiguration__m_setColor_1__pO__xBasicColor(this: integer, p_color: integer): integer
     local l_color: integer = p_color
         MotionGestureConfiguration__uset_color(this, l_color)
     return 0

@@ -40,7 +40,7 @@ end
 function MusicManagerFactory__s_createMusicManager_1__pO(p_soundList: integer): integer
     MusicManagerFactory__clinit()
     local l_soundList: integer = p_soundList
-        do return MusicManager__new_2(jr_str("MusicService"), l_soundList) end
+        do return MusicManager__new_2(jr_classObject(jcid_MusicService), l_soundList) end
     return 0
 end
 

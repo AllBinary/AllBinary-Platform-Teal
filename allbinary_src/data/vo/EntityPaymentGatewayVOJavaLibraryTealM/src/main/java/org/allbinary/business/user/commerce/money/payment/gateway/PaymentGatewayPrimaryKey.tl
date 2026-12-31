@@ -66,17 +66,17 @@ end
 function PaymentGatewayPrimaryKey__m_toString_0(this: integer): integer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str("PaymentGatewayPrimaryKey")))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jcid_PaymentGatewayPrimaryKey)))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str("StoreFront")))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jcid_StoreFront)))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" ="))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getStoreName_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str("PaymentGateway")))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jcid_PaymentGateway)))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str("="))
         if jexc ~= 0 then do return 0 end end

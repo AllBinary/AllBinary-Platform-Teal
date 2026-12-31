@@ -48,12 +48,12 @@ function DomNodeHelper__s_getFirstChildElement_1__pO(p_parentNode: integer): int
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N67243: boolean = true
+                local jfirst_N68371: boolean = true
                 while true do
-                    if not jfirst_N67243 then
+                    if not jfirst_N68371 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N67243 = false
+                    jfirst_N68371 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                     do
                 l_node = jm_item_1__hI(l_nodeList, l_index)
@@ -62,7 +62,7 @@ function DomNodeHelper__s_getFirstChildElement_1__pO(p_parentNode: integer): int
                     do break end
                 end
                     end
-                ::jcl_N67243::
+                ::jcl_N68371::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -100,12 +100,12 @@ function DomNodeHelper__s_getTextNodesValue_1__pO(p_node: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N67917: boolean = true
+            local jfirst_N69045: boolean = true
             while true do
-                if not jfirst_N67917 then
+                if not jfirst_N69045 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67917 = false
+                jfirst_N69045 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                 do
             local l_nodeTextNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -117,7 +117,7 @@ function DomNodeHelper__s_getTextNodesValue_1__pO(p_node: integer): integer
                 end
             end
                 end
-            ::jcl_N67917::
+            ::jcl_N69045::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -95,7 +95,7 @@ function AllBinaryGameLayerManager__m_getBackgroundBasicColor_0(this: integer): 
         do return AllBinaryGameLayerManager__uget_backgroundBasicColor(this) end
     return 0
 end
-function AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO(this: integer, p_backgroundBasicColor: integer): integer
+function AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor(this: integer, p_backgroundBasicColor: integer): integer
     local l_backgroundBasicColor: integer = p_backgroundBasicColor
         AllBinaryGameLayerManager__uset_backgroundBasicColor(this, l_backgroundBasicColor)
         jsetf_INVERT_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_backgroundBasicColor(this)))
@@ -106,7 +106,7 @@ function AllBinaryGameLayerManager__m_getForegroundBasicColor_0(this: integer): 
         do return AllBinaryGameLayerManager__uget_foregroundBasicColor(this) end
     return 0
 end
-function AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO(this: integer, p_foregroundBasicColor: integer): integer
+function AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor(this: integer, p_foregroundBasicColor: integer): integer
     local l_foregroundBasicColor: integer = p_foregroundBasicColor
         AllBinaryGameLayerManager__uset_foregroundBasicColor(this, l_foregroundBasicColor)
         jsetf_PAINT(ItemColorFactory__s_getInstance_0(), jm_intValue_0(AllBinaryGameLayerManager__uget_foregroundBasicColor(this)))
@@ -117,38 +117,38 @@ function AllBinaryGameLayerManager__m_getGameInfo_0(this: integer): integer
         do return AllBinaryGameLayerManager__uget_gameInfo(this) end
     return 0
 end
-function AllBinaryGameLayerManager__m_setGameInfo_1__pO(this: integer, p_gameInfo: integer): integer
+function AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo(this: integer, p_gameInfo: integer): integer
     local l_gameInfo: integer = p_gameInfo
         AllBinaryGameLayerManager__uset_gameInfo(this, l_gameInfo)
     return 0
 end
-function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO(this: integer, p_list: integer): integer
+function AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_layerProcessorInterfaceArray: integer = jr_newArray(jm_size_0(l_list))
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(l_layerProcessorInterfaceArray)
         do
             local l_index: integer = 0
-            local jfirst_N71323: boolean = true
+            local jfirst_N71338: boolean = true
             while true do
-                if not jfirst_N71323 then
+                if not jfirst_N71338 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71323 = false
+                jfirst_N71338 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(l_layerProcessorInterfaceArray, l_index, jr_aget(jgetf_objectArray(l_list), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71323::
+            ::jcl_N71338::
             end
         end
         if jexc ~= 0 then do return 0 end end
-        jm_setLayerProcessorArray_1__hA(this, l_layerProcessorInterfaceArray)
+        jm_setLayerProcessorArray_1__hA__xLayerProcessorA(this, l_layerProcessorInterfaceArray)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO(this: integer, p_playerGameInputCompositeInterface: integer): integer
+function AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface(this: integer, p_playerGameInputCompositeInterface: integer): integer
     local l_playerGameInputCompositeInterface: integer = p_playerGameInputCompositeInterface
         AllBinaryGameLayerManager__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface)
     return 0

@@ -72,7 +72,7 @@ function BasicVelocityProperties__m_getVelocityZBasicDecimalP_0(this: integer): 
         do return BasicVelocityProperties__uget_velocityZBasicDecimal(this) end
     return 0
 end
-function BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO(this: integer, p_magnitudeBasicDecimal: integer, p_direction: integer, p_otherDirection: integer): integer
+function BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this: integer, p_magnitudeBasicDecimal: integer, p_direction: integer, p_otherDirection: integer): integer
     local l_magnitudeBasicDecimal: integer = p_magnitudeBasicDecimal
     local l_direction: integer = p_direction
     local l_otherDirection: integer = p_otherDirection
@@ -84,7 +84,7 @@ function BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOO
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this: integer, p_magnitude: integer, p_direction: integer, p_otherDirection: integer): integer
+function BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this: integer, p_magnitude: integer, p_direction: integer, p_otherDirection: integer): integer
     local l_magnitude: integer = p_magnitude
     local l_direction: integer = p_direction
     local l_otherDirection: integer = p_otherDirection
@@ -96,7 +96,7 @@ function BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO(this: integer, p_magnitudeBasicDecimal: integer, p_direction: integer, p_otherDirection: integer): integer
+function BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction(this: integer, p_magnitudeBasicDecimal: integer, p_direction: integer, p_otherDirection: integer): integer
     local l_magnitudeBasicDecimal: integer = p_magnitudeBasicDecimal
     local l_direction: integer = p_direction
     local l_otherDirection: integer = p_otherDirection
@@ -108,7 +108,7 @@ function BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOO
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this: integer, p_magnitude: integer, p_direction: integer, p_otherDirection: integer): integer
+function BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction(this: integer, p_magnitude: integer, p_direction: integer, p_otherDirection: integer): integer
     local l_magnitude: integer = p_magnitude
     local l_direction: integer = p_direction
     local l_otherDirection: integer = p_otherDirection
@@ -120,7 +120,7 @@ function BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this: integer, p_magnitudeBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
+function BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this: integer, p_magnitudeBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_magnitudeBasicDecimal: integer = p_magnitudeBasicDecimal
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -130,7 +130,7 @@ function BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO(this: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this: integer, p_magnitudeBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
+function BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle(this: integer, p_magnitudeBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_magnitudeBasicDecimal: integer = p_magnitudeBasicDecimal
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -140,7 +140,7 @@ function BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO(this: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicVelocityProperties__m_setVelocity_3__pLOO(this: integer, p_magnitude: integer, p_angle: integer, p_otherAngle: integer): integer
+function BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle(this: integer, p_magnitude: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_magnitude: integer = p_magnitude
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -148,7 +148,7 @@ function BasicVelocityProperties__m_setVelocity_3__pLOO(this: integer, p_magnitu
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicVelocityProperties__m_addVelocity_3__pLOO(this: integer, p_magnitude: integer, p_angle: integer, p_otherAngle: integer): integer
+function BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle(this: integer, p_magnitude: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_magnitude: integer = p_magnitude
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle

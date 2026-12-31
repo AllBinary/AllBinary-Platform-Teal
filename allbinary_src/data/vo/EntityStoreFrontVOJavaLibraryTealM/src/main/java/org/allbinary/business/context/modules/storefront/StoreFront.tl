@@ -181,26 +181,26 @@ function StoreFront__m_isColumn_1__pS(this: integer, p_columnName: integer): int
         end
     return 0
 end
-function StoreFront__m_createPath_2__pSO(this: integer, p_key: integer, p_hashMap: integer): integer
+function StoreFront__m_createPath_2__pSO__xString_HashMap(this: integer, p_key: integer, p_hashMap: integer): integer
     local l_key: integer = p_key
     local l_hashMap: integer = p_hashMap
         do return AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) end
     return 0
 end
-function StoreFront__m_createPath_3__pSSO(this: integer, p_append: integer, p_key: integer, p_hashMap: integer): integer
+function StoreFront__m_createPath_3__pSSO__xString_String_HashMap(this: integer, p_append: integer, p_key: integer, p_hashMap: integer): integer
     local l_append: integer = p_append
     local l_key: integer = p_key
     local l_hashMap: integer = p_hashMap
         do return AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this, l_append, l_key, l_hashMap), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) end
     return 0
 end
-function StoreFront__m_get_2__pSO(this: integer, p_key: integer, p_hashMap: integer): integer
+function StoreFront__m_get_2__pSO__xString_HashMap(this: integer, p_key: integer, p_hashMap: integer): integer
     local l_key: integer = p_key
     local l_hashMap: integer = p_hashMap
         do return jm_create_3__hSSO__xString_String_HashMap(this, StoreFront__uget_EMPTY_STRING(this), l_key, l_hashMap) end
     return 0
 end
-function StoreFront__m_create_3__pSSO(this: integer, p_append: integer, p_key: integer, p_hashMap: integer): integer
+function StoreFront__m_create_3__pSSO__xString_String_HashMap(this: integer, p_append: integer, p_key: integer, p_hashMap: integer): integer
     local l_append: integer = p_append
     local l_key: integer = p_key
     local l_hashMap: integer = p_hashMap
@@ -217,7 +217,7 @@ function StoreFront__m_create_3__pSSO(this: integer, p_append: integer, p_key: i
         end
     return 0
 end
-function StoreFront__m_getFormData_1__pO(this: integer, p_storeHashMap: integer): integer
+function StoreFront__m_getFormData_1__pO__xHashMap(this: integer, p_storeHashMap: integer): integer
     local l_storeHashMap: integer = p_storeHashMap
         local l_storeFrontData: integer = StoreFrontData__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -279,7 +279,7 @@ function StoreFront__m_getFormData_1__pO(this: integer, p_storeHashMap: integer)
 end
 function StoreFront__m_isNameValid_0(this: integer): integer
         if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), StoreFront__uget_name(this), StoreFront__uget_MINSTORENAMELENGTH(this), StoreFront__uget_MAXCHAR(this)))) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         else
             local l_isEscapedCharactersContained: integer = 0
             local l_storeNameEscaped: integer = StringEscapeUtils__s_escapeHtml3_1__hS(StoreFront__uget_name(this))
@@ -302,91 +302,91 @@ function StoreFront__m_isNameValid_0(this: integer): integer
                 if jexc ~= 0 then do return 0 end end
             end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function StoreFront__m_isValid_0(this: integer): integer
-        local l_valid: integer = 1
+        local l_valid: integer = Boolean__sget_TRUE()
         l_valid = jm_isNameValid_0(this)
         if jexc ~= 0 then do return 0 end end
         local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_basketName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_homeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_homeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_hostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_hostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHomeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHomeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_imagePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_staticPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_categoryPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_inventoryControl(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_subStores(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_tagLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_packageLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_ftpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testFtpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
-            l_valid = 0
+            l_valid = Boolean__sget_FALSE()
         end
         if jt(jb(jm_booleanValue_0(l_valid) == 1)) then
-            do return 1 end
+            do return Boolean__sget_TRUE() end
         else
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
     return 0
 end
@@ -408,132 +408,132 @@ function StoreFront__m_nameValidationInfo_0(this: integer): integer
     return 0
 end
 function StoreFront__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N85479 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
-            jm_append_1(l_stringBuffer, jr_strOf(jm_nameValidationInfo_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N85479 end
+            jm_append_1__hO(l_stringBuffer, jm_nameValidationInfo_0(this))
+            if jexc ~= 0 then goto jtr_N85479 end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_basketName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Basket name is invalid. Must be < "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_homeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Home host name is invalid. Must be < "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_homeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Home host name path is invalid. Must be < "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_hostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Host name is invalid. Must be < "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_hostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Host name path is invalid. Must be < "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_appendint_1__hI(l_stringBuffer, StoreFront__uget_MAXCHAR(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
                 jm_append_1__hS(l_stringBuffer, jr_str(" and > 0 characters.<br>"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHomeHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test home host name is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHomeHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test home host name path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testHostName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test host name is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testHostNamePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test host name path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_imagePath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Image path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_staticPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Static path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_categoryPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Category path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_inventoryControl(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Inventory control is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_subStores(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Sub stores is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_tagLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Tag location is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_packageLocation(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Package location is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Ftp is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_ftpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Ftp path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Ftp username is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_ftpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Ftp password is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtp(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test ftp is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, jm_toString_0(StoreFront__uget_testFtpPath(this)), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test ftp Path is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpUserName(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test ftp username is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
             if jt(jnot(jm_isValidNotRequired_3__hSII(l_stringValidationUtil, StoreFront__uget_testFtpPassword(this), StoreFront__uget_MINCHAR(this), StoreFront__uget_MAXCHAR(this)))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Test ftp password is invalid. Must be < "), jr_strOfLong(StoreFront__uget_MAXCHAR(this))), jr_str(" and > 0 characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N85479 end
             end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N85479 end do return jreturn end end
         end
+        ::jtr_N85479::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -651,14 +651,14 @@ function StoreFront__m_getInventoryControl_0(this: integer): integer
     return 0
 end
 function StoreFront__m_getSubStores_0(this: integer): integer
-        while true do
+        do
             local l_tokenizer: integer = Tokenizer__new_1(jgetf_SEMICOLON(CommonSeps__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N90367 end
             local l_subStoreVector: integer = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, StoreFront__uget_subStores(this), BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
-            do return l_subStoreVector end
-            break
+            if jexc ~= 0 then goto jtr_N90367 end
+            do local jreturn: integer = l_subStoreVector if jexc ~= 0 then goto jtr_N90367 end do return jreturn end end
         end
+        ::jtr_N90367::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -883,82 +883,82 @@ end
 function StoreFront__m_install_2__pII(this: integer, p_current: integer, p_total: integer): integer
     local l_current: integer = p_current
     local l_total: integer = p_total
-        while true do
+        do
             if jt(jnot(jm_createDirectories_0(this))) then
                 jthrow(Exception__new_1(jr_str("Unable to create store directories")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N94110 end
             end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             local l_viewPath: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, l_viewPath)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, jgetf_INSTALLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             local l_fromDirectoryAbPath: integer = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, l_viewPath)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, jr_str("special"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             local l_fromSpecialDirectoryAbPath: integer = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, l_viewPath)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, jm_getName_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             local l_toDirectoryAbPath: integer = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94110 end
             if jt(jb(l_current == 0)) then
                 if jt(jnot(jm_create_1__hO__xAbPath(StoreFront__uget_directory(this), l_toDirectoryAbPath))) then
                     jthrow(Exception__new_1(jr_concat(jr_str("Unable to create store view directory: "), jm_toString_0(l_toDirectoryAbPath))))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N94110 end
                 end
             end
             local l_viewTotal: integer = jidiv((ji(l_total * 85)), 100)
             local l_installTotal: integer = jidiv((ji(l_total * 93)), 100)
             if jt(jb(l_current < l_viewTotal)) then
                 local l_file: integer = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromSpecialDirectoryAbPath)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N94110 end
                 if jt(jm_isDirectory_0(l_file)) then
                     local l_halfViewTotal: integer = jidiv(l_viewTotal, 2)
                     if jt(jb(l_current < l_halfViewTotal)) then
                         jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromSpecialDirectoryAbPath, l_toDirectoryAbPath, l_current, l_halfViewTotal)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N94110 end
                     elseif jt(jb(l_current < l_viewTotal)) then
                         jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, ji(l_current - l_halfViewTotal), ji(l_viewTotal - l_halfViewTotal))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N94110 end
                     end
                 else
                     jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this, l_fromDirectoryAbPath, l_toDirectoryAbPath, l_current, l_viewTotal)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N94110 end
                 end
             elseif jt(jb(l_current < l_installTotal)) then
                 jm_installResources_3__hOII__xAbPath_int_int(this, l_fromDirectoryAbPath, ji(l_current - l_viewTotal), ji(l_installTotal - l_viewTotal))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N94110 end
             else
                 jm_installMedia_3__hOII__xAbPath_int_int(this, l_fromDirectoryAbPath, ji(l_current - l_installTotal), ji(l_total - l_installTotal))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N94110 end
             end
-            break
         end
+        ::jtr_N94110::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -972,7 +972,7 @@ function StoreFront__m_install_2__pII(this: integer, p_current: integer, p_total
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StoreFront__m_installViews_4__pOOII(this: integer, p_fromDirectoryAbPath: integer, p_toDirectoryAbPath: integer, p_current: integer, p_total: integer): integer
+function StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int(this: integer, p_fromDirectoryAbPath: integer, p_toDirectoryAbPath: integer, p_current: integer, p_total: integer): integer
     local l_fromDirectoryAbPath: integer = p_fromDirectoryAbPath
     local l_toDirectoryAbPath: integer = p_toDirectoryAbPath
     local l_current: integer = p_current
@@ -981,7 +981,7 @@ function StoreFront__m_installViews_4__pOOII(this: integer, p_fromDirectoryAbPat
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StoreFront__m_installResources_3__pOII(this: integer, p_fromDirectoryAbPath: integer, p_current: integer, p_total: integer): integer
+function StoreFront__m_installResources_3__pOII__xAbPath_int_int(this: integer, p_fromDirectoryAbPath: integer, p_current: integer, p_total: integer): integer
     local l_fromDirectoryAbPath: integer = p_fromDirectoryAbPath
     local l_current: integer = p_current
     local l_total: integer = p_total
@@ -1001,11 +1001,11 @@ function StoreFront__m_installResources_3__pOII(this: integer, p_fromDirectoryAb
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0())
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getCurrentHomeHostNamePath_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getCurrentHomeHostNamePath_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getCategoryPath_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getCategoryPath_0(this))
         if jexc ~= 0 then do return 0 end end
         local l_categoryAbPath: integer = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
@@ -1013,7 +1013,7 @@ function StoreFront__m_installResources_3__pOII(this: integer, p_fromDirectoryAb
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StoreFront__m_installMedia_3__pOII(this: integer, p_fromDirectoryAbPath: integer, p_current: integer, p_total: integer): integer
+function StoreFront__m_installMedia_3__pOII__xAbPath_int_int(this: integer, p_fromDirectoryAbPath: integer, p_current: integer, p_total: integer): integer
     local l_fromDirectoryAbPath: integer = p_fromDirectoryAbPath
     local l_current: integer = p_current
     local l_total: integer = p_total
@@ -1177,7 +1177,7 @@ function StoreFront__m_getContextConfigurationInterface_0(this: integer): intege
         do return StoreFront__uget_contextConfigurationInterface(this) end
     return 0
 end
-function StoreFront__m_setContextConfigurationInterface_1__pO(this: integer, p_contextConfigurationInterface: integer): integer
+function StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface(this: integer, p_contextConfigurationInterface: integer): integer
     local l_contextConfigurationInterface: integer = p_contextConfigurationInterface
         StoreFront__uset_contextConfigurationInterface(this, l_contextConfigurationInterface)
     return 0

@@ -56,7 +56,7 @@ function LevelLayersFinder__s_getInstance_0(): integer
         do return LevelLayersFinder__sget_instance() end
     return 0
 end
-function LevelLayersFinder__m_get_1__pO(this: integer, p_hashtable: integer): integer
+function LevelLayersFinder__m_get_1__pO__xABHashtable(this: integer, p_hashtable: integer): integer
     local l_hashtable: integer = p_hashtable
         local l_smallIntegerSingletonFactory: integer = SmallIntegerSingletonFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -80,7 +80,7 @@ function LevelLayersFinder__m_get_1__pO(this: integer, p_hashtable: integer): in
                 if jexc ~= 0 then do break end end
             end
             end
-            ::jcl_N68741::
+            ::jcl_N68784::
         end
         if jexc ~= 0 then do return 0 end end
         do return l_list end

@@ -51,18 +51,18 @@ function StaticPagesTag__m_setXsl_1__pS(this: integer, p_value: integer): intege
     return 0
 end
 function StaticPagesTag__m_generateStaticPages_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_helperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70276 end
+            local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N70276 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("generateStaticPages"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70276 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70276 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70276 end do return jreturn end end
         end
+        ::jtr_N70276::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -82,18 +82,18 @@ function StaticPagesTag__m_generateStaticPages_0(this: integer): integer
     return 0
 end
 function StaticPagesTag__m_makePublic_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(StaticPagesRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), StaticPagesTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_helperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70817 end
+            local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N70817 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("makePublic"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70817 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70817 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70817 end do return jreturn end end
         end
+        ::jtr_N70817::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -113,33 +113,33 @@ function StaticPagesTag__m_makePublic_0(this: integer): integer
     return 0
 end
 function StaticPagesTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_isEnabled_0(this)) then
                 if jt(jb(jm_getCommand_0(this) ~= 0)) then
                     if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), SearchData__sget_GENERATESTATICPAGES()) == 0)) then
                         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_TEMPLATEFILENAME(TransformInfoData__s_getInstance_0()), StaticPagesTag__uget_xslFile(this))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71354 end
                         local l_output: integer = jm_generateStaticPages_0(this)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71354 end
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) then
                             jm_print_1__hS(jm_getOut_0(StaticPagesTag__uget_pageContext(this)), l_output)
-                            if jexc ~= 0 then do break end end
+                            if jexc ~= 0 then goto jtr_N71354 end
                         end
                     elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), SearchData__sget_MAKEPUBLIC()) == 0)) then
                         local l_output: integer = jm_makePublic_0(this)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71354 end
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) then
                             jm_print_1__hS(jm_getOut_0(StaticPagesTag__uget_pageContext(this)), l_output)
-                            if jexc ~= 0 then do break end end
+                            if jexc ~= 0 then goto jtr_N71354 end
                         end
                     else
-                        do return TableTag__m_doStartTag_0(this) end
+                        do local jreturn: integer = TableTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N71354 end do return jreturn end end
                     end
                 end
             end
-            do return StaticPagesTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = StaticPagesTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N71354 end do return jreturn end end
         end
+        ::jtr_N71354::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

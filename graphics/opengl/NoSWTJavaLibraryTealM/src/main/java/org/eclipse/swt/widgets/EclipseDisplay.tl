@@ -13,6 +13,7 @@
  *   
  ]==]
 -- Generated Code Do Not Modify
+-- jbinary EclipseDisplay org.eclipse.swt.widgets.Display
 -- jpackage org.eclipse.swt.widgets
 -- jclass EclipseDisplay extends Object
 global EclipseDisplay__sinit: integer = 0

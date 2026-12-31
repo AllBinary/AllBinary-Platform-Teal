@@ -106,7 +106,7 @@ function GenericProfileActions__new_b_3(p_genericProfileActionsJPanel: integer, 
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericProfileActions__m_init_1__pO(this: integer, p_genericProfileActionsJPanel: integer): integer
+function GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel(this: integer, p_genericProfileActionsJPanel: integer): integer
     local l_genericProfileActionsJPanel: integer = p_genericProfileActionsJPanel
         jm_setGenericProfileActionsJPanel_1__hO__xGenericProfileActionsJPanel(this, l_genericProfileActionsJPanel)
         if jexc ~= 0 then do return 0 end end
@@ -145,11 +145,11 @@ function GenericProfileActions__m_load_0(this: integer): integer
         end
     return 0
 end
-function GenericProfileActions__m_fileInit_1__pO(this: integer, p_fileInputStream: integer): integer
+function GenericProfileActions__m_fileInit_1__pO__xFileInputStream(this: integer, p_fileInputStream: integer): integer
     local l_fileInputStream: integer = p_fileInputStream
         local l_bytes: integer = jr_newArray(100000)
         if jexc ~= 0 then do return 0 end end
-        local l_length: integer = jm_read_1__hA(l_fileInputStream, l_bytes)
+        local l_length: integer = jm_read_1__hA__xbyteA(l_fileInputStream, l_bytes)
         if jexc ~= 0 then do return 0 end end
         local l_data: integer = jr_newString1(l_bytes)
         if jexc ~= 0 then do return 0 end end
@@ -163,12 +163,12 @@ function GenericProfileActions__m_fileInit_1__pO(this: integer, p_fileInputStrea
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N74138: boolean = true
+            local jfirst_N75463: boolean = true
             while true do
-                if not jfirst_N74138 then
+                if not jfirst_N75463 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74138 = false
+                jfirst_N75463 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nameNodeList))) then break end
                 do
             local l_node: integer = jm_item_1__hI(l_nameNodeList, l_index)
@@ -183,7 +183,7 @@ function GenericProfileActions__m_fileInit_1__pO(this: integer, p_fileInputStrea
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N74138::
+            ::jcl_N75463::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -193,16 +193,16 @@ function GenericProfileActions__m_fileInit_1__pO(this: integer, p_fileInputStrea
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericProfileActions__m_initActions_1__pO(this: integer, p_nodeList: integer): integer
+function GenericProfileActions__m_initActions_1__pO__xNodeList(this: integer, p_nodeList: integer): integer
     local l_nodeList: integer = p_nodeList
         do
             local l_index: integer = 0
-            local jfirst_N74570: boolean = true
+            local jfirst_N75895: boolean = true
             while true do
-                if not jfirst_N74570 then
+                if not jfirst_N75895 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74570 = false
+                jfirst_N75895 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                 do
             local l_actionNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -219,7 +219,7 @@ function GenericProfileActions__m_initActions_1__pO(this: integer, p_nodeList: i
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N74570::
+            ::jcl_N75895::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -268,7 +268,7 @@ function GenericProfileActions__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function GenericProfileActions__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function GenericProfileActions__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, GenericProfileActionsData__sget_NAME())
         if jexc ~= 0 then do return 0 end end
@@ -279,12 +279,12 @@ function GenericProfileActions__m_toXmlNode_1__pO(this: integer, p_document: int
         local l_size: integer = jr_alen(l_actionNameArray)
         do
             local l_index: integer = 0
-            local jfirst_N75904: boolean = true
+            local jfirst_N77229: boolean = true
             while true do
-                if not jfirst_N75904 then
+                if not jfirst_N77229 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75904 = false
+                jfirst_N77229 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_nextActionName: integer = jr_aget(l_actionNameArray, l_index)
@@ -294,7 +294,7 @@ function GenericProfileActions__m_toXmlNode_1__pO(this: integer, p_document: int
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_nextGenericProfileAction, l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75904::
+            ::jcl_N77229::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -315,7 +315,7 @@ function GenericProfileActions__m_getGenericProfileActionsJPanel_0(this: integer
         do return GenericProfileActions__uget_genericProfileActionsJPanel(this) end
     return 0
 end
-function GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO(this: integer, p_genericProfileActionsJPanel: integer): integer
+function GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel(this: integer, p_genericProfileActionsJPanel: integer): integer
     local l_genericProfileActionsJPanel: integer = p_genericProfileActionsJPanel
         GenericProfileActions__uset_genericProfileActionsJPanel(this, l_genericProfileActionsJPanel)
     return 0
@@ -324,7 +324,7 @@ function GenericProfileActions__m_getHashMap_0(this: integer): integer
         do return GenericProfileActions__uget_hashMap(this) end
     return 0
 end
-function GenericProfileActions__m_setHashMap_1__pO(this: integer, p_hashMap: integer): integer
+function GenericProfileActions__m_setHashMap_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         GenericProfileActions__uset_hashMap(this, l_hashMap)
     return 0

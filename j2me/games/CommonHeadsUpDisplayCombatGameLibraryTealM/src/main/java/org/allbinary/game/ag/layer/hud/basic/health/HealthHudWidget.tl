@@ -72,18 +72,18 @@ function HealthHudWidget__m_update_0(this: integer): integer
         if jt(jb(HealthHudWidget__uget_xArray(this) ~= 0)) then
             do
                 local l_index: integer = 0
-                local jfirst_N69592: boolean = true
+                local jfirst_N70278: boolean = true
                 while true do
-                    if not jfirst_N69592 then
+                    if not jfirst_N70278 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N69592 = false
+                    jfirst_N70278 = false
                     if not jt(jb(l_index < jr_alen(HealthHudWidget__uget_xArray(this)))) then break end
                     do
                 jr_aset(HealthHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N69592::
+                ::jcl_N70278::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -120,12 +120,12 @@ function HealthHudWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70583: boolean = true
+            local jfirst_N71269: boolean = true
             while true do
-                if not jfirst_N70583 then
+                if not jfirst_N71269 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70583 = false
+                jfirst_N71269 = false
                 if not jt(jb(l_index < HealthHudWidget__uget_max(this))) then break end
                 do
             if jt(jm_isTime_1__hL(HealthHudWidget__uget_timeDelayHelper(this), jgetf_startTime(HealthHudWidget__uget_gameTickTimeDelayHelper(this)))) then
@@ -133,7 +133,7 @@ function HealthHudWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: in
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N70583::
+            ::jcl_N71269::
             end
         end
         if jexc ~= 0 then do return 0 end end

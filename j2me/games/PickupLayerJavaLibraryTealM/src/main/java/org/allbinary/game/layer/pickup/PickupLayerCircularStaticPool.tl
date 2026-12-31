@@ -54,7 +54,7 @@ function PickupLayerCircularStaticPool__s_getInstance_0(): integer
         do return PickupLayerCircularStaticPool__sget_SINGLETON() end
     return 0
 end
-function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this: integer, p_pickedUpLayerInterfaceFactoryInterface: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(this: integer, p_pickedUpLayerInterfaceFactoryInterface: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_pickedUpLayerInterfaceFactoryInterface: integer = p_pickedUpLayerInterfaceFactoryInterface
     local l_x: integer = p_x
     local l_y: integer = p_y

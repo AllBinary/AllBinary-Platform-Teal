@@ -60,7 +60,7 @@ function CustomLoaderHelperFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CustomLoaderHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMap: integer, p_pageContext: integer): integer
+function CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: integer, p_hashMap: integer, p_pageContext: integer): integer
     local l_hashMap: integer = p_hashMap
     local l_pageContext: integer = p_pageContext
         local l_abeClientInformation: integer = ServiceClientInformationInterfaceFactory__s_getInstance_0()
@@ -68,7 +68,7 @@ function CustomLoaderHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMa
         do return HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext) end
     return 0
 end
-function CustomLoaderHelperFactory__m_getInstance_1__pO(this: integer, p_abeClientInformation: integer): integer
+function CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         do return HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__sget_CLASSNAME()) end
     return 0

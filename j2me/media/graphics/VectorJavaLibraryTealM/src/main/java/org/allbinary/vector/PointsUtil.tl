@@ -53,7 +53,7 @@ function PointsUtil__s_getInstance_0(): integer
         do return PointsUtil__sget_instance() end
     return 0
 end
-function PointsUtil__m_adjustXY_3__pAII(this: integer, p_points: integer, p_x: integer, p_y: integer): integer
+function PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int(this: integer, p_points: integer, p_x: integer, p_y: integer): integer
     local l_points: integer = p_points
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -108,13 +108,13 @@ function PointsUtil__m_adjustXY_3__pAII(this: integer, p_points: integer, p_x: i
         do return l_newPoints end
     return 0
 end
-function PointsUtil__m_adjust_2__pAI(this: integer, p_points: integer, p_both: integer): integer
+function PointsUtil__m_adjust_2__pAI__xintAA_int(this: integer, p_points: integer, p_both: integer): integer
     local l_points: integer = p_points
     local l_both: integer = p_both
-        do return jm_adjust_3__hAII(this, l_points, l_both, l_both) end
+        do return jm_adjust_3__hAII__xintAA_int_int(this, l_points, l_both, l_both) end
     return 0
 end
-function PointsUtil__m_adjust_3__pAII(this: integer, p_points: integer, p_x: integer, p_y: integer): integer
+function PointsUtil__m_adjust_3__pAII__xintAA_int_int(this: integer, p_points: integer, p_x: integer, p_y: integer): integer
     local l_points: integer = p_points
     local l_x: integer = p_x
     local l_y: integer = p_y

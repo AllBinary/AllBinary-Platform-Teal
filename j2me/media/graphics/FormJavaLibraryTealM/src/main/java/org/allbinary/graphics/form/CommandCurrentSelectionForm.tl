@@ -15,19 +15,55 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics.form
 -- jclass CommandCurrentSelectionForm extends ScrollCurrentSelectionForm implements UpdateMyFontInterface
--- jfield CommandCurrentSelectionForm selectedAnimationArray unSelectedAnimationArray
+-- jfield CommandCurrentSelectionForm commandFormColors selectedAnimationArray unSelectedAnimationArray
 global CommandCurrentSelectionForm__sinit: integer = 0
+global CommandCurrentSelectionForm__sv_BUTTON_GAP: integer = 0
+function CommandCurrentSelectionForm__sget_BUTTON_GAP(): integer
+    CommandCurrentSelectionForm__clinit()
+    return CommandCurrentSelectionForm__sv_BUTTON_GAP
+end
+function CommandCurrentSelectionForm__sset_BUTTON_GAP(v: integer): integer
+    CommandCurrentSelectionForm__clinit()
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = v
+    return v
+end
 function CommandCurrentSelectionForm__clinit(): integer
     if CommandCurrentSelectionForm__sinit ~= 0 then return 0 end
     CommandCurrentSelectionForm__sinit = 1
     ScrollCurrentSelectionForm__clinit()
+    CommandCurrentSelectionForm__sv_BUTTON_GAP = 3
     return 0
 end
 function CommandCurrentSelectionForm__initFields(this: integer): integer
+    CommandCurrentSelectionForm__uset_commandFormColors(this, CommandFormColors__s_getInstance_0())
+    if jexc ~= 0 then return 0 end
     CommandCurrentSelectionForm__uset_selectedAnimationArray(this, jr_newArray(16))
     if jexc ~= 0 then return 0 end
     CommandCurrentSelectionForm__uset_unSelectedAnimationArray(this, jr_newArray(16))
     if jexc ~= 0 then return 0 end
+    return 0
+end
+function CommandCurrentSelectionForm__m_centeredLeft_1__pI(this: integer, p_width: integer): integer
+    local l_width: integer = p_width
+        do return jidiv((ji(jm_getMaxX_0(CommandCurrentSelectionForm__uget_rectangle(this)) - l_width)), 2) end
+    return 0
+end
+function CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+    local l_index: integer = p_index
+    local l_item: integer = p_item
+    local l_dx: integer = p_dx
+    local l_dy: integer = p_dy
+        local l_buttonWidth: integer = ji(ji(jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)) - CommandCurrentSelectionForm__sget_BUTTON_GAP())
+        if jexc ~= 0 then do return 0 end end
+        do return ji(ji(ji(jm_centeredLeft_1__hI(this, l_buttonWidth) - l_dx) + CommandCurrentSelectionForm__uget_halfBorder(this)) + CommandCurrentSelectionForm__sget_BUTTON_GAP()) end
+    return 0
+end
+function CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+    local l_index: integer = p_index
+    local l_item: integer = p_item
+    local l_dx: integer = p_dx
+    local l_dy: integer = p_dy
+        do return jm_centeredLeft_1__hU(this, ji(jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this))) end
     return 0
 end
 function CommandCurrentSelectionForm__init_6(this: integer, p_title: integer, p_items: integer, p_border: integer, p_moveForSmallScreen: integer, p_backgroundBasicColor: integer, p_foregroundBasicColor: integer): integer
@@ -66,29 +102,29 @@ function CommandCurrentSelectionForm__m_initAnimations_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-            local jfirst_N78154: boolean = true
+            local jfirst_N76215: boolean = true
             while true do
-                jfirst_N78154 = false
+                jfirst_N76215 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jr_aset(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index, l_nullAnimation)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78154::
+            ::jcl_N76215::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-            local jfirst_N78268: boolean = true
+            local jfirst_N76329: boolean = true
             while true do
-                jfirst_N78268 = false
+                jfirst_N76329 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jr_aset(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index, l_nullAnimation)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78268::
+            ::jcl_N76329::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -98,15 +134,15 @@ function CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this: integ
     local l_items: integer = p_items
         do
             local l_index: integer = jr_alen(l_items)
-            local jfirst_N78407: boolean = true
+            local jfirst_N76468: boolean = true
             while true do
-                jfirst_N78407 = false
+                jfirst_N76468 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_addAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78407::
+            ::jcl_N76468::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -123,7 +159,7 @@ function CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem(this: in
         if jexc ~= 0 then do return 0 end end
         local l_height: integer = jm_getMinimumHeight_0(l_item)
         if jexc ~= 0 then do return 0 end end
-        local l_adjustedBorder: integer = 3
+        local l_adjustedBorder: integer = CommandCurrentSelectionForm__sget_BUTTON_GAP()
         local l_offset: integer = ji(0 - (ji(CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))
         local l_rectWidth: integer = ji(ji(l_width + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
         local l_rectHeight: integer = ji(ji(l_height + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
@@ -149,9 +185,9 @@ function CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItem
     local l_items: integer = p_items
         do
             local l_index: integer = jr_alen(l_items)
-            local jfirst_N79592: boolean = true
+            local jfirst_N77665: boolean = true
             while true do
-                jfirst_N79592 = false
+                jfirst_N77665 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics)
@@ -159,7 +195,7 @@ function CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItem
             jm_updateAt_2__hIO(this, l_index, jr_aget(l_items, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N79592::
+            ::jcl_N77665::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -176,7 +212,7 @@ function CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem(this:
         if jexc ~= 0 then do return 0 end end
         local l_height: integer = jm_getMinimumHeight_0(l_item)
         if jexc ~= 0 then do return 0 end end
-        local l_adjustedBorder: integer = 3
+        local l_adjustedBorder: integer = CommandCurrentSelectionForm__sget_BUTTON_GAP()
         local l_offset: integer = ji(0 - (ji(CommandCurrentSelectionForm__uget_halfBorder(this) + l_adjustedBorder)))
         local l_rectWidth: integer = ji(ji(l_width + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
         local l_rectHeight: integer = ji(ji(l_height + CommandCurrentSelectionForm__uget_border(this)) - l_adjustedBorder)
@@ -289,12 +325,40 @@ function CommandCurrentSelectionForm__m_paint_1__pO__xGraphics(this: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
+function CommandCurrentSelectionForm__m_paintButton_6__pOIOIIO__xGraphics_int_ABCustomItem_int_int_BasicColor(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer, p_buttonBasicColor: integer): integer
+    local l_graphics: integer = p_graphics
+    local l_index: integer = p_index
+    local l_item: integer = p_item
+    local l_x: integer = p_x
+    local l_y: integer = p_y
+    local l_buttonBasicColor: integer = p_buttonBasicColor
+        local l_offset: integer = ji(CommandCurrentSelectionForm__uget_halfBorder(this) + CommandCurrentSelectionForm__sget_BUTTON_GAP())
+        local l_width: integer = ji(ji(jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this)) - CommandCurrentSelectionForm__sget_BUTTON_GAP())
+        if jexc ~= 0 then do return 0 end end
+        local l_height: integer = ji(ji(jm_getMinimumHeight_0(l_item) + CommandCurrentSelectionForm__uget_border(this)) - CommandCurrentSelectionForm__sget_BUTTON_GAP())
+        if jexc ~= 0 then do return 0 end end
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(l_buttonBasicColor))
+        if jexc ~= 0 then do return 0 end end
+        jm_fillRect_4__hIIII(l_graphics, ji(l_x - l_offset), ji(l_y - l_offset), l_width, l_height)
+        if jexc ~= 0 then do return 0 end end
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getTextBasicColor_0(CommandCurrentSelectionForm__uget_commandFormColors(this))))
+        if jexc ~= 0 then do return 0 end end
+        jm_drawRect_4__hIIII(l_graphics, ji(l_x - l_offset), ji(l_y - l_offset), l_width, l_height)
+        if jexc ~= 0 then do return 0 end end
+        jm_paintUnselected_3__hOII__xGraphics_int_int(l_item, l_graphics, ji(ji(l_x - l_offset) + (jishr((ji(l_width - jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jm_getLabel_0(l_item)))), 1))), ji(ji(l_y - l_offset) + (jishr((ji(l_height - jm_getMinimumHeight_0(l_item))), 1))))
+        if jexc ~= 0 then do return 0 end end
+        do return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(CommandCurrentSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y) end
+    return 0
+end
 function CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item
     local l_x: integer = p_x
     local l_y: integer = p_y
+        if jt(jm_isSet_0(CommandCurrentSelectionForm__uget_commandFormColors(this))) then
+            do return jm_paintButton_6__hOIOIIU(this, l_graphics, l_index, l_item, l_x, l_y, jm_getSelectedButtonBasicColor_0(CommandCurrentSelectionForm__uget_commandFormColors(this))) end
+        end
         jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
         if jexc ~= 0 then do return 0 end end
         do return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y) end
@@ -306,6 +370,9 @@ function CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics
     local l_item: integer = p_item
     local l_x: integer = p_x
     local l_y: integer = p_y
+        if jt(jm_isSet_0(CommandCurrentSelectionForm__uget_commandFormColors(this))) then
+            do return jm_paintButton_6__hOIOIIU(this, l_graphics, l_index, l_item, l_x, l_y, jm_getButtonBasicColor_0(CommandCurrentSelectionForm__uget_commandFormColors(this))) end
+        end
         jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y)
         if jexc ~= 0 then do return 0 end end
         do return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y) end

@@ -77,7 +77,7 @@ function NoTemplateTransformInfoObjectConfig__new_3(p_transformInfoInterface: in
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoTemplateTransformInfoObjectConfig__m_generate_1__pO(this: integer, p_objectConfigDocument: integer): integer
+function NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument(this: integer, p_objectConfigDocument: integer): integer
     local l_objectConfigDocument: integer = p_objectConfigDocument
         local l_docString: integer = XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument)
         if jexc ~= 0 then do return 0 end end

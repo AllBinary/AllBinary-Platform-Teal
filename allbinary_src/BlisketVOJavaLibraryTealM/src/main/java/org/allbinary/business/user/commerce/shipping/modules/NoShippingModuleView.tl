@@ -49,7 +49,7 @@ function NoShippingModuleView__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function NoShippingModuleView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function NoShippingModuleView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
@@ -58,18 +58,18 @@ function NoShippingModuleView__m_toXmlDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function NoShippingModuleView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function NoShippingModuleView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_shippingMethodNode: integer = jm_createElement_1__hS(l_document, ShippingMethodData__sget_NAME())
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)))
-            if jexc ~= 0 then do break end end
-            do return l_shippingMethodNode end
-            break
+            if jexc ~= 0 then goto jtr_N70651 end
+            jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)))
+            if jexc ~= 0 then goto jtr_N70651 end
+            jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)))
+            if jexc ~= 0 then goto jtr_N70651 end
+            do local jreturn: integer = l_shippingMethodNode if jexc ~= 0 then goto jtr_N70651 end do return jreturn end end
         end
+        ::jtr_N70651::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

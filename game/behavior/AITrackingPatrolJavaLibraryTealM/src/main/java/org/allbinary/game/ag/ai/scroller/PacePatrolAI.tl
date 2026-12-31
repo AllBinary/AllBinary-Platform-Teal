@@ -48,7 +48,7 @@ function PacePatrolAI__new_3(p_hashtable: integer, p_ownerLayerInterface: intege
     if jexc ~= 0 then return 0 end
     return this
 end
-function PacePatrolAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         jm_update_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -95,12 +95,12 @@ function PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this: integer): 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N79276: boolean = true
+            local jfirst_N79438: boolean = true
             while true do
-                if not jfirst_N79276 then
+                if not jfirst_N79438 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N79276 = false
+                jfirst_N79438 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_lastTrackingEvent = jm_get_1__hI(PacePatrolAI__uget_trackingList(this), 0)
@@ -131,7 +131,7 @@ function PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this: integer): 
                 end
             end
                 end
-            ::jcl_N79276::
+            ::jcl_N79438::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -141,13 +141,13 @@ end
 function PacePatrolAI__m_disable_0(this: integer): integer
     return 0
 end
-function PacePatrolAI__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PacePatrolAI__m_onMovement_1__pO(this: integer, p_trackingEvent: integer): integer
+function PacePatrolAI__m_onMovement_1__pO__xTrackingEvent(this: integer, p_trackingEvent: integer): integer
     local l_trackingEvent: integer = p_trackingEvent
         jm_clear_0(PacePatrolAI__uget_trackingList(this))
         if jexc ~= 0 then do return 0 end end

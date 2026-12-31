@@ -83,7 +83,7 @@ function RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0(this: integer):
         do return jm_getType_0(RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this)) end
     return 0
 end
-function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO(this: integer, p_cellType: integer): integer
+function RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this: integer, p_cellType: integer): integer
     local l_cellType: integer = p_cellType
         if jt(jb(jt(jb(l_cellType ~= RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this))) and jt(jb(l_cellType ~= RaceTrackGeographicMapCellTypeFactory__uget_EASY_CELL_TYPE(this))))) then
             do return 1 end

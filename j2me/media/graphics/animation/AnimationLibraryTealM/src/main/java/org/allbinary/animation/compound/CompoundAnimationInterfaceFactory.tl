@@ -65,7 +65,7 @@ function CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this: integer, p
             end
         end
         if jexc ~= 0 then do return 0 end end
-        do return jm_createAnimation_1__hA(this, l_animationInterfaceArray) end
+        do return jm_createAnimation_1__hA__xAnimationA(this, l_animationInterfaceArray) end
     return 0
 end
 function CompoundAnimationInterfaceFactory__m_createArray_1__pI(this: integer, p_size: integer): integer
@@ -73,7 +73,7 @@ function CompoundAnimationInterfaceFactory__m_createArray_1__pI(this: integer, p
         do return jgetf_EMPTY_ARRAY(NullAnimationFactory__s_getFactoryInstance_0()) end
     return 0
 end
-function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(this: integer, p_animationInterfaceArray: integer): integer
+function CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this: integer, p_animationInterfaceArray: integer): integer
     local l_animationInterfaceArray: integer = p_animationInterfaceArray
         do return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0) end
     return 0
@@ -82,7 +82,7 @@ function CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryI
         do return CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this) end
     return 0
 end
-function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
         local l_size: integer = jr_alen(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this))
         do

@@ -106,7 +106,7 @@ function TitleView__m_getTitle_0(this: integer): integer
         do return TitleView__uget_title(this) end
     return 0
 end
-function TitleView__m_getFormData_1__pO(this: integer, p_hashMap: integer): integer
+function TitleView__m_getFormData_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         TitleView__uset_title(this, jm_get_1__hS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0())))
         if jexc ~= 0 then do return 0 end end
@@ -123,7 +123,7 @@ function TitleView__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function TitleView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function TitleView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_hashMap: integer = jm_toHashMap_0(this)
         if jexc ~= 0 then do return 0 end end

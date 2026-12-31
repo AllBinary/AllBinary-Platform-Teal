@@ -79,7 +79,7 @@ function AlwaysActionScriptConditionJPanel__m_getAlwaysActionJDialog_0(this: int
         do return AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog(this) end
     return 0
 end
-function AlwaysActionScriptConditionJPanel__m_setAlwaysActionJDialog_1__pO(this: integer, p_alwaysActionJDialog: integer): integer
+function AlwaysActionScriptConditionJPanel__m_setAlwaysActionJDialog_1__pO__xJDialog(this: integer, p_alwaysActionJDialog: integer): integer
     local l_alwaysActionJDialog: integer = p_alwaysActionJDialog
         AlwaysActionScriptConditionJPanel__uset_alwaysActionJDialog(this, l_alwaysActionJDialog)
     return 0
@@ -137,7 +137,7 @@ function AlwaysActionScriptConditionJPanel__m_initComponents_0(this: integer): i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AlwaysActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function AlwaysActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_update_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -145,7 +145,7 @@ function AlwaysActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO(thi
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AlwaysActionScriptConditionJPanel__m_alwaysActionJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function AlwaysActionScriptConditionJPanel__m_alwaysActionJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setVisible_1__hZ(jm_getAlwaysActionJDialog_0(this), 1)
         if jexc ~= 0 then do return 0 end end
@@ -169,9 +169,9 @@ function AlwaysActionScriptConditionJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AlwaysActionScriptConditionJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function AlwaysActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                AlwaysActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU(this, l_evt)
+                AlwaysActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -193,9 +193,9 @@ function AlwaysActionScriptConditionJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AlwaysActionScriptConditionJPanel_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function AlwaysActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                AlwaysActionScriptConditionJPanel_2__u_alwaysActionJButtonActionPerformed_1__hU(this, l_evt)
+                AlwaysActionScriptConditionJPanel_2__u_alwaysActionJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

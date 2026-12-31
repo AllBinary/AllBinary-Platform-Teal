@@ -58,7 +58,7 @@ function GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0(): integ
         do return GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON() end
     return 0
 end
-function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO(this: integer, p_gameKeyCompleteMotionGestureInputEvent: integer): integer
+function GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent(this: integer, p_gameKeyCompleteMotionGestureInputEvent: integer): integer
     local l_gameKeyCompleteMotionGestureInputEvent: integer = p_gameKeyCompleteMotionGestureInputEvent
         jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent)
         if jexc ~= 0 then do return 0 end end

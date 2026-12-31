@@ -48,14 +48,14 @@ function WaypointBehaviorBase__new_0(): integer
     return this
 end
 function WaypointBehaviorBase__m_getName_0(this: integer): integer
-        do return jr_strOf(jr_classNameOf(this)) end
+        do return jr_strOf(Object__m_getClass_0(this)) end
     return 0
 end
 function WaypointBehaviorBase__m_isRunning_0(this: integer): integer
         do return 0 end
     return 0
 end
-function WaypointBehaviorBase__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     return 0
 end
@@ -67,7 +67,7 @@ function WaypointBehaviorBase__m_getWaypoint_0(this: integer): integer
         do return WaypointBehaviorBase__uget_waypoint(this) end
     return 0
 end
-function WaypointBehaviorBase__m_setWaypoint_1__pO(this: integer, p_waypoint: integer): integer
+function WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase(this: integer, p_waypoint: integer): integer
     local l_waypoint: integer = p_waypoint
         WaypointBehaviorBase__uset_waypoint(this, l_waypoint)
     return 0
@@ -86,7 +86,7 @@ function WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0(this: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointBehaviorBase__m_isInSensorRange_2__pOI(this: integer, p_layerInterface: integer, p_targetDistance: integer): integer
+function WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int(this: integer, p_layerInterface: integer, p_targetDistance: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_targetDistance: integer = p_targetDistance
         jthrow(RuntimeException__new_0())
@@ -132,7 +132,7 @@ function WaypointBehaviorBase__m_needToMove_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointBehaviorBase__m_setWaypointPathsList_1__pO(this: integer, p_waypointPathsList: integer): integer
+function WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList(this: integer, p_waypointPathsList: integer): integer
     local l_waypointPathsList: integer = p_waypointPathsList
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -143,13 +143,13 @@ function WaypointBehaviorBase__m_getWaypointPathsList_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointBehaviorBase__m_setTarget_1__pO(this: integer, p_layerInterface: integer): integer
+function WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI(this: integer, p_layerInterface: integer, p_anotherTargetDistance: integer): integer
+function WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int(this: integer, p_layerInterface: integer, p_anotherTargetDistance: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_anotherTargetDistance: integer = p_anotherTargetDistance
         jthrow(RuntimeException__new_0())

@@ -50,12 +50,12 @@ function ImageTypes__init_1(this: integer, p_node: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N68504: boolean = true
+            local jfirst_N69824: boolean = true
             while true do
-                if not jfirst_N68504 then
+                if not jfirst_N69824 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68504 = false
+                jfirst_N69824 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                 do
             local l_childNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -63,14 +63,14 @@ function ImageTypes__init_1(this: integer, p_node: integer): integer
             if jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPE()) == 0)) then
                 local l_nextImageTypeString: integer = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                 if jexc ~= 0 then do break end end
-                jm_add_1__hU(jm_getVector_0(this), InputImageType__s_getInstance_1__hS(l_nextImageTypeString))
+                jm_add_1__hU__xInputImageType(jm_getVector_0(this), InputImageType__s_getInstance_1__hS(l_nextImageTypeString))
                 if jexc ~= 0 then do break end end
             else
                 jthrow(Exception__new_1(jr_str("ImageTypes Unknown Node")))
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N68504::
+            ::jcl_N69824::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -90,12 +90,12 @@ function ImageTypes__s_valueOf_1__pA(p_anyType: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N68932: boolean = true
+            local jfirst_N70252: boolean = true
             while true do
-                if not jfirst_N68932 then
+                if not jfirst_N70252 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68932 = false
+                jfirst_N70252 = false
                 if not jt(jb(l_index < jr_alen(l_anyType))) then break end
                 do
             local l_imageType: integer = InputImageType__s_getInstance_1__hO__xString(jr_aget(l_anyType, l_index))
@@ -103,7 +103,7 @@ function ImageTypes__s_valueOf_1__pA(p_anyType: integer): integer
             jm_add_1__hO__xInputImageType(jm_getVector_0(l_imageTypes), l_imageType)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68932::
+            ::jcl_N70252::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -114,7 +114,7 @@ function ImageTypes__m_getVector_0(this: integer): integer
         do return ImageTypes__uget_vector(this) end
     return 0
 end
-function ImageTypes__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ImageTypes__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_newNode: integer = jm_createElement_1__hS(l_document, ImageActionScriptOutputData__sget_TYPES())
         if jexc ~= 0 then do return 0 end end
@@ -122,20 +122,20 @@ function ImageTypes__m_toXmlNode_1__pO(this: integer, p_document: integer): inte
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69369: boolean = true
+            local jfirst_N70689: boolean = true
             while true do
-                if not jfirst_N69369 then
+                if not jfirst_N70689 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69369 = false
+                jfirst_N70689 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_imageType: integer = jm_get_1__hI(ImageTypes__uget_vector(this), l_index)
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)))
+            jm_appendChild_1__hU__xNode(l_newNode, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69369::
+            ::jcl_N70689::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -151,12 +151,12 @@ function ImageTypes__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69789: boolean = true
+            local jfirst_N71109: boolean = true
             while true do
-                if not jfirst_N69789 then
+                if not jfirst_N71109 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69789 = false
+                jfirst_N71109 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_imageType: integer = jm_get_1__hI(ImageTypes__uget_vector(this), l_index)
@@ -168,7 +168,7 @@ function ImageTypes__m_toString_0(this: integer): integer
             if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N69789::
+            ::jcl_N71109::
             end
         end
         if jexc ~= 0 then do return 0 end end

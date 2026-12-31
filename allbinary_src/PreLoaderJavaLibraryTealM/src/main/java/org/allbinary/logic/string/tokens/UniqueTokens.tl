@@ -89,14 +89,14 @@ function UniqueTokens__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this: integer, p_stringVector: integer): integer
+function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(this: integer, p_stringVector: integer): integer
     local l_stringVector: integer = p_stringVector
-        while true do
+        do
             local l_hashSet: integer = HashSet__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69683 end
             local l_index: integer = 0
             local l_commonSeps: integer = CommonSeps__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69683 end
             while jt(jb(l_index < jm_size_0(l_stringVector))) do
                 do
                 local l_keywords: integer = jm_get_1__hI(l_stringVector, l_index)
@@ -107,12 +107,12 @@ function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this: in
                 if jexc ~= 0 then do break end end
                 do
                     local l_forIndex: integer = 0
-                    local jfirst_N68815: boolean = true
+                    local jfirst_N69998: boolean = true
                     while true do
-                        if not jfirst_N68815 then
+                        if not jfirst_N69998 then
                             l_forIndex = ji(l_forIndex + 1)
                         end
-                        jfirst_N68815 = false
+                        jfirst_N69998 = false
                         if not jt(jb(l_forIndex < jm_size_0(l_keywordVector))) then break end
                         do
                     local l_cleanString: integer = jm_get_1__hI(l_keywordVector, l_forIndex)
@@ -132,12 +132,12 @@ function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this: in
                         if jexc ~= 0 then do break end end
                         do
                             local l_spaceIndex: integer = 0
-                            local jfirst_N69234: boolean = true
+                            local jfirst_N70417: boolean = true
                             while true do
-                                if not jfirst_N69234 then
+                                if not jfirst_N70417 then
                                     l_spaceIndex = ji(l_spaceIndex + 1)
                                 end
-                                jfirst_N69234 = false
+                                jfirst_N70417 = false
                                 if not jt(jb(l_spaceIndex < jm_size_0(l_subKeywordVector))) then break end
                                 do
                             local l_subCleanString: integer = jm_get_1__hI(l_subKeywordVector, l_spaceIndex)
@@ -147,24 +147,24 @@ function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this: in
                                 if jexc ~= 0 then do break end end
                             end
                                 end
-                            ::jcl_N69234::
+                            ::jcl_N70417::
                             end
                         end
                         if jexc ~= 0 then do break end end
                     end
                         end
-                    ::jcl_N68815::
+                    ::jcl_N69998::
                     end
                 end
                 if jexc ~= 0 then do break end end
                 l_index = ji(l_index + 1)
                 end
-                ::jcl_N68617::
+                ::jcl_N69800::
             end
-            if jexc ~= 0 then do break end end
-            do return l_hashSet end
-            break
+            if jexc ~= 0 then goto jtr_N69683 end
+            do local jreturn: integer = l_hashSet if jexc ~= 0 then goto jtr_N69683 end do return jreturn end end
         end
+        ::jtr_N69683::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -176,12 +176,12 @@ function UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this: in
 end
 function UniqueTokens__m_numberOnly_1__pS(this: integer, p_subCleaningString: integer): integer
     local l_subCleaningString: integer = p_subCleaningString
-        while true do
+        do
             Integer__s_parseInt_1__hS(l_subCleaningString)
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N70905 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N70905 end do return jreturn end end
         end
+        ::jtr_N70905::
         if jexc ~= 0 and (jr_catch(jcid_NumberFormatException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -194,19 +194,19 @@ function UniqueTokens__m_isSpecialCharacter_1__pS(this: integer, p_subCleaningSt
     local l_subCleaningString: integer = p_subCleaningString
         do
             local l_index: integer = 0
-            local jfirst_N69864: boolean = true
+            local jfirst_N71047: boolean = true
             while true do
-                if not jfirst_N69864 then
+                if not jfirst_N71047 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69864 = false
+                jfirst_N71047 = false
                 if not jt(jb(l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this)))) then break end
                 do
             if jt(jb(jm_compareTo_1__hO__xString(l_subCleaningString, jm_get_1__hI(UniqueTokens__uget_specialCharacters(this), l_index)) == 0)) then
                 do return 1 end
             end
                 end
-            ::jcl_N69864::
+            ::jcl_N71047::
             end
         end
         if jexc ~= 0 then do return 0 end end

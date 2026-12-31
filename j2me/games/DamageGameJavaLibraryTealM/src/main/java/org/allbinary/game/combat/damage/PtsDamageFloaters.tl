@@ -61,18 +61,18 @@ function PtsDamageFloaters__init_1(this: integer, p_layerInterface: integer): in
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1)
-            local jfirst_N72743: boolean = true
+            local jfirst_N70755: boolean = true
             while true do
-                if not jfirst_N72743 then
+                if not jfirst_N70755 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N72743 = false
+                jfirst_N70755 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jr_aset(PtsDamageFloaters__uget_lastDamageString(this), l_index, l_CHAR_ARRAY)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72743::
+            ::jcl_N70755::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -109,12 +109,12 @@ function PtsDamageFloaters__m_paint_1__pO__xGraphics(this: integer, p_graphics: 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1)
-            local jfirst_N73403: boolean = true
+            local jfirst_N71415: boolean = true
             while true do
-                if not jfirst_N73403 then
+                if not jfirst_N71415 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N73403 = false
+                jfirst_N71415 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             if jt(jb(jr_aget(PtsDamageFloaters__uget_lastDamage(this), l_index) ~= 0)) then
@@ -129,7 +129,7 @@ function PtsDamageFloaters__m_paint_1__pO__xGraphics(this: integer, p_graphics: 
             jr_aset(PtsDamageFloaters__uget_lastDamage(this), l_index, 0)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73403::
+            ::jcl_N71415::
             end
         end
         if jexc ~= 0 then do return 0 end end

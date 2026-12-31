@@ -53,21 +53,21 @@ function MultipartRequestParamForwardHelper__new_5(p_parentHelperTag: integer, p
     return this
 end
 function MultipartRequestParamForwardHelper__m_forward_0(this: integer): integer
-        while true do
+        do
             if jt(jm_shouldForward_0(this)) then
                 local l_params: integer = jm_getParams_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70361 end
                 local l_stringBuffer: integer = StringMaker__new_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70361 end
                 jm_append_1__hS(l_stringBuffer, MultipartRequestParamForwardHelper__uget_page(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70361 end
                 jm_append_1__hS(l_stringBuffer, l_params)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70361 end
                 jm_forward_1__hS(MultipartRequestParamForwardHelper__uget_pageContext(this), jm_toString_0(l_stringBuffer))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70361 end
             end
-            break
         end
+        ::jtr_N70361::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -95,12 +95,12 @@ function MultipartRequestParamForwardHelper__m_getParams_0(this: integer): integ
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71143: boolean = true
+            local jfirst_N71148: boolean = true
             while true do
-                if not jfirst_N71143 then
+                if not jfirst_N71148 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71143 = false
+                jfirst_N71148 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_key: integer = jm_get_1__hI(MultipartRequestParamForwardHelper__uget_paramVector(this), l_index)
@@ -121,7 +121,7 @@ function MultipartRequestParamForwardHelper__m_getParams_0(this: integer): integ
             jm_append_1__hS(l_stringBuffer, l_value)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71143::
+            ::jcl_N71148::
             end
         end
         if jexc ~= 0 then do return 0 end end

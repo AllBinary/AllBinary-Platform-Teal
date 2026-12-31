@@ -59,7 +59,7 @@ function DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0(this: integer
         do return NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE() end
     return 0
 end
-function DemoGameMidlet__m_createGameCanvasRunnable_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(DemoGameMidlet__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
@@ -76,32 +76,36 @@ function DemoGameMidlet__m_postDemoSetup_0(this: integer): integer
     return 0
 end
 function DemoGameMidlet__m_setDemo_0(this: integer): integer
-        jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, jr_str("setDemo"))
-        if jexc ~= 0 then do return 0 end end
-        local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
-        if jexc ~= 0 then do return 0 end end
-        jm_start_0(l_progressCanvas)
-        if jexc ~= 0 then do return 0 end end
-        jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, jr_str("setDemo"))
+            if jexc ~= 0 then do return 0 end end
+            local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
+            if jexc ~= 0 then do return 0 end end
+            jm_start_0(l_progressCanvas)
+            if jexc ~= 0 then do return 0 end end
+            jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this))
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function DemoGameMidlet__m_createGame_0(this: integer): integer
-        local l_CREATE_GAME: integer = jr_str("createGame")
-        jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME)
-        if jexc ~= 0 then do return 0 end end
-        local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
-        if jexc ~= 0 then do return 0 end end
-        jm_start_0(l_progressCanvas)
-        if jexc ~= 0 then do return 0 end end
-        local l_hashtable: integer = jm_getStartStateHashtable_0(this)
-        if jexc ~= 0 then do return 0 end end
-        jm_setStartStateHashtable_1__hU(this, jgetf_NULL_TABLE(StdUtil__s_getInstance_0()))
-        if jexc ~= 0 then do return 0 end end
-        jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
-        if jexc ~= 0 then do return 0 end end
-        jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_END(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME)
-        if jexc ~= 0 then do return 0 end end
+        do
+            local l_CREATE_GAME: integer = jr_str("createGame")
+            jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_START(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME)
+            if jexc ~= 0 then do return 0 end end
+            local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
+            if jexc ~= 0 then do return 0 end end
+            jm_start_0(l_progressCanvas)
+            if jexc ~= 0 then do return 0 end end
+            local l_hashtable: integer = jm_getStartStateHashtable_0(this)
+            if jexc ~= 0 then do return 0 end end
+            jm_setStartStateHashtable_1__hU(this, jgetf_NULL_TABLE(StdUtil__s_getInstance_0()))
+            if jexc ~= 0 then do return 0 end end
+            jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable))
+            if jexc ~= 0 then do return 0 end end
+            jm_putF_3__hSOS(DemoGameMidlet__uget_logUtil(this), jgetf_END(DemoGameMidlet__uget_commonStrings(this)), this, l_CREATE_GAME)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function DemoGameMidlet__m_isReady_0(this: integer): integer

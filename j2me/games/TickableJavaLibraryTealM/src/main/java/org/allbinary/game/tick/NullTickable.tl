@@ -56,7 +56,7 @@ function NullTickable__s_getInstance_0(): integer
         do return NullTickable__sget_SINGLETON() end
     return 0
 end
-function NullTickable__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function NullTickable__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     return 0
 end

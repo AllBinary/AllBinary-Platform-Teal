@@ -41,10 +41,10 @@ end
 function DomDocumentFileHelper__s_createDocument_1__pO(p_xmlFile: integer): integer
     DomDocumentFileHelper__clinit()
     local l_xmlFile: integer = p_xmlFile
-        while true do
-            do return DomDocumentHelper__s_create_1__hU(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile)) end
-            break
+        do
+            do local jreturn: integer = DomDocumentHelper__s_create_1__hU__xAbFileInputStream(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile)) if jexc ~= 0 then goto jtr_N71268 end do return jreturn end end
         end
+        ::jtr_N71268::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -59,41 +59,42 @@ function DomDocumentFileHelper__s_save_2__pOO(p_file: integer, p_document: integ
     local l_file: integer = p_file
     local l_document: integer = p_document
         local l_dataOutputStream: integer = 0
-        while true do
+        do
             local l_copyTransformerFactory: integer = TransformerFactory__s_newInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71475 end
             local l_copyTransformer: integer = jm_newTransformer_0(l_copyTransformerFactory)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71475 end
             local l_domSource: integer = DOMSource__new_1(l_document)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71475 end
             if jt(jm_isFile_0(l_file)) then
                 jm_delete_0(l_file)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71475 end
             end
             jm_createNewFile_0(l_file)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71475 end
             l_dataOutputStream = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_file)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71475 end
             local l_streamResult: integer = StreamResult__new_1(l_dataOutputStream)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71475 end
             jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71475 end
             jm_flush_0(l_dataOutputStream)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71475 end
         end
+        ::jtr_N71475::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jthrow(l_e)
-            if jexc ~= 0 then do return 0 end end
+            if jexc ~= 0 then goto jfin_N71475 end
         end
+        ::jfin_N71475::
         do
-            local jsave_N70172: integer = jexc
+            local jsave_N71475: integer = jexc
             jexc = 0
             jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if jexc ~= 0 then do return 0 end end
-            if jexc == 0 then jexc = jsave_N70172 end
+            if jexc == 0 then jexc = jsave_N71475 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

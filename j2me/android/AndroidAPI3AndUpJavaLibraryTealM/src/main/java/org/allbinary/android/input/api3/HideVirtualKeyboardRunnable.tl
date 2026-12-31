@@ -46,27 +46,27 @@ end
 function HideVirtualKeyboardRunnable__m_run_0(this: integer): integer
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_inputMethodManager: integer = jm_getSystemService_1__hU(HideVirtualKeyboardRunnable__uget_activity(this), Context__sget_INPUT_METHOD_SERVICE())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69192 end
             local l_viewCompositeInterface: integer = HideVirtualKeyboardRunnable__uget_activity(this)
             if jt(jb(l_viewCompositeInterface == 0)) then
                 ForcedLogUtil__s_log_2__hSO(jr_str("Activity Null"), this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69192 end
             end
             local l_view: integer = jm_getView_0(l_viewCompositeInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69192 end
             if jt(jb(jm_getWindowToken_0(l_view) == 0)) then
                 jm_putF_3__hSOS(HideVirtualKeyboardRunnable__uget_logUtil(this), jr_str("Unable to hide virtual keyboard as window token is null - This usually happens during loading when the view is not attached to a window"), this, jgetf_RUN(l_commonStrings))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69192 end
                 do return 0 end
             end
             local l_token: integer = jm_getWindowToken_0(l_view)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69192 end
             jm_hideSoftInputFromWindow_2__hOI__xIBinder_int(l_inputMethodManager, l_token, 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69192 end
         end
+        ::jtr_N69192::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

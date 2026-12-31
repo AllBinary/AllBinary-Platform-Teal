@@ -176,7 +176,7 @@ function Health__m_getHealth_0(this: integer): integer
         do return Health__uget_health(this) end
     return 0
 end
-function Health__m_addListener_1__pO(this: integer, p_healthGraphic: integer): integer
+function Health__m_addListener_1__pO__xHealthListenerInterface(this: integer, p_healthGraphic: integer): integer
     local l_healthGraphic: integer = p_healthGraphic
         Health__uset_healthListenerInterface(this, l_healthGraphic)
     return 0

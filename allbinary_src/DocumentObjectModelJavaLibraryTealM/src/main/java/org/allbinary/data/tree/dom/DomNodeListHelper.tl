@@ -46,18 +46,18 @@ function DomNodeListHelper__s_getVector_1__pO(p_nodeList: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N67539: boolean = true
+            local jfirst_N67663: boolean = true
             while true do
-                if not jfirst_N67539 then
+                if not jfirst_N67663 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67539 = false
+                jfirst_N67663 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hU(jm_item_1__hI(l_nodeList, l_index)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67539::
+            ::jcl_N67663::
             end
         end
         if jexc ~= 0 then do return 0 end end

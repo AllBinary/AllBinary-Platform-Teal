@@ -46,23 +46,23 @@ function CustomizersView__new_1(p_transformInfoInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CustomizersView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function CustomizersView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_node: integer = jm_createElement_1__hS(l_document, TransformTemplateCustomizersData__sget_NAME())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74311 end
             local l_unsortedCustomizerViewVector: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74311 end
             local l_size: integer = jm_size_0(CustomizersView__uget_customizersVector(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74311 end
             do
                 local l_index: integer = 0
-                local jfirst_N73153: boolean = true
+                local jfirst_N74483: boolean = true
                 while true do
-                    if not jfirst_N73153 then
+                    if not jfirst_N74483 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73153 = false
+                    jfirst_N74483 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_viewName: integer = jm_get_1__hI(CustomizersView__uget_customizersVector(this), l_index)
@@ -72,22 +72,22 @@ function CustomizersView__m_toXmlNode_1__pO(this: integer, p_document: integer):
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N73153::
+                ::jcl_N74483::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74311 end
             local l_objectArray: integer = jm_toArray_0(l_unsortedCustomizerViewVector)
-            if jexc ~= 0 then do break end end
-            Arrays__s_sort_2__hAO(l_objectArray, StringComparator__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74311 end
+            Arrays__s_sort_2__hAO__xAnyA_StringComparator(l_objectArray, StringComparator__new_0())
+            if jexc ~= 0 then goto jtr_N74311 end
             do
                 local l_index: integer = 0
-                local jfirst_N73675: boolean = true
+                local jfirst_N75005: boolean = true
                 while true do
-                    if not jfirst_N73675 then
+                    if not jfirst_N75005 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73675 = false
+                    jfirst_N75005 = false
                     if not jt(jb(l_index < jr_alen(l_objectArray))) then break end
                     do
                 local l_viewName: integer = jr_aget(l_objectArray, l_index)
@@ -97,13 +97,13 @@ function CustomizersView__m_toXmlNode_1__pO(this: integer, p_document: integer):
                 jm_appendChild_1__hO__xNode(l_node, l_viewNameNode)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N73675::
+                ::jcl_N75005::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_node end
-            break
+            if jexc ~= 0 then goto jtr_N74311 end
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N74311 end do return jreturn end end
         end
+        ::jtr_N74311::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -122,12 +122,12 @@ function CustomizersView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function CustomizersView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N75617 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N75617 end do return jreturn end end
         end
+        ::jtr_N75617::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -59,7 +59,7 @@ function RTSLayerHudPaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RTSLayerHudPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -85,31 +85,31 @@ function RTSLayerHudPaintable__m_updateSelectionInfo_0(this: integer): integer
         RTSLayerHudPaintable__uset_myFontProcessor(this, RTSLayerHudPaintable__uget_updateMyFontProcessor(this))
     return 0
 end
-function RTSLayerHudPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function RTSLayerHudPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this))
         do
             local l_index: integer = 0
-            local jfirst_N77858: boolean = true
+            local jfirst_N77967: boolean = true
             while true do
-                if not jfirst_N77858 then
+                if not jfirst_N77967 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77858 = false
+                jfirst_N77967 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_drawString_4__hSUUI(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji(RTSLayerHudPaintable__uget_y(this) + (ji((ji(l_index + 1)) * RTSLayerHudPaintable__uget_fontHeight(this)))), 0)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77858::
+            ::jcl_N77967::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayerHudPaintable__m_setRtsLayer_1__pO(this: integer, p_rtsLayer: integer): integer
+function RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         RTSLayerHudPaintable__uset_rtsLayer(this, l_rtsLayer)
     return 0

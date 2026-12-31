@@ -64,7 +64,7 @@ function AnimationFactorySpriteScaleUtil__s_getInstance_0(): integer
         do return AnimationFactorySpriteScaleUtil__sget_instance() end
     return 0
 end
-function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this: integer, p_image: integer, p_width: integer, p_height: integer, p_scaleWidth: integer, p_scaleHeight: integer): integer
+function AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this: integer, p_image: integer, p_width: integer, p_height: integer, p_scaleWidth: integer, p_scaleHeight: integer): integer
     local l_image: integer = p_image
     local l_width: integer = p_width
     local l_height: integer = p_height

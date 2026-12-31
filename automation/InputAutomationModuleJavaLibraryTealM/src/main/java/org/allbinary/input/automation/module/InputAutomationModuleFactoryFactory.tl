@@ -51,7 +51,7 @@ function InputAutomationModuleFactoryFactory__init_2(this: integer, p_inputAutom
             jm_add_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N69717::
+            ::jcl_N69867::
         end
         if jexc ~= 0 then do return 0 end end
         jm_initDefaultModelList_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))
@@ -67,7 +67,7 @@ function InputAutomationModuleFactoryFactory__new_2(p_inputAutomationModuleConfi
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputAutomationModuleFactoryFactory__m_add_1__pO(this: integer, p_inputAutomationModuleConfiguration: integer): integer
+function InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration(this: integer, p_inputAutomationModuleConfiguration: integer): integer
     local l_inputAutomationModuleConfiguration: integer = p_inputAutomationModuleConfiguration
         local l_inputAutomationModuleInterface: integer = jm_getInputAutomationModuleInterface_0(l_inputAutomationModuleConfiguration)
         if jexc ~= 0 then do return 0 end end

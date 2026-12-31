@@ -65,10 +65,10 @@ function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI
             end
         end
         if jexc ~= 0 then do return 0 end end
-        do return jm_getOrCreate_1__hA(this, l_animationInterfaceArray) end
+        do return jm_getOrCreate_1__hA__xIndexedAnimationA(this, l_animationInterfaceArray) end
     return 0
 end
-function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA(this: integer, p_animationInterfaceArray: integer): integer
+function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA(this: integer, p_animationInterfaceArray: integer): integer
     local l_animationInterfaceArray: integer = p_animationInterfaceArray
         do return SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this))) end
     return 0
@@ -77,7 +77,7 @@ function SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimation
         do return SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this) end
     return 0
 end
-function SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

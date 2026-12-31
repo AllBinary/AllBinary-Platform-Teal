@@ -47,7 +47,7 @@ function KeyValueDrawCharArray__new_2(p_label: integer, p_x: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyValueDrawCharArray__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_labelWidth: integer = ji(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this)) - jm_length_0(KeyValueDrawCharArray__uget_LABEL(this)))
         if jexc ~= 0 then do return 0 end end
@@ -56,7 +56,7 @@ function KeyValueDrawCharArray__m_updateMeasurement_1__pO(this: integer, p_graph
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function KeyValueDrawCharArray__m_paint_2__pOI(this: integer, p_graphics: integer, p_y: integer): integer
+function KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int(this: integer, p_graphics: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_y: integer = p_y
         jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics)
@@ -67,7 +67,7 @@ function KeyValueDrawCharArray__m_paint_2__pOI(this: integer, p_graphics: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function KeyValueDrawCharArray__m_update_2__pAI(this: integer, p_value: integer, p_len: integer): integer
+function KeyValueDrawCharArray__m_update_2__pAI__xcharA_int(this: integer, p_value: integer, p_len: integer): integer
     local l_value: integer = p_value
     local l_len: integer = p_len
         KeyValueDrawCharArray__uset_value(this, l_value)

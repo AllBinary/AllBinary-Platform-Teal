@@ -53,12 +53,12 @@ function SimulatedBuildingPropertiesFactory__s_getInstance_0(): integer
         do return SimulatedBuildingPropertiesFactory__sget_instanceC() end
     return 0
 end
-function SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(this: integer, p_buildingLayer: integer): integer
+function SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(this: integer, p_buildingLayer: integer): integer
     local l_buildingLayer: integer = p_buildingLayer
         do return 0 end
     return 0
 end
-function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO(this: integer, p_buildingLayer: integer): integer
+function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(this: integer, p_buildingLayer: integer): integer
     local l_buildingLayer: integer = p_buildingLayer
         local l_damageFloaters: integer = DamageFloaters__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -66,7 +66,7 @@ function SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO(this: int
         do return l_damageFloaters end
     return 0
 end
-function SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO(this: integer, p_buildingLayer: integer): integer
+function SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(this: integer, p_buildingLayer: integer): integer
     local l_buildingLayer: integer = p_buildingLayer
         do return NullPaintable__s_getInstance_0() end
     return 0
@@ -75,7 +75,7 @@ function SimulatedBuildingPropertiesFactory__m_getHashtable_0(this: integer): in
         do return jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) end
     return 0
 end
-function SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO(this: integer, p_buildingLayer: integer): integer
+function SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(this: integer, p_buildingLayer: integer): integer
     local l_buildingLayer: integer = p_buildingLayer
         do return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0()) end
     return 0

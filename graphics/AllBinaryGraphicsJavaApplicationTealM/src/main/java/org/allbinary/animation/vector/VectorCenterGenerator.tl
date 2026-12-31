@@ -55,19 +55,19 @@ function VectorCenterGenerator__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function VectorCenterGenerator__m_calculate_1__pO(this: integer, p_hashMap: integer): integer
+function VectorCenterGenerator__m_calculate_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         local l_graphicItemArray: integer = jm_toArray_0(jm_keySet_0(l_hashMap))
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(l_graphicItemArray)
         do
             local l_index: integer = 0
-            local jfirst_N69946: boolean = true
+            local jfirst_N70061: boolean = true
             while true do
-                if not jfirst_N69946 then
+                if not jfirst_N70061 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69946 = false
+                jfirst_N70061 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index))
@@ -77,7 +77,7 @@ function VectorCenterGenerator__m_calculate_1__pO(this: integer, p_hashMap: inte
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N69946::
+            ::jcl_N70061::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -108,7 +108,7 @@ function VectorCenterGenerator__m_calculate_1__pO(this: integer, p_hashMap: inte
         VectorCenterGenerator__uset_dy(this, ji(l_middle - l_currentMiddleY))
     return 0
 end
-function VectorCenterGenerator__m_transform_1__pO(this: integer, p_hashMap: integer): integer
+function VectorCenterGenerator__m_transform_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         jm_calculate_1__hO__xHashMap(this, l_hashMap)
         if jexc ~= 0 then do return 0 end end
@@ -119,12 +119,12 @@ function VectorCenterGenerator__m_transform_1__pO(this: integer, p_hashMap: inte
         local l_size: integer = jr_alen(l_graphicItemArray)
         do
             local l_index: integer = 0
-            local jfirst_N71412: boolean = true
+            local jfirst_N71527: boolean = true
             while true do
-                if not jfirst_N71412 then
+                if not jfirst_N71527 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71412 = false
+                jfirst_N71527 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index))
@@ -138,25 +138,25 @@ function VectorCenterGenerator__m_transform_1__pO(this: integer, p_hashMap: inte
             jm_setPointsInterface_1__hO__xPoints(l_item, l_newPoints)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71412::
+            ::jcl_N71527::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VectorCenterGenerator__m_getInstance_1__pO(this: integer, p_pointVector: integer): integer
+function VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList(this: integer, p_pointVector: integer): integer
     local l_pointVector: integer = p_pointVector
-        while true do
+        do
             local l_size: integer = jm_size_0(l_pointVector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71922 end
             do
                 local l_index: integer = 0
-                local jfirst_N71861: boolean = true
+                local jfirst_N71976: boolean = true
                 while true do
-                    if not jfirst_N71861 then
+                    if not jfirst_N71976 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71861 = false
+                    jfirst_N71976 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_point: integer = jm_get_1__hI(l_pointVector, l_index)
@@ -178,12 +178,12 @@ function VectorCenterGenerator__m_getInstance_1__pO(this: integer, p_pointVector
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N71861::
+                ::jcl_N71976::
                 end
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71922 end
         end
+        ::jtr_N71922::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

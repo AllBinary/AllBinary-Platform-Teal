@@ -56,7 +56,7 @@ function AnimationFactoryImageScaleUtil__s_getInstance_0(): integer
         do return AnimationFactoryImageScaleUtil__sget_instance() end
     return 0
 end
-function AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this: integer, p_image: integer, p_width: integer, p_height: integer, p_scaleWidth: integer, p_scaleHeight: integer): integer
+function AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this: integer, p_image: integer, p_width: integer, p_height: integer, p_scaleWidth: integer, p_scaleHeight: integer): integer
     local l_image: integer = p_image
     local l_width: integer = p_width
     local l_height: integer = p_height
@@ -80,7 +80,7 @@ function AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this: integer, 
         do return l_scaledImage end
     return 0
 end
-function AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(this: integer, p_baseImageAnimationFactory: integer): integer
+function AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory(this: integer, p_baseImageAnimationFactory: integer): integer
     local l_baseImageAnimationFactory: integer = p_baseImageAnimationFactory
         local l_scaleProperties: integer = jm_getScalePropertiesP_0(l_baseImageAnimationFactory)
         if jexc ~= 0 then do return 0 end end

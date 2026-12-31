@@ -57,32 +57,32 @@ function AcceptableResponseGenerator__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AcceptableResponseGenerator__m_get_1__pO(this: integer, p_httpServletRequest: integer): integer
+function AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest(this: integer, p_httpServletRequest: integer): integer
     local l_httpServletRequest: integer = p_httpServletRequest
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_acceptableResponseUtil: integer = AcceptableResponseUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68471 end
             local l_acceptable: integer = jm_getHeader_1__hS(l_httpServletRequest, jr_str("accept"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68471 end
             local l_result: integer = jm_getTagName_1__hI(l_acceptableResponseUtil, 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68471 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_str("Request Type: "), l_acceptable), this, jgetf_GET(l_commonStrings))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68471 end
             end
             if jt(jb(l_acceptable ~= 0)) then
                 local l_size: integer = jm_size_0(l_acceptableResponseUtil)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68471 end
                 do
                     local l_index: integer = 0
-                    local jfirst_N68742: boolean = true
+                    local jfirst_N68809: boolean = true
                     while true do
-                        if not jfirst_N68742 then
+                        if not jfirst_N68809 then
                             l_index = ji(l_index + 1)
                         end
-                        jfirst_N68742 = false
+                        jfirst_N68809 = false
                         if not jt(jb(l_index < l_size)) then break end
                         do
                     if jt(jb(jm_compareTo_1__hU(l_acceptable, jm_get_1__hI(l_acceptableResponseUtil, l_index)) == 0)) then
@@ -90,18 +90,18 @@ function AcceptableResponseGenerator__m_get_1__pO(this: integer, p_httpServletRe
                         if jexc ~= 0 then do break end end
                     end
                         end
-                    ::jcl_N68742::
+                    ::jcl_N68809::
                     end
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68471 end
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_str("Response Type: "), l_result), this, jgetf_GET(l_commonStrings))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68471 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N68471 end do return jreturn end end
         end
+        ::jtr_N68471::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

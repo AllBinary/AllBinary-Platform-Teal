@@ -47,18 +47,18 @@ function OrderHistoryTag__m_setStatus_1__pS(this: integer, p_value: integer): in
     return 0
 end
 function OrderHistoryTag__m_setOrderStatus_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(OrderHistoryHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), OrderHistoryTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_helperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70867 end
+            local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N70867 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("setOrderStatus"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70867 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70867 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70867 end do return jreturn end end
         end
+        ::jtr_N70867::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -78,28 +78,28 @@ function OrderHistoryTag__m_setOrderStatus_0(this: integer): integer
     return 0
 end
 function OrderHistoryTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             jm_setName_1__hS(this, jr_str("Basic Order History View"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71405 end
             jm_setObjectFile_1__hS(this, jr_str("views.generic.order.history.ValidationView"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71405 end
             if jt(jb(jm_getCommand_0(this) ~= 0)) then
                 if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), OrderHistoryData__sget_SETSTATUS()) == 0)) then
                     jm_put_2__hSS(jm_getPropertiesHashMap_0(this), OrderHistoryData__sget_STATUS(), OrderHistoryTag__uget_status(this))
-                    if jexc ~= 0 then do break end end
-                    jm_print_1(jm_getOut_0(OrderHistoryTag__uget_pageContext(this)), jr_strOf(jm_setOrderStatus_0(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71405 end
+                    jm_print_1__hO(jm_getOut_0(OrderHistoryTag__uget_pageContext(this)), jm_setOrderStatus_0(this))
+                    if jexc ~= 0 then goto jtr_N71405 end
                 elseif jt(jb(jm_compareTo_1__hU(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0)) then
                 else
                     jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jr_strOf(jm_getCommand_0(this)))))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71405 end
                 end
-                do return StoreValidationTransformTag__m_doStartTag_0(this) end
+                do local jreturn: integer = StoreValidationTransformTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N71405 end do return jreturn end end
             end
             jthrow(Exception__new_1(jr_str("Command Null")))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71405 end
         end
+        ::jtr_N71405::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

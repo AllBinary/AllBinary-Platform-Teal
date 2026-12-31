@@ -71,7 +71,7 @@ function MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0(this: integer): 
         do return 3 end
     return 0
 end
-function MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: integer, p_hashtable: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(this: integer, p_hashtable: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_hashtable: integer = p_hashtable
     local l_x: integer = p_x
     local l_y: integer = p_y

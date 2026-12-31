@@ -53,7 +53,7 @@ function ColorUtil__s_getInstance_0(): integer
         do return ColorUtil__sget_instance() end
     return 0
 end
-function ColorUtil__m_isGreyishOrWhiteLike_1__pO(this: integer, p_color: integer): integer
+function ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor(this: integer, p_color: integer): integer
     local l_color: integer = p_color
         if jt(jb(jt(jb(jt(jb(jr_iabs(ji(jm_getRed_0(l_color) - jm_getGreen_0(l_color))) > 20)) or jt(jb(jr_iabs(ji(jm_getRed_0(l_color) - jm_getBlue_0(l_color))) > 20)))) or jt(jb(jr_iabs(ji(jm_getGreen_0(l_color) - jm_getBlue_0(l_color))) > 20)))) then
             do return 0 end
@@ -61,7 +61,7 @@ function ColorUtil__m_isGreyishOrWhiteLike_1__pO(this: integer, p_color: integer
         do return 1 end
     return 0
 end
-function ColorUtil__m_isDark_1__pO(this: integer, p_color: integer): integer
+function ColorUtil__m_isDark_1__pO__xColor(this: integer, p_color: integer): integer
     local l_color: integer = p_color
         if jt(jb(jt(jb(jt(jb(jm_getRed_0(l_color) < 0x77)) and jt(jb(jm_getRed_0(l_color) < 0x77)))) and jt(jb(jm_getRed_0(l_color) < 0x77)))) then
             do return 1 end

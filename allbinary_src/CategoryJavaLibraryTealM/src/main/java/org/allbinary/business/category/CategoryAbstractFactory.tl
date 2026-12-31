@@ -48,13 +48,13 @@ function CategoryAbstractFactory__m_getRootInstance_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CategoryAbstractFactory__m_getRootInstance_1__pO(this: integer, p_categoryAbPath: integer): integer
+function CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath(this: integer, p_categoryAbPath: integer): integer
     local l_categoryAbPath: integer = p_categoryAbPath
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO(this: integer, p_node: integer): integer
+function CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode(this: integer, p_node: integer): integer
     local l_node: integer = p_node
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -62,16 +62,16 @@ function CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO(this: integer,
 end
 function CategoryAbstractFactory__m_getInstance_1__pS(this: integer, p_categoryName: integer): integer
     local l_categoryName: integer = p_categoryName
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(String)"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71555 end
             end
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_categoryName)
-            if jexc ~= 0 then do break end end
-            do return Category__new_1(l_categoryPropertiesFactoryInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N71555 end
+            do local jreturn: integer = Category__new_1(l_categoryPropertiesFactoryInterface) if jexc ~= 0 then goto jtr_N71555 end do return jreturn end end
         end
+        ::jtr_N71555::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -84,20 +84,20 @@ function CategoryAbstractFactory__m_getInstance_1__pS(this: integer, p_categoryN
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CategoryAbstractFactory__m_getInstance_3__pOOS(this: integer, p_rootCategoryInterface: integer, p_parentCategoryInterface: integer, p_categoryName: integer): integer
+function CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String(this: integer, p_rootCategoryInterface: integer, p_parentCategoryInterface: integer, p_categoryName: integer): integer
     local l_rootCategoryInterface: integer = p_rootCategoryInterface
     local l_parentCategoryInterface: integer = p_parentCategoryInterface
     local l_categoryName: integer = p_categoryName
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(CategoryInterface, CategoryInterface, String)"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71995 end
             end
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_categoryName)
-            if jexc ~= 0 then do break end end
-            do return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N71995 end
+            do local jreturn: integer = Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) if jexc ~= 0 then goto jtr_N71995 end do return jreturn end end
         end
+        ::jtr_N71995::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -110,18 +110,18 @@ function CategoryAbstractFactory__m_getInstance_3__pOOS(this: integer, p_rootCat
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CategoryAbstractFactory__m_getInstance_1__pO(this: integer, p_node: integer): integer
+function CategoryAbstractFactory__m_getInstance_1__pO__xNode(this: integer, p_node: integer): integer
     local l_node: integer = p_node
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(Node)"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72485 end
             end
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_b_1(l_node)
-            if jexc ~= 0 then do break end end
-            do return Category__new_1(l_categoryPropertiesFactoryInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N72485 end
+            do local jreturn: integer = Category__new_1(l_categoryPropertiesFactoryInterface) if jexc ~= 0 then goto jtr_N72485 end do return jreturn end end
         end
+        ::jtr_N72485::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -138,16 +138,16 @@ function CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_Cate
     local l_rootCategoryInterface: integer = p_rootCategoryInterface
     local l_parentCategoryInterface: integer = p_parentCategoryInterface
     local l_node: integer = p_node
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(CategoryInterface, CategoryInterface, Node)"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72921 end
             end
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_b_1(l_node)
-            if jexc ~= 0 then do break end end
-            do return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N72921 end
+            do local jreturn: integer = Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) if jexc ~= 0 then goto jtr_N72921 end do return jreturn end end
         end
+        ::jtr_N72921::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -164,16 +164,16 @@ function CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_Cate
     local l_rootCategoryInterface: integer = p_rootCategoryInterface
     local l_parentCategoryInterface: integer = p_parentCategoryInterface
     local l_categoryPropertiesHashMap: integer = p_categoryPropertiesHashMap
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str("getInstance(CategoryInterface, CategoryInterface, HashMap)"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73408 end
             end
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap)
-            if jexc ~= 0 then do break end end
-            do return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N73408 end
+            do local jreturn: integer = Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) if jexc ~= 0 then goto jtr_N73408 end do return jreturn end end
         end
+        ::jtr_N73408::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -46,11 +46,11 @@ function ShowTitleProgressBarRunnable__new_2(p_midletActivity: integer, p_progre
     return this
 end
 function ShowTitleProgressBarRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_onShowProgress_2__hZA(ShowTitleProgressBarRunnable__uget_midletActivity(this), 0, ShowTitleProgressBarRunnable__uget_FADE_IN_HALF(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N79679 end
         end
+        ::jtr_N79679::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

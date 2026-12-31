@@ -41,7 +41,7 @@ function StoreThemeCategoriesView__new_1(p_categoryInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function StoreThemeCategoriesView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function StoreThemeCategoriesView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_toXmlNode_1__hO__xDocument(StoreThemeCategoryView__new_1(StoreThemeCategoriesView__uget_categoryInterface(this)), l_document)
         if jexc ~= 0 then do return 0 end end
@@ -50,12 +50,12 @@ function StoreThemeCategoriesView__m_toXmlNode_1__pO(this: integer, p_document: 
         local l_size: integer = jr_alen(l_childArray)
         do
             local l_i: integer = 0
-            local jfirst_N68108: boolean = true
+            local jfirst_N69236: boolean = true
             while true do
-                if not jfirst_N68108 then
+                if not jfirst_N69236 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N68108 = false
+                jfirst_N69236 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_childCategoryInterface: integer = jr_aget(l_childArray, l_i)
@@ -65,7 +65,7 @@ function StoreThemeCategoriesView__m_toXmlNode_1__pO(this: integer, p_document: 
             jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68108::
+            ::jcl_N69236::
             end
         end
         if jexc ~= 0 then do return 0 end end

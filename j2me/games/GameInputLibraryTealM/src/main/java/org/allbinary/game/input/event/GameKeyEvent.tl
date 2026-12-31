@@ -72,7 +72,7 @@ function GameKeyEvent__new_6(p_anyType: integer, p_sourceId: integer, p_original
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameKeyEvent__m_init_1__pO(this: integer, p_anyType: integer): integer
+function GameKeyEvent__m_init_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         jm_setSource_1__hO__xAny(this, l_anyType)
         if jexc ~= 0 then do return 0 end end

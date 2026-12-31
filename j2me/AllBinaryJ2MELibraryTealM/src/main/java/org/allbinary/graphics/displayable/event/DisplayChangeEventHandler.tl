@@ -54,7 +54,7 @@ function DisplayChangeEventHandler__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DisplayChangeEventHandler__m_process_2__pOO(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
+function DisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
     local l_eventObject: integer = p_eventObject
     local l_eventListenerInterface: integer = p_eventListenerInterface
         local l_displayChangeEventListener: integer = (l_eventListenerInterface)

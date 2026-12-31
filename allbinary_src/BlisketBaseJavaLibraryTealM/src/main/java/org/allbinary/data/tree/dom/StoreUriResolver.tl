@@ -50,45 +50,45 @@ end
 function StoreUriResolver__m_resolve_2__pSS(this: integer, p_href: integer, p_base: integer): integer
     local l_href: integer = p_href
     local l_base: integer = p_base
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70732 end
             local l_transformInfoHttpStoreInterface: integer = StoreUriResolver__uget_parentTransformInfoInterface(this)
             jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0()), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jm_getStoreName_0(l_transformInfoHttpStoreInterface)), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), l_href)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70732 end
             local l_fileAbPath: integer = AbFilePath__new_1(jm_toString_0(l_stringBuffer))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70732 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, jgetf_ATTEMPT(StoreUriResolver__uget_uriResolverStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, l_href)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, jgetf_BASE(StoreUriResolver__uget_uriResolverStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, l_base)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, jgetf_NEW_PATH(StoreUriResolver__uget_uriResolverStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fileAbPath))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, jgetf_NOTE(StoreUriResolver__uget_uriResolverStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, jgetf_URL_GLOBAL(StoreUriResolver__uget_uriResolverStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, jgetf_REQUIRED_EXTENSION(StoreUriResolver__uget_uriResolverStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_append_1__hS(l_stringBuffer, jm_getExtension_0(StoreUriResolver__uget_basicURIResolver(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
                 jm_putF_3__hSOS(StoreUriResolver__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_RESOLVE(StoreUriResolver__uget_uriResolverStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70732 end
             end
-            do return StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)) end
-            break
+            do local jreturn: integer = StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath)) if jexc ~= 0 then goto jtr_N70732 end do return jreturn end end
         end
+        ::jtr_N70732::
         if jexc ~= 0 and (jr_catch(jcid_TransformerException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -104,10 +104,10 @@ function StoreUriResolver__m_resolve_2__pSS(this: integer, p_href: integer, p_ba
     return 0
 end
 function StoreUriResolver__m_toString_0(this: integer): integer
-        while true do
-            do return jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_str("{Store Name if Any}/{import url}")) end
-            break
+        do
+            do local jreturn: integer = jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_str("{Store Name if Any}/{import url}")) if jexc ~= 0 then goto jtr_N71966 end do return jreturn end end
         end
+        ::jtr_N71966::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

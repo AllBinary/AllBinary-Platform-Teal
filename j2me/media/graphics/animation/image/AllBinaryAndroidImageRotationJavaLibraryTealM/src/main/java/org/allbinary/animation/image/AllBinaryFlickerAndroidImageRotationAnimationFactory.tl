@@ -61,7 +61,7 @@ function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncreme
         do return AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this) end
     return 0
 end
-function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO(this: integer, p_image: integer): integer
+function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_image(this, l_image)
     return 0
@@ -70,7 +70,7 @@ function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getImage_0(this
         do return AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image(this) end
     return 0
 end
-function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

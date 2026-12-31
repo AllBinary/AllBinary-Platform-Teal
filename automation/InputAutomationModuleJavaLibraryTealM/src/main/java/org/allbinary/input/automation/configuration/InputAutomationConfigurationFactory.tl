@@ -59,7 +59,7 @@ function InputAutomationConfigurationFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputAutomationConfigurationFactory__m_init_1__pO(this: integer, p_abeClientInformation: integer): integer
+function InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -71,11 +71,11 @@ function InputAutomationConfigurationFactory__m_init_1__pO(this: integer, p_abeC
         if jt(jm_isFile_0(l_file)) then
             jm_putF_3__hSSS(l_logUtil, jr_str("LoadingConfiguration"), l_INPUT_AUTOMATION_CONFIGURATION, jgetf_INIT(l_commonStrings))
             if jexc ~= 0 then do return 0 end end
-            local l_jaxbContext: integer = JAXBContext__s_newInstance_1__hU(jr_str("InputAutomationConfiguration"))
+            local l_jaxbContext: integer = JAXBContext__s_newInstance_1__hU__xClass(jr_classObject(jcid_InputAutomationConfiguration))
             if jexc ~= 0 then do return 0 end end
             local l_unmarshaller: integer = jm_createUnmarshaller_0(l_jaxbContext)
             if jexc ~= 0 then do return 0 end end
-            local l_root: integer = jm_unmarshal_2__hOU__xStreamSource_Class(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str("InputAutomationConfiguration"))
+            local l_root: integer = jm_unmarshal_2__hOU__xStreamSource_Class(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_classObject(jcid_InputAutomationConfiguration))
             if jexc ~= 0 then do return 0 end end
             InputAutomationConfigurationFactory__uset_inputAutomationConfiguration(this, jm_getValue_0(l_root))
             if jexc ~= 0 then do return 0 end end
@@ -89,12 +89,12 @@ function InputAutomationConfigurationFactory__m_init_1__pO(this: integer, p_abeC
                 local l_inputAutomationModuleConfiguration: integer = 0
                 do
                     local l_index: integer = 0
-                    local jfirst_N78304: boolean = true
+                    local jfirst_N78430: boolean = true
                     while true do
-                        if not jfirst_N78304 then
+                        if not jfirst_N78430 then
                             l_index = ji(l_index + 1)
                         end
-                        jfirst_N78304 = false
+                        jfirst_N78430 = false
                         if not jt(jb(l_index < l_size)) then break end
                         do
                     l_inputAutomationModuleConfiguration = jm_get_1__hI(l_inputAutomationModuleConfigurationList, l_index)
@@ -102,7 +102,7 @@ function InputAutomationConfigurationFactory__m_init_1__pO(this: integer, p_abeC
                     jm_init_1__hO__xAbeClientInformationInterface(l_inputAutomationModuleConfiguration, l_abeClientInformation)
                     if jexc ~= 0 then do break end end
                         end
-                    ::jcl_N78304::
+                    ::jcl_N78430::
                     end
                 end
                 if jexc ~= 0 then do return 0 end end

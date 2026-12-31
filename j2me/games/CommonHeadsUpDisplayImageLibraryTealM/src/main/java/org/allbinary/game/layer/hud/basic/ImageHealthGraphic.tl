@@ -40,50 +40,50 @@ function ImageHealthGraphic__init_4(this: integer, p_animationInterface: integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_numOfHealth: integer = 0
-            local jfirst_N71179: boolean = true
+            local jfirst_N71263: boolean = true
             while true do
-                if not jfirst_N71179 then
+                if not jfirst_N71263 then
                     l_numOfHealth = ji(l_numOfHealth + 1)
                 end
-                jfirst_N71179 = false
+                jfirst_N71263 = false
                 if not jt(jb(l_numOfHealth <= ImageHealthGraphic__uget_max(this))) then break end
                 do
             jr_aset(ImageHealthGraphic__uget_image(this), l_numOfHealth, jm_get_3__hOII(l_imageCacheFactory, this, ji(l_numOfHealth + ji(1 * 10)), 10))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71179::
+            ::jcl_N71263::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do
             local l_numOfHealth: integer = 0
-            local jfirst_N71337: boolean = true
+            local jfirst_N71421: boolean = true
             while true do
-                if not jfirst_N71337 then
+                if not jfirst_N71421 then
                     l_numOfHealth = ji(l_numOfHealth + 1)
                 end
-                jfirst_N71337 = false
+                jfirst_N71421 = false
                 if not jt(jb(l_numOfHealth <= ImageHealthGraphic__uget_max(this))) then break end
                 do
             do
                 local l_index: integer = 0
-                local jfirst_N71345: boolean = true
+                local jfirst_N71429: boolean = true
                 while true do
-                    if not jfirst_N71345 then
+                    if not jfirst_N71429 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71345 = false
+                    jfirst_N71429 = false
                     if not jt(jb(l_index < l_numOfHealth)) then break end
                     do
                 jm_paint_3__hUII(ImageHealthGraphic__uget_animationInterface(this), jm_getGraphics_0(jr_aget(ImageHealthGraphic__uget_image(this), l_numOfHealth)), ji(l_numOfHealth * 10), 0)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71345::
+                ::jcl_N71429::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71337::
+            ::jcl_N71421::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -96,7 +96,7 @@ function ImageHealthGraphic__new_4(p_animationInterface: integer, p_healthInterf
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageHealthGraphic__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function ImageHealthGraphic__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_drawImage_4__hOUUI(l_graphics, jr_aget(ImageHealthGraphic__uget_image(this), ImageHealthGraphic__uget_max(this)), ImageHealthGraphic__uget_x(this), ImageHealthGraphic__uget_y(this), Anchor__sget_TOP_LEFT())
         if jexc ~= 0 then do return 0 end end

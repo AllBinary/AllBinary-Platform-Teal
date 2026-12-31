@@ -54,7 +54,7 @@ function ImageJ2MEScaleUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: integer, p_images: integer, p_width: integer, p_height: integer): integer
+function ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(this: integer, p_images: integer, p_width: integer, p_height: integer): integer
     local l_images: integer = p_images
     local l_width: integer = p_width
     local l_height: integer = p_height
@@ -62,22 +62,22 @@ function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: integer, p_images: integ
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jr_alen(l_images)
-            local jfirst_N71406: boolean = true
+            local jfirst_N71479: boolean = true
             while true do
-                jfirst_N71406 = false
+                jfirst_N71479 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jr_aset(l_scaledImages, l_index, jm_scale_3__hOII(this, jr_aget(l_images, l_index), l_width, l_height))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71406::
+            ::jcl_N71479::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_scaledImages end
     return 0
 end
-function ImageJ2MEScaleUtil__m_scale_3__pOII(this: integer, p_image: integer, p_width: integer, p_height: integer): integer
+function ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(this: integer, p_image: integer, p_width: integer, p_height: integer): integer
     local l_image: integer = p_image
     local l_width: integer = p_width
     local l_height: integer = p_height

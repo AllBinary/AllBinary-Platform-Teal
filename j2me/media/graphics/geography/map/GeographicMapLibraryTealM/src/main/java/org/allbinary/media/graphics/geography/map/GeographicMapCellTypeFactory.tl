@@ -58,6 +58,34 @@ function GeographicMapCellTypeFactory__s_getInstance_0(): integer
         do return GeographicMapCellTypeFactory__sget_instance() end
     return 0
 end
+function GeographicMapCellTypeFactory__s_getOrCreate_1__pI(p_type: integer): integer
+    GeographicMapCellTypeFactory__clinit()
+    local l_type: integer = p_type
+        local l_registry: integer = GeographicMapCellTypeFactory__s_getInstance_0()
+        if jexc ~= 0 then do return 0 end end
+        do return jm_resolveType_1__hI(l_registry, l_type) end
+    return 0
+end
+function GeographicMapCellTypeFactory__m_resolveType_1__pI(this: integer, p_type: integer): integer
+    local l_type: integer = p_type
+        if jt(jb(l_type < 0)) then
+            jthrow(IllegalArgumentException__new_1(jr_str("Negative geographic cell type")))
+            if jexc ~= 0 then do return 0 end end
+        end
+        local l_previous: integer = GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this)
+        if jt(jb(l_type >= jr_alen(l_previous))) then
+            local l_expanded: integer = jr_newArray(jr_lmax(ji(l_type + 1), ji(jr_alen(l_previous) * 2)))
+            if jexc ~= 0 then do return 0 end end
+            jr_arraycopy(l_previous, 0, l_expanded, 0, jr_alen(l_previous))
+            if jexc ~= 0 then do return 0 end end
+            GeographicMapCellTypeFactory__uset_geographicMapCellTypeArray(this, l_expanded)
+        end
+        if jt(jb(jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this), l_type) == 0)) then
+            do return GeographicMapCellType__new_2(l_type, 0) end
+        end
+        do return jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this), l_type) end
+    return 0
+end
 function GeographicMapCellTypeFactory__m_get_1__pI(this: integer, p_type: integer): integer
     local l_type: integer = p_type
         do return jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this), l_type) end
@@ -82,7 +110,7 @@ function GeographicMapCellTypeFactory__m_getEmptyType_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeographicMapCellTypeFactory__m_isPath_1__pO(this: integer, p_cellType: integer): integer
+function GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this: integer, p_cellType: integer): integer
     local l_cellType: integer = p_cellType
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

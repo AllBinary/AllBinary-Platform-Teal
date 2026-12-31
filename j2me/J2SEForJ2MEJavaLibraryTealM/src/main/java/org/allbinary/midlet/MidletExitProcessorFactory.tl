@@ -53,7 +53,7 @@ function MidletExitProcessorFactory__s_getInstance_0(): integer
         do return MidletExitProcessorFactory__sget_instance() end
     return 0
 end
-function MidletExitProcessorFactory__m_getExitInstance_1__pO(this: integer, p_midlet: integer): integer
+function MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet(this: integer, p_midlet: integer): integer
     local l_midlet: integer = p_midlet
         if jt(jb(jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet)) or jt(J2MEUtil__s_isJ2ME_0()))) then
             do return Processor__s_getInstance_0() end

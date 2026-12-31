@@ -41,14 +41,14 @@ function HighScoresBase__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoresBase__m_fetchHighScores_2__pOO(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer): integer
+function HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer): integer
     local l_gameInfo: integer = p_gameInfo
     local l_highScoresResultsListener: integer = p_highScoresResultsListener
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer, p_preload: integer): integer
+function HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer, p_preload: integer): integer
     local l_gameInfo: integer = p_gameInfo
     local l_highScoresResultsListener: integer = p_highScoresResultsListener
     local l_preload: integer = p_preload

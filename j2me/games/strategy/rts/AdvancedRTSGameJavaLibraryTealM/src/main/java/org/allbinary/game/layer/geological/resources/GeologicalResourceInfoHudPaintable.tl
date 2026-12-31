@@ -54,7 +54,7 @@ function GeologicalResourceInfoHudPaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -73,9 +73,9 @@ function GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this: integ
         local l_total: integer = 0
         do
             local l_index: integer = jm_size_0(l_list)
-            local jfirst_N77123: boolean = true
+            local jfirst_N77232: boolean = true
             while true do
-                jfirst_N77123 = false
+                jfirst_N77232 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             local l_geographicMapCellPosition: integer = jm_get_1__hI(l_list, l_index)
@@ -83,7 +83,7 @@ function GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this: integ
             l_total = ji(l_total + jm_getTotal_0(jm_getGeologicalResource_0(l_geographicMapCellPosition)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77123::
+            ::jcl_N77232::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -91,7 +91,7 @@ function GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeologicalResourceInfoHudPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end

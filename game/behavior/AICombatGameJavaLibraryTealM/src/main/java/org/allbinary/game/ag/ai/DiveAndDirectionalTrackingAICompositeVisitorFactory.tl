@@ -37,7 +37,7 @@ function DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(this: integer, p_diveBombAI: integer): integer
+function DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI(this: integer, p_diveBombAI: integer): integer
     local l_diveBombAI: integer = p_diveBombAI
         do return Visitor__s_getInstance_0() end
     return 0

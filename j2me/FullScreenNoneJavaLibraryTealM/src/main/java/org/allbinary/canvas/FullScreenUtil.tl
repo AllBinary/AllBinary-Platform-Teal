@@ -53,7 +53,7 @@ function FullScreenUtil__s_getInstance_0(): integer
         do return FullScreenUtil__sget_instance() end
     return 0
 end
-function FullScreenUtil__m_initOnRun_2__pOO(this: integer, p_fullScreenInterface: integer, p_commandListener: integer): integer
+function FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(this: integer, p_fullScreenInterface: integer, p_commandListener: integer): integer
     local l_fullScreenInterface: integer = p_fullScreenInterface
     local l_commandListener: integer = p_commandListener
         if jt(jb(l_commandListener ~= 0)) then
@@ -62,7 +62,7 @@ function FullScreenUtil__m_initOnRun_2__pOO(this: integer, p_fullScreenInterface
         end
     return 0
 end
-function FullScreenUtil__m_init_1__pO(this: integer, p_fullScreenInterface: integer): integer
+function FullScreenUtil__m_init_1__pO__xCanvas(this: integer, p_fullScreenInterface: integer): integer
     local l_fullScreenInterface: integer = p_fullScreenInterface
     return 0
 end
@@ -78,7 +78,7 @@ function FullScreenUtil__m_isScreenChange_1__pZ(this: integer, p_isFullScreen: i
         do return 0 end
     return 0
 end
-function FullScreenUtil__m_isScreenChangeCanvas_1__pO(this: integer, p_fullScreenInterface: integer): integer
+function FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(this: integer, p_fullScreenInterface: integer): integer
     local l_fullScreenInterface: integer = p_fullScreenInterface
         do return jm_isScreenChange_1__hZ(this, 0) end
     return 0

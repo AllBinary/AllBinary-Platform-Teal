@@ -37,13 +37,13 @@ function GraphicsException__init_3(this: integer, p_msg: integer, p_obj: integer
         Exception__init_1(this, l_msg)
         if jexc ~= 0 then return 0 end
         GraphicsException__initFields(this)
-        while true do
+        do
             jm_showDialog_1__hS(GraphicsException__uget_guiLog(this), l_msg)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67554 end
             jm_put_4__hSOSO(GraphicsException__uget_logUtil(this), l_msg, l_obj, l_method, this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67554 end
         end
+        ::jtr_N67554::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -65,13 +65,13 @@ function GraphicsException__init_b_3(this: integer, p_msg: integer, p_className:
         Exception__init_1(this, l_msg)
         if jexc ~= 0 then return 0 end
         GraphicsException__initFields(this)
-        while true do
+        do
             jm_showDialog_1__hS(GraphicsException__uget_guiLog(this), l_msg)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67771 end
             jm_put_4__hSSSO(GraphicsException__uget_logUtil(this), l_msg, l_className, l_method, this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67771 end
         end
+        ::jtr_N67771::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

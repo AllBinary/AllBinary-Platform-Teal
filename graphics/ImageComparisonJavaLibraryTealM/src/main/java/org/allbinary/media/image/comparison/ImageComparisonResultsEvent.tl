@@ -47,7 +47,7 @@ function ImageComparisonResultsEvent__m_getImageComparisonResult_0(this: integer
         do return ImageComparisonResultsEvent__uget_imageComparisonResult(this) end
     return 0
 end
-function ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO(this: integer, p_imageComparisonResult: integer): integer
+function ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO__xImageComparisonResult(this: integer, p_imageComparisonResult: integer): integer
     local l_imageComparisonResult: integer = p_imageComparisonResult
         ImageComparisonResultsEvent__uset_imageComparisonResult(this, l_imageComparisonResult)
     return 0

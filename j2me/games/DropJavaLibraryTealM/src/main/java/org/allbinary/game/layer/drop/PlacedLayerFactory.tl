@@ -58,7 +58,7 @@ function PlacedLayerFactory__m_getRandomInstance_0(this: integer): integer
         do return jm_getRandom_1__hO(PlacedLayerFactory__uget_basicArrayListUtil(this), PlacedLayerFactory__uget_list(this)) end
     return 0
 end
-function PlacedLayerFactory__m_add_1__pO(this: integer, p_layerInterfaceFactoryInterface: integer): integer
+function PlacedLayerFactory__m_add_1__pO__xAllBinaryLayerFactoryInterface(this: integer, p_layerInterfaceFactoryInterface: integer): integer
     local l_layerInterfaceFactoryInterface: integer = p_layerInterfaceFactoryInterface
         jm_add_1__hO__xAllBinaryLayerFactoryInterface(PlacedLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface)
         if jexc ~= 0 then do return 0 end end

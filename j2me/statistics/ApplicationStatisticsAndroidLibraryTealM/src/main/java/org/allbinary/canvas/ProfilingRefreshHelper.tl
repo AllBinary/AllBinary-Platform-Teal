@@ -57,7 +57,7 @@ function ProfilingRefreshHelper__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ProfilingRefreshHelper__m_initView_1__pO(this: integer, p_view: integer): integer
+function ProfilingRefreshHelper__m_initView_1__pO__xView(this: integer, p_view: integer): integer
     local l_view: integer = p_view
         AndroidGameStatistics__m_initView_1__hO__xView(this, l_view)
         if jexc ~= 0 then do return 0 end end

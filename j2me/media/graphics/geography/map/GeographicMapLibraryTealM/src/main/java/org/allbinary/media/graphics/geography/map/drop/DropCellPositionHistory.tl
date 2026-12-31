@@ -60,7 +60,7 @@ function DropCellPositionHistory__s_getInstance_0(): integer
         do return DropCellPositionHistory__sget_SINGLETON() end
     return 0
 end
-function DropCellPositionHistory__m_add_2__pOO(this: integer, p_cellPosition: integer, p_layerInterface: integer): integer
+function DropCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer(this: integer, p_cellPosition: integer, p_layerInterface: integer): integer
     local l_cellPosition: integer = p_cellPosition
     local l_layerInterface: integer = p_layerInterface
         jm_add_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
@@ -69,29 +69,29 @@ function DropCellPositionHistory__m_add_2__pOO(this: integer, p_cellPosition: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DropCellPositionHistory__m_addAll_2__pOO(this: integer, p_list: integer, p_layerInterface: integer): integer
+function DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer(this: integer, p_list: integer, p_layerInterface: integer): integer
     local l_list: integer = p_list
     local l_layerInterface: integer = p_layerInterface
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)
-            local jfirst_N69148: boolean = true
+            local jfirst_N69169: boolean = true
             while true do
-                if not jfirst_N69148 then
+                if not jfirst_N69169 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69148 = false
+                jfirst_N69169 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69148::
+            ::jcl_N69169::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DropCellPositionHistory__m_remove_1__pO(this: integer, p_cellPosition: integer): integer
+function DropCellPositionHistory__m_remove_1__pO__xCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         local l_index: integer = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
         if jexc ~= 0 then do return 0 end end
@@ -103,7 +103,7 @@ function DropCellPositionHistory__m_remove_1__pO(this: integer, p_cellPosition: 
         end
     return 0
 end
-function DropCellPositionHistory__m_removeAll_1__pO(this: integer, p_layerInterface: integer): integer
+function DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         local l_index: integer = 0
         while jt(jb(l_index ~= (-1))) do
@@ -117,7 +117,7 @@ function DropCellPositionHistory__m_removeAll_1__pO(this: integer, p_layerInterf
                 if jexc ~= 0 then do break end end
             end
             end
-            ::jcl_N69608::
+            ::jcl_N69629::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -129,45 +129,45 @@ function DropCellPositionHistory__m_clear_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DropCellPositionHistory__m_isCellPositionWithDrop_1__pO(this: integer, p_cellPosition: integer): integer
+function DropCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         do return jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition) end
     return 0
 end
-function DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: integer, p_list: integer): integer
+function DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)
-            local jfirst_N69994: boolean = true
+            local jfirst_N70015: boolean = true
             while true do
-                if not jfirst_N69994 then
+                if not jfirst_N70015 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69994 = false
+                jfirst_N70015 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index))) then
                 do return 1 end
             end
                 end
-            ::jcl_N69994::
+            ::jcl_N70015::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return 0 end
     return 0
 end
-function DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this: integer, p_list: integer): integer
+function DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_cellPosition: integer = 0
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)
-            local jfirst_N70245: boolean = true
+            local jfirst_N70266: boolean = true
             while true do
-                if not jfirst_N70245 then
+                if not jfirst_N70266 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N70245 = false
+                jfirst_N70266 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_cellPosition = jm_get_1__hI(l_list, l_index)
@@ -176,14 +176,14 @@ function DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this: integer,
                 do return l_cellPosition end
             end
                 end
-            ::jcl_N70245::
+            ::jcl_N70266::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return jgetf_NONE(DropCellPositionHistory__uget_cellPositionFactory(this)) end
     return 0
 end
-function DropCellPositionHistory__m_getLayerInterface_1__pO(this: integer, p_cellPosition: integer): integer
+function DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         local l_index: integer = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
         if jexc ~= 0 then do return 0 end end

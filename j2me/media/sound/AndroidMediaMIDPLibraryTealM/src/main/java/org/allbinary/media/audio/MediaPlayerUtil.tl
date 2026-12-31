@@ -56,7 +56,7 @@ function MediaPlayerUtil__s_getInstance_0(): integer
         do return MediaPlayerUtil__sget_instance() end
     return 0
 end
-function MediaPlayerUtil__m_waitForMediaPlayer_1__pO(this: integer, p_mediaPlayer: integer): integer
+function MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer(this: integer, p_mediaPlayer: integer): integer
     local l_mediaPlayer: integer = p_mediaPlayer
         local l_MESSAGE: integer = jr_str("Not Stopped Waiting")
         local l_METHOD_NAME: integer = jr_str("wait")

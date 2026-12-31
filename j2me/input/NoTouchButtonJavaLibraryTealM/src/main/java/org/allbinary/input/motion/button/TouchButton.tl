@@ -61,30 +61,30 @@ function TouchButton__new_6(p_touchButtonInput: integer, p_animationInterface: i
     if jexc ~= 0 then return 0 end
     return this
 end
-function TouchButton__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function TouchButton__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function TouchButton__m_updateRectangle_0(this: integer): integer
-        while true do
+        do
             local l_x: integer = ji(jm_getWidth_0(TouchButton__uget_rawRectangle(this)) * jm_getColumn_0(TouchButton__uget_cellPosition(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70719 end
             local l_y: integer = ji(jm_getHeight_0(TouchButton__uget_rawRectangle(this)) * jm_getRow_0(TouchButton__uget_cellPosition(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70719 end
             local l_pointFactory: integer = PointFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70719 end
             TouchButton__uset_rectangle(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, ji(l_x + TouchButton__uget_xBorder(this)), ji(l_y + TouchButton__uget_yBorder(this))), jm_getWidth_0(TouchButton__uget_rawRectangle(this)), jm_getHeight_0(TouchButton__uget_rawRectangle(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70719 end
             local l_point: integer = jm_getPoint_0(TouchButton__uget_rectangle(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70719 end
             TouchButton__uset_animationX(this, jm_getX_0(l_point))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70719 end
             TouchButton__uset_animationY(this, jm_getY_0(l_point))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N70719 end
         end
+        ::jtr_N70719::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -72,10 +72,10 @@ function AbSqlBean__m_getField_3__pSSS(this: integer, p_key: integer, p_value: i
         if jexc ~= 0 then do return 0 end end
         local l_sqlStatement: integer = jm_toString_0(l_stringBuffer)
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_field: integer = jgetf_EMPTY_STRING(AbSqlBean__uget_stringUtil(this))
             local l_rset: integer = AbSqlBean__u_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72038 end
             while jt(jm_next_0(l_rset)) do
                 do
                 l_field = jm_getString_1__hS(l_rset, l_requestedField)
@@ -94,14 +94,14 @@ function AbSqlBean__m_getField_3__pSSS(this: integer, p_key: integer, p_value: i
                     jm_putF_3__hSOS(AbSqlBean__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlBean__uget_METHOD_GET_FIELD(this))
                     if jexc ~= 0 then do break end end
                 end
-                do return l_field end
+                do local jreturn: integer = l_field if jexc ~= 0 then do break end end do return jreturn end end
                 end
-                ::jcl_N72130::
+                ::jcl_N72145::
             end
-            if jexc ~= 0 then do break end end
-            do return 0 end
-            break
+            if jexc ~= 0 then goto jtr_N72038 end
+            do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N72038 end do return jreturn end end
         end
+        ::jtr_N72038::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -114,7 +114,7 @@ function AbSqlBean__m_getField_3__pSSS(this: integer, p_key: integer, p_value: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbSqlBean__m_getField_2__pOS(this: integer, p_keysAndValues: integer, p_requestedField: integer): integer
+function AbSqlBean__m_getField_2__pOS__xHashMap_String(this: integer, p_keysAndValues: integer, p_requestedField: integer): integer
     local l_keysAndValues: integer = p_keysAndValues
     local l_requestedField: integer = p_requestedField
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -129,23 +129,23 @@ function AbSqlBean__m_getField_2__pOS(this: integer, p_keysAndValues: integer, p
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlBean__uget_sqlStrings(this)))
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_field: integer = jgetf_EMPTY_STRING(AbSqlBean__uget_stringUtil(this))
             local l_set: integer = jm_keySet_0(l_keysAndValues)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73077 end
             local l_keyArray: integer = jm_toArray_0(l_set)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73077 end
             local l_size: integer = jr_alen(l_keyArray)
             local l_key: integer = 0
             local l_value: integer = 0
             do
                 local l_i: integer = 0
-                local jfirst_N73321: boolean = true
+                local jfirst_N73336: boolean = true
                 while true do
-                    if not jfirst_N73321 then
+                    if not jfirst_N73336 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N73321 = false
+                    jfirst_N73336 = false
                     if not jt(jb(l_i < l_size)) then break end
                     do
                 l_key = jr_aget(l_keyArray, l_i)
@@ -165,14 +165,14 @@ function AbSqlBean__m_getField_2__pOS(this: integer, p_keysAndValues: integer, p
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N73321::
+                ::jcl_N73336::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73077 end
             local l_sqlStatement: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73077 end
             local l_rset: integer = AbSqlBean__u_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73077 end
             while jt(jm_next_0(l_rset)) do
                 do
                 l_field = jm_getString_1__hS(l_rset, l_requestedField)
@@ -191,14 +191,14 @@ function AbSqlBean__m_getField_2__pOS(this: integer, p_keysAndValues: integer, p
                     jm_putF_3__hSOS(AbSqlBean__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlBean__uget_METHOD_GET_FIELD(this))
                     if jexc ~= 0 then do break end end
                 end
-                do return l_field end
+                do local jreturn: integer = l_field if jexc ~= 0 then do break end end do return jreturn end end
                 end
-                ::jcl_N73847::
+                ::jcl_N73862::
             end
-            if jexc ~= 0 then do break end end
-            do return 0 end
-            break
+            if jexc ~= 0 then goto jtr_N73077 end
+            do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N73077 end do return jreturn end end
         end
+        ::jtr_N73077::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -213,7 +213,7 @@ function AbSqlBean__m_getField_2__pOS(this: integer, p_keysAndValues: integer, p
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: integer, p_key: integer, p_value: integer, p_columnsAndValues: integer): integer
+function AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap(this: integer, p_key: integer, p_value: integer, p_columnsAndValues: integer): integer
     local l_key: integer = p_key
     local l_value: integer = p_value
     local l_columnsAndValues: integer = p_columnsAndValues
@@ -221,22 +221,22 @@ function AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: integer, p_key: integer, p_v
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_SELECT(AbSqlBean__uget_sqlStrings(this)))
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_keyArray: integer = jm_toArray_0(jm_keySet_0(l_columnsAndValues))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             local l_size: integer = jr_alen(l_keyArray)
             jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlBean__uget_commonSeps(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             jm_append_1__hS(l_stringBuffer, l_key)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             do
                 local l_i: integer = 0
-                local jfirst_N74846: boolean = true
+                local jfirst_N74861: boolean = true
                 while true do
-                    if not jfirst_N74846 then
+                    if not jfirst_N74861 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N74846 = false
+                    jfirst_N74861 = false
                     if not jt(jb(l_i < l_size)) then break end
                     do
                 jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlBean__uget_commonSeps(this)))
@@ -244,28 +244,28 @@ function AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: integer, p_key: integer, p_v
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_keyArray, l_i)))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N74846::
+                ::jcl_N74861::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlBean__uget_sqlStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlBean__uget_sqlStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             jm_append_1__hS(l_stringBuffer, l_key)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlBean__uget_sqlStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             jm_append_1__hS(l_stringBuffer, l_value)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlBean__uget_sqlStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             local l_sqlStatement: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             local l_rset: integer = AbSqlBean__u_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             local l_columnName: integer = 0
             local l_field: integer = 0
             while jt(jm_next_0(l_rset)) do
@@ -275,12 +275,12 @@ function AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: integer, p_key: integer, p_v
                 local l_size2: integer = jr_alen(l_keyArray2)
                 do
                     local l_i: integer = 0
-                    local jfirst_N75537: boolean = true
+                    local jfirst_N75552: boolean = true
                     while true do
-                        if not jfirst_N75537 then
+                        if not jfirst_N75552 then
                             l_i = ji(l_i + 1)
                         end
-                        jfirst_N75537 = false
+                        jfirst_N75552 = false
                         if not jt(jb(l_i < l_size2)) then break end
                         do
                     l_columnName = jm_toString_0(jr_aget(l_keyArray2, l_i))
@@ -288,24 +288,24 @@ function AbSqlBean__m_isSubsetOfEntry_3__pSSO(this: integer, p_key: integer, p_v
                     l_field = jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName))
                     if jexc ~= 0 then do break end end
                     if jt(jb(jm_compareTo_1__hO__xString(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) ~= 0)) then
-                        do return GLOBALS2__sget_NOTASUBSET() end
+                        do local jreturn: integer = GLOBALS2__sget_NOTASUBSET() if jexc ~= 0 then do break end end do return jreturn end end
                     end
                         end
-                    ::jcl_N75537::
+                    ::jcl_N75552::
                     end
                 end
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N75434::
+                ::jcl_N75449::
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74671 end
             if jt(jb(jm_getRow_0(l_rset) ~= 1)) then
-                do return GLOBALS2__sget_NOTASUBSET() end
+                do local jreturn: integer = GLOBALS2__sget_NOTASUBSET() if jexc ~= 0 then goto jtr_N74671 end do return jreturn end end
             else
-                do return GLOBALS2__sget_ISASUBSET() end
+                do local jreturn: integer = GLOBALS2__sget_ISASUBSET() if jexc ~= 0 then goto jtr_N74671 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N74671::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

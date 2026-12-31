@@ -289,12 +289,12 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMa
         local l_size: integer = jr_alen(l_groupInterfaceArray)
         do
             local l_index: integer = 0
-            local jfirst_N90759: boolean = true
+            local jfirst_N82119: boolean = true
             while true do
-                if not jfirst_N90759 then
+                if not jfirst_N82119 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N90759 = false
+                jfirst_N82119 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)))
@@ -302,7 +302,7 @@ function CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMa
             jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N90759::
+            ::jcl_N82119::
             end
         end
         if jexc ~= 0 then do return 0 end end

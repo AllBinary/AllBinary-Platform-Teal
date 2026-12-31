@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics.displayable
 -- jclass MyCanvas extends Canvas implements DisplayableInterface MyCommandInterface
--- jfield MyCanvas logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
+-- jfield MyCanvas lockObject logUtil commonStrings canvasStrings stringUtil displayInfo name childNameList commandStack commandListener paused touchME
 global MyCanvas__sinit: integer = 0
 function MyCanvas__clinit(): integer
     if MyCanvas__sinit ~= 0 then return 0 end
@@ -24,6 +24,8 @@ function MyCanvas__clinit(): integer
     return 0
 end
 function MyCanvas__initFields(this: integer): integer
+    MyCanvas__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     MyCanvas__uset_logUtil(this, LogUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     MyCanvas__uset_commonStrings(this, CommonStrings__s_getInstance_0())
@@ -92,47 +94,55 @@ function MyCanvas__m_getCommandStack_0(this: integer): integer
 end
 function MyCanvas__m_isCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
-        do return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) end
+        do
+            do return jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command) end
+        end
     return 0
 end
 function MyCanvas__m_addCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
-        if jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command))) then
-            jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
-            if jexc ~= 0 then do return 0 end end
-            Canvas__m_addCommand_1__hO__xCommand(this, l_command)
-            if jexc ~= 0 then do return 0 end end
+        do
+            if jt(jnot(jm_contains_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command))) then
+                jm_push_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
+                if jexc ~= 0 then do return 0 end end
+                Canvas__m_addCommand_1__hO__xCommand(this, l_command)
+                if jexc ~= 0 then do return 0 end end
+            end
         end
     return 0
 end
 function MyCanvas__m_removeCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
-        jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
-        if jexc ~= 0 then do return 0 end end
-        Canvas__m_removeCommand_1__hO__xCommand(this, l_command)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_removeElement_1__hO__xCommand(MyCanvas__uget_commandStack(this), l_command)
+            if jexc ~= 0 then do return 0 end end
+            Canvas__m_removeCommand_1__hO__xCommand(this, l_command)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function MyCanvas__m_removeAllCommands_0(this: integer): integer
-        local l_size: integer = jm_size_0(MyCanvas__uget_commandStack(this))
-        if jexc ~= 0 then do return 0 end end
         do
-            local l_index: integer = 0
-            local jfirst_N84213: boolean = true
-            while true do
-                if not jfirst_N84213 then
-                    l_index = ji(l_index + 1)
+            local l_size: integer = jm_size_0(MyCanvas__uget_commandStack(this))
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_index: integer = 0
+                local jfirst_N80892: boolean = true
+                while true do
+                    if not jfirst_N80892 then
+                        l_index = ji(l_index + 1)
+                    end
+                    jfirst_N80892 = false
+                    if not jt(jb(l_index < l_size)) then break end
+                    do
+                Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
+                if jexc ~= 0 then do break end end
+                    end
+                ::jcl_N80892::
                 end
-                jfirst_N84213 = false
-                if not jt(jb(l_index < l_size)) then break end
-                do
-            Canvas__m_removeCommand_1__hO__xCommand(this, jm_pop_0(MyCanvas__uget_commandStack(this)))
-            if jexc ~= 0 then do break end end
-                end
-            ::jcl_N84213::
             end
+            if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function MyCanvas__m_setCommandListener_1__pO__xCommandListener(this: integer, p_l: integer): integer
@@ -147,7 +157,9 @@ function MyCanvas__m_getCustomCommandListener_0(this: integer): integer
     return 0
 end
 function MyCanvas__m_isPaused_0(this: integer): integer
-        do return MyCanvas__uget_paused(this) end
+        do
+            do return MyCanvas__uget_paused(this) end
+        end
     return 0
 end
 function MyCanvas__m_removePauseCommand_0(this: integer): integer
@@ -156,25 +168,29 @@ function MyCanvas__m_removePauseCommand_0(this: integer): integer
     return 0
 end
 function MyCanvas__m_pause_0(this: integer): integer
-        jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_PAUSE(MyCanvas__uget_canvasStrings(this)))
-        if jexc ~= 0 then do return 0 end end
-        jm_removePauseCommand_0(this)
-        if jexc ~= 0 then do return 0 end end
-        jm_addCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()))
-        if jexc ~= 0 then do return 0 end end
-        jm_setPaused_1__hZ(this, 1)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_PAUSE(MyCanvas__uget_canvasStrings(this)))
+            if jexc ~= 0 then do return 0 end end
+            jm_removePauseCommand_0(this)
+            if jexc ~= 0 then do return 0 end end
+            jm_addCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()))
+            if jexc ~= 0 then do return 0 end end
+            jm_setPaused_1__hZ(this, 1)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function MyCanvas__m_unPause_0(this: integer): integer
-        jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_UN_PAUSE(MyCanvas__uget_canvasStrings(this)))
-        if jexc ~= 0 then do return 0 end end
-        jm_removeCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()))
-        if jexc ~= 0 then do return 0 end end
-        jm_addCommand_1__hU(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0()))
-        if jexc ~= 0 then do return 0 end end
-        jm_setPaused_1__hZ(this, 0)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_putF_3__hSOS(MyCanvas__uget_logUtil(this), jgetf_START(MyCanvas__uget_commonStrings(this)), this, jgetf_UN_PAUSE(MyCanvas__uget_canvasStrings(this)))
+            if jexc ~= 0 then do return 0 end end
+            jm_removeCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()))
+            if jexc ~= 0 then do return 0 end end
+            jm_addCommand_1__hU(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0()))
+            if jexc ~= 0 then do return 0 end end
+            jm_setPaused_1__hZ(this, 0)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function MyCanvas__m_process_0(this: integer): integer

@@ -134,11 +134,11 @@ function HighScoresCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphics: i
     return 0
 end
 function HighScoresCanvas__m_executeUpdate_0(this: integer): integer
-        while true do
+        do
             jm_fetchHighScores_2__hOO(HighScoresCanvas__uget_highScoresFactoryInterface(this), jm_getGameInfo_0(this), this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N86121 end
         end
+        ::jtr_N86121::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -154,22 +154,22 @@ function HighScoresCanvas__m_getHighScoresPaintable_0(this: integer): integer
 end
 function HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA(this: integer, p_highScoresArray: integer): integer
     local l_highScoresArray: integer = p_highScoresArray
-        while true do
+        do
             if jt(jb(l_highScoresArray ~= 0)) then
                 jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jr_alen(l_highScoresArray))), this, jr_str("setHighScoresArray"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N86348 end
             else
                 jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jgetf_START(HighScoresCanvas__uget_commonStrings(this)), this, jr_str("setHighScoresArray"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N86348 end
             end
             jm_setHighScoresArray_1__hA__xHighScoresA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N86348 end
             jm_updateCommand_1__hO(this, HighScoresCanvas__uget_currentCommand(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N86348 end
             jm_setPaintable_1__hO(this, jm_getHighScoresPaintable_0(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N86348 end
         end
+        ::jtr_N86348::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

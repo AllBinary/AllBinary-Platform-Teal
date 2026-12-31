@@ -49,12 +49,12 @@ function NewHeaderValidationView__m_toXmlDoc_0(this: integer): integer
     return 0
 end
 function NewHeaderValidationView__m_isValid_0(this: integer): integer
-        while true do
+        do
             jm_insert_2(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this), jr_strOf(this))
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N71882 end
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N71882 end do return jreturn end end
         end
+        ::jtr_N71882::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -62,20 +62,20 @@ function NewHeaderValidationView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(NewHeaderValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(NewHeaderValidationView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function NewHeaderValidationView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72181 end
             jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(NewHeaderValidationView__uget_heading(this)))
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            if jexc ~= 0 then goto jtr_N72181 end
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N72181 end do return jreturn end end
         end
+        ::jtr_N72181::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -92,7 +92,7 @@ function NewHeaderValidationView__m_toValidationInfoDoc_0(this: integer): intege
         do return 0 end
     return 0
 end
-function NewHeaderValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function NewHeaderValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

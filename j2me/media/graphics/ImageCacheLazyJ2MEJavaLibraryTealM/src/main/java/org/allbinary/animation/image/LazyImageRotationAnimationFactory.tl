@@ -63,7 +63,7 @@ function LazyImageRotationAnimationFactory__m_getInstance_1__pI(this: integer, p
         end
     return 0
 end
-function LazyImageRotationAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function LazyImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
         LazyImageRotationAnimationFactory__uset_scaleProperties(this, l_scaleProperties)
     return 0

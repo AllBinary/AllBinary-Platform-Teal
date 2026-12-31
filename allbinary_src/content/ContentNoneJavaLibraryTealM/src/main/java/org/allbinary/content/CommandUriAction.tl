@@ -56,12 +56,12 @@ function CommandUriAction__s_getInstance_0(): integer
         do return CommandUriAction__sget_instance() end
     return 0
 end
-function CommandUriAction__m_add_2__pOS(this: integer, p_command: integer, p_url: integer): integer
+function CommandUriAction__m_add_2__pOS__xCommand_String(this: integer, p_command: integer, p_url: integer): integer
     local l_command: integer = p_command
     local l_url: integer = p_url
     return 0
 end
-function CommandUriAction__m_process_1__pO(this: integer, p_command: integer): integer
+function CommandUriAction__m_process_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
     return 0
 end

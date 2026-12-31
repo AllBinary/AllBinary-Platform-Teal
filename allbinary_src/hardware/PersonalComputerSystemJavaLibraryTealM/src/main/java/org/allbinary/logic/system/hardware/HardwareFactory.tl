@@ -57,18 +57,18 @@ end
 function HardwareFactory__s_getInstance_1__pO(p_os: integer): integer
     HardwareFactory__clinit()
     local l_os: integer = p_os
-        while true do
+        do
             local l_operatingSystems: integer = OperatingSystems__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68198 end
             if jt(jb(jm_compareTo_1__hS(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) == 0)) then
-                do return LinuxHardware__new_0() end
+                do local jreturn: integer = LinuxHardware__new_0() if jexc ~= 0 then goto jtr_N68198 end do return jreturn end end
             elseif jt(jb(jm_indexOf_1__hS(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0)) then
-                do return WindowsHardware__new_0() end
+                do local jreturn: integer = WindowsHardware__new_0() if jexc ~= 0 then goto jtr_N68198 end do return jreturn end end
             end
             jthrow(Exception__new_1(jr_concat(jr_str("No Hardware Imp for: "), jm_getName_0(l_os))))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68198 end
         end
+        ::jtr_N68198::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

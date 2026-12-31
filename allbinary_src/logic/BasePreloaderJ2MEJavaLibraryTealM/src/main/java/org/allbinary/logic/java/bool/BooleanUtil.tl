@@ -90,7 +90,7 @@ function BooleanUtil__m_isStringBoolean_1__pS(this: integer, p_booleanString: in
         do return 0 end
     return 0
 end
-function BooleanUtil__m_toStringFromBooleanArray_1__pA(this: integer, p_booleanArray: integer): integer
+function BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(this: integer, p_booleanArray: integer): integer
     local l_booleanArray: integer = p_booleanArray
         local l_stringMaker: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end

@@ -50,7 +50,7 @@ function AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFac
         do return AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this) end
     return 0
 end
-function AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

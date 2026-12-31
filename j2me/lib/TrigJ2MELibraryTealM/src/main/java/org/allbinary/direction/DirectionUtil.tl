@@ -79,12 +79,12 @@ function DirectionUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DirectionUtil__m_getAngle_1__pO(this: integer, p_direction: integer): integer
+function DirectionUtil__m_getAngle_1__pO__xDirection(this: integer, p_direction: integer): integer
     local l_direction: integer = p_direction
         do return jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction)) end
     return 0
 end
-function DirectionUtil__m_getFrameAngle_1__pO(this: integer, p_direction: integer): integer
+function DirectionUtil__m_getFrameAngle_1__pO__xDirection(this: integer, p_direction: integer): integer
     local l_direction: integer = p_direction
         do return jr_aget(DirectionUtil__uget_directionArray(this), jm_getValue_0(l_direction)) end
     return 0

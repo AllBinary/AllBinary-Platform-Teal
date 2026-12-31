@@ -76,7 +76,7 @@ function SimpleGeographicMap__m_getAllBinaryTiledLayer_0(this: integer): integer
         do return SimpleGeographicMap__uget_tiledLayer(this) end
     return 0
 end
-function SimpleGeographicMap__m_getCellTypeAt_1__pO(this: integer, p_cellPosition: integer): integer
+function SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         local l_i_column: integer = jm_getColumn_0(l_cellPosition)
         if jexc ~= 0 then do return 0 end end
@@ -100,7 +100,7 @@ function SimpleGeographicMap__m_getForegroundBasicColor_0(this: integer): intege
         do return SimpleGeographicMap__uget_foregroundBasicColor(this) end
     return 0
 end
-function SimpleGeographicMap__m_setForegroundBasicColor_1__pO(this: integer, p_foregroundBasicColor: integer): integer
+function SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor(this: integer, p_foregroundBasicColor: integer): integer
     local l_foregroundBasicColor: integer = p_foregroundBasicColor
         SimpleGeographicMap__uset_foregroundBasicColor(this, l_foregroundBasicColor)
     return 0
@@ -109,7 +109,7 @@ function SimpleGeographicMap__m_getBackgroundBasicColor_0(this: integer): intege
         do return SimpleGeographicMap__uget_backgroundBasicColor(this) end
     return 0
 end
-function SimpleGeographicMap__m_setBackgroundBasicColor_1__pO(this: integer, p_backgroundBasicColor: integer): integer
+function SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor(this: integer, p_backgroundBasicColor: integer): integer
     local l_backgroundBasicColor: integer = p_backgroundBasicColor
         SimpleGeographicMap__uset_backgroundBasicColor(this, l_backgroundBasicColor)
     return 0

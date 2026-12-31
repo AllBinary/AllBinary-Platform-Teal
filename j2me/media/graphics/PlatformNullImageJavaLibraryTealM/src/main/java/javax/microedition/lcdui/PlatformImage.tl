@@ -37,36 +37,36 @@ function PlatformImage__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PlatformImage__m_getImage_1__pO(this: integer, p_graphicsSurface2: integer): integer
+function PlatformImage__m_getImage_1__pO__xAny(this: integer, p_graphicsSurface2: integer): integer
     local l_graphicsSurface2: integer = p_graphicsSurface2
         do return NullImage__sget_NULL_IMAGE() end
     return 0
 end
-function PlatformImage__m_getSurfaceWidth_2__pOI(this: integer, p_graphicsSurface2: integer, p_width: integer): integer
+function PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int(this: integer, p_graphicsSurface2: integer, p_width: integer): integer
     local l_graphicsSurface2: integer = p_graphicsSurface2
     local l_width: integer = p_width
         do return l_width end
     return 0
 end
-function PlatformImage__m_getSurfaceHeight_2__pOI(this: integer, p_graphicsSurface2: integer, p_height: integer): integer
+function PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int(this: integer, p_graphicsSurface2: integer, p_height: integer): integer
     local l_graphicsSurface2: integer = p_graphicsSurface2
     local l_height: integer = p_height
         do return l_height end
     return 0
 end
-function PlatformImage__m_getWidth_2__pOI(this: integer, p_image: integer, p_width: integer): integer
+function PlatformImage__m_getWidth_2__pOI__xImage_int(this: integer, p_image: integer, p_width: integer): integer
     local l_image: integer = p_image
     local l_width: integer = p_width
         do return l_width end
     return 0
 end
-function PlatformImage__m_getHeight_2__pOI(this: integer, p_image: integer, p_height: integer): integer
+function PlatformImage__m_getHeight_2__pOI__xImage_int(this: integer, p_image: integer, p_height: integer): integer
     local l_image: integer = p_image
     local l_height: integer = p_height
         do return l_height end
     return 0
 end
-function PlatformImage__m_getGraphics_4__pOIIO(this: integer, p_graphicsSurface: integer, p_width: integer, p_height: integer, p_image: integer): integer
+function PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image(this: integer, p_graphicsSurface: integer, p_width: integer, p_height: integer, p_image: integer): integer
     local l_graphicsSurface: integer = p_graphicsSurface
     local l_width: integer = p_width
     local l_height: integer = p_height
@@ -75,7 +75,7 @@ function PlatformImage__m_getGraphics_4__pOIIO(this: integer, p_graphicsSurface:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PlatformImage__m_drawImage_6__pOIIIOO(this: integer, p_image: integer, p_x: integer, p_y: integer, p_anchor: integer, p_g2: integer, p_g: integer): integer
+function PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any(this: integer, p_image: integer, p_x: integer, p_y: integer, p_anchor: integer, p_g2: integer, p_g: integer): integer
     local l_image: integer = p_image
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -84,7 +84,7 @@ function PlatformImage__m_drawImage_6__pOIIIOO(this: integer, p_image: integer, 
     local l_g: integer = p_g
     return 0
 end
-function PlatformImage__m_drawRegion_10__pOIIIIIIIIO(this: integer, p_image: integer, p_x_src: integer, p_y_src: integer, p_width: integer, p_height: integer, p_transform: integer, p_x_dst: integer, p_y_dst: integer, p_anchor: integer, p_g: integer): integer
+function PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics(this: integer, p_image: integer, p_x_src: integer, p_y_src: integer, p_width: integer, p_height: integer, p_transform: integer, p_x_dst: integer, p_y_dst: integer, p_anchor: integer, p_g: integer): integer
     local l_image: integer = p_image
     local l_x_src: integer = p_x_src
     local l_y_src: integer = p_y_src
@@ -97,7 +97,7 @@ function PlatformImage__m_drawRegion_10__pOIIIIIIIIO(this: integer, p_image: int
     local l_g: integer = p_g
     return 0
 end
-function PlatformImage__m_getRGB_8__pAIIIIIIO(this: integer, p_argb: integer, p_offset: integer, p_scanlength: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer, p_image: integer): integer
+function PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image(this: integer, p_argb: integer, p_offset: integer, p_scanlength: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer, p_image: integer): integer
     local l_argb: integer = p_argb
     local l_offset: integer = p_offset
     local l_scanlength: integer = p_scanlength
@@ -108,7 +108,7 @@ function PlatformImage__m_getRGB_8__pAIIIIIIO(this: integer, p_argb: integer, p_
     local l_image: integer = p_image
     return 0
 end
-function PlatformImage__m_setRGB_8__pAIIIIIIO(this: integer, p_argb: integer, p_offset: integer, p_scanlength: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer, p_image: integer): integer
+function PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image(this: integer, p_argb: integer, p_offset: integer, p_scanlength: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer, p_image: integer): integer
     local l_argb: integer = p_argb
     local l_offset: integer = p_offset
     local l_scanlength: integer = p_scanlength
@@ -119,7 +119,7 @@ function PlatformImage__m_setRGB_8__pAIIIIIIO(this: integer, p_argb: integer, p_
     local l_image: integer = p_image
     return 0
 end
-function PlatformImage__m_getData_1__pO(this: integer, p_image: integer): integer
+function PlatformImage__m_getData_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         do return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()) end
     return 0

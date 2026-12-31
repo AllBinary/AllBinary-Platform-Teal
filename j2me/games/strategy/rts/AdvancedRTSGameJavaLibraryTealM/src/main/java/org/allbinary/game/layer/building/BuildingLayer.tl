@@ -91,7 +91,7 @@ function BuildingLayer__new_17(p_remoteInfo: integer, p_buildingPropertiesFactor
     if jexc ~= 0 then return 0 end
     return this
 end
-function BuildingLayer__m_initVisibility_1__pO(this: integer, p_rtsPlayerLayerInterface: integer): integer
+function BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(this: integer, p_rtsPlayerLayerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
         local l_advancedRTSPlayerLayerInterface: integer = l_rtsPlayerLayerInterface
         if jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) then
@@ -105,7 +105,7 @@ function BuildingLayer__m_initVisibility_1__pO(this: integer, p_rtsPlayerLayerIn
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BuildingLayer__m_construct_1__pO(this: integer, p_rtsPlayerLayerInterface: integer): integer
+function BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: integer, p_rtsPlayerLayerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
         AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -113,17 +113,17 @@ function BuildingLayer__m_construct_1__pO(this: integer, p_rtsPlayerLayerInterfa
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BuildingLayer__m_onMovement_1__pO(this: integer, p_trackingEvent: integer): integer
+function BuildingLayer__m_onMovement_1__pO__xTrackingEvent(this: integer, p_trackingEvent: integer): integer
     local l_trackingEvent: integer = p_trackingEvent
-        while true do
+        do
             local l_layerInterface: integer = jm_getLayerInterface_0(l_trackingEvent)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N88814 end
             if jt(jb(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) ~= jr_aget(jm_getGroupInterface_0(this), 0))) then
                 jm_onMovementFound_1__hO(l_layerInterface, BuildingLayer__uget_trackingEvent(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N88814 end
             end
-            break
         end
+        ::jtr_N88814::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -133,7 +133,7 @@ function BuildingLayer__m_onMovement_1__pO(this: integer, p_trackingEvent: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BuildingLayer__m_processBuiltTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(jm_isDamaged_0(jm_getHealthInterface_0(this))) then
             jm_setAnimationInterface_1__hU(this, BuildingLayer__uget_destroyAnimationInterface(this))
@@ -157,7 +157,7 @@ function BuildingLayer__m_processBuiltTick_1__pO(this: integer, p_allBinaryLayer
             else
                 jm_setAnimationInterface_1__hU(this, BuildingLayer__uget_destroyAnimationInterface(this))
                 if jexc ~= 0 then do return 0 end end
-                jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
+                jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
                 jm_onSmallShakeEvent_0(BuildingLayer__uget_shakeListener(this))
                 if jexc ~= 0 then do return 0 end end
@@ -264,12 +264,12 @@ function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this: integer): inte
         local l_list: integer = 0
         do
             local l_index2: integer = ji(jm_size_0(l_occupyList) - 1)
-            local jfirst_N90315: boolean = true
+            local jfirst_N91620: boolean = true
             while true do
-                if not jfirst_N90315 then
+                if not jfirst_N91620 then
                     l_index2 = ji(l_index2 - 1)
                 end
-                jfirst_N90315 = false
+                jfirst_N91620 = false
                 if not jt(jb(l_index2 >= 0)) then break end
                 do
             l_pathsList = BasicArrayListD__new_0()
@@ -278,12 +278,12 @@ function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this: integer): inte
             if jexc ~= 0 then do break end end
             do
                 local l_index: integer = ji(jm_size_0(l_surroundList) - 1)
-                local jfirst_N90408: boolean = true
+                local jfirst_N91713: boolean = true
                 while true do
-                    if not jfirst_N90408 then
+                    if not jfirst_N91713 then
                         l_index = ji(l_index - 1)
                     end
-                    jfirst_N90408 = false
+                    jfirst_N91713 = false
                     if not jt(jb(l_index >= 0)) then break end
                     do
                 l_surroundGeographicMapCellPosition = jm_get_1__hI(l_surroundList, l_index)
@@ -297,20 +297,20 @@ function BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this: integer): inte
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N90408::
+                ::jcl_N91713::
                 end
             end
             if jexc ~= 0 then do break end end
             jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(BuildingLayer__uget_pathsHashtable(this), l_occupyGeographicMapCellPosition, l_pathsList)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N90315::
+            ::jcl_N91620::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_pathsList: integer = jm_get_1__hO__xGeographicMapCellPosition(BuildingLayer__uget_pathsHashtable(this), l_geographicMapCellPosition)
         if jexc ~= 0 then do return 0 end end
@@ -325,7 +325,7 @@ function BuildingLayer__m_shouldHandleStartSameAsEnd_0(this: integer): integer
         do return 0 end
     return 0
 end
-function BuildingLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function BuildingLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         if jt(jm_isVisible_0(this)) then
             AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
@@ -395,7 +395,7 @@ function BuildingLayer__m_setDestroyed_1__pZ(this: integer, p_destroyed: integer
                 local l_damage: integer = jm_getMaxHealth_0(jm_getHealthInterface_0(this))
                 if jexc ~= 0 then do return 0 end end
                 if jt(jb(l_damage > 10)) then
-                    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
                     if jexc ~= 0 then do return 0 end end
                     if jt(jb(l_damage < 100)) then
                         jm_onSmallShakeEvent_0(BuildingLayer__uget_shakeListener(this))

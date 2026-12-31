@@ -48,15 +48,15 @@ function OpenGLESGL11ExtImage__new_3(p_image: integer, p_bitmapFactory: integer,
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this: integer, p_displayChangeEvent: integer): integer
+function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
-        while true do
+        do
             jm_putF_3__hSOS(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_str("onResize"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76101 end
             OpenGLESGL11ExtImage__uset_a(this, ji(jm_getLastHeight_0(DisplayInfoSingleton__s_getInstance_0()) - jm_getHeight_0(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N76101 end
         end
+        ::jtr_N76101::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -66,7 +66,7 @@ function OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this: integer, p_dis
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLESGL11ExtImage__m_set_1__pO(this: integer, p_gl: integer): integer
+function OpenGLESGL11ExtImage__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
@@ -83,7 +83,7 @@ function OpenGLESGL11ExtImage__m_set_1__pO(this: integer, p_gl: integer): intege
         end
     return 0
 end
-function OpenGLESGL11ExtImage__m_draw_4__pOIII(this: integer, p_gl: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int(this: integer, p_gl: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_gl: integer = p_gl
     local l_x: integer = p_x
     local l_y: integer = p_y

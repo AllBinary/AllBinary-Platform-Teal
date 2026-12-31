@@ -40,7 +40,7 @@ function BasicHighScoresFactory__new_2(p_abeClientInformation: integer, p_softwa
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicHighScoresFactory__m_fetchHighScores_2__pOO(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer): integer
+function BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer): integer
     local l_gameInfo: integer = p_gameInfo
     local l_highScoresResultsListener: integer = p_highScoresResultsListener
         jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str("Getting Local HighScores"), this, BasicHighScoresFactory__uget_FETCH(this))
@@ -49,17 +49,17 @@ function BasicHighScoresFactory__m_fetchHighScores_2__pOO(this: integer, p_gameI
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer, p_preload: integer): integer
+function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer, p_preload: integer): integer
     local l_gameInfo: integer = p_gameInfo
     local l_highScoresResultsListener: integer = p_highScoresResultsListener
     local l_preload: integer = p_preload
-        while true do
+        do
             jr_aset(BasicHighScoresFactory__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO(BasicHighScoresFactory__uget_abeClientInformation(this), l_gameInfo, BasicHighScoresFactory__uget_TOP(this), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory__uget_SCORES(this), ScoreComparator__new_1(1)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69736 end
             jm_setHighScoresArray_1__hA(l_highScoresResultsListener, BasicHighScoresFactory__uget_highScoresArray(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69736 end
         end
+        ::jtr_N69736::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

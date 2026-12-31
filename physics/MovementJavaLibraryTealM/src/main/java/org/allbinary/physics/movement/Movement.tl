@@ -38,13 +38,13 @@ function Movement__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Movement__m_init_3__pOII(this: integer, p_speedBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
+function Movement__m_init_3__pOII__xBasicDecimal_int_int(this: integer, p_speedBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_speedBasicDecimal: integer = p_speedBasicDecimal
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
     return 0
 end
-function Movement__m_process_1__pO(this: integer, p_layer: integer): integer
+function Movement__m_process_1__pO__xAllBinaryGameLayer(this: integer, p_layer: integer): integer
     local l_layer: integer = p_layer
     return 0
 end

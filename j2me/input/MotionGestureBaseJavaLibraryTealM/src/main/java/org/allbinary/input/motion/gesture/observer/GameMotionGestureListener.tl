@@ -51,77 +51,77 @@ function GameMotionGestureListener__new_1(p_signed: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameMotionGestureListener__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(GameMotionGestureListener__uget_commonStrings(this)), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_released_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
-        while true do
+        do
             jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69838 end
             jm_onMotionGestureCompleted_1__hO(GameMotionGestureListener__uget_signed(this), GameMotionGestureListener__uget_touchGestureCollection(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69838 end
             jm_clear_0(GameMotionGestureListener__uget_touchGestureCollection(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69838 end
         end
+        ::jtr_N69838::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -137,33 +137,33 @@ function GameMotionGestureListener__m_released_1__pO(this: integer, p_ev: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this: integer, p_motionGestureEvent: integer): integer
+function GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_motionGestureEvent: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
     return 0
 end
-function GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
-        while true do
+        do
             local l_motionGestureInput: integer = jm_getMotionGesture_0(l_ev)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70305 end
             if jt(jb(l_motionGestureInput == jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()))) then
                 jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70305 end
             elseif jt(jb(l_motionGestureInput == jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()))) then
                 jm_released_1__hO__xMotionGestureEvent(this, l_ev)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70305 end
             else
                 jm_add_1__hO__xMotionGestureInput(GameMotionGestureListener__uget_motionGestureCollection(this), l_motionGestureInput)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70305 end
                 jm_onMotionGestureCompleted_1__hO(GameMotionGestureListener__uget_signed(this), GameMotionGestureListener__uget_motionGestureCollection(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70305 end
                 jm_clear_0(GameMotionGestureListener__uget_motionGestureCollection(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70305 end
                 jm_clear_0(GameMotionGestureListener__uget_touchGestureCollection(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70305 end
             end
-            break
         end
+        ::jtr_N70305::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

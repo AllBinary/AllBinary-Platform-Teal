@@ -40,7 +40,7 @@ function InputAutomationModuleConfigurations__init_2(this: integer, p_abeClientI
         if jexc ~= 0 then do return 0 end end
         local l_idFile: integer = FileInputStream__new_1(l_file)
         if jexc ~= 0 then do return 0 end end
-        local l_length: integer = jm_read_1__hA(l_idFile, l_bytes)
+        local l_length: integer = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
         if jexc ~= 0 then do return 0 end end
         local l_data: integer = jr_newString1(l_bytes)
         if jexc ~= 0 then do return 0 end end
@@ -57,12 +57,12 @@ function InputAutomationModuleConfigurations__init_2(this: integer, p_abeClientI
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N78286: boolean = true
+                local jfirst_N78425: boolean = true
                 while true do
-                    if not jfirst_N78286 then
+                    if not jfirst_N78425 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N78286 = false
+                    jfirst_N78425 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nameNodeList))) then break end
                     do
                 local l_node: integer = jm_item_1__hI(l_nameNodeList, l_index)
@@ -70,7 +70,7 @@ function InputAutomationModuleConfigurations__init_2(this: integer, p_abeClientI
                 jm_add_1__hO__xInputAutomationModuleConfiguration(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N78286::
+                ::jcl_N78425::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -98,12 +98,12 @@ function InputAutomationModuleConfigurations__init_b_2(this: integer, p_abeClien
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N78722: boolean = true
+            local jfirst_N78861: boolean = true
             while true do
-                if not jfirst_N78722 then
+                if not jfirst_N78861 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78722 = false
+                jfirst_N78861 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nameNodeList))) then break end
                 do
             local l_node: integer = jm_item_1__hI(l_nameNodeList, l_index)
@@ -111,7 +111,7 @@ function InputAutomationModuleConfigurations__init_b_2(this: integer, p_abeClien
             jm_add_1__hO__xInputAutomationModuleConfiguration(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78722::
+            ::jcl_N78861::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -136,12 +136,12 @@ function InputAutomationModuleConfigurations__init_1(this: integer, p_inputAutom
         local l_inputAutomationModuleConfiguration: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N79094: boolean = true
+            local jfirst_N79233: boolean = true
             while true do
-                if not jfirst_N79094 then
+                if not jfirst_N79233 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N79094 = false
+                jfirst_N79233 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_inputAutomationModuleConfiguration = jm_get_1__hI(l_inputAutomationModuleConfigurationList, l_index)
@@ -149,7 +149,7 @@ function InputAutomationModuleConfigurations__init_1(this: integer, p_inputAutom
             jm_add_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N79094::
+            ::jcl_N79233::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -177,13 +177,13 @@ function InputAutomationModuleConfigurations__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputAutomationModuleConfigurations__m_add_1__pO(this: integer, p_inputAutomationModuleConfiguration: integer): integer
+function InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration(this: integer, p_inputAutomationModuleConfiguration: integer): integer
     local l_inputAutomationModuleConfiguration: integer = p_inputAutomationModuleConfiguration
         jm_put_2__hSO__xString_InputAutomationModuleConfiguration(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputAutomationModuleConfigurations__m_remove_1__pO(this: integer, p_inputAutomationModuleConfiguration: integer): integer
+function InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration(this: integer, p_inputAutomationModuleConfiguration: integer): integer
     local l_inputAutomationModuleConfiguration: integer = p_inputAutomationModuleConfiguration
         jm_remove_1__hS(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration))
         if jexc ~= 0 then do return 0 end end
@@ -193,7 +193,7 @@ function InputAutomationModuleConfigurations__m_getHashMap_0(this: integer): int
         do return InputAutomationModuleConfigurations__uget_hashMap(this) end
     return 0
 end
-function InputAutomationModuleConfigurations__m_setHashMap_1__pO(this: integer, p_hashMap: integer): integer
+function InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         InputAutomationModuleConfigurations__uset_hashMap(this, l_hashMap)
     return 0

@@ -37,19 +37,19 @@ function ColorCacheFactory__clinit(): integer
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
         local l_STATIC_BLOCK: integer = jr_str("Static Block")
-        while true do
-            jm_putF_3__hSUS(l_logUtil, jgetf_START(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK)
-            if jexc ~= 0 then do break end end
+        do
+            jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_START(l_commonStrings), jr_classObject(jcid_ColorCacheFactory), l_STATIC_BLOCK)
+            if jexc ~= 0 then goto jtr_N67866 end
             ColorCacheFactory__sset_cacheInterface(AutomaticCacheInterfaceFactory__s_getInstance_3__hOUU(ColorCacheableFactory__new_0(), jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())))
-            if jexc ~= 0 then do break end end
-            jm_putF_3__hSUS(l_logUtil, jgetf_END(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67866 end
+            jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_END(l_commonStrings), jr_classObject(jcid_ColorCacheFactory), l_STATIC_BLOCK)
+            if jexc ~= 0 then goto jtr_N67866 end
         end
+        ::jtr_N67866::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
-            jm_put_4__hSUSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str("ColorCacheFactory"), l_STATIC_BLOCK, l_e)
+            jm_put_4__hSUSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_classObject(jcid_ColorCacheFactory), l_STATIC_BLOCK, l_e)
             if jexc ~= 0 then do return 0 end end
         end
         if jexc ~= 0 then do return 0 end end

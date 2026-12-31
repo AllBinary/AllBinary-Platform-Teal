@@ -46,11 +46,11 @@ function DismissTitleProgressBarRunnable__new_2(p_midletActivity: integer, p_pro
     return this
 end
 function DismissTitleProgressBarRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_onDismissProgress_1__hA(DismissTitleProgressBarRunnable__uget_midletActivity(this), DismissTitleProgressBarRunnable__uget_ZOOM_OUT_AND_IN(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N79679 end
         end
+        ::jtr_N79679::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

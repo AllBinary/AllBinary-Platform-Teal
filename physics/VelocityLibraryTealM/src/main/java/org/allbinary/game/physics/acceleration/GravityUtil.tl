@@ -58,7 +58,7 @@ function GravityUtil__s_getInstance_0(): integer
         do return GravityUtil__sget_instance() end
     return 0
 end
-function GravityUtil__m_process_2__pOI(this: integer, p_velocityProperties: integer, p_customGravity: integer): integer
+function GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(this: integer, p_velocityProperties: integer, p_customGravity: integer): integer
     local l_velocityProperties: integer = p_velocityProperties
     local l_customGravity: integer = p_customGravity
         jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity)

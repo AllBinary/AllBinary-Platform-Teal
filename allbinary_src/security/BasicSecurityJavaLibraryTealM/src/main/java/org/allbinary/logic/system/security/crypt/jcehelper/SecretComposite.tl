@@ -47,24 +47,24 @@ function SecretComposite__new_3(p_secretKey: integer, p_cipher: integer, p_key: 
     if jexc ~= 0 then return 0 end
     return this
 end
-function SecretComposite__m_encrypt_1__pA(this: integer, p_array: integer): integer
-    local l_array: integer = p_array
-        l_array = jm_mutilate_1__hA(this, l_array)
+function SecretComposite__m_encrypt_1__pA__xbyteA(this: integer, p_array: integer): integer
+    local l_array: integer = p_array p_array = 0
+        l_array = jm_mutilate_1__hA__xbyteA(this, l_array)
         if jexc ~= 0 then do return 0 end end
         jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_ENCRYPT_MODE(), SecretComposite__uget_secretKey(this))
         if jexc ~= 0 then do return 0 end end
-        do return jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array) end
+        do return jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array) end
     return 0
 end
-function SecretComposite__m_decrypt_1__pA(this: integer, p_array: integer): integer
+function SecretComposite__m_decrypt_1__pA__xbyteA(this: integer, p_array: integer): integer
     local l_array: integer = p_array
         jm_init_2__hUO(SecretComposite__uget_cipher(this), Cipher__sget_DECRYPT_MODE(), SecretComposite__uget_secretKey(this))
         if jexc ~= 0 then do return 0 end end
-        do return jm_mutilate_1__hU(this, jm_doFinal_1__hA(SecretComposite__uget_cipher(this), l_array)) end
+        do return jm_mutilate_1__hU(this, jm_doFinal_1__hA__xbyteA(SecretComposite__uget_cipher(this), l_array)) end
     return 0
 end
-function SecretComposite__m_mutilate_1__pA(this: integer, p_array: integer): integer
-    local l_array: integer = p_array
+function SecretComposite__m_mutilate_1__pA__xbyteA(this: integer, p_array: integer): integer
+    local l_array: integer = p_array p_array = 0
         do
             local l_index: integer = 0
             local jfirst_N66844: boolean = true
@@ -78,7 +78,7 @@ function SecretComposite__m_mutilate_1__pA(this: integer, p_array: integer): int
             local l_value: integer = jr_aget(SecretComposite__uget_key(this), l_index)
             if jexc ~= 0 then do break end end
             if jt(jb(jt(jb(l_value < 8)) and jt(jb(l_value > 0)))) then
-                l_array = jm_xorByte_2__hAI(SecretComposite__uget_byteUtil(this), l_array, l_value)
+                l_array = jm_xorByte_2__hAI__xbyteA_int(SecretComposite__uget_byteUtil(this), l_array, l_value)
                 if jexc ~= 0 then do break end end
             end
                 end

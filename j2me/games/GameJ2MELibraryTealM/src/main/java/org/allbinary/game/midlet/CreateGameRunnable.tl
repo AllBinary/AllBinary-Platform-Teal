@@ -50,27 +50,27 @@ function CreateGameRunnable__new_2(p_demoGameMidlet: integer, p_hashtable: integ
     return this
 end
 function CreateGameRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(CreateGameRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CreateGameRunnable__uget_commonStrings(this)), this, jgetf_RUN(CreateGameRunnable__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84297 end
             local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84297 end
             jm_commandAction_2__hUO(CreateGameRunnable__uget_demoGameMidlet(this), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), l_progressCanvas)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84297 end
             jm_stopGameCanvasRunnableInterface_0(CreateGameRunnable__uget_demoGameMidlet(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84297 end
             jm_setGameCanvasRunnableInterface_1__hU(CreateGameRunnable__uget_demoGameMidlet(this), jm_createGameCanvasRunnableInterface_0(CreateGameRunnable__uget_demoGameMidlet(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84297 end
             jm_setLoadStateHashtable_1__hO(jm_getGameCanvasRunnableInterface_0(CreateGameRunnable__uget_demoGameMidlet(this)), CreateGameRunnable__uget_hashtable(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84297 end
             jm_startGameCanvasRunnableInterface_0(CreateGameRunnable__uget_demoGameMidlet(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84297 end
             jm_fireEvent_1__hO(DemoGameMidletEventHandler__s_getInstance_0(), CreateGameRunnable__uget_startGameMidletEvent(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84297 end
             jm_putF_3__hSOS(CreateGameRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(CreateGameRunnable__uget_commonStrings(this)), this, jgetf_RUN(CreateGameRunnable__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N84297 end
         end
+        ::jtr_N84297::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

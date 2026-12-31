@@ -53,7 +53,7 @@ function DecalAnimationInterfaceFactory__s_getInstance_0(): integer
         do return DecalAnimationInterfaceFactory__sget_instance() end
     return 0
 end
-function DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(this: integer, p_basicGameResources: integer, p_basicColor: integer): integer
+function DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor(this: integer, p_basicGameResources: integer, p_basicColor: integer): integer
     local l_basicGameResources: integer = p_basicGameResources
     local l_basicColor: integer = p_basicColor
         local l_animationInterfaceFactoryInterface: integer = 0

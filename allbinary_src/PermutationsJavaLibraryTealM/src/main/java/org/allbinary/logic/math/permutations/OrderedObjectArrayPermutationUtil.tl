@@ -59,7 +59,7 @@ function OrderedObjectArrayPermutationUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this: integer, p_data: integer): integer
+function OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA(this: integer, p_data: integer): integer
     local l_data: integer = p_data
         local l_length: integer = jr_alen(l_data)
         local l_i: integer = ji(l_length - 1)
@@ -80,13 +80,13 @@ function OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this: integer, p_dat
             ::jcl_N67343::
         end
         if jexc ~= 0 then do return 0 end end
-        jm_swap_3__hAII(this, l_data, ji(l_i - 1), ji(l_j - 1))
+        jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji(l_i - 1), ji(l_j - 1))
         if jexc ~= 0 then do return 0 end end
         l_i = ji(l_i + 1)
         l_j = l_length
         while jt(jb(l_i < l_j)) do
             do
-            jm_swap_3__hAII(this, l_data, ji(l_i - 1), ji(l_j - 1))
+            jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji(l_i - 1), ji(l_j - 1))
             if jexc ~= 0 then do break end end
             l_i = ji(l_i + 1)
             l_j = ji(l_j - 1)
@@ -96,7 +96,7 @@ function OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this: integer, p_dat
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OrderedObjectArrayPermutationUtil__m_swap_3__pAII(this: integer, p_data: integer, p_a: integer, p_b: integer): integer
+function OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int(this: integer, p_data: integer, p_a: integer, p_b: integer): integer
     local l_data: integer = p_data
     local l_a: integer = p_a
     local l_b: integer = p_b
@@ -131,7 +131,7 @@ function OrderedObjectArrayPermutationUtil__m_factorial_1__pI(this: integer, p_d
         do return l_temp end
     return 0
 end
-function OrderedObjectArrayPermutationUtil__m_generate_2__pAO(this: integer, p_data: integer, p_visitor: integer): integer
+function OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor(this: integer, p_data: integer, p_visitor: integer): integer
     local l_data: integer = p_data
     local l_visitor: integer = p_visitor
         local l_iterations: integer = jm_factorial_1__hI(this, jr_alen(l_data))
@@ -150,7 +150,7 @@ function OrderedObjectArrayPermutationUtil__m_generate_2__pAO(this: integer, p_d
                 jfirst_N68318 = false
                 if not jt(jb(l_count < jlsub(l_iterations, 1))) then break end
                 do
-            jm_getNext_1__hA(this, l_data)
+            jm_getNext_1__hA__xAnyA(this, l_data)
             if jexc ~= 0 then do break end end
             jm_visit_1__hO(l_visitor, this)
             if jexc ~= 0 then do break end end
@@ -193,9 +193,9 @@ function OrderedObjectArrayPermutationUtil__s_main_1__pA(p_args: integer): integ
         local l_ORIGINAL_DATA_LABEL: integer = jr_str("Original Data: ")
         jr_print(l_ORIGINAL_DATA_LABEL)
         if jexc ~= 0 then do return 0 end end
-        jm_visit_1__hA(l_permutationVisitor, l_data)
+        jm_visit_1__hA__xAnyA(l_permutationVisitor, l_data)
         if jexc ~= 0 then do return 0 end end
-        jm_generate_2__hAO(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
+        jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
         if jexc ~= 0 then do return 0 end end
     return 0
 end

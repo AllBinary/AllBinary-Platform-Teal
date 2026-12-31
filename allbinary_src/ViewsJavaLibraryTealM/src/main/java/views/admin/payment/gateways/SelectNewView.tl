@@ -43,16 +43,16 @@ function SelectNewView__new_1(p_transformInfoInterface: integer): integer
     return this
 end
 function SelectNewView__m_view_0(this: integer): integer
-        while true do
+        do
             local l_paymentGatewayEntityInterface: integer = PaymentGatewayEntityFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71294 end
             local l_existingGateways: integer = jm_findPaymentTypeVectorByStore_1__hS(l_paymentGatewayEntityInterface, jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71294 end
             local l_allGatewaysLessExisting: integer = jm_difference_1__hO__xBasicArrayList(BasicPaymentTypeUtil__s_getInstance_0(), l_existingGateways)
-            if jexc ~= 0 then do break end end
-            do return jm_view_0(PaymentGatewaysView__new_2(jm_getTransformInfoInterface_0(this), l_allGatewaysLessExisting)) end
-            break
+            if jexc ~= 0 then goto jtr_N71294 end
+            do local jreturn: integer = jm_view_0(PaymentGatewaysView__new_2(jm_getTransformInfoInterface_0(this), l_allGatewaysLessExisting)) if jexc ~= 0 then goto jtr_N71294 end do return jreturn end end
         end
+        ::jtr_N71294::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

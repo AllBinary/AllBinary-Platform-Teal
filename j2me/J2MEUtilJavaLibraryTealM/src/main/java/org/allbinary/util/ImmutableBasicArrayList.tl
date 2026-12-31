@@ -42,14 +42,14 @@ function ImmutableBasicArrayList__new_2(p_name: integer, p_size: integer): integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImmutableBasicArrayList__m_add_1__pO(this: integer, p_e: integer): integer
+function ImmutableBasicArrayList__m_add_1__pO__xAny(this: integer, p_e: integer): integer
     local l_e: integer = p_e
         ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)
         if jexc ~= 0 then do return 0 end end
         do return 1 end
     return 0
 end
-function ImmutableBasicArrayList__m_addAt_2__pIO(this: integer, p_index: integer, p_element: integer): integer
+function ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any(this: integer, p_index: integer, p_element: integer): integer
     local l_index: integer = p_index
     local l_element: integer = p_element
         ForcedLogUtil__s_log_2__hSO(ImmutableBasicArrayList__uget_name(this), this)

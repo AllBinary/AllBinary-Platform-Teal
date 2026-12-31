@@ -108,7 +108,7 @@ function TransformInfoHttpStore__m_getPath_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getStoreName_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end

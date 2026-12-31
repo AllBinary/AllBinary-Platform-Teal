@@ -90,7 +90,7 @@ function GenericProfileAction__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function GenericProfileAction__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function GenericProfileAction__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionData__sget_NAME(), jm_toHashMap_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -103,7 +103,7 @@ function GenericProfileAction__m_getGenericProfileActionScript_0(this: integer):
         do return GenericProfileAction__uget_genericProfileActionScript(this) end
     return 0
 end
-function GenericProfileAction__m_setGenericProfileActionScript_1__pO(this: integer, p_genericProfileActionScript: integer): integer
+function GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(this: integer, p_genericProfileActionScript: integer): integer
     local l_genericProfileActionScript: integer = p_genericProfileActionScript
         GenericProfileAction__uset_genericProfileActionScript(this, l_genericProfileActionScript)
     return 0

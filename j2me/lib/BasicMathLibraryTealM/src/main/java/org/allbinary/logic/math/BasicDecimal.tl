@@ -78,7 +78,7 @@ function BasicDecimal__m_setlong_1__pL(this: integer, p_value: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicDecimal__m_set_1__pO(this: integer, p_bigDecimal: integer): integer
+function BasicDecimal__m_set_1__pO__xBasicDecimal(this: integer, p_bigDecimal: integer): integer
     local l_bigDecimal: integer = p_bigDecimal
         BasicDecimal__uset_units(this, jm_getUnscaled_0(l_bigDecimal))
         if jexc ~= 0 then do return 0 end end
@@ -100,7 +100,7 @@ function BasicDecimal__m_addlong_1__pL(this: integer, p_value: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicDecimal__m_add_1__pO(this: integer, p_bigDecimal: integer): integer
+function BasicDecimal__m_add_1__pO__xBasicDecimal(this: integer, p_bigDecimal: integer): integer
     local l_bigDecimal: integer = p_bigDecimal
         BasicDecimal__uset_units(this, jladd(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
         if jexc ~= 0 then do return 0 end end
@@ -122,7 +122,7 @@ function BasicDecimal__m_subtractlong_1__pL(this: integer, p_value: integer): in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicDecimal__m_subtract_1__pO(this: integer, p_bigDecimal: integer): integer
+function BasicDecimal__m_subtract_1__pO__xBasicDecimal(this: integer, p_bigDecimal: integer): integer
     local l_bigDecimal: integer = p_bigDecimal
         BasicDecimal__uset_units(this, jlsub(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
         if jexc ~= 0 then do return 0 end end
@@ -144,7 +144,7 @@ function BasicDecimal__m_multiplylong_1__pL(this: integer, p_value: integer): in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicDecimal__m_multiply_1__pO(this: integer, p_bigDecimal: integer): integer
+function BasicDecimal__m_multiply_1__pO__xBasicDecimal(this: integer, p_bigDecimal: integer): integer
     local l_bigDecimal: integer = p_bigDecimal
         BasicDecimal__uset_units(this, jlmul(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
         if jexc ~= 0 then do return 0 end end
@@ -166,7 +166,7 @@ function BasicDecimal__m_dividelong_1__pL(this: integer, p_value: integer): inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicDecimal__m_divide_1__pO(this: integer, p_bigDecimal: integer): integer
+function BasicDecimal__m_divide_1__pO__xBasicDecimal(this: integer, p_bigDecimal: integer): integer
     local l_bigDecimal: integer = p_bigDecimal
         BasicDecimal__uset_units(this, jldiv(BasicDecimal__uget_units(this), jm_getUnscaled_0(l_bigDecimal)))
         if jexc ~= 0 then do return 0 end end

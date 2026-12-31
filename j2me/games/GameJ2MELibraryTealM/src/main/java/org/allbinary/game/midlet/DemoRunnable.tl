@@ -48,25 +48,25 @@ function DemoRunnable__new_1(p_demoGameMidlet: integer): integer
     return this
 end
 function DemoRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_str("GameCanvasRunnableInterface"))), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77303 end
             jm_commandAction_2__hUU(DemoRunnable__uget_demoGameMidlet(this), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), ProgressCanvasFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77303 end
             jm_setGameCanvasRunnableInterface_1__hU(DemoRunnable__uget_demoGameMidlet(this), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77303 end
             jm_demoSetup_0(DemoRunnable__uget_demoGameMidlet(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77303 end
             jm_fireEvent_1__hO(DemoGameMidletEventHandler__s_getInstance_0(), DemoRunnable__uget_startDemoGameMidletEvent(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77303 end
             jm_startGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77303 end
             jm_postDemoSetup_0(DemoRunnable__uget_demoGameMidlet(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77303 end
             jm_putF_3__hSOS(DemoRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(DemoRunnable__uget_commonStrings(this)), this, jgetf_RUN(DemoRunnable__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N77303 end
         end
+        ::jtr_N77303::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

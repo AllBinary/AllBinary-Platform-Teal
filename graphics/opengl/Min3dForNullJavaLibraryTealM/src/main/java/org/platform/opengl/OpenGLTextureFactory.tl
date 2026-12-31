@@ -43,7 +43,7 @@ function OpenGLTextureFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLTextureFactory__m_load_6__pOIIOIZ(this: integer, p_gl: integer, p_target: integer, p_level: integer, p_image: integer, p_border: integer, p_flip: integer): integer
+function OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean(this: integer, p_gl: integer, p_target: integer, p_level: integer, p_image: integer, p_border: integer, p_flip: integer): integer
     local l_gl: integer = p_gl
     local l_target: integer = p_target
     local l_level: integer = p_level

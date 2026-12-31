@@ -53,7 +53,7 @@ function ItemIndexPaintable__s_getInstance_0(): integer
         do return ItemIndexPaintable__sget_instance() end
     return 0
 end
-function ItemIndexPaintable__m_paint_5__pOIOII(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+function ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item

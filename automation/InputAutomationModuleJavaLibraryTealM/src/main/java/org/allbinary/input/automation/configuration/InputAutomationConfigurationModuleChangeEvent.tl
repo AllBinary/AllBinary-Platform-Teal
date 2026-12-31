@@ -46,7 +46,7 @@ function InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModu
         do return InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this) end
     return 0
 end
-function InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO(this: integer, p_inputAutomationModuleConfiguration: integer): integer
+function InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration(this: integer, p_inputAutomationModuleConfiguration: integer): integer
     local l_inputAutomationModuleConfiguration: integer = p_inputAutomationModuleConfiguration
         InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
     return 0

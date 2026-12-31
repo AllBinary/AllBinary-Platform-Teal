@@ -64,7 +64,7 @@ function CommonButtons__init_0(this: integer): integer
             end
             l_commonButtonSize = jishr(l_commonButtonSize, 1)
             end
-            ::jcl_N67928::
+            ::jcl_N67940::
         end
         if jexc ~= 0 then do return 0 end end
         CommonButtons__uset_STANDARD_BUTTON_SIZE(this, l_commonButtonSize)

@@ -89,12 +89,12 @@ function InitializerDatabase__init_2(this: integer, p_abeClientInformation: inte
         local l_size: integer = jr_alen(l_keyArray)
         do
             local l_index: integer = 0
-            local jfirst_N71897: boolean = true
+            local jfirst_N71924: boolean = true
             while true do
-                if not jfirst_N71897 then
+                if not jfirst_N71924 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71897 = false
+                jfirst_N71924 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_key: integer = jr_aget(l_keyArray, l_index)
@@ -116,7 +116,7 @@ function InitializerDatabase__init_2(this: integer, p_abeClientInformation: inte
             jm_putF_3__hSOS(InitializerDatabase__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("getFormData()"))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71897::
+            ::jcl_N71924::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -148,46 +148,46 @@ function InitializerDatabase__new_b_2(p_abeClientInformation: integer, p_initHas
     if jexc ~= 0 then return 0 end
     return this
 end
-function InitializerDatabase__m_getFormData_2__pOO(this: integer, p_abeClientInformation: integer, p_hashMap: integer): integer
+function InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap(this: integer, p_abeClientInformation: integer, p_hashMap: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_hashMap: integer = p_hashMap
-        while true do
+        do
             local l_initializerData: integer = InitializerData__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
             jm_setAdminDbUserName_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DBUSER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
             jm_setAdminDbPassword_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_DBPASSWORD(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
             jm_setAdminJdbcDriver_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINJDBCDRIVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
             jm_setAdminSchema_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSCHEMA(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
             jm_setAdminServer_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINSERVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
             jm_setAdminPort_1__hO__xString(this, jm_get_1__hS(l_hashMap, jgetf_ADMINPORT(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
             local l_dbConnectionInfo: integer = DbConnectionInfo__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
             local l_adminDbName: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            jm_setJdbcDriver_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminJdbcDriver_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
+            jm_setJdbcDriver_1__hO__xString(l_dbConnectionInfo, InitializerDatabase__u_getAdminJdbcDriver_0(this))
+            if jexc ~= 0 then goto jtr_N72654 end
             jm_setName_1__hS(l_dbConnectionInfo, l_adminDbName)
-            if jexc ~= 0 then do break end end
-            jm_setUserName_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbUserName_0(this))
-            if jexc ~= 0 then do break end end
-            jm_setPassword_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbPassword_0(this))
-            if jexc ~= 0 then do break end end
-            jm_setSchema_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminSchema_0(this))
-            if jexc ~= 0 then do break end end
-            jm_setServer_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminServer_0(this))
-            if jexc ~= 0 then do break end end
-            jm_setPort_1__hO(l_dbConnectionInfo, InitializerDatabase__u_getAdminPort_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72654 end
+            jm_setUserName_1__hO__xString(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbUserName_0(this))
+            if jexc ~= 0 then goto jtr_N72654 end
+            jm_setPassword_1__hO__xString(l_dbConnectionInfo, InitializerDatabase__u_getAdminDbPassword_0(this))
+            if jexc ~= 0 then goto jtr_N72654 end
+            jm_setSchema_1__hO__xString(l_dbConnectionInfo, InitializerDatabase__u_getAdminSchema_0(this))
+            if jexc ~= 0 then goto jtr_N72654 end
+            jm_setServer_1__hO__xString(l_dbConnectionInfo, InitializerDatabase__u_getAdminServer_0(this))
+            if jexc ~= 0 then goto jtr_N72654 end
+            jm_setPort_1__hO__xString(l_dbConnectionInfo, InitializerDatabase__u_getAdminPort_0(this))
+            if jexc ~= 0 then goto jtr_N72654 end
             InitializerDatabase__uset_initDb(this, DynamicInitDb__new_2(l_abeClientInformation, l_dbConnectionInfo))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72654 end
         end
+        ::jtr_N72654::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -199,12 +199,12 @@ function InitializerDatabase__m_getFormData_2__pOO(this: integer, p_abeClientInf
 end
 function InitializerDatabase__m_isJdbcDriverValid_1__pS(this: integer, p_jdbcDriverClassPathString: integer): integer
     local l_jdbcDriverClassPathString: integer = p_jdbcDriverClassPathString
-        while true do
+        do
             jm_newInstance_0(Class__s_forName_1__hS(l_jdbcDriverClassPathString))
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N73620 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N73620 end do return jreturn end end
         end
+        ::jtr_N73620::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -255,7 +255,7 @@ function InitializerDatabase__m_getInvalidInfo_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         if jt(jnot(jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)))) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hO(this, jm_getAdminJdbcDriver_0(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hO(this, jm_getAdminJdbcDriver_0(this)))
             if jexc ~= 0 then do return 0 end end
         end
         local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
@@ -276,12 +276,12 @@ function InitializerDatabase__m_getInvalidInfo_0(this: integer): integer
     return 0
 end
 function InitializerDatabase__m_createUsers_0(this: integer): integer
-        while true do
+        do
             jm_addUsers_0(InitializerDatabase__uget_initDb(this))
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N75203 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N75203 end do return jreturn end end
         end
+        ::jtr_N75203::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -293,12 +293,12 @@ function InitializerDatabase__m_createUsers_0(this: integer): integer
     return 0
 end
 function InitializerDatabase__m_createDatabases_0(this: integer): integer
-        while true do
+        do
             jm_addDatabases_0(InitializerDatabase__uget_initDb(this))
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N75359 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N75359 end do return jreturn end end
         end
+        ::jtr_N75359::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -310,12 +310,12 @@ function InitializerDatabase__m_createDatabases_0(this: integer): integer
     return 0
 end
 function InitializerDatabase__m_createTables_0(this: integer): integer
-        while true do
+        do
             jm_addTables_0(InitializerDatabase__uget_initDb(this))
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N75511 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N75511 end do return jreturn end end
         end
+        ::jtr_N75511::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

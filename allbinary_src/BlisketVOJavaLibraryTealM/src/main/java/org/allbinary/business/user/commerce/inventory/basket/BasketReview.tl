@@ -42,10 +42,10 @@ function BasketReview__new_0(): integer
     return this
 end
 function BasketReview__m_isValid_0(this: integer): integer
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
-function BasketReview__m_addItem_1__pO(this: integer, p_item: integer): integer
+function BasketReview__m_addItem_1__pO__xItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         jm_add_1__hO__xItem(BasketReview__uget_items(this), l_item)
         if jexc ~= 0 then do return 0 end end
@@ -62,12 +62,12 @@ function BasketReview__m_removeItem_1__pS(this: integer, p_id: integer): integer
         local l_size: integer = jr_alen(l_itemArray)
         do
             local l_index: integer = 0
-            local jfirst_N72493: boolean = true
+            local jfirst_N73359: boolean = true
             while true do
-                if not jfirst_N72493 then
+                if not jfirst_N73359 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72493 = false
+                jfirst_N73359 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jr_aget(l_itemArray, l_index)
@@ -77,7 +77,7 @@ function BasketReview__m_removeItem_1__pS(this: integer, p_id: integer): integer
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N72493::
+            ::jcl_N73359::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -91,12 +91,12 @@ function BasketReview__m_adjustItem_2__pSS(this: integer, p_id: integer, p_num: 
         local l_size: integer = jr_alen(l_itemArray)
         do
             local l_index: integer = 0
-            local jfirst_N72864: boolean = true
+            local jfirst_N73730: boolean = true
             while true do
-                if not jfirst_N72864 then
+                if not jfirst_N73730 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72864 = false
+                jfirst_N73730 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jr_aget(l_itemArray, l_index)
@@ -106,7 +106,7 @@ function BasketReview__m_adjustItem_2__pSS(this: integer, p_id: integer, p_num: 
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N72864::
+            ::jcl_N73730::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -119,12 +119,12 @@ function BasketReview__m_getTotalWeight_0(this: integer): integer
         local l_size: integer = jr_alen(l_itemArray)
         do
             local l_index: integer = 0
-            local jfirst_N73276: boolean = true
+            local jfirst_N74142: boolean = true
             while true do
-                if not jfirst_N73276 then
+                if not jfirst_N74142 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73276 = false
+                jfirst_N74142 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jr_aget(l_itemArray, l_index)
@@ -132,7 +132,7 @@ function BasketReview__m_getTotalWeight_0(this: integer): integer
             l_weightFloat = jd2f(jd(jf(l_weightFloat) + jf(jm_floatValue_0(Float__new_1(jm_getWeight_0(l_item))))))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73276::
+            ::jcl_N74142::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -151,12 +151,12 @@ function BasketReview__m_getIds_0(this: integer): integer
         local l_size: integer = jr_alen(l_itemArray)
         do
             local l_index: integer = 0
-            local jfirst_N73741: boolean = true
+            local jfirst_N74607: boolean = true
             while true do
-                if not jfirst_N73741 then
+                if not jfirst_N74607 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73741 = false
+                jfirst_N74607 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jr_aget(l_itemArray, l_index)
@@ -164,7 +164,7 @@ function BasketReview__m_getIds_0(this: integer): integer
             jm_add_1__hS(l_idSet, jm_getId_0(l_item))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73741::
+            ::jcl_N74607::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -178,12 +178,12 @@ function BasketReview__m_getNumberOf_1__pS(this: integer, p_id: integer): intege
         local l_size: integer = jr_alen(l_itemArray)
         do
             local l_index: integer = 0
-            local jfirst_N74071: boolean = true
+            local jfirst_N74937: boolean = true
             while true do
-                if not jfirst_N74071 then
+                if not jfirst_N74937 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74071 = false
+                jfirst_N74937 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jr_aget(l_itemArray, l_index)
@@ -192,14 +192,14 @@ function BasketReview__m_getNumberOf_1__pS(this: integer, p_id: integer): intege
                 do return Integer__new_1(jm_getNumber_0(l_item)) end
             end
                 end
-            ::jcl_N74071::
+            ::jcl_N74937::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return Integer__new_1(0) end
     return 0
 end
-function BasketReview__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function BasketReview__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, BasketData__sget_BASKET())
         if jexc ~= 0 then do return 0 end end
@@ -208,12 +208,12 @@ function BasketReview__m_toXmlNode_1__pO(this: integer, p_document: integer): in
         local l_size: integer = jr_alen(l_itemArray)
         do
             local l_index: integer = 0
-            local jfirst_N74533: boolean = true
+            local jfirst_N75399: boolean = true
             while true do
-                if not jfirst_N74533 then
+                if not jfirst_N75399 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74533 = false
+                jfirst_N75399 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jr_aget(l_itemArray, l_index)
@@ -221,7 +221,7 @@ function BasketReview__m_toXmlNode_1__pO(this: integer, p_document: integer): in
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74533::
+            ::jcl_N75399::
             end
         end
         if jexc ~= 0 then do return 0 end end

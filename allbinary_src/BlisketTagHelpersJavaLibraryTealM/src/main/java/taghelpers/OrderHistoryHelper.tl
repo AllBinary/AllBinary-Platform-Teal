@@ -69,34 +69,34 @@ function OrderHistoryHelper__m_getFormData_0(this: integer): integer
     return 0
 end
 function OrderHistoryHelper__m_setOrderStatus_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_concat(jr_str("Status successfully set to: "), OrderHistoryHelper__uget_status(this))
             local l_orderReviewInterface: integer = OrderHistoryFactory__s_getInstance_1__hS(OrderHistoryHelper__uget_id(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74636 end
             local l_status: integer = jm_getStatus_0(l_orderReviewInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74636 end
             if jt(jb(jm_compareTo_1__hS(l_status, OrderHistoryData__sget_CANCELLED()) == 0)) then
-                do return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" Already Cancelled<br/>")) end
+                do local jreturn: integer = jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" Already Cancelled<br/>")) if jexc ~= 0 then goto jtr_N74636 end do return jreturn end end
             elseif jt(jb(jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) == 0)) then
-                do return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" Already Shipped. You can't cancel a shipped order.<br/>")) end
+                do local jreturn: integer = jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" Already Shipped. You can't cancel a shipped order.<br/>")) if jexc ~= 0 then goto jtr_N74636 end do return jreturn end end
             elseif jt(jb(jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PREPROCESSING()) == 0)) then
-                do return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" has been cancelled.<br/>")) end
+                do local jreturn: integer = jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" has been cancelled.<br/>")) if jexc ~= 0 then goto jtr_N74636 end do return jreturn end end
             elseif jt(jb(jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PARTIALLYSHIPPED()) == 0)) then
-                do return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" Partially Shipped. You can cancel unshipped items, but not the whole order.<br/>")) end
+                do local jreturn: integer = jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" Partially Shipped. You can cancel unshipped items, but not the whole order.<br/>")) if jexc ~= 0 then goto jtr_N74636 end do return jreturn end end
             elseif jt(jb(jm_compareTo_1__hS(l_status, OrderHistoryData__sget_PROCESSING()) == 0)) then
                 local l_orderHistoryEntityInterface: integer = OrderHistoryEntityFactory__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74636 end
                 jm_setStatus_2__hSS(l_orderHistoryEntityInterface, OrderHistoryHelper__uget_id(this), OrderHistoryHelper__uget_newStatus(this))
-                if jexc ~= 0 then do break end end
-                do return jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" has been cancelled.<br/>")) end
+                if jexc ~= 0 then goto jtr_N74636 end
+                do local jreturn: integer = jr_concat(jr_concat(jr_str("Order "), OrderHistoryHelper__uget_id(this)), jr_str(" has been cancelled.<br/>")) if jexc ~= 0 then goto jtr_N74636 end do return jreturn end end
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderHistoryHelper__uget_logUtil(this), l_success, this, jr_str("setOrderStatus()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74636 end
             end
-            do return jr_str("Error Setting Order Status") end
-            break
+            do local jreturn: integer = jr_str("Error Setting Order Status") if jexc ~= 0 then goto jtr_N74636 end do return jreturn end end
         end
+        ::jtr_N74636::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

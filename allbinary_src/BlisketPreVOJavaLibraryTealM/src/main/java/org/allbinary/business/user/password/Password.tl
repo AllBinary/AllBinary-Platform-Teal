@@ -55,22 +55,22 @@ end
 function Password__m_isValid_0(this: integer): integer
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
-            local l_valid: integer = 1
+        do
+            local l_valid: integer = Boolean__sget_TRUE()
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(Password__uget_logUtil(this), jr_concat(jr_str("Password: "), Password__uget_password(this)), this, jgetf_IS_VALID(l_commonStrings))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70727 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), Password__uget_password(this), 6, UserData__sget_MAXLEN()))) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(Password__uget_logUtil(this), jr_str("Password is invalid"), this, jgetf_IS_VALID(l_commonStrings))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70727 end
                 end
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
-            do return l_valid end
-            break
+            do local jreturn: integer = l_valid if jexc ~= 0 then goto jtr_N70727 end do return jreturn end end
         end
+        ::jtr_N70727::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -78,7 +78,7 @@ function Password__m_isValid_0(this: integer): integer
                 jm_put_4__hSSSU(Password__uget_logUtil(this), jr_str("Failed to validate form"), jr_str("Password"), jgetf_IS_VALID(l_commonStrings), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

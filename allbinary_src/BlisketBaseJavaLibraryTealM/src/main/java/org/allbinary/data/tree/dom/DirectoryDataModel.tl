@@ -54,7 +54,7 @@ function DirectoryDataModel__m_getTransformInfoInterface_0(this: integer): integ
         do return 0 end
     return 0
 end
-function DirectoryDataModel__m_setTransformDocumentInterface_1__pO(this: integer, p_transformDocumentInterface: integer): integer
+function DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this: integer, p_transformDocumentInterface: integer): integer
     local l_transformDocumentInterface: integer = p_transformDocumentInterface
         DirectoryDataModel__uset_transformDocumentInterface(this, l_transformDocumentInterface)
     return 0
@@ -63,7 +63,7 @@ function DirectoryDataModel__m_getTransformDocumentInterface_0(this: integer): i
         do return DirectoryDataModel__uget_transformDocumentInterface(this) end
     return 0
 end
-function DirectoryDataModel__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function DirectoryDataModel__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_dirNode: integer = jm_createElement_1__hS(l_document, jr_str("dir"))
         if jexc ~= 0 then do return 0 end end
@@ -73,12 +73,12 @@ function DirectoryDataModel__m_toXmlNode_1__pO(this: integer, p_document: intege
         local l_fileNode: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N69687: boolean = true
+            local jfirst_N70990: boolean = true
             while true do
-                if not jfirst_N69687 then
+                if not jfirst_N70990 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69687 = false
+                jfirst_N70990 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_nextFile = jm_get_1__hI(DirectoryDataModel__uget_fileBasicArrayList(this), l_index)
@@ -88,7 +88,7 @@ function DirectoryDataModel__m_toXmlNode_1__pO(this: integer, p_document: intege
             jm_appendChild_1__hO__xNode(l_dirNode, l_fileNode)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69687::
+            ::jcl_N70990::
             end
         end
         if jexc ~= 0 then do return 0 end end

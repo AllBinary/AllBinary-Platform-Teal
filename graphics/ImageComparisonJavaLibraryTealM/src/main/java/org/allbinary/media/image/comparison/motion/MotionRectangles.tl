@@ -52,7 +52,7 @@ function MotionRectangles__m_getVector_0(this: integer): integer
         do return MotionRectangles__uget_rectangleVector(this) end
     return 0
 end
-function MotionRectangles__m_setVector_1__pO(this: integer, p_rectangleVector: integer): integer
+function MotionRectangles__m_setVector_1__pO__xBasicArrayList(this: integer, p_rectangleVector: integer): integer
     local l_rectangleVector: integer = p_rectangleVector
         MotionRectangles__uset_rectangleVector(this, l_rectangleVector)
     return 0
@@ -65,7 +65,7 @@ function MotionRectangles__m_getImageComparisonResult_0(this: integer): integer
         do return MotionRectangles__uget_imageComparisonResult(this) end
     return 0
 end
-function MotionRectangles__m_setImageComparisonResult_1__pO(this: integer, p_imageComparisonResult: integer): integer
+function MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult(this: integer, p_imageComparisonResult: integer): integer
     local l_imageComparisonResult: integer = p_imageComparisonResult
         MotionRectangles__uset_imageComparisonResult(this, l_imageComparisonResult)
     return 0

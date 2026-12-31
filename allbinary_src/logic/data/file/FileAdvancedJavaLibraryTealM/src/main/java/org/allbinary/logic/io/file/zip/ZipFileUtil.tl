@@ -58,38 +58,38 @@ function ZipFileUtil__s_getInstance_0(): integer
         do return ZipFileUtil__sget_instance() end
     return 0
 end
-function ZipFileUtil__m_create_2__pSO(this: integer, p_outFilename: integer, p_fileBasicArrayList: integer): integer
+function ZipFileUtil__m_create_2__pSO__xString_BasicArrayList(this: integer, p_outFilename: integer, p_fileBasicArrayList: integer): integer
     local l_outFilename: integer = p_outFilename
     local l_fileBasicArrayList: integer = p_fileBasicArrayList
-        while true do
+        do
             local l_zipFile: integer = AbFile__s_createAbFile_1__hS(l_outFilename)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72016 end
             if jt(jm_exists_0(l_zipFile)) then
                 jm_delete_0(l_zipFile)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72016 end
             end
             jm_createNewFile_0(l_zipFile)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72016 end
             local l_outputStream: integer = ZipOutputStream__new_1(AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72016 end
             local l_streamUtil: integer = StreamUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72016 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72016 end
             local l_byteArray: integer = jr_newArray(16384)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72016 end
             local l_fileInputStream: integer = 0
             local l_size: integer = jm_size_0(l_fileBasicArrayList)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72016 end
             local l_current: integer = 0
             do
                 local l_i: integer = 0
-                local jfirst_N72468: boolean = true
+                local jfirst_N72478: boolean = true
                 while true do
-                    if not jfirst_N72468 then
+                    if not jfirst_N72478 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N72468 = false
+                    jfirst_N72478 = false
                     if not jt(jb(l_i < l_size)) then break end
                     do
                 local l_file: integer = jm_get_1__hI(l_fileBasicArrayList, l_i)
@@ -106,19 +106,19 @@ function ZipFileUtil__m_create_2__pSO(this: integer, p_outFilename: integer, p_f
                     if jexc ~= 0 then do break end end
                     jm_putF_3__hSOS(ZipFileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("create()"))
                     if jexc ~= 0 then do break end end
-                    while true do
+                    do
                         l_fileInputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N72784 end
                         jm_putNextEntry_1__hO__xZipEntry(l_outputStream, ZipEntry__new_1(jm_getPath_0(l_file)))
-                        if jexc ~= 0 then do break end end
-                        jm_get_3__hOOA(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N72784 end
+                        jm_get_3__hOOA__xAbFileInputStream_ZipOutputStream_byteA(l_streamUtil, l_fileInputStream, l_outputStream, l_byteArray)
+                        if jexc ~= 0 then goto jtr_N72784 end
                         jm_closeEntry_0(l_outputStream)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N72784 end
                         jm_close_1__hO__xAbFileInputStream(l_streamUtil, l_fileInputStream)
-                        if jexc ~= 0 then do break end end
-                        break
+                        if jexc ~= 0 then goto jtr_N72784 end
                     end
+                    ::jtr_N72784::
                     if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                         local l_e: integer = jexc
                         jexc = 0
@@ -129,14 +129,14 @@ function ZipFileUtil__m_create_2__pSO(this: integer, p_outFilename: integer, p_f
                 end
                 l_current = ji(l_current + 1)
                     end
-                ::jcl_N72468::
+                ::jcl_N72478::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72016 end
             jm_close_1__hO__xZipOutputStream(l_streamUtil, l_outputStream)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72016 end
         end
+        ::jtr_N72016::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -146,21 +146,21 @@ function ZipFileUtil__m_create_2__pSO(this: integer, p_outFilename: integer, p_f
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ZipFileUtil__m_unzip_3__pSOS(this: integer, p_path: integer, p_zipFile: integer, p_fileName: integer): integer
+function ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String(this: integer, p_path: integer, p_zipFile: integer, p_fileName: integer): integer
     local l_path: integer = p_path
     local l_zipFile: integer = p_zipFile
     local l_fileName: integer = p_fileName
         local l_buffer: integer = jr_newArray(16384)
         if jexc ~= 0 then do return 0 end end
         local l_inputStream: integer = 0
-        while true do
+        do
             l_inputStream = ZipInputStream__new_1(AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73434 end
             local l_zipEntry: integer = 0
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73434 end
             local l_fileUtil: integer = FileUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73434 end
             while jt(jb(((function(): integer l_zipEntry = jm_getNextEntry_0(l_inputStream) return l_zipEntry end)()) ~= 0)) do
                 do
                 local l_entryName: integer = jm_getName_0(l_zipEntry)
@@ -191,23 +191,24 @@ function ZipFileUtil__m_unzip_3__pSOS(this: integer, p_path: integer, p_zipFile:
                     if jexc ~= 0 then do break end end
                     local l_dataOutputStream: integer = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_entryFile)
                     if jexc ~= 0 then do break end end
-                    jm_write_3__hOOA(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer)
+                    jm_write_3__hOOA__xZipInputStream_AbDataOutputStream_byteA(l_fileUtil, l_inputStream, l_dataOutputStream, l_buffer)
                     if jexc ~= 0 then do break end end
                 end
                 jm_closeEntry_0(l_inputStream)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N73660::
+                ::jcl_N73670::
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N73434 end
         end
+        ::jtr_N73434::
+        ::jfin_N73434::
         do
-            local jsave_N73424: integer = jexc
+            local jsave_N73434: integer = jexc
             jexc = 0
             jm_close_1__hO__xZipInputStream(StreamUtil__s_getInstance_0(), l_inputStream)
             if jexc ~= 0 then do return 0 end end
-            if jexc == 0 then jexc = jsave_N73424 end
+            if jexc == 0 then jexc = jsave_N73434 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

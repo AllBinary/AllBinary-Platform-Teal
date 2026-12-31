@@ -57,23 +57,23 @@ function PathFindingThreadPool__new_3(p_poolName: integer, p_numThreads: integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: integer, p_task: integer): integer
+function PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this: integer, p_task: integer): integer
     local l_task: integer = p_task
         ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFindingThreadPool__m_runTask_1__pO(this: integer, p_task: integer): integer
+function PathFindingThreadPool__m_runTask_1__pO__xRunnable(this: integer, p_task: integer): integer
     local l_task: integer = p_task
         ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFindingThreadPool__m_startTask_1__pO(this: integer, p_task: integer): integer
+function PathFindingThreadPool__m_startTask_1__pO__xRunnable(this: integer, p_task: integer): integer
     local l_task: integer = p_task
     return 0
 end
-function PathFindingThreadPool__m_completedTask_1__pO(this: integer, p_task: integer): integer
+function PathFindingThreadPool__m_completedTask_1__pO__xRunnable(this: integer, p_task: integer): integer
     local l_task: integer = p_task
     return 0
 end

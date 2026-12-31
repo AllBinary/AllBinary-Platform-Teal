@@ -49,15 +49,15 @@ function MotionGestureRecognizer__init_1(this: integer, p_id: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_movedMotionGesturesHandler: integer = l_motionGesturesHandler
         local l_scrolledMotionGesturesHandler: integer = l_motionGesturesHandler
-        while true do
+        do
             l_motionGesturesHandler = BasicMotionGesturesHandler__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71287 end
             l_movedMotionGesturesHandler = MovedMotionGesturesHandler__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71287 end
             l_scrolledMotionGesturesHandler = ScrolledMotionGesturesHandler__s_getInstance_0()
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71287 end
         end
+        ::jtr_N71287::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -79,7 +79,7 @@ function MotionGestureRecognizer__new_1(p_id: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this: integer, p_current: integer, p_deviceId: integer, p_button: integer): integer
+function MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int(this: integer, p_current: integer, p_deviceId: integer, p_button: integer): integer
     local l_current: integer = p_current
     local l_deviceId: integer = p_deviceId
     local l_button: integer = p_button
@@ -96,7 +96,7 @@ function MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII(this: inte
         do return 1 end
     return 0
 end
-function MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this: integer, p_current: integer, p_deviceId: integer, p_button: integer): integer
+function MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int(this: integer, p_current: integer, p_deviceId: integer, p_button: integer): integer
     local l_current: integer = p_current
     local l_deviceId: integer = p_deviceId
     local l_button: integer = p_button
@@ -111,7 +111,7 @@ function MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII(this: int
         do return 1 end
     return 0
 end
-function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this: integer, p_current: integer, p_deviceId: integer, p_buttonMask: integer): integer
+function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int(this: integer, p_current: integer, p_deviceId: integer, p_buttonMask: integer): integer
     local l_current: integer = p_current
     local l_deviceId: integer = p_deviceId
     local l_buttonMask: integer = p_buttonMask
@@ -126,13 +126,13 @@ function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this: inte
         if jexc ~= 0 then do return 0 end end
         local l_minimumMotionGesture: integer = jm_getMinimumMotionGesture_0(MotionGestureConfigurationFactory__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        if jt(jb(jt(jb(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture)) and jt(jb(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this)))) < l_minimumMotionGesture)))) then
+        if jt(jb(jt(jb(jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaX_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))) and jt(jb(jf(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(jm_getDeltaY_0(MotionGestureRecognizer__uget_line(this))))) < jf(jd2f(jl2d(l_minimumMotionGesture))))))) then
             MotionGestureRecognizer__uset_intermediate(this, l_current)
             do return 0 end
         end
         local l_gradient: integer = jm_getGradient_0(MotionGestureRecognizer__uget_line(this))
         if jexc ~= 0 then do return 0 end end
-        local l_absGradient: integer = jl2d(jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient)))
+        local l_absGradient: integer = jm_abs_1__hD(MotionGestureRecognizer__uget_j2seMath(this), jd2f(l_gradient))
         if jexc ~= 0 then do return 0 end end
         local l_conf: integer = MotionGestureConfigurationFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -189,7 +189,7 @@ function MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII(this: inte
         do return 0 end
     return 0
 end
-function MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this: integer, p_current: integer, p_deviceId: integer, p_button: integer): integer
+function MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int(this: integer, p_current: integer, p_deviceId: integer, p_button: integer): integer
     local l_current: integer = p_current
     local l_deviceId: integer = p_deviceId
     local l_button: integer = p_button
@@ -204,7 +204,7 @@ function MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII(this: intege
         do return 1 end
     return 0
 end
-function MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII(this: integer, p_current: integer, p_deviceId: integer, p_button: integer): integer
+function MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int(this: integer, p_current: integer, p_deviceId: integer, p_button: integer): integer
     local l_current: integer = p_current
     local l_deviceId: integer = p_deviceId
     local l_button: integer = p_button

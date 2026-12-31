@@ -50,13 +50,13 @@ function NoGameNotificationHudSingleton__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     NoGameNotificationHudSingleton__initFields(this)
-        while true do
+        do
             local l_basicHudFactory: integer = BasicHudFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69116 end
             NoGameNotificationHudSingleton__uset_gameNotificationHud(this, NoGameGameNotificationHud__new_0())
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69116 end
         end
+        ::jtr_N69116::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -41,7 +41,7 @@ function TextItemNumberVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TextItemNumberVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function TextItemNumberVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         local l_value: integer = l_anyType
         if jt(jb(jm_length_0(l_value) < 2)) then
@@ -50,11 +50,11 @@ function TextItemNumberVisitor__m_visit_1__pO(this: integer, p_anyType: integer)
             if jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value)) then
                 do return jgetf_TRUE(BooleanFactory__s_getInstance_0()) end
             else
-                while true do
+                do
                     jm_fireError_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str("Numbers Only"))
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N68640 end
                 end
+                ::jtr_N68640::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0

@@ -58,7 +58,7 @@ function CanvasExpandUtil__s_getInstance_0(): integer
         do return CanvasExpandUtil__sget_instance() end
     return 0
 end
-function CanvasExpandUtil__m_process_4__pOIIO(this: integer, p_imageProcessorInput: integer, p_increaseX: integer, p_increaseY: integer, p_visitor: integer): integer
+function CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor(this: integer, p_imageProcessorInput: integer, p_increaseX: integer, p_increaseY: integer, p_visitor: integer): integer
     local l_imageProcessorInput: integer = p_imageProcessorInput
     local l_increaseX: integer = p_increaseX
     local l_increaseY: integer = p_increaseY

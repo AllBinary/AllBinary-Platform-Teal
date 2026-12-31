@@ -77,9 +77,9 @@ function HtmlSelect__m_addOption_1__pS(this: integer, p_key: integer): integer
 end
 function HtmlSelect__m_addOptions_1__pS(this: integer, p_fileName: integer): integer
     local l_fileName: integer = p_fileName
-        while true do
+        do
             local l_lineReader: integer = LineReader__new_1(l_fileName)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69756 end
             while jt(jm_hasNext_0(l_lineReader)) do
                 do
                 local l_option: integer = jm_next_0(l_lineReader)
@@ -87,11 +87,11 @@ function HtmlSelect__m_addOptions_1__pS(this: integer, p_fileName: integer): int
                 jm_addOption_1__hS(this, l_option)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N69787::
+                ::jcl_N69814::
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69756 end
         end
+        ::jtr_N69756::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -124,12 +124,12 @@ function HtmlSelect__m_getOptions_0(this: integer): integer
         local l_optionsSize: integer = jr_alen(l_optionsArray)
         do
             local l_i: integer = 0
-            local jfirst_N70350: boolean = true
+            local jfirst_N70377: boolean = true
             while true do
-                if not jfirst_N70350 then
+                if not jfirst_N70377 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N70350 = false
+                jfirst_N70377 = false
                 if not jt(jb(l_i < l_optionsSize)) then break end
                 do
             local l_value: integer = jr_aget(l_optionsArray, l_i)
@@ -141,7 +141,7 @@ function HtmlSelect__m_getOptions_0(this: integer): integer
                 l_result = jr_concat(l_result, HtmlSelect__uget_ENDOPTION(this))
             end
                 end
-            ::jcl_N70350::
+            ::jcl_N70377::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -165,12 +165,12 @@ function HtmlSelect__m_toString_0(this: integer): integer
         l_result = jr_concat(l_result, jr_str("\" "))
         do
             local l_i: integer = 0
-            local jfirst_N71111: boolean = true
+            local jfirst_N71138: boolean = true
             while true do
-                if not jfirst_N71111 then
+                if not jfirst_N71138 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N71111 = false
+                jfirst_N71138 = false
                 if not jt(jb(l_i < l_attributeSize)) then break end
                 do
             local l_key: integer = jr_aget(l_attributeKeys, l_i)
@@ -184,7 +184,7 @@ function HtmlSelect__m_toString_0(this: integer): integer
                 l_result = jr_concat(l_result, jr_str("\" "))
             end
                 end
-            ::jcl_N71111::
+            ::jcl_N71138::
             end
         end
         if jexc ~= 0 then do return 0 end end

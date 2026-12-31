@@ -71,7 +71,7 @@ function HudGraphicsPosition__m_getPoint_0(this: integer): integer
         do return HudGraphicsPosition__uget_point(this) end
     return 0
 end
-function HudGraphicsPosition__m_setPoint_1__pO(this: integer, p_point: integer): integer
+function HudGraphicsPosition__m_setPoint_1__pO__xGPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         HudGraphicsPosition__uset_point(this, l_point)
     return 0

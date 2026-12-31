@@ -51,7 +51,7 @@ function ImageUnifierProperties__m_getRows_0(this: integer): integer
         do return ImageUnifierProperties__uget_rows(this) end
     return 0
 end
-function ImageUnifierProperties__m_setRows_1__pO(this: integer, p_rows: integer): integer
+function ImageUnifierProperties__m_setRows_1__pO__xInteger(this: integer, p_rows: integer): integer
     local l_rows: integer = p_rows
         ImageUnifierProperties__uset_rows(this, l_rows)
     return 0
@@ -60,7 +60,7 @@ function ImageUnifierProperties__m_getColumns_0(this: integer): integer
         do return ImageUnifierProperties__uget_columns(this) end
     return 0
 end
-function ImageUnifierProperties__m_setColumns_1__pO(this: integer, p_columns: integer): integer
+function ImageUnifierProperties__m_setColumns_1__pO__xInteger(this: integer, p_columns: integer): integer
     local l_columns: integer = p_columns
         ImageUnifierProperties__uset_columns(this, l_columns)
     return 0
@@ -69,7 +69,7 @@ function ImageUnifierProperties__m_getImageUnifierCell_0(this: integer): integer
         do return ImageUnifierProperties__uget_imageUnifierCell(this) end
     return 0
 end
-function ImageUnifierProperties__m_setImageUnifierCell_1__pO(this: integer, p_imageUnifierCell: integer): integer
+function ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell(this: integer, p_imageUnifierCell: integer): integer
     local l_imageUnifierCell: integer = p_imageUnifierCell
         ImageUnifierProperties__uset_imageUnifierCell(this, l_imageUnifierCell)
     return 0

@@ -39,10 +39,10 @@ function Life__initFields(this: integer): integer
 end
 function Life__s_createLife_0(): integer
     Life__clinit()
-        while true do
-            do return Life__new_2(jr_i16(0), jr_i16(0)) end
-            break
+        do
+            do local jreturn: integer = Life__new_2(jr_i16(0), jr_i16(0)) if jexc ~= 0 then goto jtr_N66081 end do return jreturn end end
         end
+        ::jtr_N66081::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

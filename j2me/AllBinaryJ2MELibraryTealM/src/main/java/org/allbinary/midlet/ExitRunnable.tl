@@ -50,31 +50,31 @@ function ExitRunnable__new_3(p_midlet: integer, p_processor: integer, p_isProgre
     return this
 end
 function ExitRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75508 end
             jm_destroyAppInRunnable_2__hZZ(ExitRunnable__uget_midlet(this), 0, ExitRunnable__uget_isProgress(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75508 end
             jm_setDisplay_1__hU(ExitRunnable__uget_midlet(this), NullCanvas__sget_NULL_CANVAS())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75508 end
             jm_notifyDestroyed_0(ExitRunnable__uget_midlet(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75508 end
             jm_putF_3__hSOS(ExitRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75508 end
             jm_process_0(ExitRunnable__uget_processor(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N75508 end
         end
+        ::jtr_N75508::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jm_put_4__hSOSU(ExitRunnable__uget_logUtil(this), jgetf_EXCEPTION(ExitRunnable__uget_commonStrings(this)), this, jgetf_RUN(ExitRunnable__uget_commonStrings(this)), l_e)
             if jexc ~= 0 then do return 0 end end
-            while true do
+            do
                 jm_process_0(ExitRunnable__uget_processor(this))
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N75874 end
             end
+            ::jtr_N75874::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e2: integer = jexc
                 jexc = 0

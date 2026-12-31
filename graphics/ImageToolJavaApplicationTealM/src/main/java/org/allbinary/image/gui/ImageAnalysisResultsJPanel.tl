@@ -163,7 +163,7 @@ function ImageAnalysisResultsJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageAnalysisResultsJPanel__m_updateImageColorRangeResults_1__pO(this: integer, p_imageAnalysisResults: integer): integer
+function ImageAnalysisResultsJPanel__m_updateImageColorRangeResults_1__pO__xImageAnalysisResults(this: integer, p_imageAnalysisResults: integer): integer
     local l_imageAnalysisResults: integer = p_imageAnalysisResults
         local l_imageColorRangeResults: integer = jm_getImageColorRangeResults_0(l_imageAnalysisResults)
         if jexc ~= 0 then do return 0 end end

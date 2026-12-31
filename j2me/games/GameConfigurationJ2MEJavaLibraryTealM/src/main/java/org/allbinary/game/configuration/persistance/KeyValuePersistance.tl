@@ -42,28 +42,28 @@ function KeyValuePersistance__new_1(p_recordId: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyValuePersistance__m_loadAll_1__pO(this: integer, p_abeClientInformation: integer): integer
+function KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, 1)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function KeyValuePersistance__m_loadAllSize_2__pOI(this: integer, p_abeClientInformation: integer, p_size: integer): integer
+function KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int(this: integer, p_abeClientInformation: integer, p_size: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_size: integer = p_size
         local l_recordStore: integer = NullRecordStore__sget_NULL_RECORD_STORE()
-        while true do
+        do
             l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71900 end
             local l_recordEnum: integer = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71900 end
             local l_hashtable: integer = 0
             local l_name: integer = 0
             local l_value: integer = 0
             local l_smallIntegerSingletonFactory: integer = SmallIntegerSingletonFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71900 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71900 end
             local l_recordAsBytes: integer = 0
             local l_byteArrayInputStream: integer = 0
             local l_inputStream: integer = 0
@@ -86,12 +86,12 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(this: integer, p_abeClientInf
                     if jexc ~= 0 then do break end end
                     do
                         local l_index: integer = 0
-                        local jfirst_N72829: boolean = true
+                        local jfirst_N72872: boolean = true
                         while true do
-                            if not jfirst_N72829 then
+                            if not jfirst_N72872 then
                                 l_index = ji(l_index + 1)
                             end
-                            jfirst_N72829 = false
+                            jfirst_N72872 = false
                             if not jt(jb(l_index < l_size)) then break end
                             do
                         l_name = jm_readUTF_0(l_inputStream)
@@ -103,7 +103,7 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(this: integer, p_abeClientInf
                         jm_put_2__hSS(l_hashtable, l_name, l_value)
                         if jexc ~= 0 then do break end end
                             end
-                        ::jcl_N72829::
+                        ::jcl_N72872::
                         end
                     end
                     if jexc ~= 0 then do break end end
@@ -113,19 +113,20 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(this: integer, p_abeClientInf
                     if jexc ~= 0 then do break end end
                 end
                 end
-                ::jcl_N72412::
+                ::jcl_N72455::
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71900 end
         end
+        ::jtr_N71900::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jthrow(l_e)
-            if jexc ~= 0 then do return 0 end end
+            if jexc ~= 0 then goto jfin_N71900 end
         end
+        ::jfin_N71900::
         do
-            local jsave_N71857: integer = jexc
+            local jsave_N71900: integer = jexc
             jexc = 0
             if jt(jb(l_recordStore ~= 0)) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)))
@@ -133,39 +134,39 @@ function KeyValuePersistance__m_loadAllSize_2__pOI(this: integer, p_abeClientInf
                 jm_closeRecordStore_0(l_recordStore)
                 if jexc ~= 0 then do return 0 end end
             end
-            if jexc == 0 then jexc = jsave_N71857 end
+            if jexc == 0 then jexc = jsave_N71900 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function KeyValuePersistance__m_save_2__pOO(this: integer, p_abeClientInformation: integer, p_hashtable: integer): integer
+function KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this: integer, p_abeClientInformation: integer, p_hashtable: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_hashtable: integer = p_hashtable
         local l_recordStore: integer = NullRecordStore__sget_NULL_RECORD_STORE()
-        while true do
+        do
             jm_putF_3__hSOS(KeyValuePersistance__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_SAVING(KeyValuePersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73345 end
             l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73345 end
             local l_byteArrayOutputStream: integer = ByteArrayOutputStream__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73345 end
             local l_outputStream: integer = DataOutputStream__new_1(l_byteArrayOutputStream)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73345 end
             local l_value: integer = 0
             local l_commonSeps: integer = CommonSeps__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73345 end
             local l_objectArray: integer = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73345 end
             local l_anyType: integer = 0
             local l_size: integer = jr_alen(l_objectArray)
             do
                 local l_index: integer = 0
-                local jfirst_N73961: boolean = true
+                local jfirst_N74004: boolean = true
                 while true do
-                    if not jfirst_N73961 then
+                    if not jfirst_N74004 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73961 = false
+                    jfirst_N74004 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 jm_writeUTF_1__hO__xString(l_outputStream, jr_aget(l_objectArray, l_index))
@@ -179,26 +180,27 @@ function KeyValuePersistance__m_save_2__pOO(this: integer, p_abeClientInformatio
                 jm_writeUTF_1__hS(l_outputStream, l_value)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N73961::
+                ::jcl_N74004::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73345 end
             local l_tsUtil: integer = TsUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73345 end
             local l_savedGameBytes: integer = jm_getByteArray_1__hS(l_tsUtil, jm_toString_0(l_byteArrayOutputStream))
-            if jexc ~= 0 then do break end end
-            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N73345 end
+            jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+            if jexc ~= 0 then goto jtr_N73345 end
         end
+        ::jtr_N73345::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jthrow(l_e)
-            if jexc ~= 0 then do return 0 end end
+            if jexc ~= 0 then goto jfin_N73345 end
         end
+        ::jfin_N73345::
         do
-            local jsave_N73302: integer = jexc
+            local jsave_N73345: integer = jexc
             jexc = 0
             if jt(jb(l_recordStore ~= 0)) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
@@ -206,7 +208,7 @@ function KeyValuePersistance__m_save_2__pOO(this: integer, p_abeClientInformatio
                 jm_closeRecordStore_0(l_recordStore)
                 if jexc ~= 0 then do return 0 end end
             end
-            if jexc == 0 then jexc = jsave_N73302 end
+            if jexc == 0 then jexc = jsave_N73345 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

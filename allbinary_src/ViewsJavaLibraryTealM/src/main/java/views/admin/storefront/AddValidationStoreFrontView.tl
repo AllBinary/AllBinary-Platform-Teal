@@ -49,20 +49,20 @@ function AddValidationStoreFrontView__new_1(p_transformInfoInterface: integer): 
     return this
 end
 function AddValidationStoreFrontView__m_isValid_0(this: integer): integer
-        while true do
-            local l_valid: integer = 1
-            if jt(jb(jm_isValid_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0)) then
-                l_valid = 0
+        do
+            local l_valid: integer = Boolean__sget_TRUE()
+            if jt(jb(jm_isValid_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)) == Boolean__sget_FALSE())) then
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jb(StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this))) ~= 0)) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
-            do return l_valid end
-            break
+            do local jreturn: integer = l_valid if jexc ~= 0 then goto jtr_N74476 end do return jreturn end end
         end
+        ::jtr_N74476::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -70,7 +70,7 @@ function AddValidationStoreFrontView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(AddValidationStoreFrontView__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(AddValidationStoreFrontView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -88,24 +88,24 @@ function AddValidationStoreFrontView__m_getStoreViewsPath_0(this: integer): inte
     return 0
 end
 function AddValidationStoreFrontView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
-            if jt(jb(jm_isValid_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0)) then
+            if jexc ~= 0 then goto jtr_N75268 end
+            if jt(jb(jm_isValid_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)) == Boolean__sget_FALSE())) then
                 jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75268 end
             end
             if jt(jb(StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this))) ~= 0)) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Store name already used<br/>"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75268 end
             end
             if jt(jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Store name clashes with template name<br/>"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75268 end
             end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N75268 end do return jreturn end end
         end
+        ::jtr_N75268::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -122,7 +122,7 @@ function AddValidationStoreFrontView__m_toValidationInfoDoc_0(this: integer): in
         do return 0 end
     return 0
 end
-function AddValidationStoreFrontView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function AddValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

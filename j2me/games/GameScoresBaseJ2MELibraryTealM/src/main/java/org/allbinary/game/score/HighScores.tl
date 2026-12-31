@@ -49,7 +49,7 @@ function HighScores__new_3(p_name: integer, p_heading: integer, p_columnTwoHeadi
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScores__m_setList_1__pO(this: integer, p_orderedHighScoresList: integer): integer
+function HighScores__m_setList_1__pO__xBasicArrayList(this: integer, p_orderedHighScoresList: integer): integer
     local l_orderedHighScoresList: integer = p_orderedHighScoresList
         HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList)
     return 0
@@ -66,7 +66,7 @@ function HighScores__m_getTotal_0(this: integer): integer
         do return jm_size_0(jm_getList_0(this)) end
     return 0
 end
-function HighScores__m_addHighScore_1__pO(this: integer, p_newHighScore: integer): integer
+function HighScores__m_addHighScore_1__pO__xHighScore(this: integer, p_newHighScore: integer): integer
     local l_newHighScore: integer = p_newHighScore
         jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore)
         if jexc ~= 0 then do return 0 end end
@@ -84,7 +84,7 @@ function HighScores__m_getColumnTwoHeading_0(this: integer): integer
         do return HighScores__uget_columnTwoHeading(this) end
     return 0
 end
-function HighScores__m_isBestScore_1__pO(this: integer, p_newHighScore: integer): integer
+function HighScores__m_isBestScore_1__pO__xHighScore(this: integer, p_newHighScore: integer): integer
     local l_newHighScore: integer = p_newHighScore
         do return 0 end
     return 0

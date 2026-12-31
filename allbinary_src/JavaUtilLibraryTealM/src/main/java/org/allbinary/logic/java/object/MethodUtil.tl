@@ -52,12 +52,12 @@ function MethodUtil__s_viewAll_2__pOS(p_myClass: integer, p_lineBreak: integer):
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N67152: boolean = true
+            local jfirst_N67170: boolean = true
             while true do
-                if not jfirst_N67152 then
+                if not jfirst_N67170 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67152 = false
+                jfirst_N67170 = false
                 if not jt(jb(l_index < jr_alen(l_method))) then break end
                 do
             jm_append_1__hS(l_stringBuffer, jm_getName_0(jm_getReturnType_0(jr_aget(l_method, l_index))))
@@ -75,7 +75,7 @@ function MethodUtil__s_viewAll_2__pOS(p_myClass: integer, p_lineBreak: integer):
             jm_append_1__hS(l_stringBuffer, l_lineBreak)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67152::
+            ::jcl_N67170::
             end
         end
         if jexc ~= 0 then do return 0 end end

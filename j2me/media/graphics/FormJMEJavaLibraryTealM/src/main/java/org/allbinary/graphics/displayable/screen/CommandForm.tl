@@ -62,11 +62,11 @@ function CommandForm__init_4(this: integer, p_commandListener: integer, p_formTi
         CommandForm__initFields(this)
         CommandForm__uset_commandStack(this, jm_createStack_0(StdUtil__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             jm_process_0(CommandForm__uget_repaintProcessor(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N77947 end
         end
+        ::jtr_N77947::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -83,7 +83,7 @@ function CommandForm__new_4(p_commandListener: integer, p_formTitle: integer, p_
     if jexc ~= 0 then return 0 end
     return this
 end
-function CommandForm__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function CommandForm__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
     return 0
 end
@@ -106,7 +106,7 @@ function CommandForm__m_getSourceId_0(this: integer): integer
         do return 0 end
     return 0
 end
-function CommandForm__m_addCommand_1__pO(this: integer, p_command: integer): integer
+function CommandForm__m_addCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
         jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command)
         if jexc ~= 0 then do return 0 end end
@@ -119,18 +119,18 @@ function CommandForm__m_removeAllCommands_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N77903: boolean = true
+            local jfirst_N78699: boolean = true
             while true do
-                if not jfirst_N77903 then
+                if not jfirst_N78699 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77903 = false
+                jfirst_N78699 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77903::
+            ::jcl_N78699::
             end
         end
         if jexc ~= 0 then do return 0 end end

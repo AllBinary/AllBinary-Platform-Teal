@@ -88,11 +88,11 @@ function PaymentType__m_toVector_0(this: integer): integer
         jm_addAllList_1__hU(l_vector, jm_toVector_0(jm_getBasicPaymentType_0(this)))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this) ~= 0)) then
-            jm_add_1__hS(l_vector, jr_strOf(jr_classNameOf(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this))))
+            jm_add_1__hS(l_vector, jr_strOf(Object__m_getClass_0(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this))))
             if jexc ~= 0 then do return 0 end end
         end
         if jt(jb(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this) ~= 0)) then
-            jm_add_1__hS(l_vector, jr_strOf(jr_classNameOf(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this))))
+            jm_add_1__hS(l_vector, jr_strOf(Object__m_getClass_0(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this))))
             if jexc ~= 0 then do return 0 end end
         end
         do return l_vector end
@@ -104,11 +104,11 @@ function PaymentType__m_toHashMap_0(this: integer): integer
         jm_putAll_1__hU(l_hashMap, jm_toHashMap_0(jm_getBasicPaymentType_0(this)))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this) ~= 0)) then
-            jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE()), jr_strOf(jr_classNameOf(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this))))
+            jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_PAYMENTTRANSACTIONINTERFACEFACTORYINTERFACE()), jr_strOf(Object__m_getClass_0(PaymentType__uget_paymentTransactionInterfaceFactoryInterface(this))))
             if jexc ~= 0 then do return 0 end end
         end
         if jt(jb(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this) ~= 0)) then
-            jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE()), jr_strOf(jr_classNameOf(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this))))
+            jm_put_2__hSS(l_hashMap, jm_toString_0(PaymentGatewayData__sget_PAYMENTPROCESSORINTERFACEFACTORYINTERFACE()), jr_strOf(Object__m_getClass_0(PaymentType__uget_paymentProcessorInterfaceFactoryInterface(this))))
             if jexc ~= 0 then do return 0 end end
         end
         do return l_hashMap end

@@ -51,7 +51,7 @@ function TransformInfoBasic__m_log_0(this: integer): integer
         do return jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this)) end
     return 0
 end
-function TransformInfoBasic__m_override_1__pO(this: integer, p_hashMap: integer): integer
+function TransformInfoBasic__m_override_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
     return 0
 end
@@ -71,7 +71,7 @@ function TransformInfoBasic__m_getObjectConfigInterface_0(this: integer): intege
         do return 0 end
     return 0
 end
-function TransformInfoBasic__m_setObjectConfigInterface_1__pO(this: integer, p_transformInfoObjectConfigInterface: integer): integer
+function TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(this: integer, p_transformInfoObjectConfigInterface: integer): integer
     local l_transformInfoObjectConfigInterface: integer = p_transformInfoObjectConfigInterface
     return 0
 end
@@ -112,7 +112,7 @@ function TransformInfoBasic__m_setObjectFile_1__pS(this: integer, p_value: integ
     local l_value: integer = p_value
     return 0
 end
-function TransformInfoBasic__m_setObject_1__pO(this: integer, p_anyType: integer): integer
+function TransformInfoBasic__m_setObject_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
     return 0
 end

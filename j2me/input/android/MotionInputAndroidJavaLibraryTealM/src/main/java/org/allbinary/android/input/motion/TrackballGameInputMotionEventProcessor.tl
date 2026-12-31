@@ -61,29 +61,29 @@ function TrackballGameInputMotionEventProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TrackballGameInputMotionEventProcessor__m_process_1__pO(this: integer, p_motionEvent: integer): integer
+function TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent(this: integer, p_motionEvent: integer): integer
     local l_motionEvent: integer = p_motionEvent
-        while true do
+        do
             local l_x: integer = jm_getX_0(l_motionEvent)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68671 end
             local l_y: integer = jm_getY_0(l_motionEvent)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68671 end
             if jt(jb(jf(l_x) < jf(jd(0.0)))) then
-                jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), LeftTrackballInputToGameKeyEventAction__s_getInstance_0())
-                if jexc ~= 0 then do break end end
+                jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), LeftTrackballInputToGameKeyEventAction__s_getInstance_0())
+                if jexc ~= 0 then goto jtr_N68671 end
             elseif jt(jb(jf(l_x) > jf(jd(0.0)))) then
-                jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), RightTrackballInputToGameKeyEventAction__s_getInstance_0())
-                if jexc ~= 0 then do break end end
+                jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), RightTrackballInputToGameKeyEventAction__s_getInstance_0())
+                if jexc ~= 0 then goto jtr_N68671 end
             end
             if jt(jb(jf(l_y) < jf(jd(0.0)))) then
-                jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), UpTrackballInputToGameKeyEventAction__s_getInstance_0())
-                if jexc ~= 0 then do break end end
+                jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), UpTrackballInputToGameKeyEventAction__s_getInstance_0())
+                if jexc ~= 0 then goto jtr_N68671 end
             elseif jt(jb(jf(l_y) > jf(jd(0.0)))) then
-                jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), DownTrackballInputToGameKeyEventAction__s_getInstance_0())
-                if jexc ~= 0 then do break end end
+                jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), DownTrackballInputToGameKeyEventAction__s_getInstance_0())
+                if jexc ~= 0 then goto jtr_N68671 end
             end
-            break
         end
+        ::jtr_N68671::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

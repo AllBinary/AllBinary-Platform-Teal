@@ -54,7 +54,7 @@ function BasicLayerProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicLayerProcessor__m_add_1__pO(this: integer, p_layerInterface: integer): integer
+function BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface))) then
             jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface)
@@ -62,7 +62,7 @@ function BasicLayerProcessor__m_add_1__pO(this: integer, p_layerInterface: integ
         end
     return 0
 end
-function BasicLayerProcessor__m_process_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
         if jexc ~= 0 then do return 0 end end

@@ -61,7 +61,7 @@ function ImageScaleUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleNominatorX: integer, p_scaleDenominatorX: integer, p_scaleNominatorY: integer, p_scaleDenominatorY: integer, p_cached: integer): integer
+function ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleNominatorX: integer, p_scaleDenominatorX: integer, p_scaleNominatorY: integer, p_scaleDenominatorY: integer, p_cached: integer): integer
     local l_imageCache: integer = p_imageCache
     local l_originalImage: integer = p_originalImage
     local l_scaleNominatorX: integer = p_scaleNominatorX
@@ -72,7 +72,7 @@ function ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: integer, p_imageCache:
         do return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1) end
     return 0
 end
-function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleNominatorX: integer, p_scaleDenominatorX: integer, p_scaleNominatorY: integer, p_scaleDenominatorY: integer, p_cached: integer, p_mutable: integer): integer
+function ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleNominatorX: integer, p_scaleDenominatorX: integer, p_scaleNominatorY: integer, p_scaleDenominatorY: integer, p_cached: integer, p_mutable: integer): integer
     local l_imageCache: integer = p_imageCache
     local l_originalImage: integer = p_originalImage
     local l_scaleNominatorX: integer = p_scaleNominatorX
@@ -89,7 +89,7 @@ function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: integer, p_imageCache
         local l_scaleY: integer = jd2f(jd(jf(l_scaleNominatorY) / jf(l_scaleDenominatorY)))
         local l_image: integer = 0
         if jt(l_cached) then
-            l_image = jm_get_3__hSII(l_imageCache, jr_strOf(jr_classNameOf(this)), jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_scaleX))))), jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_scaleY))))))
+            l_image = jm_get_3__hSII(l_imageCache, jr_strOf(Object__m_getClass_0(this)), jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_scaleX))))), jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_scaleY))))))
             if jexc ~= 0 then do return 0 end end
         else
             l_image = jm_get_3__hSII(l_imageCache, jr_str("createImage"), jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_width))) * jf(l_scaleX))))), jr_d2i((jd2f(jd(jf(jd2f(jl2d(l_height))) * jf(l_scaleY))))))
@@ -100,7 +100,7 @@ function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: integer, p_imageCache
         do return l_image end
     return 0
 end
-function ImageScaleUtil__m_scale2_8__pOAAIDDDD(this: integer, p_originalImage: integer, p_originalImageArray: integer, p_ximageToShowArray: integer, p_unused: integer, p_scaleX: integer, p_scaleY: integer, p_maxScaleX: integer, p_maxScaleY: integer): integer
+function ImageScaleUtil__m_scale2_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this: integer, p_originalImage: integer, p_originalImageArray: integer, p_ximageToShowArray: integer, p_unused: integer, p_scaleX: integer, p_scaleY: integer, p_maxScaleX: integer, p_maxScaleY: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_originalImageArray: integer = p_originalImageArray
     local l_ximageToShowArray: integer = p_ximageToShowArray
@@ -117,7 +117,7 @@ function ImageScaleUtil__m_scale2_8__pOAAIDDDD(this: integer, p_originalImage: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageScaleUtil__m_scale_5__pOODDZ(this: integer, p_originalImage: integer, p_newMaxSizeImage: integer, p_scaleX: integer, p_scaleY: integer, p_clear: integer): integer
+function ImageScaleUtil__m_scale_5__pOODDZ__xImage_Image_float_float_boolean(this: integer, p_originalImage: integer, p_newMaxSizeImage: integer, p_scaleX: integer, p_scaleY: integer, p_clear: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_newMaxSizeImage: integer = p_newMaxSizeImage
     local l_scaleX: integer = p_scaleX

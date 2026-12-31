@@ -44,15 +44,15 @@ function AdminConfigurationHelper__new_2(p_hashMap: integer, p_pageContext: inte
     return this
 end
 function AdminConfigurationHelper__m_create_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("No Imp")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AdminConfigurationHelper__uget_logUtil(this), l_success, this, jr_str("create()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68356 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N68356 end do return jreturn end end
         end
+        ::jtr_N68356::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -67,15 +67,15 @@ function AdminConfigurationHelper__m_create_0(this: integer): integer
     return 0
 end
 function AdminConfigurationHelper__m_drop_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("No Imp")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AdminConfigurationHelper__uget_logUtil(this), l_success, this, jgetf_DROP(AdminConfigurationHelper__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68739 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N68739 end do return jreturn end end
         end
+        ::jtr_N68739::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -90,11 +90,11 @@ function AdminConfigurationHelper__m_drop_0(this: integer): integer
     return 0
 end
 function AdminConfigurationHelper__m_restore_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("No Imp")
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N69152 end do return jreturn end end
         end
+        ::jtr_N69152::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -109,15 +109,15 @@ function AdminConfigurationHelper__m_restore_0(this: integer): integer
     return 0
 end
 function AdminConfigurationHelper__m_backup_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Backup Successful")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AdminConfigurationHelper__uget_logUtil(this), l_success, this, jr_str("backup()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69432 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N69432 end do return jreturn end end
         end
+        ::jtr_N69432::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

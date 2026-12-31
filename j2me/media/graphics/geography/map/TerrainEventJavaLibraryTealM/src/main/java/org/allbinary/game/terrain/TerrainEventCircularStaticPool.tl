@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.terrain
 -- jclass TerrainEventCircularStaticPool extends Object
--- jfield TerrainEventCircularStaticPool EVENT_POOL
+-- jfield TerrainEventCircularStaticPool lockObject EVENT_POOL
 global TerrainEventCircularStaticPool__sinit: integer = 0
 global TerrainEventCircularStaticPool__sv_instance: integer = 0
 function TerrainEventCircularStaticPool__sget_instance(): integer
@@ -35,6 +35,8 @@ function TerrainEventCircularStaticPool__clinit(): integer
     return 0
 end
 function TerrainEventCircularStaticPool__initFields(this: integer): integer
+    TerrainEventCircularStaticPool__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     TerrainEventCircularStaticPool__uset_EVENT_POOL(this, AllBinaryEventCircularPool__new_1(20))
     if jexc ~= 0 then return 0 end
     return 0
@@ -61,13 +63,15 @@ function TerrainEventCircularStaticPool__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TerrainEventCircularStaticPool__m_getNext_1__pO(this: integer, p_basicTerrainInfo: integer): integer
+function TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo(this: integer, p_basicTerrainInfo: integer): integer
     local l_basicTerrainInfo: integer = p_basicTerrainInfo
-        local l_trackingEvent: integer = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this))
-        if jexc ~= 0 then do return 0 end end
-        jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo)
-        if jexc ~= 0 then do return 0 end end
-        do return l_trackingEvent end
+        do
+            local l_trackingEvent: integer = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this))
+            if jexc ~= 0 then do return 0 end end
+            jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo)
+            if jexc ~= 0 then do return 0 end end
+            do return l_trackingEvent end
+        end
     return 0
 end
 

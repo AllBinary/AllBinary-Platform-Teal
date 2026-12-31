@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.business.category
 -- jclass Category extends Object implements CategoryInterface
--- jfield Category logUtil commonStrings categoryHierarchyInterface categoryPropertiesInterface childCategoryVector typeVector PROPERTIES CATEGORY
+-- jfield Category lockObject logUtil commonStrings categoryHierarchyInterface categoryPropertiesInterface childCategoryVector typeVector PROPERTIES CATEGORY
 global Category__sinit: integer = 0
 global Category__sv_NOT_ROOT: integer = 0
 function Category__sget_NOT_ROOT(): integer
@@ -35,6 +35,8 @@ function Category__clinit(): integer
     return 0
 end
 function Category__initFields(this: integer): integer
+    Category__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     Category__uset_logUtil(this, LogUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     Category__uset_commonStrings(this, CommonStrings__s_getInstance_0())
@@ -148,150 +150,158 @@ function Category__m_getPath_0(this: integer): integer
         do return jm_getPath_1__hO(Category__uget_categoryPropertiesInterface(this), Category__uget_categoryHierarchyInterface(this)) end
     return 0
 end
-function Category__m_addChildProperty_1__pO(this: integer, p_categoryPropertiesInterface: integer): integer
+function Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface(this: integer, p_categoryPropertiesInterface: integer): integer
     local l_categoryPropertiesInterface: integer = p_categoryPropertiesInterface
-        jm_add_1__hO(Category__uget_typeVector(this), Category__uget_PROPERTIES(this))
-        if jexc ~= 0 then do return 0 end end
-        do return jm_add_1__hO__xCategoryPropertiesInterface(Category__uget_childCategoryVector(this), l_categoryPropertiesInterface) end
+        do
+            jm_add_1__hO(Category__uget_typeVector(this), Category__uget_PROPERTIES(this))
+            if jexc ~= 0 then do return 0 end end
+            do return jm_add_1__hO__xCategoryPropertiesInterface(Category__uget_childCategoryVector(this), l_categoryPropertiesInterface) end
+        end
     return 0
 end
-function Category__m_addChild_1__pO(this: integer, p_categoryInterface: integer): integer
+function Category__m_addChild_1__pO__xCategoryInterface(this: integer, p_categoryInterface: integer): integer
     local l_categoryInterface: integer = p_categoryInterface
-        jm_removeDuplicateChild_1__hO__xCategoryInterface(this, l_categoryInterface)
-        if jexc ~= 0 then do return 0 end end
-        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) then
-            jm_putF_3__hSOS(Category__uget_logUtil(this), jr_str("adding"), this, jr_str("addChild"))
+        do
+            jm_removeDuplicateChild_1__hO__xCategoryInterface(this, l_categoryInterface)
             if jexc ~= 0 then do return 0 end end
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) then
+                jm_putF_3__hSOS(Category__uget_logUtil(this), jr_str("adding"), this, jr_str("addChild"))
+                if jexc ~= 0 then do return 0 end end
+            end
+            local l_childCategoryHierarchyInterface: integer = jm_getHierarchy_0(l_categoryInterface)
+            if jexc ~= 0 then do return 0 end end
+            jm_setParent_1__hO(l_childCategoryHierarchyInterface, this)
+            if jexc ~= 0 then do return 0 end end
+            jm_setRoot_1__hU(l_childCategoryHierarchyInterface, jm_getRoot_0(jm_getHierarchy_0(this)))
+            if jexc ~= 0 then do return 0 end end
+            jm_setHierarchy_1__hO__xCategoryHierarchyInterface(l_categoryInterface, l_childCategoryHierarchyInterface)
+            if jexc ~= 0 then do return 0 end end
+            jm_add_1__hO(Category__uget_typeVector(this), Category__uget_CATEGORY(this))
+            if jexc ~= 0 then do return 0 end end
+            do return jm_add_1__hO__xCategoryInterface(Category__uget_childCategoryVector(this), l_categoryInterface) end
         end
-        local l_childCategoryHierarchyInterface: integer = jm_getHierarchy_0(l_categoryInterface)
-        if jexc ~= 0 then do return 0 end end
-        jm_setParent_1__hO(l_childCategoryHierarchyInterface, this)
-        if jexc ~= 0 then do return 0 end end
-        jm_setRoot_1__hU(l_childCategoryHierarchyInterface, jm_getRoot_0(jm_getHierarchy_0(this)))
-        if jexc ~= 0 then do return 0 end end
-        jm_setHierarchy_1__hO__xCategoryHierarchyInterface(l_categoryInterface, l_childCategoryHierarchyInterface)
-        if jexc ~= 0 then do return 0 end end
-        jm_add_1__hO(Category__uget_typeVector(this), Category__uget_CATEGORY(this))
-        if jexc ~= 0 then do return 0 end end
-        do return jm_add_1__hO__xCategoryInterface(Category__uget_childCategoryVector(this), l_categoryInterface) end
     return 0
 end
 function Category__m_getChildNodes_0(this: integer): integer
         do return Category__uget_childCategoryVector(this) end
     return 0
 end
-function Category__m_removeChild_1__pO(this: integer, p_categoryInterface: integer): integer
+function Category__m_removeChild_1__pO__xCategoryInterface(this: integer, p_categoryInterface: integer): integer
     local l_categoryInterface: integer = p_categoryInterface
-        local l_removalVector: integer = BasicArrayListD__new_0()
-        if jexc ~= 0 then do return 0 end end
-        local l_bool_return: integer = 0
-        local l_size: integer = jm_size_0(Category__uget_childCategoryVector(this))
-        if jexc ~= 0 then do return 0 end end
         do
-            local l_index: integer = 0
-            local jfirst_N73825: boolean = true
-            while true do
-                if not jfirst_N73825 then
-                    l_index = ji(l_index + 1)
-                end
-                jfirst_N73825 = false
-                if not jt(jb(l_index < l_size)) then break end
-                do
-            if jt(jb(Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
-                local l_anyType: integer = jm_get_1__hI(Category__uget_childCategoryVector(this), l_index)
-                if jexc ~= 0 then do break end end
-                local l_currentCategoryInterface: integer = l_anyType
-                if jt(jb(jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_currentCategoryInterface)), jm_getValue_0(jm_getProperties_0(l_categoryInterface))) == 0)) then
-                    jm_add_1__hO__xCategoryInterface(l_removalVector, l_currentCategoryInterface)
+            local l_removalVector: integer = BasicArrayListD__new_0()
+            if jexc ~= 0 then do return 0 end end
+            local l_bool_return: integer = 0
+            local l_size: integer = jm_size_0(Category__uget_childCategoryVector(this))
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_index: integer = 0
+                local jfirst_N75278: boolean = true
+                while true do
+                    if not jfirst_N75278 then
+                        l_index = ji(l_index + 1)
+                    end
+                    jfirst_N75278 = false
+                    if not jt(jb(l_index < l_size)) then break end
+                    do
+                if jt(jb(Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
+                    local l_anyType: integer = jm_get_1__hI(Category__uget_childCategoryVector(this), l_index)
                     if jexc ~= 0 then do break end end
-                    l_bool_return = 1
+                    local l_currentCategoryInterface: integer = l_anyType
+                    if jt(jb(jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_currentCategoryInterface)), jm_getValue_0(jm_getProperties_0(l_categoryInterface))) == 0)) then
+                        jm_add_1__hO__xCategoryInterface(l_removalVector, l_currentCategoryInterface)
+                        if jexc ~= 0 then do break end end
+                        l_bool_return = 1
+                    end
+                end
+                    end
+                ::jcl_N75278::
                 end
             end
-                end
-            ::jcl_N73825::
-            end
+            if jexc ~= 0 then do return 0 end end
+            jm_removal_1__hO__xBasicArrayList(this, l_removalVector)
+            if jexc ~= 0 then do return 0 end end
+            do return l_bool_return end
         end
-        if jexc ~= 0 then do return 0 end end
-        jm_removal_1__hO__xBasicArrayList(this, l_removalVector)
-        if jexc ~= 0 then do return 0 end end
-        do return l_bool_return end
     return 0
 end
-function Category__m_removal_1__pO(this: integer, p_removalVector: integer): integer
+function Category__m_removal_1__pO__xBasicArrayList(this: integer, p_removalVector: integer): integer
     local l_removalVector: integer = p_removalVector
         local l_removalSize: integer = jm_size_0(l_removalVector)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N74329: boolean = true
+            local jfirst_N75792: boolean = true
             while true do
-                if not jfirst_N74329 then
+                if not jfirst_N75792 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74329 = false
+                jfirst_N75792 = false
                 if not jt(jb(l_index < l_removalSize)) then break end
                 do
             local l_anyType: integer = jm_get_1__hI(l_removalVector, l_index)
             if jexc ~= 0 then do break end end
             local l_objectIndex: integer = jm_indexOf_1__hO__xAny(Category__uget_childCategoryVector(this), l_anyType)
             if jexc ~= 0 then do break end end
-            jm_removeAt_1(Category__uget_typeVector(this), l_objectIndex)
+            jm_remove_1__hI(Category__uget_typeVector(this), l_objectIndex)
             if jexc ~= 0 then do break end end
-            jm_removeAt_1(Category__uget_childCategoryVector(this), l_objectIndex)
+            jm_remove_1__hI(Category__uget_childCategoryVector(this), l_objectIndex)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74329::
+            ::jcl_N75792::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Category__m_removeDuplicateChild_1__pO(this: integer, p_categoryInterface: integer): integer
+function Category__m_removeDuplicateChild_1__pO__xCategoryInterface(this: integer, p_categoryInterface: integer): integer
     local l_categoryInterface: integer = p_categoryInterface
-        local l_removalVector: integer = BasicArrayListD__new_0()
-        if jexc ~= 0 then do return 0 end end
-        local l_bool_return: integer = 0
-        local l_size: integer = jm_size_0(Category__uget_childCategoryVector(this))
-        if jexc ~= 0 then do return 0 end end
         do
-            local l_index: integer = 0
-            local jfirst_N74749: boolean = true
-            while true do
-                if not jfirst_N74749 then
-                    l_index = ji(l_index + 1)
-                end
-                jfirst_N74749 = false
-                if not jt(jb(l_index < l_size)) then break end
-                do
-            local l_anyType: integer = jm_get_1__hI(Category__uget_childCategoryVector(this), l_index)
-            if jexc ~= 0 then do break end end
-            if jt(jb(Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
-                local l_categoryPropertiesInterface: integer = l_anyType
-                if jt(jb(jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0)) then
-                    jm_add_1__hO__xCategoryPropertiesInterface(l_removalVector, l_categoryPropertiesInterface)
-                    if jexc ~= 0 then do break end end
-                    l_bool_return = 1
-                    do break end
-                end
-            elseif jt(jb(Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
-                local l_existingCategoryInterface: integer = l_anyType
-                local l_categoryPropertiesInterface: integer = jm_getProperties_0(l_existingCategoryInterface)
+            local l_removalVector: integer = BasicArrayListD__new_0()
+            if jexc ~= 0 then do return 0 end end
+            local l_bool_return: integer = 0
+            local l_size: integer = jm_size_0(Category__uget_childCategoryVector(this))
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_index: integer = 0
+                local jfirst_N76220: boolean = true
+                while true do
+                    if not jfirst_N76220 then
+                        l_index = ji(l_index + 1)
+                    end
+                    jfirst_N76220 = false
+                    if not jt(jb(l_index < l_size)) then break end
+                    do
+                local l_anyType: integer = jm_get_1__hI(Category__uget_childCategoryVector(this), l_index)
                 if jexc ~= 0 then do break end end
-                if jt(jb(jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0)) then
-                    jm_add_1__hO__xCategoryInterface(l_removalVector, l_existingCategoryInterface)
+                if jt(jb(Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
+                    local l_categoryPropertiesInterface: integer = l_anyType
+                    if jt(jb(jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0)) then
+                        jm_add_1__hO__xCategoryPropertiesInterface(l_removalVector, l_categoryPropertiesInterface)
+                        if jexc ~= 0 then do break end end
+                        l_bool_return = 1
+                        do break end
+                    end
+                elseif jt(jb(Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
+                    local l_existingCategoryInterface: integer = l_anyType
+                    local l_categoryPropertiesInterface: integer = jm_getProperties_0(l_existingCategoryInterface)
                     if jexc ~= 0 then do break end end
-                    l_bool_return = 1
-                    do break end
+                    if jt(jb(jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface)), jm_getValue_0(l_categoryPropertiesInterface)) == 0)) then
+                        jm_add_1__hO__xCategoryInterface(l_removalVector, l_existingCategoryInterface)
+                        if jexc ~= 0 then do break end end
+                        l_bool_return = 1
+                        do break end
+                    end
+                end
+                    end
+                ::jcl_N76220::
                 end
             end
-                end
-            ::jcl_N74749::
-            end
+            if jexc ~= 0 then do return 0 end end
+            jm_removal_1__hO__xBasicArrayList(this, l_removalVector)
+            if jexc ~= 0 then do return 0 end end
+            do return l_bool_return end
         end
-        if jexc ~= 0 then do return 0 end end
-        jm_removal_1__hO__xBasicArrayList(this, l_removalVector)
-        if jexc ~= 0 then do return 0 end end
-        do return l_bool_return end
     return 0
 end
 function Category__m_isLeaf_0(this: integer): integer
@@ -310,7 +320,7 @@ function Category__m_getProperties_0(this: integer): integer
         do return Category__uget_categoryPropertiesInterface(this) end
     return 0
 end
-function Category__m_setProperties_1__pO(this: integer, p_categoryPropertiesInterface: integer): integer
+function Category__m_setProperties_1__pO__xCategoryPropertiesInterface(this: integer, p_categoryPropertiesInterface: integer): integer
     local l_categoryPropertiesInterface: integer = p_categoryPropertiesInterface
         Category__uset_categoryPropertiesInterface(this, l_categoryPropertiesInterface)
     return 0
@@ -319,53 +329,55 @@ function Category__m_getHierarchy_0(this: integer): integer
         do return Category__uget_categoryHierarchyInterface(this) end
     return 0
 end
-function Category__m_setHierarchy_1__pO(this: integer, p_categoryHierarchyInterface: integer): integer
+function Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface(this: integer, p_categoryHierarchyInterface: integer): integer
     local l_categoryHierarchyInterface: integer = p_categoryHierarchyInterface
         Category__uset_categoryHierarchyInterface(this, l_categoryHierarchyInterface)
     return 0
 end
 function Category__m_isValid_0(this: integer): integer
-        if jt(jnot(jm_booleanValue_0(jm_isValid_0(Category__uget_categoryPropertiesInterface(this))))) then
-            do return 0 end
-        end
-        local l_size: integer = jm_size_0(Category__uget_childCategoryVector(this))
-        if jexc ~= 0 then do return 0 end end
         do
-            local l_index: integer = 0
-            local jfirst_N75971: boolean = true
-            while true do
-                if not jfirst_N75971 then
-                    l_index = ji(l_index + 1)
+            if jt(jnot(jm_booleanValue_0(jm_isValid_0(Category__uget_categoryPropertiesInterface(this))))) then
+                do return Boolean__sget_FALSE() end
+            end
+            local l_size: integer = jm_size_0(Category__uget_childCategoryVector(this))
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_index: integer = 0
+                local jfirst_N77460: boolean = true
+                while true do
+                    if not jfirst_N77460 then
+                        l_index = ji(l_index + 1)
+                    end
+                    jfirst_N77460 = false
+                    if not jt(jb(l_index < l_size)) then break end
+                    do
+                local l_anyType: integer = jm_get_1__hI(Category__uget_childCategoryVector(this), l_index)
+                if jexc ~= 0 then do break end end
+                if jt(jb(Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
+                    local l_categoryPropertiesInterface: integer = l_anyType
+                    if jt(jnot(jm_booleanValue_0(jm_isValid_0(l_categoryPropertiesInterface)))) then
+                        do return Boolean__sget_FALSE() end
+                    end
+                elseif jt(jb(Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
+                    local l_categoryInterface: integer = l_anyType
+                    if jt(jnot(jm_booleanValue_0(jm_isValid_0(l_categoryInterface)))) then
+                        do return Boolean__sget_FALSE() end
+                    end
                 end
-                jfirst_N75971 = false
-                if not jt(jb(l_index < l_size)) then break end
-                do
-            local l_anyType: integer = jm_get_1__hI(Category__uget_childCategoryVector(this), l_index)
-            if jexc ~= 0 then do break end end
-            if jt(jb(Category__uget_PROPERTIES(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
-                local l_categoryPropertiesInterface: integer = l_anyType
-                if jt(jnot(jm_booleanValue_0(jm_isValid_0(l_categoryPropertiesInterface)))) then
-                    do return 0 end
-                end
-            elseif jt(jb(Category__uget_CATEGORY(this) == jm_get_1__hI(Category__uget_typeVector(this), l_index))) then
-                local l_categoryInterface: integer = l_anyType
-                if jt(jnot(jm_booleanValue_0(jm_isValid_0(l_categoryInterface)))) then
-                    do return 0 end
+                    end
+                ::jcl_N77460::
                 end
             end
-                end
-            ::jcl_N75971::
-            end
+            if jexc ~= 0 then do return 0 end end
+            do return Boolean__sget_TRUE() end
         end
-        if jexc ~= 0 then do return 0 end end
-        do return 1 end
     return 0
 end
 function Category__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function Category__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function Category__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

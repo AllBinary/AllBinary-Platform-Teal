@@ -41,7 +41,7 @@ function LogUserEmailEventListenerModule__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this: integer, p_userEmailInfoEvent: integer): integer
+function LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent(this: integer, p_userEmailInfoEvent: integer): integer
     local l_userEmailInfoEvent: integer = p_userEmailInfoEvent
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
             local l_message: integer = jr_concat(jr_str("Logging EmailEvent - Temporary Listener for debugging.\n\n"), jm_toString_0(l_userEmailInfoEvent))

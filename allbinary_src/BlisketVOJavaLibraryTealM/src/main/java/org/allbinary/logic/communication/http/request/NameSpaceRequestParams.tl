@@ -81,7 +81,7 @@ function NameSpaceRequestParams__new_b_1(p_pageContext: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NameSpaceRequestParams__m_createPackageNode_3__pOSO(this: integer, p_document: integer, p_packageName: integer, p_packagePropertiesHashMap: integer): integer
+function NameSpaceRequestParams__m_createPackageNode_3__pOSO__xDocument_String_HashMap(this: integer, p_document: integer, p_packageName: integer, p_packagePropertiesHashMap: integer): integer
     local l_document: integer = p_document
     local l_packageName: integer = p_packageName
     local l_packagePropertiesHashMap: integer = p_packagePropertiesHashMap
@@ -94,12 +94,12 @@ function NameSpaceRequestParams__m_createPackageNode_3__pOSO(this: integer, p_do
         local l_size: integer = jr_alen(l_propertyKeySetArray)
         do
             local l_index: integer = 0
-            local jfirst_N71676: boolean = true
+            local jfirst_N73006: boolean = true
             while true do
-                if not jfirst_N71676 then
+                if not jfirst_N73006 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71676 = false
+                jfirst_N73006 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_propertyName: integer = jr_aget(l_propertyKeySetArray, l_index)
@@ -111,14 +111,14 @@ function NameSpaceRequestParams__m_createPackageNode_3__pOSO(this: integer, p_do
             jm_appendChild_1__hO__xNode(l_node, l_propertyNode)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71676::
+            ::jcl_N73006::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_node end
     return 0
 end
-function NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO(this: integer, p_document: integer, p_nameSpaceRequestParam: integer, p_packageName: integer, p_packagePropertiesHashMap: integer): integer
+function NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO__xDocument_NameSpaceRequestParam_String_HashMap(this: integer, p_document: integer, p_nameSpaceRequestParam: integer, p_packageName: integer, p_packagePropertiesHashMap: integer): integer
     local l_document: integer = p_document
     local l_nameSpaceRequestParam: integer = p_nameSpaceRequestParam
     local l_packageName: integer = p_packageName
@@ -149,7 +149,7 @@ function NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO(this: integer
         do return l_nextNode end
     return 0
 end
-function NameSpaceRequestParams__m_getRootNode_3__pSOO(this: integer, p_rootElementPackage: integer, p_packagePropertiesHashMap: integer, p_document: integer): integer
+function NameSpaceRequestParams__m_getRootNode_3__pSOO__xString_HashMap_Document(this: integer, p_rootElementPackage: integer, p_packagePropertiesHashMap: integer, p_document: integer): integer
     local l_rootElementPackage: integer = p_rootElementPackage
     local l_packagePropertiesHashMap: integer = p_packagePropertiesHashMap
     local l_document: integer = p_document
@@ -178,7 +178,7 @@ function NameSpaceRequestParams__m_getRootNode_3__pSOO(this: integer, p_rootElem
         end
     return 0
 end
-function NameSpaceRequestParams__m_addNewProperties_3__pOOO(this: integer, p_document: integer, p_node: integer, p_nextPackagePropertiesHashMap: integer): integer
+function NameSpaceRequestParams__m_addNewProperties_3__pOOO__xDocument_Node_HashMap(this: integer, p_document: integer, p_node: integer, p_nextPackagePropertiesHashMap: integer): integer
     local l_document: integer = p_document
     local l_node: integer = p_node
     local l_nextPackagePropertiesHashMap: integer = p_nextPackagePropertiesHashMap
@@ -193,12 +193,12 @@ function NameSpaceRequestParams__m_addNewProperties_3__pOOO(this: integer, p_doc
         local l_size: integer = jr_alen(l_propertyNameSetArray)
         do
             local l_index: integer = 0
-            local jfirst_N73997: boolean = true
+            local jfirst_N75327: boolean = true
             while true do
-                if not jfirst_N73997 then
+                if not jfirst_N75327 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73997 = false
+                jfirst_N75327 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_nextPropertyName: integer = jr_aget(l_propertyNameSetArray, l_index)
@@ -233,14 +233,14 @@ function NameSpaceRequestParams__m_addNewProperties_3__pOOO(this: integer, p_doc
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N73997::
+            ::jcl_N75327::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_node end
     return 0
 end
-function NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO(this: integer, p_nextPackagePropertiesHashMap: integer, p_node: integer): integer
+function NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO__xHashMap_Node(this: integer, p_nextPackagePropertiesHashMap: integer, p_node: integer): integer
     local l_nextPackagePropertiesHashMap: integer = p_nextPackagePropertiesHashMap
     local l_node: integer = p_node
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) then
@@ -267,7 +267,7 @@ function NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO(this: inte
         do return 0 end
     return 0
 end
-function NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO(this: integer, p_nextPackagePropertiesHashMap: integer, p_elementNodeVector: integer): integer
+function NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArrayList(this: integer, p_nextPackagePropertiesHashMap: integer, p_elementNodeVector: integer): integer
     local l_nextPackagePropertiesHashMap: integer = p_nextPackagePropertiesHashMap
     local l_elementNodeVector: integer = p_elementNodeVector
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) then
@@ -278,12 +278,12 @@ function NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO(this: int
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N75924: boolean = true
+            local jfirst_N77254: boolean = true
             while true do
-                if not jfirst_N75924 then
+                if not jfirst_N77254 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75924 = false
+                jfirst_N77254 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_existingElementNode: integer = jm_get_1__hI(l_elementNodeVector, l_index)
@@ -292,14 +292,14 @@ function NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO(this: int
                 do return l_index end
             end
                 end
-            ::jcl_N75924::
+            ::jcl_N77254::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return (-1) end
     return 0
 end
-function NameSpaceRequestParams__m_addChildren_3__pOOO(this: integer, p_document: integer, p_rootNode: integer, p_nameSpaceRequestParam: integer): integer
+function NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestParam(this: integer, p_document: integer, p_rootNode: integer, p_nameSpaceRequestParam: integer): integer
     local l_document: integer = p_document
     local l_rootNode: integer = p_rootNode
     local l_nameSpaceRequestParam: integer = p_nameSpaceRequestParam
@@ -310,12 +310,12 @@ function NameSpaceRequestParams__m_addChildren_3__pOOO(this: integer, p_document
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 1
-            local jfirst_N76343: boolean = true
+            local jfirst_N77673: boolean = true
             while true do
-                if not jfirst_N76343 then
+                if not jfirst_N77673 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N76343 = false
+                jfirst_N77673 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_nextPackageName: integer = jm_get_1__hI(l_packageVector, l_index)
@@ -375,14 +375,14 @@ function NameSpaceRequestParams__m_addChildren_3__pOOO(this: integer, p_document
                 end
             end
                 end
-            ::jcl_N76343::
+            ::jcl_N77673::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_document end
     return 0
 end
-function NameSpaceRequestParams__m_addNameSpace_3__pSSO(this: integer, p_key: integer, p_value: integer, p_document: integer): integer
+function NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document(this: integer, p_key: integer, p_value: integer, p_document: integer): integer
     local l_key: integer = p_key
     local l_value: integer = p_value
     local l_document: integer = p_document
@@ -398,12 +398,12 @@ function NameSpaceRequestParams__m_addNameSpace_3__pSSO(this: integer, p_key: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N78624: boolean = true
+            local jfirst_N79954: boolean = true
             while true do
-                if not jfirst_N78624 then
+                if not jfirst_N79954 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78624 = false
+                jfirst_N79954 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_packageName: integer = jm_get_1__hI(l_packageVector, l_index)
@@ -416,7 +416,7 @@ function NameSpaceRequestParams__m_addNameSpace_3__pSSO(this: integer, p_key: in
                 do return jm_addChildren_3__hOOO__xDocument_Node_NameSpaceRequestParam(this, l_document, l_rootNode, l_nameSpaceRequestParam) end
             end
                 end
-            ::jcl_N78624::
+            ::jcl_N79954::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -439,19 +439,19 @@ function NameSpaceRequestParams__m_toHashMap_0(this: integer): integer
         end
         do
             local l_i: integer = 0
-            local jfirst_N79483: boolean = true
+            local jfirst_N80813: boolean = true
             while true do
-                if not jfirst_N79483 then
+                if not jfirst_N80813 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N79483 = false
+                jfirst_N80813 = false
                 if not jt(jb(l_i < l_keySize)) then break end
                 do
             local l_key: integer = jr_aget(l_keyArray, l_i)
             if jexc ~= 0 then do break end end
             local l_anyType: integer = jm_get_1__hS(jm_getMap_0(this), l_key)
             if jexc ~= 0 then do break end end
-            local l_className: integer = jr_strOf(jr_classNameOf(l_anyType))
+            local l_className: integer = jr_strOf(Object__m_getClass_0(l_anyType))
             if jexc ~= 0 then do break end end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(NameSpaceRequestParams__uget_logUtil(this), jr_concat(jr_str("Request Param Class: "), l_className), this, jr_str("toHashMap"))
@@ -487,7 +487,7 @@ function NameSpaceRequestParams__m_toHashMap_0(this: integer): integer
                 end
             end
                 end
-            ::jcl_N79483::
+            ::jcl_N80813::
             end
         end
         if jexc ~= 0 then do return 0 end end

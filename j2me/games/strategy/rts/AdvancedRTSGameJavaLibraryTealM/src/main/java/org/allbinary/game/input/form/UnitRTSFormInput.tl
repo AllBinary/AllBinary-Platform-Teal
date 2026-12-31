@@ -60,7 +60,7 @@ function UnitRTSFormInput__new_1(p_groupInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -73,7 +73,7 @@ function UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_itemIndex: integer): integer
+function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_itemIndex: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -115,7 +115,7 @@ function UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p_asso
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitRTSFormInput__m_attemptBuild_5__pOOOOI(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer, p_itemIndex: integer): integer
+function UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer, p_itemIndex: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -146,7 +146,7 @@ function UnitRTSFormInput__m_attemptBuild_5__pOOOOI(this: integer, p_associatedR
             if jexc ~= 0 then do return 0 end end
             jr_aset(UnitRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this), l_itemIndex, CollidableDestroyableDamageableLayer__s_getNullInstance_0())
             if jexc ~= 0 then do return 0 end end
-            jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             jm_removeMoney_1__hI(l_capital, l_cost)
             if jexc ~= 0 then do return 0 end end
@@ -164,7 +164,7 @@ function UnitRTSFormInput__m_attemptBuild_5__pOOOOI(this: integer, p_associatedR
                 if jexc ~= 0 then do return 0 end end
             end
         else
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), UnitRTSFormInput__uget_noMoneyGameNotificationEvent(this))

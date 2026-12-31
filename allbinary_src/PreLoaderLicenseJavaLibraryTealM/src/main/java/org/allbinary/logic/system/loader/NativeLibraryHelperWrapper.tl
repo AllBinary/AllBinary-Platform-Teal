@@ -49,19 +49,19 @@ function NativeLibraryHelperWrapper__m_load_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_classes: integer = jr_newArray(1)
         if jexc ~= 0 then do return 0 end end
-        jr_aset(l_classes, 0, jr_classNameOf(jm_getLibraryName_0(this)))
+        jr_aset(l_classes, 0, Object__m_getClass_0(jm_getLibraryName_0(this)))
         if jexc ~= 0 then do return 0 end end
-        NativeLibraryHelperWrapper__uset_loader(this, NativeLibraryClassLoader__new_1(jm_getClassLoader_0(jr_classNameOf(this))))
+        NativeLibraryHelperWrapper__uset_loader(this, NativeLibraryClassLoader__new_1(jm_getClassLoader_0(Object__m_getClass_0(this))))
         if jexc ~= 0 then do return 0 end end
         local l_myClass: integer = jm_loadClass_1__hS(NativeLibraryHelperWrapper__uget_loader(this), jr_str("dynamic.NativeLibraryHelper"))
         if jexc ~= 0 then do return 0 end end
-        local l_constructor: integer = jm_getConstructor_1__hA(l_myClass, l_classes)
+        local l_constructor: integer = jm_getConstructor_1__hA__xClassA(l_myClass, l_classes)
         if jexc ~= 0 then do return 0 end end
-        NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA(l_constructor, l_params))
+        NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA__xAnyA(l_constructor, l_params))
         if jexc ~= 0 then do return 0 end end
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(NativeLibraryHelperWrapper__uget_anyType(this)), jgetf_LOAD(l_commonStrings), 0)
+        local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(NativeLibraryHelperWrapper__uget_anyType(this)), jgetf_LOAD(l_commonStrings), 0)
         if jexc ~= 0 then do return 0 end end
         jm_invoke_2__hON(l_method, NativeLibraryHelperWrapper__uget_anyType(this), 0)
         if jexc ~= 0 then do return 0 end end

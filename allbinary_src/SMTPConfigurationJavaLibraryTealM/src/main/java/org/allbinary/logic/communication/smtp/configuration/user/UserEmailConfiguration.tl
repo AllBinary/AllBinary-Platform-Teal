@@ -73,7 +73,7 @@ function UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0(th
         do return UserEmailConfiguration__uget_userEmailEventsConfigurationInterface(this) end
     return 0
 end
-function UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO(this: integer, p_userEmailEventsConfigurationInterface: integer): integer
+function UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface(this: integer, p_userEmailEventsConfigurationInterface: integer): integer
     local l_userEmailEventsConfigurationInterface: integer = p_userEmailEventsConfigurationInterface
         UserEmailConfiguration__uset_userEmailEventsConfigurationInterface(this, l_userEmailEventsConfigurationInterface)
     return 0

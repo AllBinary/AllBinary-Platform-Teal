@@ -58,24 +58,24 @@ function MakeCountedPartsSingletonArrayFactory__s_getInstance_0(): integer
         do return MakeCountedPartsSingletonArrayFactory__sget_instance() end
     return 0
 end
-function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: integer, p_partInterfaceArray: integer): integer
+function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(this: integer, p_partInterfaceArray: integer): integer
     local l_partInterfaceArray: integer = p_partInterfaceArray
         MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0())
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69594: boolean = true
+            local jfirst_N69617: boolean = true
             while true do
-                if not jfirst_N69594 then
+                if not jfirst_N69617 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69594 = false
+                jfirst_N69617 = false
                 if not jt(jb(l_index < jr_alen(l_partInterfaceArray))) then break end
                 do
             jm_add_1__hO(MakeCountedPartsSingletonArrayFactory__uget_list(this), jr_aget(l_partInterfaceArray, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69594::
+            ::jcl_N69617::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -86,12 +86,12 @@ function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69846: boolean = true
+            local jfirst_N69869: boolean = true
             while true do
-                if not jfirst_N69846 then
+                if not jfirst_N69869 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69846 = false
+                jfirst_N69869 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_layerInterfaceFactoryInterface = jr_aget(jgetf_objectArray(l_countedBasicArrayList), l_index)
@@ -99,7 +99,7 @@ function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: integer
             jm_add_1__hO__xCountedLayerInterfaceFactoryPart(MakeCountedPartsSingletonArrayFactory__uget_list(this), CountedLayerInterfaceFactoryPart__new_2(0, l_layerInterfaceFactoryInterface))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69846::
+            ::jcl_N69869::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -122,18 +122,18 @@ function MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this: integer
         local l_newSize: integer = jr_alen(l_newPartInterfaceArray)
         do
             local l_index: integer = 0
-            local jfirst_N70449: boolean = true
+            local jfirst_N70472: boolean = true
             while true do
-                if not jfirst_N70449 then
+                if not jfirst_N70472 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70449 = false
+                jfirst_N70472 = false
                 if not jt(jb(l_index < l_newSize)) then break end
                 do
             jr_aset(l_newPartInterfaceArray, l_index, jm_get_1__hI(MakeCountedPartsSingletonArrayFactory__uget_list(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70449::
+            ::jcl_N70472::
             end
         end
         if jexc ~= 0 then do return 0 end end

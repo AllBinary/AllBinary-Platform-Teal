@@ -73,17 +73,17 @@ function BasicHud__new_4(p_location: integer, p_direction: integer, p_bufferZone
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicHud__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function BasicHud__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
-        while true do
+        do
             BasicHud__uset_hudGraphicsPosition(this, jm_getHudGraphicsPositionWH_4__hIIII(this, jm_getLastWidth_0(BasicHud__uget_displayInfo(this)), jm_getLastHeight_0(BasicHud__uget_displayInfo(this)), BasicHud__uget_updateMaxWidth(this), BasicHud__uget_updateMaxHeight(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71472 end
             BasicHud__uset_x(this, jm_getX_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71472 end
             jm_setY_1__hU(this, jm_getY_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71472 end
         end
+        ::jtr_N71472::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -147,13 +147,13 @@ function BasicHud__m_getHudGraphicsPositionWH_4__pIIII(this: integer, p_width: i
         do return HudGraphicsPosition__new_2(jm_getPoint_2__hII(this, l_x, l_y), l_anchor) end
     return 0
 end
-function BasicHud__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function BasicHud__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicHud__m_onDisplayChangeEvent_1__pO(this: integer, p_displayChangeEvent: integer): integer
+function BasicHud__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
         BasicHud__uset_myFontProcessor(this, BasicHud__uget_updateMyFontProcessor(this))
     return 0
@@ -205,7 +205,7 @@ function BasicHud__m_setX_1__pI(this: integer, p_x: integer): integer
         BasicHud__uset_x(this, l_x)
     return 0
 end
-function BasicHud__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function BasicHud__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         BasicHud__uset_basicColor(this, l_basicColor)
     return 0
@@ -223,7 +223,7 @@ function BasicHud__m_getY_0(this: integer): integer
         do return BasicHud__uget_y(this) end
     return 0
 end
-function BasicHud__m_paintSSO_4__pOSSI(this: integer, p_graphics: integer, p_string: integer, p_string2: integer, p_offset: integer): integer
+function BasicHud__m_paintSSO_4__pOSSI__xGraphics_String_String_int(this: integer, p_graphics: integer, p_string: integer, p_string2: integer, p_offset: integer): integer
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
     local l_string2: integer = p_string2
@@ -238,7 +238,7 @@ function BasicHud__m_paintSSO_4__pOSSI(this: integer, p_graphics: integer, p_str
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicHud__m_paintSSOO_5__pOSSII(this: integer, p_graphics: integer, p_string: integer, p_string2: integer, p_offset: integer, p_offset2: integer): integer
+function BasicHud__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int(this: integer, p_graphics: integer, p_string: integer, p_string2: integer, p_offset: integer, p_offset2: integer): integer
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
     local l_string2: integer = p_string2
@@ -254,7 +254,7 @@ function BasicHud__m_paintSSOO_5__pOSSII(this: integer, p_graphics: integer, p_s
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicHud__m_paintDXY_9__pOAIIAIIII(this: integer, p_graphics: integer, p_charArray: integer, p_offset: integer, p_len: integer, p_charArray2: integer, p_offset2: integer, p_len2: integer, p_xOffset: integer, p_xOffset2: integer): integer
+function BasicHud__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int(this: integer, p_graphics: integer, p_charArray: integer, p_offset: integer, p_len: integer, p_charArray2: integer, p_offset2: integer, p_len2: integer, p_xOffset: integer, p_xOffset2: integer): integer
     local l_graphics: integer = p_graphics
     local l_charArray: integer = p_charArray
     local l_offset: integer = p_offset
@@ -270,13 +270,13 @@ function BasicHud__m_paintDXY_9__pOAIIAIIII(this: integer, p_graphics: integer, 
         if jexc ~= 0 then do return 0 end end
         local l_y: integer = jm_getY_0(this)
         if jexc ~= 0 then do return 0 end end
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, ji(BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, ji(BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if jexc ~= 0 then do return 0 end end
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji(BasicHud__uget_x(this) + l_xOffset2), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji(BasicHud__uget_x(this) + l_xOffset2), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicHud__m_paintDX_8__pOAIIAIII(this: integer, p_graphics: integer, p_charArray: integer, p_offset: integer, p_len: integer, p_charArray2: integer, p_offset2: integer, p_len2: integer, p_xOffset: integer): integer
+function BasicHud__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int(this: integer, p_graphics: integer, p_charArray: integer, p_offset: integer, p_len: integer, p_charArray2: integer, p_offset2: integer, p_len2: integer, p_xOffset: integer): integer
     local l_graphics: integer = p_graphics
     local l_charArray: integer = p_charArray
     local l_offset: integer = p_offset
@@ -291,13 +291,13 @@ function BasicHud__m_paintDX_8__pOAIIAIII(this: integer, p_graphics: integer, p_
         if jexc ~= 0 then do return 0 end end
         local l_y: integer = jm_getY_0(this)
         if jexc ~= 0 then do return 0 end end
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if jexc ~= 0 then do return 0 end end
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, l_offset2, l_len2, ji(BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, l_offset2, l_len2, ji(BasicHud__uget_x(this) + l_xOffset), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicHud__m_paintOffsetAndLength_4__pOAII(this: integer, p_graphics: integer, p_charArray: integer, p_offset: integer, p_len: integer): integer
+function BasicHud__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int(this: integer, p_graphics: integer, p_charArray: integer, p_offset: integer, p_len: integer): integer
     local l_graphics: integer = p_graphics
     local l_charArray: integer = p_charArray
     local l_offset: integer = p_offset
@@ -308,11 +308,11 @@ function BasicHud__m_paintOffsetAndLength_4__pOAII(this: integer, p_graphics: in
         if jexc ~= 0 then do return 0 end end
         local l_y: integer = jm_getY_0(this)
         if jexc ~= 0 then do return 0 end end
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, l_offset, l_len, BasicHud__uget_x(this), l_y, jm_getAnchor_0(BasicHud__uget_hudGraphicsPosition(this)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicHud__m_paintString_2__pOS(this: integer, p_graphics: integer, p_string: integer): integer
+function BasicHud__m_paintString_2__pOS__xGraphics_String(this: integer, p_graphics: integer, p_string: integer): integer
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
         jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics)

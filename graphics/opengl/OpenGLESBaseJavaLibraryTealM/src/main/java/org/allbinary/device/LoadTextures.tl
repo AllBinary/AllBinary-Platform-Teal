@@ -37,7 +37,7 @@ function LoadTextures__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LoadTextures__m_load_1__pO(this: integer, p_gl: integer): integer
+function LoadTextures__m_load_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end

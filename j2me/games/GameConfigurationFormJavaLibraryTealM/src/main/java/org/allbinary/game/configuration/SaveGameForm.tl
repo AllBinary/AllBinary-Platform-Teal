@@ -80,7 +80,7 @@ function SaveGameForm__new_4(p_commandListener: integer, p_title: integer, p_bac
     if jexc ~= 0 then return 0 end
     return this
 end
-function SaveGameForm__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function SaveGameForm__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         local l_gameCommandsFactory: integer = GameCommandsFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end

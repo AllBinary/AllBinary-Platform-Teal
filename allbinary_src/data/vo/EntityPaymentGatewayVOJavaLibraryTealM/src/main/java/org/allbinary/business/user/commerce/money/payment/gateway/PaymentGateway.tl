@@ -42,7 +42,7 @@ function PaymentGateway__new_1(p_hashMap: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PaymentGateway__m_getFormData_1__pO(this: integer, p_hashMap: integer): integer
+function PaymentGateway__m_getFormData_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         local l_stringUtil: integer = StringUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end

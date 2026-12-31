@@ -56,7 +56,7 @@ function CloudStreamUtil__s_getInstance_0(): integer
         do return CloudStreamUtil__sget_instance() end
     return 0
 end
-function CloudStreamUtil__m_getFile_1__pO(this: integer, p_file: integer): integer
+function CloudStreamUtil__m_getFile_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         local l_inputStream: integer = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
         if jexc ~= 0 then do return 0 end end
@@ -71,7 +71,7 @@ function CloudStreamUtil__m_getFile_1__pO(this: integer, p_file: integer): integ
         do return l_inputStream end
     return 0
 end
-function CloudStreamUtil__m_getFileAnyWhere_1__pO(this: integer, p_file: integer): integer
+function CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         local l_inputStream: integer = AbFileLocalInputStream__new_1(l_file)
         if jexc ~= 0 then do return 0 end end
@@ -97,7 +97,7 @@ function CloudStreamUtil__m_getFileAnyWhere_1__pO(this: integer, p_file: integer
         do return l_inputStream end
     return 0
 end
-function CloudStreamUtil__m_getFileLocal_1__pO(this: integer, p_file: integer): integer
+function CloudStreamUtil__m_getFileLocal_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         local l_inputStream: integer = AbFileLocalInputStream__new_1(l_file)
         if jexc ~= 0 then do return 0 end end

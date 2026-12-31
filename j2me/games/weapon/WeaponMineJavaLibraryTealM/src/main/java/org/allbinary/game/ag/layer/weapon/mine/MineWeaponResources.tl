@@ -63,7 +63,7 @@ function MineWeaponResources__init_0(this: integer): integer
         local l_SIZE_FIVE: integer = l_SMALL
         local l_SIZE_SIX: integer = l_SMALL
         local l_SIZE: integer = jr_arrayOfT({l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX})
-        BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE)
+        BasicGameResources__m_init_2__hSA__xString_StringA(this, l_ROOT, l_SIZE)
         if jexc ~= 0 then do return 0 end end
     return 0
 end

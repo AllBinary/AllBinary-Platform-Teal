@@ -75,12 +75,12 @@ function NullAnimationFactory__m_getInstance_1__pI(this: integer, p_instanceId: 
         do return NullAnimationFactory__uget_NULL_ANIMATION(this) end
     return 0
 end
-function NullAnimationFactory__m_getInstanceAnimation_1__pO(this: integer, p_animationInterface: integer): integer
+function NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         do return NullAnimationFactory__uget_NULL_ANIMATION(this) end
     return 0
 end
-function NullAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end
@@ -102,7 +102,7 @@ function NullAnimationFactory_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullAnimationFactory_1__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

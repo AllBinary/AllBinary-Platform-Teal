@@ -78,12 +78,12 @@ function EditCssStyleValidation__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function EditCssStyleValidation__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
 end
-function EditCssStyleValidation__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function EditCssStyleValidation__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
@@ -97,12 +97,12 @@ function EditCssStyleValidation__m_toXmlNode_1__pO(this: integer, p_document: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N68596: boolean = true
+            local jfirst_N69724: boolean = true
             while true do
-                if not jfirst_N68596 then
+                if not jfirst_N69724 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N68596 = false
+                jfirst_N69724 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_styleDomNodeInterface: integer = jm_get_1__hI(EditCssStyleValidation__uget_cssStyleElementVector(this), l_i)
@@ -110,7 +110,7 @@ function EditCssStyleValidation__m_toXmlNode_1__pO(this: integer, p_document: in
             jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68596::
+            ::jcl_N69724::
             end
         end
         if jexc ~= 0 then do return 0 end end

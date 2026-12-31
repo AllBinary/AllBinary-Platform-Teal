@@ -45,17 +45,17 @@ function QuoteRequestEntity__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function QuoteRequestEntity__m_insert_1__pO(this: integer, p_values: integer): integer
+function QuoteRequestEntity__m_insert_1__pO__xBasicArrayList(this: integer, p_values: integer): integer
     local l_values: integer = p_values
-        while true do
+        do
             AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73395 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOU(QuoteRequestEntity__uget_logUtil(this), jgetf_SUCCESS(QuoteRequestEntity__uget_commonStrings(this)), this, QuoteRequestEntity__uget_INSERT(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73395 end
             end
-            break
         end
+        ::jtr_N73395::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -93,15 +93,15 @@ end
 function QuoteRequestEntity__m_deleteWhere_2__pSS(this: integer, p_key: integer, p_value: integer): integer
     local l_key: integer = p_key
     local l_value: integer = p_value
-        while true do
+        do
             AbSqlBean__m_deleteWhere_2__hSS(this, l_key, l_value)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74231 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(QuoteRequestEntity__uget_logUtil(this), jgetf_SUCCESS(QuoteRequestEntity__uget_commonStrings(this)), this, jr_str("deleteWhere"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74231 end
             end
-            break
         end
+        ::jtr_N74231::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -173,7 +173,7 @@ function QuoteRequestEntity__m_dropTable_0(this: integer): integer
         do return l_result end
     return 0
 end
-function QuoteRequestEntity__m_update_2__pSO(this: integer, p_userName: integer, p_updatedValues: integer): integer
+function QuoteRequestEntity__m_update_2__pSO__xString_HashMap(this: integer, p_userName: integer, p_updatedValues: integer): integer
     local l_userName: integer = p_userName
     local l_updatedValues: integer = p_updatedValues
         AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this, UserData__sget_USERNAME(), l_userName, l_updatedValues)

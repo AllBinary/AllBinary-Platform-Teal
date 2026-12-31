@@ -81,7 +81,7 @@ function User__new_b_1(p_userHashMap: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function User__m_getFormData_1__pO(this: integer, p_userHashMap: integer): integer
+function User__m_getFormData_1__pO__xHashMap(this: integer, p_userHashMap: integer): integer
     local l_userHashMap: integer = p_userHashMap
         User__uset_userName(this, jm_get_0(UserName__new_1(l_userHashMap)))
         if jexc ~= 0 then do return 0 end end
@@ -148,28 +148,28 @@ function User__m_getFormData_1__pO(this: integer, p_userHashMap: integer): integ
     return 0
 end
 function User__m_isValid_0(this: integer): integer
-        while true do
-            local l_valid: integer = 1
+        do
+            local l_valid: integer = Boolean__sget_TRUE()
             if jt(jnot(jm_booleanValue_0(jm_isValid_1__hS(UserName__s_getInstance_0(), User__uget_userName(this))))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jnot(jm_booleanValue_0(jm_isValid_0(User__uget_password(this))))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79600 end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) or jt(jb(jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str("@")) == (-1))))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
-            do return l_valid end
-            break
+            do local jreturn: integer = l_valid if jexc ~= 0 then goto jtr_N79600 end do return jreturn end end
         end
+        ::jtr_N79600::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -179,36 +179,36 @@ function User__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(User__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(l_commonStrings), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function User__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80479 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80479 end
             jm_append_1__hS(l_stringBuffer, UserName__s_getValidationInfo_1__hS(User__uget_userName(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80479 end
             jm_append_1__hS(l_stringBuffer, jm_getValidationInfo_0(User__uget_password(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80479 end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_firstName(this), 1, UserData__sget_MAXLEN()))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid First Name.<br />"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80479 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_lastName(this), 1, UserData__sget_MAXLEN()))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid Last Name.<br />"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80479 end
             end
             if jt(jb(jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()))) or jt(jb(jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str("@")) == (-1))))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a valid email address.<br />"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80479 end
             end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N80479 end do return jreturn end end
         end
+        ::jtr_N80479::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -301,7 +301,7 @@ function User__m_setFax_1__pS(this: integer, p_value: integer): integer
         User__uset_fax(this, l_value)
     return 0
 end
-function User__m_setRole_1__pO(this: integer, p_role: integer): integer
+function User__m_setRole_1__pO__xUserRole(this: integer, p_role: integer): integer
     local l_role: integer = p_role
         User__uset_role(this, l_role)
     return 0
@@ -546,7 +546,7 @@ function User__m_toPasswordHashMap_0(this: integer): integer
         do return jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this)) end
     return 0
 end
-function User__m_validateSession_1__pO(this: integer, p_weblisketSession: integer): integer
+function User__m_validateSession_1__pO__xWeblisketSessionInterface(this: integer, p_weblisketSession: integer): integer
     local l_weblisketSession: integer = p_weblisketSession
         jm_setAuthenticated_0(l_weblisketSession)
         if jexc ~= 0 then do return 0 end end
@@ -556,12 +556,12 @@ function User__m_validateSession_1__pO(this: integer, p_weblisketSession: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function User__m_updateSession_1__pO(this: integer, p_weblisketSession: integer): integer
+function User__m_updateSession_1__pO__xWeblisketSessionInterface(this: integer, p_weblisketSession: integer): integer
     local l_weblisketSession: integer = p_weblisketSession
     return 0
 end
 function User__m_isSessionValid_0(this: integer): integer
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function User__m_getKey_0(this: integer): integer
@@ -572,7 +572,7 @@ function User__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function User__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function User__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
@@ -581,7 +581,7 @@ function User__m_getUserConfigurationInterface_0(this: integer): integer
         do return User__uget_userConfigurationInterface(this) end
     return 0
 end
-function User__m_setUserConfigurationInterface_1__pO(this: integer, p_userConfigurationInterface: integer): integer
+function User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface(this: integer, p_userConfigurationInterface: integer): integer
     local l_userConfigurationInterface: integer = p_userConfigurationInterface
         User__uset_userConfigurationInterface(this, l_userConfigurationInterface)
     return 0

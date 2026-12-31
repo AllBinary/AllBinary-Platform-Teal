@@ -74,11 +74,11 @@ end
 function MultipassWaypointPathRunnable__m_run_0(this: integer): integer
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             jm_run_0(MultipassWaypointPathRunnable__uget_currentPassRunnable(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72325 end
         end
+        ::jtr_N72325::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -119,30 +119,30 @@ function MultipassWaypointPathRunnable__m_reset_0(this: integer): integer
     return 0
 end
 function MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: integer): integer
-        while true do
+        do
             jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72986 end
             jm_reset2_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72986 end
             local l_geographicMapCellPosition: integer = jm_getCurrentGeographicMapCellPosition_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72986 end
             if jt(jb(l_geographicMapCellPosition == 0)) then
                 jthrow(Exception__new_1(jr_str("Should never be running here")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72986 end
             end
             MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72986 end
             local l_localPathFindingInfo: integer = MultipassWaypointPathRunnable__uget_pathFindingInfo(this)
             MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72986 end
             if jt(jb(MultipassWaypointPathRunnable__uget_list(this) ~= jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)))) then
                 jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72986 end
             else
                 MultipassWaypointPathRunnable__uset_currentPassRunnable(this, MultipassWaypointPathRunnable__uget_SECOND_RUNNABLE(this))
             end
-            break
         end
+        ::jtr_N72986::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -159,18 +159,18 @@ function MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: integer):
     return 0
 end
 function MultipassWaypointPathRunnable__m_processSecondRunnable_0(this: integer): integer
-        while true do
+        do
             local l_geographicMapCellPosition: integer = jm_getCurrentGeographicMapCellPosition_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73695 end
             local l_localPathFindingInfo: integer = MultipassWaypointPathRunnable__uget_pathFindingInfo(this)
             MultipassWaypointPathRunnable__uset_list(this, jm_getPathsList_3__hOOO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition, l_localPathFindingInfo, MultipassWaypointPathRunnable__uget_multipassState(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73695 end
             if jt(jb(MultipassWaypointPathRunnable__uget_list(this) ~= jm_getImmutableInstance_0(MultipassWaypointPathRunnable__uget_basicArrayListUtil(this)))) then
                 jm_run_0(MultipassWaypointPathRunnable__uget_END_RUNNABLE(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73695 end
             end
-            break
         end
+        ::jtr_N73695::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -187,15 +187,15 @@ function MultipassWaypointPathRunnable__m_processSecondRunnable_0(this: integer)
     return 0
 end
 function MultipassWaypointPathRunnable__m_processEndRunnable_0(this: integer): integer
-        while true do
+        do
             local l_waypointBehavior: integer = jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74190 end
             jm_setWaypointPathsList_1__hO(l_waypointBehavior, MultipassWaypointPathRunnable__uget_list(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74190 end
             jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(MultipassWaypointPathRunnable__uget_pathFindingLayer(this)), MultipassWaypointPathRunnable__uget_pathFindingLayer(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N74190 end
         end
+        ::jtr_N74190::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

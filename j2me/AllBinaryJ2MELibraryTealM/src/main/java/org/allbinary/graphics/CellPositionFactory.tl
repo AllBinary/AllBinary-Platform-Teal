@@ -119,10 +119,10 @@ end
 function CellPositionFactory__m_getInstanceColRow_2__pII(this: integer, p_i_column: integer, p_i_row: integer): integer
     local l_i_column: integer = p_i_column
     local l_i_row: integer = p_i_row
-        while true do
-            do return jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row) end
-            break
+        do
+            do local jreturn: integer = jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row) if jexc ~= 0 then goto jtr_N68397 end do return jreturn end end
         end
+        ::jtr_N68397::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

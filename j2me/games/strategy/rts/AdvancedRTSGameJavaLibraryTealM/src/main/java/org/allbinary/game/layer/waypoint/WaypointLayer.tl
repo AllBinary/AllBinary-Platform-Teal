@@ -54,14 +54,14 @@ function WaypointLayer__new_10(p_remoteInfo: integer, p_parentLayer: integer, p_
     if jexc ~= 0 then return 0 end
     return this
 end
-function WaypointLayer__m_construct_1__pO(this: integer, p_rtsPlayerLayerInterface: integer): integer
+function WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: integer, p_rtsPlayerLayerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
         WaypointLayer__uset_percentCompleteP(this, 100)
         jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function WaypointLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         if jt(jm_isVisible_0(this)) then
             AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
@@ -69,13 +69,13 @@ function WaypointLayer__m_paint_1__pO(this: integer, p_graphics: integer): integ
         end
     return 0
 end
-function WaypointLayer__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
-        while true do
+        do
             jm_nextFrame_0(WaypointLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N81085 end
         end
+        ::jtr_N81085::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

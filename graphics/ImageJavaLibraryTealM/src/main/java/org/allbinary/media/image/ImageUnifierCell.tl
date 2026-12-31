@@ -49,7 +49,7 @@ function ImageUnifierCell__m_getWidth_0(this: integer): integer
         do return ImageUnifierCell__uget_width(this) end
     return 0
 end
-function ImageUnifierCell__m_setWidth_1__pO(this: integer, p_width: integer): integer
+function ImageUnifierCell__m_setWidth_1__pO__xInteger(this: integer, p_width: integer): integer
     local l_width: integer = p_width
         ImageUnifierCell__uset_width(this, l_width)
     return 0
@@ -58,7 +58,7 @@ function ImageUnifierCell__m_getHeight_0(this: integer): integer
         do return ImageUnifierCell__uget_height(this) end
     return 0
 end
-function ImageUnifierCell__m_setHeight_1__pO(this: integer, p_height: integer): integer
+function ImageUnifierCell__m_setHeight_1__pO__xInteger(this: integer, p_height: integer): integer
     local l_height: integer = p_height
         ImageUnifierCell__uset_height(this, l_height)
     return 0

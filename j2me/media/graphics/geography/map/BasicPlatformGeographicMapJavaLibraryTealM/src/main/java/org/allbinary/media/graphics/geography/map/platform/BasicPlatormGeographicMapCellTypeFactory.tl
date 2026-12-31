@@ -39,7 +39,7 @@ function BasicPlatormGeographicMapCellTypeFactory__init_2(this: integer, p_tileT
         jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings))
         if jexc ~= 0 then do return 0 end end
         BasicPlatormGeographicMapCellTypeFactory__uset_maxTileId(this, l_maxTileId)
-        GeographicMapCellType__new_2(0, 0)
+        GeographicMapCellTypeFactory__s_getOrCreate_1__hI(0)
         if jexc ~= 0 then do return 0 end end
         local l_BLOCK_CELL_TYPE: integer = BasicPlatormGeographicMapCellType__s_createType_1__hI(1)
         if jexc ~= 0 then do return 0 end end
@@ -73,16 +73,20 @@ function BasicPlatormGeographicMapCellTypeFactory__init_2(this: integer, p_tileT
                 l_LADDER_CELL_TYPE = l_basicPlatormGeographicMapCellType
             end
             end
-            ::jcl_N68516::
+            ::jcl_N68571::
         end
         if jexc ~= 0 then do return 0 end end
         BasicPlatormGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE(this, l_BLOCK_CELL_TYPE)
         BasicPlatormGeographicMapCellTypeFactory__uset_JUMP_THRU_CELL_TYPE(this, l_JUMP_THRU_CELL_TYPE)
         BasicPlatormGeographicMapCellTypeFactory__uset_LADDER_CELL_TYPE(this, l_LADDER_CELL_TYPE)
-        GeographicMapCellType__new_2(ji(BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 1), 0)
-        if jexc ~= 0 then do return 0 end end
-        GeographicMapCellType__new_2(ji(BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 2), 0)
-        if jexc ~= 0 then do return 0 end end
+        if jt(jb(BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) >= 1)) then
+            GeographicMapCellTypeFactory__s_getOrCreate_1__hI(ji(BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 1))
+            if jexc ~= 0 then do return 0 end end
+        end
+        if jt(jb(BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) >= 2)) then
+            GeographicMapCellTypeFactory__s_getOrCreate_1__hI(ji(BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 2))
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function BasicPlatormGeographicMapCellTypeFactory__new_2(p_tileTypeToTileIdsMap: integer, p_maxTileId: integer): integer
@@ -104,7 +108,7 @@ function BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0(this: intege
         do return 0 end
     return 0
 end
-function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(this: integer, p_cellType: integer): integer
+function BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this: integer, p_cellType: integer): integer
     local l_cellType: integer = p_cellType
         if jt(jb(jm_getType_0(l_cellType) == 0)) then
             do return 1 end

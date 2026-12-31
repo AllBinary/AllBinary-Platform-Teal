@@ -113,12 +113,12 @@ function DisplayInfoSingleton__init_0(this: integer): integer
         local l_size: integer = jr_alen(DisplayInfoSingleton__uget_last(this))
         do
             local l_index: integer = 0
-            local jfirst_N73227: boolean = true
+            local jfirst_N79055: boolean = true
             while true do
-                if not jfirst_N73227 then
+                if not jfirst_N79055 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73227 = false
+                jfirst_N79055 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(DisplayInfoSingleton__uget_last(this), l_index, 0)
@@ -128,7 +128,7 @@ function DisplayInfoSingleton__init_0(this: integer): integer
             jr_aset(DisplayInfoSingleton__uget_full(this), l_index, 0)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73227::
+            ::jcl_N79055::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -178,8 +178,8 @@ function DisplayInfoSingleton__m_setLastSize_3__pIIS(this: integer, p_aLastWidth
     return 0
 end
 function DisplayInfoSingleton__m_setLastSizeForce_3__pIIS(this: integer, p_aLastWidth: integer, p_aLastHeight: integer, p_reason: integer): integer
-    local l_aLastWidth: integer = p_aLastWidth
-    local l_aLastHeight: integer = p_aLastHeight
+    local l_aLastWidth: integer = p_aLastWidth p_aLastWidth = 0
+    local l_aLastHeight: integer = p_aLastHeight p_aLastHeight = 0
     local l_reason: integer = p_reason
         local l_stringMaker: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -293,15 +293,15 @@ function DisplayInfoSingleton__m_add_1__pS(this: integer, p_reason: integer): in
     return 0
 end
 function DisplayInfoSingleton__m_process_0(this: integer): integer
-        while true do
+        do
             if jt(jb(jm_size_0(DisplayInfoSingleton__uget_list(this)) > 0)) then
                 jm_processForced_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N83461 end
             end
             jm_clear_0(DisplayInfoSingleton__uget_list(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N83461 end
         end
+        ::jtr_N83461::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -312,19 +312,19 @@ function DisplayInfoSingleton__m_process_0(this: integer): integer
     return 0
 end
 function DisplayInfoSingleton__m_processForced_0(this: integer): integer
-        while true do
+        do
             local l_swtJOGLProcessor: integer = SWTJOGLProcessor__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83669 end
             jm_clear_0(l_swtJOGLProcessor)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83669 end
             jm_fireEvent_1__hO(DisplayChangeEventHandler__s_getInstance_0(), DisplayInfoSingleton__uget_displayChangeEvent(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83669 end
             jm_fireEvent_1__hO(LastDisplayChangeEventHandler__s_getInstance_0(), DisplayInfoSingleton__uget_displayChangeEvent(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83669 end
             jm_onSurfaceChanged_0(l_swtJOGLProcessor)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N83669 end
         end
+        ::jtr_N83669::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

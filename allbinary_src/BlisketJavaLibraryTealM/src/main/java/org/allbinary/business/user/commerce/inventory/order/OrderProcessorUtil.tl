@@ -56,7 +56,7 @@ function OrderProcessorUtil__s_getInstance_0(): integer
         do return OrderProcessorUtil__sget_instance() end
     return 0
 end
-function OrderProcessorUtil__m_process_2__pSO(this: integer, p_userName: integer, p_order: integer): integer
+function OrderProcessorUtil__m_process_2__pSO__xString_Order(this: integer, p_userName: integer, p_order: integer): integer
     local l_userName: integer = p_userName
     local l_order: integer = p_order
         local l_orderItems: integer = OrderItemsEntity__new_0()

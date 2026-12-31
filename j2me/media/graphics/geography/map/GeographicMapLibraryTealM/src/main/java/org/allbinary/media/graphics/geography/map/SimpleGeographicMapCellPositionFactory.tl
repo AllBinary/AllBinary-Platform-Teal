@@ -48,7 +48,7 @@ function SimpleGeographicMapCellPositionFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(this: integer, p_geographicMapInterface: integer, p_i_column: integer, p_i_row: integer, p_columns: integer, p_rows: integer, p_width: integer, p_height: integer): integer
+function SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int(this: integer, p_geographicMapInterface: integer, p_i_column: integer, p_i_row: integer, p_columns: integer, p_rows: integer, p_width: integer, p_height: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_i_column: integer = p_i_column
     local l_i_row: integer = p_i_row

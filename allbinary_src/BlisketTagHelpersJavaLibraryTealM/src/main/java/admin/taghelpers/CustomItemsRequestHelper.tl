@@ -81,33 +81,33 @@ function CustomItemsRequestHelper__m_getHashMap_0(this: integer): integer
     return 0
 end
 function CustomItemsRequestHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_calendar: integer = Calendar__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72413 end
             local l_time: integer = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72413 end
             local l_values: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72413 end
             jm_add_1__hS(l_values, CustomItemsRequestHelper__uget_id(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72413 end
             jm_add_1__hS(l_values, CustomItemsRequestHelper__uget_className(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72413 end
             jm_add_1__hS(l_values, CustomItemsRequestHelper__uget_packageName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72413 end
             jm_add_1__hS(l_values, l_time)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72413 end
             jm_add_1__hS(l_values, l_time)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72413 end
             jm_insert_1__hO__xBasicArrayList(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72413 end
             local l_success: integer = jr_concat(jr_concat(jr_str("Successfully inserted "), CustomItemsRequestHelper__uget_id(this)), jr_str(" into items table"))
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CustomItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72413 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N72413 end do return jreturn end end
         end
+        ::jtr_N72413::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -122,17 +122,17 @@ function CustomItemsRequestHelper__m_insert_0(this: integer): integer
     return 0
 end
 function CustomItemsRequestHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             jm_delete_1__hS(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), CustomItemsRequestHelper__uget_id(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73220 end
             local l_success: integer = jr_str("Successfully deleted")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CustomItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73220 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N73220 end do return jreturn end end
         end
+        ::jtr_N73220::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -147,19 +147,19 @@ function CustomItemsRequestHelper__m_delete_0(this: integer): integer
     return 0
 end
 function CustomItemsRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Update Pricing Successful")
             local l_values: integer = jm_getHashMap_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73653 end
             jm_update_1__hO__xHashMap(jm_getCustomItemsEntityInstance_0(CustomItemsEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73653 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CustomItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CustomItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73653 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N73653 end do return jreturn end end
         end
+        ::jtr_N73653::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -70,7 +70,7 @@ function GenericProfileActionJPanel__m_getGenericProfileAction_0(this: integer):
         do return GenericProfileActionJPanel__uget_genericProfileAction(this) end
     return 0
 end
-function GenericProfileActionJPanel__m_setGenericProfileAction_1__pO(this: integer, p_genericProfileAction: integer): integer
+function GenericProfileActionJPanel__m_setGenericProfileAction_1__pO__xGenericProfileAction(this: integer, p_genericProfileAction: integer): integer
     local l_genericProfileAction: integer = p_genericProfileAction
         GenericProfileActionJPanel__uset_genericProfileAction(this, l_genericProfileAction)
     return 0
@@ -79,7 +79,7 @@ function GenericProfileActionJPanel__m_getGenericProfileActionScriptJPanel_0(thi
         do return GenericProfileActionJPanel__uget_genericProfileActionScriptJPanel(this) end
     return 0
 end
-function GenericProfileActionJPanel__m_setGenericProfileActionScriptJPanel_1__pO(this: integer, p_genericProfileActionScriptJPanel: integer): integer
+function GenericProfileActionJPanel__m_setGenericProfileActionScriptJPanel_1__pO__xGenericProfileActionScriptJPanel(this: integer, p_genericProfileActionScriptJPanel: integer): integer
     local l_genericProfileActionScriptJPanel: integer = p_genericProfileActionScriptJPanel
         GenericProfileActionJPanel__uset_genericProfileActionScriptJPanel(this, l_genericProfileActionScriptJPanel)
     return 0
@@ -139,7 +139,7 @@ function GenericProfileActionJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this), jr_str("New Time Interval Action Condition"), this, jr_str("newTimeIntervalJButtonActionPerformed"))
         if jexc ~= 0 then do return 0 end end
@@ -149,7 +149,7 @@ function GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this), jr_str("New EveryTime Action Condition"), this, jr_str("newEveryTimeJButtonActionPerformed"))
         if jexc ~= 0 then do return 0 end end
@@ -159,7 +159,7 @@ function GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO(thi
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this), jr_str("New Color At Action Condition"), this, jr_str("newColorAtJButtonActionPerformed"))
         if jexc ~= 0 then do return 0 end end
@@ -187,9 +187,9 @@ function GenericProfileActionJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericProfileActionJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericProfileActionJPanel_1__u_newColorAtJButtonActionPerformed_1__hU(this, l_evt)
+                GenericProfileActionJPanel_1__u_newColorAtJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -211,9 +211,9 @@ function GenericProfileActionJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericProfileActionJPanel_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionJPanel_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericProfileActionJPanel_2__u_newTimeIntervalJButtonActionPerformed_1__hU(this, l_evt)
+                GenericProfileActionJPanel_2__u_newTimeIntervalJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -235,9 +235,9 @@ function GenericProfileActionJPanel_3__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericProfileActionJPanel_3__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionJPanel_3__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericProfileActionJPanel_3__u_newAlwaysJButtonActionPerformed_1__hU(this, l_evt)
+                GenericProfileActionJPanel_3__u_newAlwaysJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

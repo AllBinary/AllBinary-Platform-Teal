@@ -47,11 +47,11 @@ function UserEmailEventListenerFactory__s_getInstance_3__pOOO(p_abeClientInforma
         if jexc ~= 0 then do return 0 end end
         local l_classes: integer = jr_newArray(1)
         if jexc ~= 0 then do return 0 end end
-        jr_aset(l_classes, 0, jr_str("UserInterface"))
+        jr_aset(l_classes, 0, jr_classObject(jcid_UserInterface))
         if jexc ~= 0 then do return 0 end end
         jr_aset(l_params, 0, l_userInterface)
         if jexc ~= 0 then do return 0 end end
-        do return jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface), l_classes, l_params) end
+        do return jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface), l_classes, l_params) end
     return 0
 end
 

@@ -83,7 +83,7 @@ function GenericStoreTransformInfoObjectConfig__new_4(p_abeClientInformation: in
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericStoreTransformInfoObjectConfig__m_generate_1__pO(this: integer, p_objectConfigDocument: integer): integer
+function GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(this: integer, p_objectConfigDocument: integer): integer
     local l_objectConfigDocument: integer = p_objectConfigDocument
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
             local l_stringBuffer: integer = StringMaker__new_0()
@@ -109,7 +109,7 @@ function GenericStoreTransformInfoObjectConfig__m_generate_1__pO(this: integer, 
         do return jm_generate_2__hSO__xString_HashMap(this, l_objectConfigDocumentString, l_replaceHashMap) end
     return 0
 end
-function GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS(this: integer, p_transformInfoHttpStoreInterface: integer, p_objectConfigDocumentString: integer): integer
+function GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String(this: integer, p_transformInfoHttpStoreInterface: integer, p_objectConfigDocumentString: integer): integer
     local l_transformInfoHttpStoreInterface: integer = p_transformInfoHttpStoreInterface
     local l_objectConfigDocumentString: integer = p_objectConfigDocumentString
         local l_storeName: integer = jm_getStoreName_0(l_transformInfoHttpStoreInterface)
@@ -127,7 +127,7 @@ function GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS(th
         do return l_hashMap end
     return 0
 end
-function GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(this: integer, p_transformInfoHttpStoreInterface: integer, p_objectConfigDocumentString: integer): integer
+function GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String(this: integer, p_transformInfoHttpStoreInterface: integer, p_objectConfigDocumentString: integer): integer
     local l_transformInfoHttpStoreInterface: integer = p_transformInfoHttpStoreInterface
     local l_objectConfigDocumentString: integer = p_objectConfigDocumentString
         local l_hashMap: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -165,7 +165,7 @@ function GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(this: int
         do return l_hashMap end
     return 0
 end
-function GenericStoreTransformInfoObjectConfig__m_generate_2__pSO(this: integer, p_objectConfigDocumentString: integer, p_hashMap: integer): integer
+function GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap(this: integer, p_objectConfigDocumentString: integer, p_hashMap: integer): integer
     local l_objectConfigDocumentString: integer = p_objectConfigDocumentString
     local l_hashMap: integer = p_hashMap
         local l_replace: integer = Replace__new_1(l_hashMap)

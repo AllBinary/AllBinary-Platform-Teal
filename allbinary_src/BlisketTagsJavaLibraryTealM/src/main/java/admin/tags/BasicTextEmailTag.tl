@@ -52,22 +52,22 @@ function BasicTextEmailTag__m_setBody_1__pS(this: integer, p_value: integer): in
     return 0
 end
 function BasicTextEmailTag__m_send_0(this: integer): integer
-        while true do
+        do
             local l_propertiesHashMap: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70270 end
             jm_put_2__hSS(l_propertiesHashMap, jr_str("Subject"), BasicTextEmailTag__uget_subject(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70270 end
             jm_put_2__hSS(l_propertiesHashMap, jr_str("Body"), BasicTextEmailTag__uget_body(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70270 end
             local l_anyType: integer = jm_getInstance_2__hOU(BasicTextEmailHelperFactory__new_0(), l_propertiesHashMap, BasicTextEmailTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("send"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70270 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("send"), 0)
+            if jexc ~= 0 then goto jtr_N70270 end
             jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jr_str("Email Sent") end
-            break
+            if jexc ~= 0 then goto jtr_N70270 end
+            do local jreturn: integer = jr_str("Email Sent") if jexc ~= 0 then goto jtr_N70270 end do return jreturn end end
         end
+        ::jtr_N70270::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -82,12 +82,12 @@ function BasicTextEmailTag__m_send_0(this: integer): integer
     return 0
 end
 function BasicTextEmailTag__m_doStartTag_0(this: integer): integer
-        while true do
-            jm_print_1(jm_getOut_0(BasicTextEmailTag__uget_pageContext(this)), jr_strOf(jm_send_0(this)))
-            if jexc ~= 0 then do break end end
-            do return BasicTextEmailTag__uget_SKIP_BODY(this) end
-            break
+        do
+            jm_print_1__hO(jm_getOut_0(BasicTextEmailTag__uget_pageContext(this)), jm_send_0(this))
+            if jexc ~= 0 then goto jtr_N70806 end
+            do local jreturn: integer = BasicTextEmailTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N70806 end do return jreturn end end
         end
+        ::jtr_N70806::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

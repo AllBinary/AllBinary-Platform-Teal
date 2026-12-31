@@ -40,7 +40,7 @@ function MultiPlayerGameFeatureFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this: integer, p_anyType: integer): integer
+function MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         local l_gameCommandsFactory: integer = GameCommandsFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end

@@ -53,38 +53,38 @@ function InGameMenuBehavior__s_getInstance_0(): integer
         do return InGameMenuBehavior__sget_instanceC() end
     return 0
 end
-function InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this: integer, p_allBinaryGameCanvas: integer, p_displayChangeEvent: integer): integer
+function InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent(this: integer, p_allBinaryGameCanvas: integer, p_displayChangeEvent: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
     local l_displayChangeEvent: integer = p_displayChangeEvent
         jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InGameMenuBehavior__m_initSpecialPaint_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
         jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InGameMenuBehavior__m_initMenu_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
         jm_initMenu2_0(l_allBinaryGameCanvas)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InGameMenuBehavior__m_updateMenu_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
         jm_initMenu2_0(l_allBinaryGameCanvas)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InGameMenuBehavior__m_popupMenu_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
         jm_popupMenu2_0(l_allBinaryGameCanvas)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InGameMenuBehavior__m_closeMenu_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
         jm_closeMenu2_0(l_allBinaryGameCanvas)
         if jexc ~= 0 then do return 0 end end

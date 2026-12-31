@@ -39,7 +39,7 @@ function PGUtil__s_getInstance_0(): integer
         do return PGUtil__sget_instance() end
     return 0
 end
-function PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI(this: integer, p_x0: integer, p_y0: integer, p_x1: integer, p_y1: integer, p_x2: integer, p_y2: integer, p_x3: integer, p_y3: integer, p_outX: integer, p_outY: integer, p_count: integer, p_maxPoints: integer): integer
+function PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int(this: integer, p_x0: integer, p_y0: integer, p_x1: integer, p_y1: integer, p_x2: integer, p_y2: integer, p_x3: integer, p_y3: integer, p_outX: integer, p_outY: integer, p_count: integer, p_maxPoints: integer): integer
     local l_x0: integer = p_x0
     local l_y0: integer = p_y0
     local l_x1: integer = p_x1

@@ -80,7 +80,7 @@ function TweenedImageAnimation__m_getSize_0(this: integer): integer
         do return TweenedImageAnimation__uget_totalFrames(this) end
     return 0
 end
-function TweenedImageAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function TweenedImageAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -88,7 +88,7 @@ function TweenedImageAnimation__m_getSequence_0(this: integer): integer
         do return PrimitiveIntUtil__s_getArrayInstance_0() end
     return 0
 end
-function TweenedImageAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

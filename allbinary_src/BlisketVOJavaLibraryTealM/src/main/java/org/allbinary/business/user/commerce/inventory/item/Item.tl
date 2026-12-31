@@ -63,7 +63,7 @@ function Item__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Item__m_setData_1__pO(this: integer, p_itemHashMap: integer): integer
+function Item__m_setData_1__pO__xHashMap(this: integer, p_itemHashMap: integer): integer
     local l_itemHashMap: integer = p_itemHashMap
         Item__uset_group(this, jm_get_1__hS(l_itemHashMap, ShippingMethodData__sget_GROUP()))
         if jexc ~= 0 then do return 0 end end
@@ -111,7 +111,7 @@ function Item__m_setShippingCost_1__pS(this: integer, p_value: integer): integer
         Item__uset_shippingCost(this, l_value)
     return 0
 end
-function Item__m_setShippingAddress_1__pO(this: integer, p_value: integer): integer
+function Item__m_setShippingAddress_1__pO__xStreetAddress(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         Item__uset_shippingAddress(this, l_value)
     return 0

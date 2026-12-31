@@ -67,7 +67,7 @@ function CaptionAnimationHelper__m_tick_0(this: integer): integer
         end
     return 0
 end
-function CaptionAnimationHelper__m_update_2__pSO(this: integer, p_message: integer, p_basicColor: integer): integer
+function CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor(this: integer, p_message: integer, p_basicColor: integer): integer
     local l_message: integer = p_message
     local l_basicColor: integer = p_basicColor
         jm_setBasicColorP_1__hO__xBasicColor(CaptionAnimationHelper__uget_textAnimation(this), l_basicColor)
@@ -79,7 +79,7 @@ function CaptionAnimationHelper__m_update_2__pSO(this: integer, p_message: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CaptionAnimationHelper__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

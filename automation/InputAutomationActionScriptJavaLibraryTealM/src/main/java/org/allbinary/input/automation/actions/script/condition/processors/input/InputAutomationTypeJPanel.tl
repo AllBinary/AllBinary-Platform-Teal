@@ -45,7 +45,7 @@ function InputAutomationTypeJPanel__m_getInputAutomationTypeJComboBox_0(this: in
         do return InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this) end
     return 0
 end
-function InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO(this: integer, p_inputAutomationTypeJComboBox: integer): integer
+function InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO__xJComboBox(this: integer, p_inputAutomationTypeJComboBox: integer): integer
     local l_inputAutomationTypeJComboBox: integer = p_inputAutomationTypeJComboBox
         InputAutomationTypeJPanel__uset_inputAutomationTypeJComboBox(this, l_inputAutomationTypeJComboBox)
     return 0

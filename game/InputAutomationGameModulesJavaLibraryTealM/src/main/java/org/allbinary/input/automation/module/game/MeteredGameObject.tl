@@ -44,7 +44,7 @@ function MeteredGameObject__init_4(this: integer, p_bufferedImage: integer, p_mi
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     MeteredGameObject__initFields(this)
-        jm_setRatios_1__hA(this, jr_newArray(jr_alen(l_bufferedImage)))
+        jm_setRatios_1__hA__xDoubleA(this, jr_newArray(jr_alen(l_bufferedImage)))
         if jexc ~= 0 then do return 0 end end
         jm_setMinX_1__hO__xInteger(this, l_minX)
         if jexc ~= 0 then do return 0 end end
@@ -163,7 +163,7 @@ function MeteredGameObject__m_toString_0(this: integer): integer
         do return jm_toString_0(l_stringBuffer) end
     return 0
 end
-function MeteredGameObject__m_setRatios_1__pA(this: integer, p_ratios: integer): integer
+function MeteredGameObject__m_setRatios_1__pA__xDoubleA(this: integer, p_ratios: integer): integer
     local l_ratios: integer = p_ratios
         MeteredGameObject__uset_ratios(this, l_ratios)
     return 0
@@ -172,7 +172,7 @@ function MeteredGameObject__m_getMinX_0(this: integer): integer
         do return MeteredGameObject__uget_minX(this) end
     return 0
 end
-function MeteredGameObject__m_setMinX_1__pO(this: integer, p_minX: integer): integer
+function MeteredGameObject__m_setMinX_1__pO__xInteger(this: integer, p_minX: integer): integer
     local l_minX: integer = p_minX
         MeteredGameObject__uset_minX(this, l_minX)
     return 0
@@ -181,7 +181,7 @@ function MeteredGameObject__m_getMaxX_0(this: integer): integer
         do return MeteredGameObject__uget_maxX(this) end
     return 0
 end
-function MeteredGameObject__m_setMaxX_1__pO(this: integer, p_maxX: integer): integer
+function MeteredGameObject__m_setMaxX_1__pO__xInteger(this: integer, p_maxX: integer): integer
     local l_maxX: integer = p_maxX
         MeteredGameObject__uset_maxX(this, l_maxX)
     return 0
@@ -190,7 +190,7 @@ function MeteredGameObject__m_getY_0(this: integer): integer
         do return MeteredGameObject__uget_y(this) end
     return 0
 end
-function MeteredGameObject__m_setY_1__pO(this: integer, p_y: integer): integer
+function MeteredGameObject__m_setY_1__pO__xInteger(this: integer, p_y: integer): integer
     local l_y: integer = p_y
         MeteredGameObject__uset_y(this, l_y)
     return 0
@@ -199,7 +199,7 @@ function MeteredGameObject__m_getSize_0(this: integer): integer
         do return MeteredGameObject__uget_size(this) end
     return 0
 end
-function MeteredGameObject__m_setSize_1__pO(this: integer, p_size: integer): integer
+function MeteredGameObject__m_setSize_1__pO__xInteger(this: integer, p_size: integer): integer
     local l_size: integer = p_size
         MeteredGameObject__uset_size(this, l_size)
     return 0

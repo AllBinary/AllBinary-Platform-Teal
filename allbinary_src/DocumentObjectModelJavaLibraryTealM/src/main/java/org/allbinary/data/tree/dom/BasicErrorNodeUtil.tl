@@ -42,14 +42,14 @@ function BasicErrorNodeUtil__s_get_2__pOS(p_document: integer, p_errorText: inte
     BasicErrorNodeUtil__clinit()
     local l_document: integer = p_document
     local l_errorText: integer = p_errorText
-        while true do
+        do
             local l_node: integer = jm_createElement_1__hS(l_document, jgetf_NAME(ErrorData__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_TEXT(ErrorData__s_getInstance_0()), l_errorText))
-            if jexc ~= 0 then do break end end
-            do return l_node end
-            break
+            if jexc ~= 0 then goto jtr_N68029 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_TEXT(ErrorData__s_getInstance_0()), l_errorText))
+            if jexc ~= 0 then goto jtr_N68029 end
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N68029 end do return jreturn end end
         end
+        ::jtr_N68029::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

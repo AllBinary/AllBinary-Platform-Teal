@@ -220,14 +220,14 @@ function BasicStoreFront__m_getInventoryControl_0(this: integer): integer
     return 0
 end
 function BasicStoreFront__m_getSubStores_0(this: integer): integer
-        while true do
+        do
             local l_tokenizer: integer = Tokenizer__new_1(jgetf_SEMICOLON(CommonSeps__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73498 end
             local l_subStoreVector: integer = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, BasicStoreFront__uget_subStores(this), BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
-            do return l_subStoreVector end
-            break
+            if jexc ~= 0 then goto jtr_N73498 end
+            do local jreturn: integer = l_subStoreVector if jexc ~= 0 then goto jtr_N73498 end do return jreturn end end
         end
+        ::jtr_N73498::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

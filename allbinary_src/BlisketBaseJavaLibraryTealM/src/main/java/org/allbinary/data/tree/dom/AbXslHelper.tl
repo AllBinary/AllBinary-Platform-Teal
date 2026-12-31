@@ -68,12 +68,12 @@ end
 function AbXslHelper__m_translate_2__pSS(this: integer, p_xsltFilePath: integer, p_xmlFilePath: integer): integer
     local l_xsltFilePath: integer = p_xsltFilePath
     local l_xmlFilePath: integer = p_xmlFilePath
-        while true do
+        do
             local l_outputStream: integer = ByteArrayOutputStream__new_0()
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream))) end
-            break
+            if jexc ~= 0 then goto jtr_N68470 end
+            do local jreturn: integer = jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(XslHelper__s_getInstance_0(), StreamSource__new_1(l_xsltFilePath), StreamSource__new_1(l_xmlFilePath), StreamResult__new_1(l_outputStream))) if jexc ~= 0 then goto jtr_N68470 end do return jreturn end end
         end
+        ::jtr_N68470::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

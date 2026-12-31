@@ -53,25 +53,25 @@ function ProgressMidlet__m_exitProgress_1__pZ(this: integer, p_isProgress: integ
     local l_isProgress: integer = p_isProgress
         local l_processor: integer = jm_getExitInstance_1__hO(MidletExitProcessorFactory__s_getInstance_0(), this)
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_primaryThreadPool: integer = PrimaryThreadPool__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72725 end
             local l_runnable: integer = ExitRunnable__new_3(this, l_processor, l_isProgress)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72725 end
             jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72725 end
         end
+        ::jtr_N72725::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_str("exit"), l_e)
             if jexc ~= 0 then do return 0 end end
-            while true do
+            do
                 jm_process_0(l_processor)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N72940 end
             end
+            ::jtr_N72940::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e2: integer = jexc
                 jexc = 0

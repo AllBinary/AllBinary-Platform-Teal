@@ -53,7 +53,7 @@ function GameInitializedEvent__m_getLevel_0(this: integer): integer
         do return GameInitializedEvent__uget_level(this) end
     return 0
 end
-function GameInitializedEvent__m_setResourceLoadingLevel_1__pO(this: integer, p_resourceLoadingLevel: integer): integer
+function GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel(this: integer, p_resourceLoadingLevel: integer): integer
     local l_resourceLoadingLevel: integer = p_resourceLoadingLevel
         GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel)
         GameInitializedEvent__uset_level(this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this)))

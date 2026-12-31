@@ -65,24 +65,24 @@ function AuthenticationTag__m_setNewPassword_1__pS(this: integer, p_value: integ
         AuthenticationTag__uset_newPassword(this, l_value)
     return 0
 end
-function AuthenticationTag__m_setRoles_1__pO(this: integer, p_values: integer): integer
+function AuthenticationTag__m_setRoles_1__pO__xBasicArrayList(this: integer, p_values: integer): integer
     local l_values: integer = p_values
         AuthenticationTag__uset_roles(this, l_values)
     return 0
 end
 function AuthenticationTag__m_changePassword_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationRequestHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72271 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N72271 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("changePassword"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72271 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N72271 end
+            do local jreturn: integer = jm_booleanValue_0(l_result) if jexc ~= 0 then goto jtr_N72271 end do return jreturn end end
         end
+        ::jtr_N72271::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -101,18 +101,18 @@ function AuthenticationTag__m_changePassword_0(this: integer): integer
     return 0
 end
 function AuthenticationTag__m_newPassword_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationRequestHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72777 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N72777 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("newPassword"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72777 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N72777 end
+            do local jreturn: integer = jm_booleanValue_0(l_result) if jexc ~= 0 then goto jtr_N72777 end do return jreturn end end
         end
+        ::jtr_N72777::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -131,18 +131,18 @@ function AuthenticationTag__m_newPassword_0(this: integer): integer
     return 0
 end
 function AuthenticationTag__m_invalidateSession_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73283 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N73283 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("invalidateSession"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73283 end
             local l_resultInteger: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jm_intValue_0(l_resultInteger) end
-            break
+            if jexc ~= 0 then goto jtr_N73283 end
+            do local jreturn: integer = jm_intValue_0(l_resultInteger) if jexc ~= 0 then goto jtr_N73283 end do return jreturn end end
         end
+        ::jtr_N73283::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -161,18 +161,18 @@ function AuthenticationTag__m_invalidateSession_0(this: integer): integer
     return 0
 end
 function AuthenticationTag__m_isSessionOld_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_helperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73801 end
+            local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N73801 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("isSessionOld"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73801 end
             local l_resultBoolean: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_resultBoolean) end
-            break
+            if jexc ~= 0 then goto jtr_N73801 end
+            do local jreturn: integer = jm_booleanValue_0(l_resultBoolean) if jexc ~= 0 then goto jtr_N73801 end do return jreturn end end
         end
+        ::jtr_N73801::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -191,21 +191,21 @@ function AuthenticationTag__m_isSessionOld_0(this: integer): integer
     return 0
 end
 function AuthenticationTag__m_isRoleValid_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationRequestHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
-            local l_methodParams: integer = jr_arrayOfT({jr_classNameOf(AuthenticationTag__uget_userName(this)), jr_classNameOf(AuthenticationTag__uget_password(this)), jr_classNameOf(AuthenticationTag__uget_roles(this))})
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSA(l_addressHelperClass, jr_str("isRoleValid"), l_methodParams)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74307 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N74307 end
+            local l_methodParams: integer = jr_arrayOfT({Object__m_getClass_0(AuthenticationTag__uget_userName(this)), Object__m_getClass_0(AuthenticationTag__uget_password(this)), Object__m_getClass_0(AuthenticationTag__uget_roles(this))})
+            if jexc ~= 0 then goto jtr_N74307 end
+            local l_method: integer = jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass, jr_str("isRoleValid"), l_methodParams)
+            if jexc ~= 0 then goto jtr_N74307 end
             local l_methodArgs: integer = jr_arrayOfT({AuthenticationTag__uget_userName(this), AuthenticationTag__uget_password(this), AuthenticationTag__uget_roles(this)})
-            local l_resultBoolean: integer = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_resultBoolean) end
-            break
+            local l_resultBoolean: integer = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
+            if jexc ~= 0 then goto jtr_N74307 end
+            do local jreturn: integer = jm_booleanValue_0(l_resultBoolean) if jexc ~= 0 then goto jtr_N74307 end do return jreturn end end
         end
+        ::jtr_N74307::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -224,18 +224,18 @@ function AuthenticationTag__m_isRoleValid_0(this: integer): integer
     return 0
 end
 function AuthenticationTag__m_validRole_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74991 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N74991 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("validRole"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74991 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N74991 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N74991 end do return jreturn end end
         end
+        ::jtr_N74991::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -255,18 +255,18 @@ function AuthenticationTag__m_validRole_0(this: integer): integer
     return 0
 end
 function AuthenticationTag__m_invalidRole_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75528 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N75528 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("invalidRole"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75528 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N75528 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N75528 end do return jreturn end end
         end
+        ::jtr_N75528::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -286,21 +286,21 @@ function AuthenticationTag__m_invalidRole_0(this: integer): integer
     return 0
 end
 function AuthenticationTag__m_isAuthenticationSessionValid_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
-            local l_methodParams: integer = jr_arrayOfT({jr_classNameOf(AuthenticationTag__uget_roles(this))})
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSA(l_addressHelperClass, jr_str("isAuthenticationSessionValid"), l_methodParams)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76065 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N76065 end
+            local l_methodParams: integer = jr_arrayOfT({Object__m_getClass_0(AuthenticationTag__uget_roles(this))})
+            if jexc ~= 0 then goto jtr_N76065 end
+            local l_method: integer = jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass, jr_str("isAuthenticationSessionValid"), l_methodParams)
+            if jexc ~= 0 then goto jtr_N76065 end
             local l_methodArgs: integer = jr_arrayOfT({AuthenticationTag__uget_roles(this)})
-            local l_resultBoolean: integer = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_resultBoolean) end
-            break
+            local l_resultBoolean: integer = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
+            if jexc ~= 0 then goto jtr_N76065 end
+            do local jreturn: integer = jm_booleanValue_0(l_resultBoolean) if jexc ~= 0 then goto jtr_N76065 end do return jreturn end end
         end
+        ::jtr_N76065::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -319,21 +319,21 @@ function AuthenticationTag__m_isAuthenticationSessionValid_0(this: integer): int
     return 0
 end
 function AuthenticationTag__m_processIfNewLogin_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_helperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
-            local l_methodParams: integer = jr_arrayOfT({jr_classNameOf(AuthenticationTag__uget_userName(this)), jr_classNameOf(AuthenticationTag__uget_password(this))})
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSA(l_helperClass, jr_str("processIfNewLogin"), l_methodParams)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76689 end
+            local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N76689 end
+            local l_methodParams: integer = jr_arrayOfT({Object__m_getClass_0(AuthenticationTag__uget_userName(this)), Object__m_getClass_0(AuthenticationTag__uget_password(this))})
+            if jexc ~= 0 then goto jtr_N76689 end
+            local l_method: integer = jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str("processIfNewLogin"), l_methodParams)
+            if jexc ~= 0 then goto jtr_N76689 end
             local l_methodArgs: integer = jr_arrayOfT({AuthenticationTag__uget_userName(this), AuthenticationTag__uget_password(this)})
-            local l_resultBoolean: integer = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_resultBoolean) end
-            break
+            local l_resultBoolean: integer = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
+            if jexc ~= 0 then goto jtr_N76689 end
+            do local jreturn: integer = jm_booleanValue_0(l_resultBoolean) if jexc ~= 0 then goto jtr_N76689 end do return jreturn end end
         end
+        ::jtr_N76689::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -352,18 +352,18 @@ function AuthenticationTag__m_processIfNewLogin_0(this: integer): integer
     return 0
 end
 function AuthenticationTag__m_processInvalidation_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(AuthenticationHelperFactory__new_0(), AuthenticationTag__uget_propertiesHashMap(this), AuthenticationTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77343 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N77343 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("processInvalidation"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77343 end
             local l_resultBoolean: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_resultBoolean) end
-            break
+            if jexc ~= 0 then goto jtr_N77343 end
+            do local jreturn: integer = jm_booleanValue_0(l_resultBoolean) if jexc ~= 0 then goto jtr_N77343 end do return jreturn end end
         end
+        ::jtr_N77343::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -382,149 +382,149 @@ function AuthenticationTag__m_processInvalidation_0(this: integer): integer
     return 0
 end
 function AuthenticationTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             local l_stringUtil: integer = StringUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77849 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                 local l_request: integer = jm_getRequest_0(AuthenticationTag__uget_pageContext(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77849 end
                 local l_stringBuffer: integer = StringMaker__new_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77849 end
                 jm_append_1__hS(l_stringBuffer, jr_str(" Request URI: "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77849 end
                 jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77849 end
                 jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77849 end
             end
             if jt(jb(AuthenticationTag__uget_command(this) ~= 0)) then
                 AuthenticationTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77849 end
                 if jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_NEWPASSWORD()) == 0)) then
                     if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                         jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("New Password"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N77849 end
                     end
                     if jt(jnot(jm_newPassword_0(this))) then
                         jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("New Password Request Failed.<p/>"))
-                        if jexc ~= 0 then do break end end
-                        do return AuthenticationTag__uget_EVAL_BODY_INCLUDE(this) end
+                        if jexc ~= 0 then goto jtr_N77849 end
+                        do local jreturn: integer = AuthenticationTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                     else
                         jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("New Password Was Sent.<p/>"))
-                        if jexc ~= 0 then do break end end
-                        do return AuthenticationTag__uget_SKIP_BODY(this) end
+                        if jexc ~= 0 then goto jtr_N77849 end
+                        do local jreturn: integer = AuthenticationTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                     end
                 elseif jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_CHANGEPASSWORD()) == 0)) then
                     if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                         jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Change Password"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N77849 end
                     end
                     if jt(jnot(jm_changePassword_0(this))) then
                         jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("Password Change Attempt Failed.<p/>"))
-                        if jexc ~= 0 then do break end end
-                        do return AuthenticationTag__uget_EVAL_BODY_INCLUDE(this) end
+                        if jexc ~= 0 then goto jtr_N77849 end
+                        do local jreturn: integer = AuthenticationTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                     else
                         jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("Password Changed Successfully.<p/>"))
-                        if jexc ~= 0 then do break end end
-                        do return AuthenticationTag__uget_SKIP_BODY(this) end
+                        if jexc ~= 0 then goto jtr_N77849 end
+                        do local jreturn: integer = AuthenticationTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                     end
                 elseif jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_command(this), WeblisketSessionData__sget_INVALIDATESESSION()) == 0)) then
                     if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                         jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("INVALIDATESESSION"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N77849 end
                     end
-                    do return jm_invalidateSession_0(this) end
+                    do local jreturn: integer = jm_invalidateSession_0(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                 else
                     if jt(jm_isSessionOld_0(this)) then
                         if jt(jm_processInvalidation_0(this)) then
                             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                                 jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Processing Invalidation"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                                if jexc ~= 0 then do break end end
+                                if jexc ~= 0 then goto jtr_N77849 end
                             end
                             jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("Please login again.<p>"))
-                            if jexc ~= 0 then do break end end
+                            if jexc ~= 0 then goto jtr_N77849 end
                             if jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0)) then
-                                do return TagSupport__sget_SKIP_BODY() end
+                                do local jreturn: integer = TagSupport__sget_SKIP_BODY() if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                             else
-                                do return TagSupport__sget_EVAL_BODY_INCLUDE() end
+                                do local jreturn: integer = TagSupport__sget_EVAL_BODY_INCLUDE() if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                             end
                         else
                             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                                 jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Preparing session for invalidation"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                                if jexc ~= 0 then do break end end
+                                if jexc ~= 0 then goto jtr_N77849 end
                             end
                             if jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0)) then
-                                do return TagSupport__sget_SKIP_BODY() end
+                                do local jreturn: integer = TagSupport__sget_SKIP_BODY() if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                             else
-                                do return TagSupport__sget_EVAL_BODY_INCLUDE() end
+                                do local jreturn: integer = TagSupport__sget_EVAL_BODY_INCLUDE() if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                             end
                         end
                     end
                     if jt(jb(jt(jb(jt(jb(jt((jb(jt(jb(AuthenticationTag__uget_userName(this) == 0)) or jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))))) and jt((jb(jt(jb(AuthenticationTag__uget_password(this) == 0)) or jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) == 0))))))) and jt(jb(AuthenticationTag__uget_roles(this) ~= 0)))) and jt(jm_isAuthenticationSessionValid_0(this)))) then
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                             jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Authenticated session is valid"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                            if jexc ~= 0 then do break end end
+                            if jexc ~= 0 then goto jtr_N77849 end
                         end
                         if jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0)) then
-                            do return TagSupport__sget_EVAL_BODY_INCLUDE() end
+                            do local jreturn: integer = TagSupport__sget_EVAL_BODY_INCLUDE() if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                         else
-                            do return TagSupport__sget_SKIP_BODY() end
+                            do local jreturn: integer = TagSupport__sget_SKIP_BODY() if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                         end
                     end
                     if jt(jb(jt(jb(jt(jb(AuthenticationTag__uget_userName(this) ~= 0)) and jt(jb(AuthenticationTag__uget_password(this) ~= 0)))) and jt(jm_processIfNewLogin_0(this)))) then
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                             jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Processing new login."), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                            if jexc ~= 0 then do break end end
+                            if jexc ~= 0 then goto jtr_N77849 end
                         end
                         if jt(jm_isRoleValid_0(this)) then
                             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                                 jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Role is valid - Processing new login"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                                if jexc ~= 0 then do break end end
+                                if jexc ~= 0 then goto jtr_N77849 end
                             end
-                            jm_print_1(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_strOf(AuthenticationTag__u_validRole_0(this)))
-                            if jexc ~= 0 then do break end end
+                            jm_print_1__hO__xString(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), AuthenticationTag__u_validRole_0(this))
+                            if jexc ~= 0 then goto jtr_N77849 end
                             if jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0)) then
-                                do return AuthenticationTag__uget_EVAL_BODY_INCLUDE(this) end
+                                do local jreturn: integer = AuthenticationTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                             else
-                                do return AuthenticationTag__uget_SKIP_BODY(this) end
+                                do local jreturn: integer = AuthenticationTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                             end
                         else
                             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                                 jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Role is not valid - Processing new login"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                                if jexc ~= 0 then do break end end
+                                if jexc ~= 0 then goto jtr_N77849 end
                             end
-                            jm_print_1(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_strOf(AuthenticationTag__u_invalidRole_0(this)))
-                            if jexc ~= 0 then do break end end
+                            jm_print_1__hO__xString(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), AuthenticationTag__u_invalidRole_0(this))
+                            if jexc ~= 0 then goto jtr_N77849 end
                             if jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0)) then
-                                do return AuthenticationTag__uget_SKIP_BODY(this) end
+                                do local jreturn: integer = AuthenticationTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                             else
-                                do return AuthenticationTag__uget_EVAL_BODY_INCLUDE(this) end
+                                do local jreturn: integer = AuthenticationTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                             end
                         end
                     else
                         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                             jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jr_str("Invalid Login"), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                            if jexc ~= 0 then do break end end
+                            if jexc ~= 0 then goto jtr_N77849 end
                         end
                         if jt(jb(jt(jb(jt(jb(jt(jb(AuthenticationTag__uget_userName(this) ~= 0)) and jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_userName(this), jgetf_EMPTY_STRING(l_stringUtil)) ~= 0)))) and jt(jb(AuthenticationTag__uget_password(this) ~= 0)))) and jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_password(this), jgetf_EMPTY_STRING(l_stringUtil)) ~= 0)))) then
                             jm_print_1__hS(jm_getOut_0(AuthenticationTag__uget_pageContext(this)), jr_str("Sorry your username and/or password is invalid.<p/>"))
-                            if jexc ~= 0 then do break end end
+                            if jexc ~= 0 then goto jtr_N77849 end
                         end
                     end
                     if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                         jm_putF_3__hSOS(AuthenticationTag__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Major authentication error - userName: ")), AuthenticationTag__uget_userName(this)), jr_str(" Password: ")), AuthenticationTag__uget_password(this)), jr_str(" Command: ")), AuthenticationTag__uget_command(this))), this, jgetf_DO_START_TAG(AuthenticationTag__uget_tagStrings(this)))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N77849 end
                     end
                     if jt(jb(jm_compareTo_1__hS(AuthenticationTag__uget_command(this), GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED()) == 0)) then
-                        do return TagSupport__sget_SKIP_BODY() end
+                        do local jreturn: integer = TagSupport__sget_SKIP_BODY() if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                     else
-                        do return TagSupport__sget_EVAL_BODY_INCLUDE() end
+                        do local jreturn: integer = TagSupport__sget_EVAL_BODY_INCLUDE() if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
                     end
                 end
             end
-            do return AuthenticationTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = AuthenticationTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N77849 end do return jreturn end end
         end
+        ::jtr_N77849::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

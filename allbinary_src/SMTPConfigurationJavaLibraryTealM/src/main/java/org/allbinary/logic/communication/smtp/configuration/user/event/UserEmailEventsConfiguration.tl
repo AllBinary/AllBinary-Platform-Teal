@@ -74,7 +74,7 @@ function UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0(this: in
         do return UserEmailEventsConfiguration__uget_emailEventHashMap(this) end
     return 0
 end
-function UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO(this: integer, p_userEmailEventConfigurationInterface: integer): integer
+function UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface(this: integer, p_userEmailEventConfigurationInterface: integer): integer
     local l_userEmailEventConfigurationInterface: integer = p_userEmailEventConfigurationInterface
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
             jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jr_concat(jr_str("Adding: "), jm_log_0(l_userEmailEventConfigurationInterface)), this, jr_str("addUserEmailEventConfiguration"))
@@ -84,7 +84,7 @@ function UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO(th
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UserEmailEventsConfiguration__m_getEventListener_3__pOOO(this: integer, p_abeClientInformation: integer, p_userEmailEventNameData: integer, p_userInterface: integer): integer
+function UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(this: integer, p_abeClientInformation: integer, p_userEmailEventNameData: integer, p_userInterface: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_userEmailEventNameData: integer = p_userEmailEventNameData
     local l_userInterface: integer = p_userInterface

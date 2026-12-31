@@ -58,7 +58,7 @@ function CellPositionsUtil__s_getInstance_0(): integer
         do return CellPositionsUtil__sget_instance() end
     return 0
 end
-function CellPositionsUtil__m_getAll_5__pOOIIO(this: integer, p_geographicMapInterface: integer, p_topRightGeographicMapCellPosition: integer, p_columns: integer, p_rows: integer, p_reusableList: integer): integer
+function CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(this: integer, p_geographicMapInterface: integer, p_topRightGeographicMapCellPosition: integer, p_columns: integer, p_rows: integer, p_reusableList: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_topRightGeographicMapCellPosition: integer = p_topRightGeographicMapCellPosition
     local l_columns: integer = p_columns
@@ -77,22 +77,22 @@ function CellPositionsUtil__m_getAll_5__pOOIIO(this: integer, p_geographicMapInt
         end
         do
             local l_rowIndex: integer = 0
-            local jfirst_N69417: boolean = true
+            local jfirst_N69429: boolean = true
             while true do
-                if not jfirst_N69417 then
+                if not jfirst_N69429 then
                     l_rowIndex = ji(l_rowIndex + 1)
                 end
-                jfirst_N69417 = false
+                jfirst_N69429 = false
                 if not jt(jb(l_rowIndex < l_rows)) then break end
                 do
             do
                 local l_columnIndex: integer = 0
-                local jfirst_N69425: boolean = true
+                local jfirst_N69437: boolean = true
                 while true do
-                    if not jfirst_N69425 then
+                    if not jfirst_N69437 then
                         l_columnIndex = ji(l_columnIndex + 1)
                     end
-                    jfirst_N69425 = false
+                    jfirst_N69437 = false
                     if not jt(jb(l_columnIndex < l_columns)) then break end
                     do
                 local l_geographicMapCellPosition: integer = jm_getAt_2__hII(l_geographicMapCellPositionFactory, ji(jm_getColumn_0(l_topRightGeographicMapCellPosition) + l_columnIndex), ji(jm_getRow_0(l_topRightGeographicMapCellPosition) + l_rowIndex))
@@ -100,19 +100,19 @@ function CellPositionsUtil__m_getAll_5__pOOIIO(this: integer, p_geographicMapInt
                 jm_add_1__hO__xGeographicMapCellPosition(l_reusableList, l_geographicMapCellPosition)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N69425::
+                ::jcl_N69437::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69417::
+            ::jcl_N69429::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_reusableList end
     return 0
 end
-function CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: integer, p_geographicMapInterface: integer, p_occupyList: integer, p_reusableList: integer): integer
+function CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList(this: integer, p_geographicMapInterface: integer, p_occupyList: integer, p_reusableList: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_occupyList: integer = p_occupyList
     local l_reusableList: integer = p_reusableList
@@ -120,12 +120,12 @@ function CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: integer, p_geograp
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jm_size_0(l_occupyList) - 1)
-            local jfirst_N69957: boolean = true
+            local jfirst_N69969: boolean = true
             while true do
-                if not jfirst_N69957 then
+                if not jfirst_N69969 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69957 = false
+                jfirst_N69969 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_layerGeographicMapCellPosition: integer = jm_get_1__hI(l_occupyList, l_index)
@@ -134,12 +134,12 @@ function CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: integer, p_geograp
             if jexc ~= 0 then do break end end
             do
                 local l_index2: integer = ji(jm_size_0(l_surroundingGeographicMapCellPositionList) - 1)
-                local jfirst_N70113: boolean = true
+                local jfirst_N70125: boolean = true
                 while true do
-                    if not jfirst_N70113 then
+                    if not jfirst_N70125 then
                         l_index2 = ji(l_index2 - 1)
                     end
-                    jfirst_N70113 = false
+                    jfirst_N70125 = false
                     if not jt(jb(l_index2 >= 0)) then break end
                     do
                 local l_geographicMapCellPosition: integer = jm_get_1__hI(l_surroundingGeographicMapCellPositionList, l_index2)
@@ -149,19 +149,19 @@ function CellPositionsUtil__m_getAllSurrounding_3__pOOO(this: integer, p_geograp
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70113::
+                ::jcl_N70125::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69957::
+            ::jcl_N69969::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_reusableList end
     return 0
 end
-function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this: integer, p_geographicMapInterface: integer, p_layerGeographicMapCellPosition: integer, p_reusableSurroundingList: integer): integer
+function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList(this: integer, p_geographicMapInterface: integer, p_layerGeographicMapCellPosition: integer, p_reusableSurroundingList: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_layerGeographicMapCellPosition: integer = p_layerGeographicMapCellPosition
     local l_reusableSurroundingList: integer = p_reusableSurroundingList
@@ -175,12 +175,12 @@ function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this: integer, p_geogr
         local l_column: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N70967: boolean = true
+            local jfirst_N70979: boolean = true
             while true do
-                if not jfirst_N70967 then
+                if not jfirst_N70979 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70967 = false
+                jfirst_N70979 = false
                 if not jt(jb(l_index < 8)) then break end
                 do
             l_column = ji(jm_getColumn_0(l_layerGeographicMapCellPosition) + jr_aget(jr_aget(CellPositionsUtil__uget_surroundArray(this), l_index), 0))
@@ -194,7 +194,7 @@ function CellPositionsUtil__m_getAllSurroundingAt_3__pOOO(this: integer, p_geogr
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N70967::
+            ::jcl_N70979::
             end
         end
         if jexc ~= 0 then do return 0 end end

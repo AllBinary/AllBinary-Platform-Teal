@@ -43,14 +43,14 @@ function PreviewGeneratorStoreFrontContextView__new_1(p_transformInfoInterface: 
     return this
 end
 function PreviewGeneratorStoreFrontContextView__m_view_0(this: integer): integer
-        while true do
+        do
             local l_httpTransformInfoInterface: integer = jm_getTransformInfoInterface_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69908 end
             jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()), jr_concat(jgetf_SPACE(CommonSeps__s_getInstance_0()), jgetf_PREVIEW(TransformInfosData__s_getInstance_0())))
-            if jexc ~= 0 then do break end end
-            do return jm_view_1__hS(this, jgetf_PREVIEW(TransformInfosData__s_getInstance_0())) end
-            break
+            if jexc ~= 0 then goto jtr_N69908 end
+            do local jreturn: integer = jm_view_1__hS(this, jgetf_PREVIEW(TransformInfosData__s_getInstance_0())) if jexc ~= 0 then goto jtr_N69908 end do return jreturn end end
         end
+        ::jtr_N69908::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

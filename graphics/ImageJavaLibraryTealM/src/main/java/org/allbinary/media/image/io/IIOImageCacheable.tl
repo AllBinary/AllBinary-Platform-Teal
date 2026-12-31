@@ -45,7 +45,7 @@ function IIOImageCacheable__m_getKey_0(this: integer): integer
         do return IIOImageCacheable__uget_key(this) end
     return 0
 end
-function IIOImageCacheable__m_setBufferedImage_1__pO(this: integer, p_bufferedImage: integer): integer
+function IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage(this: integer, p_bufferedImage: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
         jm_setIioImage_1__hO__xIIOImage(this, IIOImage__new_3(l_bufferedImage, 0, 0))
         if jexc ~= 0 then do return 0 end end
@@ -55,7 +55,7 @@ function IIOImageCacheable__m_getIioImage_0(this: integer): integer
         do return IIOImageCacheable__uget_iioImage(this) end
     return 0
 end
-function IIOImageCacheable__m_setIioImage_1__pO(this: integer, p_iioImage: integer): integer
+function IIOImageCacheable__m_setIioImage_1__pO__xIIOImage(this: integer, p_iioImage: integer): integer
     local l_iioImage: integer = p_iioImage
         IIOImageCacheable__uset_iioImage(this, l_iioImage)
     return 0
@@ -63,7 +63,7 @@ end
 function IIOImageCacheable__m_toString_0(this: integer): integer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(this)))
+        jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(this)))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" Reusable IIOImage"))
         if jexc ~= 0 then do return 0 end end

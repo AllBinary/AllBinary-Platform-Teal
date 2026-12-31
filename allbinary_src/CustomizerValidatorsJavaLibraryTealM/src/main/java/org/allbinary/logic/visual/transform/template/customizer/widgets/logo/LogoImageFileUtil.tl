@@ -45,7 +45,7 @@ function LogoImageFileUtil__new_2(p_imageAbPath: integer, p_imageFile: integer):
     if jexc ~= 0 then return 0 end
     return this
 end
-function LogoImageFileUtil__m_saveFiles_1__pO(this: integer, p_fileItem: integer): integer
+function LogoImageFileUtil__m_saveFiles_1__pO__xFileItem(this: integer, p_fileItem: integer): integer
     local l_fileItem: integer = p_fileItem
         if jt(jb(LogoImageFileUtil__uget_fileName(this) == 0)) then
             jthrow(Exception__new_1(jr_str("Image File Name Was Null")))

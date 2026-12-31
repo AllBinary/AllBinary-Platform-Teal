@@ -38,7 +38,7 @@ function AllCommandsVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllCommandsVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function AllCommandsVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         do return jgetf_TRUE(BooleanFactory__s_getInstance_0()) end
     return 0

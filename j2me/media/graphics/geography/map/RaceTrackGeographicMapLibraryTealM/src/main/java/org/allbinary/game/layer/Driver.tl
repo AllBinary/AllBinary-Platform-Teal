@@ -66,7 +66,7 @@ function Driver__m_getTurnSpeed_0(this: integer): integer
         do return Driver__uget_turnSpeed(this) end
     return 0
 end
-function Driver__m_setTurnSpeed_1__pO(this: integer, p_turnSpeed: integer): integer
+function Driver__m_setTurnSpeed_1__pO__xInteger(this: integer, p_turnSpeed: integer): integer
     local l_turnSpeed: integer = p_turnSpeed
         Driver__uset_turnSpeed(this, l_turnSpeed)
     return 0
@@ -75,7 +75,7 @@ function Driver__m_getTrackPathSelectionSkill_0(this: integer): integer
         do return Driver__uget_trackPathSelectionSkill(this) end
     return 0
 end
-function Driver__m_setTrackPathSelectionSkill_1__pO(this: integer, p_trackPathSelectionSkill: integer): integer
+function Driver__m_setTrackPathSelectionSkill_1__pO__xInteger(this: integer, p_trackPathSelectionSkill: integer): integer
     local l_trackPathSelectionSkill: integer = p_trackPathSelectionSkill
         Driver__uset_trackPathSelectionSkill(this, l_trackPathSelectionSkill)
     return 0
@@ -84,7 +84,7 @@ function Driver__m_getAggression_0(this: integer): integer
         do return Driver__uget_aggression(this) end
     return 0
 end
-function Driver__m_setAggression_1__pO(this: integer, p_aggression: integer): integer
+function Driver__m_setAggression_1__pO__xAggression(this: integer, p_aggression: integer): integer
     local l_aggression: integer = p_aggression
         Driver__uset_aggression(this, l_aggression)
     return 0

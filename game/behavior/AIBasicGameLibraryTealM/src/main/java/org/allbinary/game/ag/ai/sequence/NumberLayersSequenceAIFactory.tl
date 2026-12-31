@@ -37,7 +37,7 @@ function NumberLayersSequenceAIFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(this: integer, p_numberOfEnemiesLeft: integer, p_artificialIntelligenceInterface: integer, p_ownerLayerInterface: integer, p_gameInput: integer): integer
+function NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this: integer, p_numberOfEnemiesLeft: integer, p_artificialIntelligenceInterface: integer, p_ownerLayerInterface: integer, p_gameInput: integer): integer
     local l_numberOfEnemiesLeft: integer = p_numberOfEnemiesLeft
     local l_artificialIntelligenceInterface: integer = p_artificialIntelligenceInterface
     local l_ownerLayerInterface: integer = p_ownerLayerInterface

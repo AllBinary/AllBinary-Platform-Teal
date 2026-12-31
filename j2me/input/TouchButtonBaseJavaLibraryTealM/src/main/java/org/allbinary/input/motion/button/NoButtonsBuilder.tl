@@ -41,14 +41,14 @@ function NoButtonsBuilder__new_0(): integer
     return this
 end
 function NoButtonsBuilder__m_getList_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(NoButtonsBuilder__uget_logUtil(this), jgetf_START(NoButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoButtonsBuilder__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67831 end
             local l_list: integer = jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            do return l_list end
-            break
+            if jexc ~= 0 then goto jtr_N67831 end
+            do local jreturn: integer = l_list if jexc ~= 0 then goto jtr_N67831 end do return jreturn end end
         end
+        ::jtr_N67831::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

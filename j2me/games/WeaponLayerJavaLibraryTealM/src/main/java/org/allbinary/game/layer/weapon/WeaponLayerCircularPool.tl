@@ -38,7 +38,7 @@ function WeaponLayerCircularPool__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this: integer, p_sourceLayerInterface: integer, p_x: integer, p_y: integer, p_z: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreable: integer): integer
+function WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(this: integer, p_sourceLayerInterface: integer, p_x: integer, p_y: integer, p_z: integer, p_angle: integer, p_otherAngle: integer, p_weaponProperties: integer, p_scoreable: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
     local l_x: integer = p_x
     local l_y: integer = p_y

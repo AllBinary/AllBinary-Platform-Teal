@@ -57,7 +57,7 @@ function BasicHighScoresFactory__new_2(p_abeClientInformation: integer, p_softwa
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicHighScoresFactory__m_fetchHighScores_2__pOO(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer): integer
+function BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer): integer
     local l_gameInfo: integer = p_gameInfo
     local l_highScoresResultsListener: integer = p_highScoresResultsListener
         jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_str("Getting Remote/Local HighScores"), this, BasicHighScoresFactory__uget_FETCH(this))
@@ -66,7 +66,7 @@ function BasicHighScoresFactory__m_fetchHighScores_2__pOO(this: integer, p_gameI
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer, p_preload: integer): integer
+function BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer, p_preload: integer): integer
     local l_gameInfo: integer = p_gameInfo
     local l_highScoresResultsListener: integer = p_highScoresResultsListener
     local l_preload: integer = p_preload
@@ -111,33 +111,33 @@ end
 function BasicHighScoresFactory_1__m_run_0(this: integer): integer
                 local l_logUtil: integer = LogUtil__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     jm_putF_3__hSOS(l_logUtil, jgetf_START(BasicHighScoresFactory_1__uget_commonStrings(this)), this, BasicHighScoresFactory_1__uget_FETCH(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70891 end
                     jr_aset(BasicHighScoresFactory_1__uget_highScoresArray(this), 0, RecordStoreHighScores__s_getInstance_6__hOOSSSO__xAbeClientInformationInterface_GameInfo_String_String_String_ScoreComparator(BasicHighScoresFactory_1__uget_abeClientInformation(this), BasicHighScoresFactory_1__uget_c_gameInfo(this), BasicHighScoresFactory_1__uget_TOP(this), BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory_1__uget_SCORES(this), ScoreComparator__new_1(1)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70891 end
                     local l_gameType: integer = jm_getGameType_0(BasicHighScoresFactory_1__uget_c_gameInfo(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70891 end
                     local l_gameTypeFactory: integer = GameTypeFactory__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70891 end
                     local l_gameInfo2: integer = BasicHighScoresFactory_1__uget_c_gameInfo(this)
                     if jt(jb(jt(jb(l_gameType == jgetf_SINGLE_PLAYER(l_gameTypeFactory))) or jt(jb(l_gameType == jgetf_BOT(l_gameTypeFactory))))) then
                         l_gameInfo2 = jgetf_SINGLE_PLAYER_SERVER(BasicHighScoresGameInfoFactory__s_getInstance_0())
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N70891 end
                     elseif jt(jb(l_gameType == jgetf_MULTI_PLAYER(l_gameTypeFactory))) then
                         l_gameInfo2 = jgetf_MULTI_PLAYER_SERVER(BasicHighScoresGameInfoFactory__s_getInstance_0())
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N70891 end
                     end
                     jr_aset(BasicHighScoresFactory_1__uget_highScoresArray(this), 1, RemoteHighScores__s_getInstancePreload_7__hOOOSSUZ(BasicHighScoresFactory_1__uget_abeClientInformation(this), BasicHighScoresFactory_1__uget_softwareInformation(this), l_gameInfo2, BasicHighScoresFactory_1__uget_WORLD_TOP_SCORES(this), BasicHighScoresFactory_1__uget_SCORES(this), jgetf_FALSE(BooleanFactory__s_getInstance_0()), BasicHighScoresFactory_1__uget_c_preload(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70891 end
                     jm_putF_3__hSOS(l_logUtil, jgetf_END(BasicHighScoresFactory_1__uget_commonStrings(this)), this, BasicHighScoresFactory_1__uget_FETCH(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70891 end
                     jsetf_highScoresArray(LastFetchHighScoresFactory__s_getInstance_0(), BasicHighScoresFactory_1__uget_highScoresArray(this))
-                    if jexc ~= 0 then do break end end
-                    jm_setHighScoresArray_1__hA(BasicHighScoresFactory_1__uget_c_highScoresResultsListener(this), BasicHighScoresFactory_1__uget_highScoresArray(this))
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N70891 end
+                    jm_setHighScoresArray_1__hA__xHighScoresA(BasicHighScoresFactory_1__uget_c_highScoresResultsListener(this), BasicHighScoresFactory_1__uget_highScoresArray(this))
+                    if jexc ~= 0 then goto jtr_N70891 end
                 end
+                ::jtr_N70891::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0

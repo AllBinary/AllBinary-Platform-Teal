@@ -39,7 +39,7 @@ function ScreenRelationalUtil__s_getInstance_0(): integer
         do return ScreenRelationalUtil__sget_instance() end
     return 0
 end
-function ScreenRelationalUtil__m_getScaleImage_1__pO(this: integer, p_image: integer): integer
+function ScreenRelationalUtil__m_getScaleImage_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         do return jm_getScaleWH_2__hII(this, jm_getWidth_0(l_image), jm_getHeight_0(l_image)) end
     return 0

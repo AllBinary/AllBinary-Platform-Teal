@@ -40,7 +40,7 @@ function TouchButtonsListBuilder__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TouchButtonsListBuilder__m_addList_1__pO(this: integer, p_list: integer): integer
+function TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_size: integer = jm_size_0(TouchButtonsListBuilder__uget_baseTouchInputList(this))
         if jexc ~= 0 then do return 0 end end
@@ -66,7 +66,7 @@ function TouchButtonsListBuilder__m_addList_1__pO(this: integer, p_list: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TouchButtonsListBuilder__m_add_1__pO(this: integer, p_baseTouchInput: integer): integer
+function TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput(this: integer, p_baseTouchInput: integer): integer
     local l_baseTouchInput: integer = p_baseTouchInput
         jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)
         if jexc ~= 0 then do return 0 end end

@@ -56,15 +56,15 @@ function PlayerQueue__new_1(p_max: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PlayerQueue__m_add_1__pO(this: integer, p_sound: integer): integer
+function PlayerQueue__m_add_1__pO__xSound(this: integer, p_sound: integer): integer
     local l_sound: integer = p_sound
-        while true do
+        do
             if jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))) then
                 jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N67772 end
             end
-            break
         end
+        ::jtr_N67772::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -77,28 +77,28 @@ end
 function PlayerQueue__m_process_0(this: integer): integer
         local l_sound: integer = NoSound__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_played: integer = 0
             if jt(jb(jm_size_0(PlayerQueue__uget_list(this)) > 0)) then
                 l_sound = jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68050 end
                 if jt(jb(l_sound ~= 0)) then
                     jm_start_0(jm_getPlayerP_0(l_sound))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N68050 end
                 end
                 while jt(jb(jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this))) do
                     do
                     jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0)
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N68234::
+                    ::jcl_N68239::
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68050 end
                 l_played = 1
             end
-            do return l_played end
-            break
+            do local jreturn: integer = l_played if jexc ~= 0 then goto jtr_N68050 end do return jreturn end end
         end
+        ::jtr_N68050::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

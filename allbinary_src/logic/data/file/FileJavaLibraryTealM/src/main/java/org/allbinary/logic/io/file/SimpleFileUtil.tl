@@ -81,14 +81,14 @@ function SimpleFileUtil__s_nullReader_0(): integer
         do return NullReader__sget_NULL_READER() end
     return 0
 end
-function SimpleFileUtil__m_loadFileAsList_3__pOIA(this: integer, p_inputStream: integer, p_max: integer, p_byteArray1: integer): integer
+function SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA(this: integer, p_inputStream: integer, p_max: integer, p_byteArray1: integer): integer
     local l_inputStream: integer = p_inputStream
     local l_max: integer = p_max
     local l_byteArray1: integer = p_byteArray1
-        do return jm_loadFileAsListReturnLine_4__hOIAI(this, l_inputStream, l_max, l_byteArray1, 0) end
+        do return jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int(this, l_inputStream, l_max, l_byteArray1, 0) end
     return 0
 end
-function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: integer, p_inputStream: integer, p_max: integer, p_byteArray1: integer, p_includeReturnLine: integer): integer
+function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(this: integer, p_inputStream: integer, p_max: integer, p_byteArray1: integer, p_includeReturnLine: integer): integer
     local l_inputStream: integer = p_inputStream
     local l_max: integer = p_max
     local l_byteArray1: integer = p_byteArray1
@@ -99,15 +99,15 @@ function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: integer, p_in
             do return l_stringList end
         end
         local l_byteArray: integer = jgetf_NULL_BYTE_ARRAY(SimpleFileUtil__uget_nullUtil(this))
-        while true do
+        do
             local l_outputStream2: integer = ByteArrayOutputStream__new_1(l_max)
-            if jexc ~= 0 then do break end end
-            l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72223 end
+            l_byteArray = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
+            if jexc ~= 0 then goto jtr_N72223 end
             jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72223 end
         end
+        ::jtr_N72223::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -131,7 +131,7 @@ function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: integer, p_in
                 do
                 l_index = ji(l_index + 1)
                 end
-                ::jcl_N71180::
+                ::jcl_N72735::
             end
             if jexc ~= 0 then do break end end
             if jt(jb(l_includeReturnLine == 0)) then
@@ -147,31 +147,31 @@ function SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this: integer, p_in
             if jexc ~= 0 then do break end end
             l_index = ji(l_index + 1)
             end
-            ::jcl_N71143::
+            ::jcl_N72698::
         end
         if jexc ~= 0 then do return 0 end end
         do return l_stringList end
     return 0
 end
-function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this: integer, p_stringArray: integer): integer
+function SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this: integer, p_stringArray: integer): integer
     local l_stringArray: integer = p_stringArray
         local l_stringMaker: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(l_stringArray)
         do
             local l_index: integer = 0
-            local jfirst_N71858: boolean = true
+            local jfirst_N73413: boolean = true
             while true do
-                if not jfirst_N71858 then
+                if not jfirst_N73413 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71858 = false
+                jfirst_N73413 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_append_1__hS(l_stringMaker, jr_aget(l_stringArray, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71858::
+            ::jcl_N73413::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -170,12 +170,12 @@ function RootStoreCategoryProperties__m_getKey_0(this: integer): integer
         do return jm_getValue_0(this) end
     return 0
 end
-function RootStoreCategoryProperties__m_setPath_1__pO(this: integer, p_path: integer): integer
+function RootStoreCategoryProperties__m_setPath_1__pO__xAbPath(this: integer, p_path: integer): integer
     local l_path: integer = p_path
         RootStoreCategoryProperties__uset_abPath(this, l_path)
     return 0
 end
-function RootStoreCategoryProperties__m_setRootFilePath_1__pO(this: integer, p_value: integer): integer
+function RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         RootStoreCategoryProperties__uset_fileAbPath(this, l_value)
     return 0
@@ -192,7 +192,7 @@ function RootStoreCategoryProperties__m_getWebAppPath_0(this: integer): integer
         do return RootStoreCategoryProperties__uget_webAppAbPath(this) end
     return 0
 end
-function RootStoreCategoryProperties__m_getPath_1__pO(this: integer, p_categoryHierarchyInterface: integer): integer
+function RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(this: integer, p_categoryHierarchyInterface: integer): integer
     local l_categoryHierarchyInterface: integer = p_categoryHierarchyInterface
         do return RootStoreCategoryProperties__uget_abPath(this) end
     return 0
@@ -207,7 +207,7 @@ function RootStoreCategoryProperties__m_setValue_1__pS(this: integer, p_value: i
     return 0
 end
 function RootStoreCategoryProperties__m_isValid_0(this: integer): integer
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function RootStoreCategoryProperties__m_toHashMap_0(this: integer): integer
@@ -230,7 +230,7 @@ function RootStoreCategoryProperties__m_toValidationInfoDoc_0(this: integer): in
         do return 0 end
     return 0
 end
-function RootStoreCategoryProperties__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

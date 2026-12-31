@@ -55,15 +55,15 @@ function ImageUnifierJPanel__new_1(p_imageProcessorInput: integer): integer
     return this
 end
 function ImageUnifierJPanel__m_init_0(this: integer): integer
-        while true do
+        do
             local l_imageProcessorInput: integer = jm_getImageProcessorInput_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72497 end
             local l_bufferedImageArray: integer = jm_getBufferedImageArray_0(l_imageProcessorInput)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72497 end
             ImageUnifierJPanel__uset_icon(this, jr_newArray(jr_alen(l_bufferedImageArray)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72497 end
             local l_defaultListModel: integer = DefaultListModel__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72497 end
             do
                 local l_index: integer = 0
                 local jfirst_N72706: boolean = true
@@ -91,13 +91,13 @@ function ImageUnifierJPanel__m_init_0(this: integer): integer
                 ::jcl_N72706::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72497 end
             jm_setModel_1__hO__xDefaultListModel(ImageUnifierJPanel__uget_imageJList(this), l_defaultListModel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72497 end
             jm_updateOnPropertiesChange_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72497 end
         end
+        ::jtr_N72497::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -108,11 +108,11 @@ function ImageUnifierJPanel__m_init_0(this: integer): integer
     return 0
 end
 function ImageUnifierJPanel__m_updateImage_0(this: integer): integer
-        while true do
+        do
             local l_bufferedImageArray: integer = jm_getBufferedImageArray_0(jm_getImageProcessorInput_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73445 end
             local l_tempBufferedImageArray: integer = jr_newArray(jr_alen(l_bufferedImageArray))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73445 end
             do
                 local l_index: integer = 0
                 local jfirst_N73585: boolean = true
@@ -133,31 +133,31 @@ function ImageUnifierJPanel__m_updateImage_0(this: integer): integer
                 ::jcl_N73585::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73445 end
             local l_totalImages: integer = jlmul(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)), jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))
-            if jexc ~= 0 then do break end end
-            local l_averageRatio: integer = jm_getAverage_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73445 end
+            local l_averageRatio: integer = jm_getAverage_2__hAI__xBufferedImageA_int(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)
+            if jexc ~= 0 then goto jtr_N73445 end
             local l_averageRatioString: integer = jm_toString_0(Double__new_1(l_averageRatio))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73445 end
             if jt(jb(jm_length_0(l_averageRatioString) > 4)) then
                 l_averageRatioString = jm_substring_2__hII(l_averageRatioString, 0, 4)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73445 end
             end
             jm_setText_1__hS(ImageUnifierJPanel__uget_avgRatioJTextField(this), l_averageRatioString)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73445 end
             jm_setEnabled_1__hZ(ImageUnifierJPanel__uget_fudgeItJButton(this), 0)
-            if jexc ~= 0 then do break end end
-            if jt(jnot(jm_isEqual_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages))) then
+            if jexc ~= 0 then goto jtr_N73445 end
+            if jt(jnot(jm_isEqual_2__hAI__xBufferedImageA_int(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages))) then
                 if jt(ImageUnifierJPanel__uget_isImageFillIn(this)) then
                     jm_setEnabled_1__hZ(ImageUnifierJPanel__uget_fudgeItJButton(this), 1)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73445 end
                 end
             end
-            jm_updateImage_1__hA(this, l_tempBufferedImageArray)
-            if jexc ~= 0 then do break end end
-            break
+            jm_updateImage_1__hA__xBufferedImageA(this, l_tempBufferedImageArray)
+            if jexc ~= 0 then goto jtr_N73445 end
         end
+        ::jtr_N73445::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -168,11 +168,11 @@ function ImageUnifierJPanel__m_updateImage_0(this: integer): integer
     return 0
 end
 function ImageUnifierJPanel__m_updateImageWithFudgedImages_0(this: integer): integer
-        while true do
+        do
             local l_bufferedImageArray: integer = jm_getBufferedImageArray_0(jm_getImageProcessorInput_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74523 end
             local l_tempBufferedImageArray: integer = jr_newArray(jr_alen(l_bufferedImageArray))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74523 end
             do
                 local l_index: integer = 0
                 local jfirst_N74663: boolean = true
@@ -193,17 +193,17 @@ function ImageUnifierJPanel__m_updateImageWithFudgedImages_0(this: integer): int
                 ::jcl_N74663::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74523 end
             local l_totalImages: integer = jlmul(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)), jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))
-            if jexc ~= 0 then do break end end
-            local l_averageRatio: integer = jm_getAverage_2__hAI(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)
-            if jexc ~= 0 then do break end end
-            local l_fudgedBufferedImageArray: integer = jm_fudge_3__hAID(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages, l_averageRatio)
-            if jexc ~= 0 then do break end end
-            jm_updateImage_1__hA(this, l_fudgedBufferedImageArray)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N74523 end
+            local l_averageRatio: integer = jm_getAverage_2__hAI__xBufferedImageA_int(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages)
+            if jexc ~= 0 then goto jtr_N74523 end
+            local l_fudgedBufferedImageArray: integer = jm_fudge_3__hAID__xBufferedImageA_int_double(ImageUnifierJPanel__uget_imagesRatioUtil(this), l_tempBufferedImageArray, l_totalImages, l_averageRatio)
+            if jexc ~= 0 then goto jtr_N74523 end
+            jm_updateImage_1__hA__xBufferedImageA(this, l_fudgedBufferedImageArray)
+            if jexc ~= 0 then goto jtr_N74523 end
         end
+        ::jtr_N74523::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -213,7 +213,7 @@ function ImageUnifierJPanel__m_updateImageWithFudgedImages_0(this: integer): int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel__m_updateImage_1__pA(this: integer, p_tempBufferedImageArray: integer): integer
+function ImageUnifierJPanel__m_updateImage_1__pA__xBufferedImageA(this: integer, p_tempBufferedImageArray: integer): integer
     local l_tempBufferedImageArray: integer = p_tempBufferedImageArray
         ImageUnifierJPanel__uset_result(this, jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, ImageUnifierJPanel__uget_imageUnifierProperties(this)))
         if jexc ~= 0 then do return 0 end end
@@ -387,75 +387,75 @@ function ImageUnifierJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel__m_jButton2ActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_jButton2ActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_updateOnPropertiesChange_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel__m_columnsJTextFieldKeyPressed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_columnsJTextFieldKeyPressed_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function ImageUnifierJPanel__m_columnsJTextFieldKeyTyped_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_columnsJTextFieldKeyTyped_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function ImageUnifierJPanel__m_columnsJTextFieldPropertyChange_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_columnsJTextFieldPropertyChange_1__pO__xPropertyChangeEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function ImageUnifierJPanel__m_fudgeItJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_fudgeItJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_updateImageWithFudgedImages_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel__m_cellHeightJTextFieldActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_cellHeightJTextFieldActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_updateOnPropertiesChange_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel__m_cellWidthJTextFieldActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_cellWidthJTextFieldActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_updateOnPropertiesChange_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel__m_columnsJTextFieldActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_columnsJTextFieldActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_updateOnPropertiesChange_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel__m_rowsJTextFieldActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_rowsJTextFieldActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_updateOnPropertiesChange_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             local l_fileArray: integer = jm_getFiles_0(ImageUnifierJPanel__uget_imageProcessorInput(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84102 end
             local l_file: integer = jr_aget(l_fileArray, 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84102 end
             local l_filePath: integer = jm_getAbsolutePath_0(l_file)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84102 end
             local l_extensionIndex: integer = jm_indexOf_1__hS(l_filePath, jgetf_PNG_EXTENSION(ImageUnifierJPanel__uget_imageStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84102 end
             l_filePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_substring_2__hII(l_filePath, 0, l_extensionIndex)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), ji(jm_getColumns_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str("_By_")), ji(jm_getRows_0(ImageUnifierJPanel__uget_imageUnifierProperties(this)))), jr_str("_Unified")), jgetf_PNG_EXTENSION(ImageUnifierJPanel__uget_imageStrings(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84102 end
             jm_putF_3__hSOS(ImageUnifierJPanel__uget_logUtil(this), jr_concat(jr_str("New File Path: "), l_filePath), this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84102 end
             local l_outputFile: integer = File__new_1(l_filePath)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84102 end
             jm_saveWithBatik_2__hUO(ImagePersistanceUtil__s_getInstance_0(), FileWrapperUtil__s_wrapFile_1__hO__xFile(l_outputFile), ImageUnifierJPanel__uget_result(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N84102 end
         end
+        ::jtr_N84102::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -465,14 +465,14 @@ function ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO(this: integer, p_ev
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         local l_index: integer = jm_getSelectedIndex_0(ImageUnifierJPanel__uget_imageJList(this))
         if jexc ~= 0 then do return 0 end end
         local l_defaultListModel: integer = jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jb(l_index >= 0)) and jt(jb(ji(l_index + 1) < jm_size_0(l_defaultListModel))))) then
-            local l_indexedImageIcon: integer = jm_removeAt_1(l_defaultListModel, l_index)
+            local l_indexedImageIcon: integer = jm_remove_1__hI(l_defaultListModel, l_index)
             if jexc ~= 0 then do return 0 end end
             jm_insertElementAt_2__hOI__xImageIconUnique_int(l_defaultListModel, l_indexedImageIcon, ji(l_index + 1))
             if jexc ~= 0 then do return 0 end end
@@ -483,14 +483,14 @@ function ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO(this: integer, p
         end
     return 0
 end
-function ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         local l_index: integer = jm_getSelectedIndex_0(ImageUnifierJPanel__uget_imageJList(this))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_index > 0)) then
             local l_defaultListModel: integer = jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this))
             if jexc ~= 0 then do return 0 end end
-            local l_indexedImageIcon: integer = jm_removeAt_1(l_defaultListModel, l_index)
+            local l_indexedImageIcon: integer = jm_remove_1__hI(l_defaultListModel, l_index)
             if jexc ~= 0 then do return 0 end end
             jm_insertElementAt_2__hOI__xImageIconUnique_int(l_defaultListModel, l_indexedImageIcon, ji(l_index - 1))
             if jexc ~= 0 then do return 0 end end
@@ -501,7 +501,7 @@ function ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO(this: integer, p_e
         end
     return 0
 end
-function ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         local l_defaultListModel: integer = jm_getModel_0(ImageUnifierJPanel__uget_imageJList(this))
         if jexc ~= 0 then do return 0 end end
@@ -518,7 +518,7 @@ function ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO(this: integer, 
                 jfirst_N85838 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
-            local l_indexedImageIcon: integer = jm_removeAt_1(l_defaultListModel, l_last)
+            local l_indexedImageIcon: integer = jm_remove_1__hI(l_defaultListModel, l_last)
             if jexc ~= 0 then do break end end
             jm_insertElementAt_2__hOI__xImageIconUnique_int(l_defaultListModel, l_indexedImageIcon, ji(l_last - l_index))
             if jexc ~= 0 then do break end end
@@ -539,7 +539,7 @@ function ImageUnifierJPanel__m_getImageProcessorInput_0(this: integer): integer
         do return ImageUnifierJPanel__uget_imageProcessorInput(this) end
     return 0
 end
-function ImageUnifierJPanel__m_setImageProcessorInput_1__pO(this: integer, p_imageProcessorInput: integer): integer
+function ImageUnifierJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(this: integer, p_imageProcessorInput: integer): integer
     local l_imageProcessorInput: integer = p_imageProcessorInput
         ImageUnifierJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
         jm_init_0(this)
@@ -564,9 +564,9 @@ function ImageUnifierJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_1__u_jButton1ActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_1__u_jButton1ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -588,9 +588,9 @@ function ImageUnifierJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_2__u_upJButtonActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_2__u_upJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -612,9 +612,9 @@ function ImageUnifierJPanel_3__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_3__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_3__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_3__u_downJButtonActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_3__u_downJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -636,9 +636,9 @@ function ImageUnifierJPanel_4__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_4__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_4__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_4__u_fudgeItJButtonActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_4__u_fudgeItJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -660,9 +660,9 @@ function ImageUnifierJPanel_5__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_5__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_5__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_5__u_columnsJTextFieldActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_5__u_columnsJTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -684,9 +684,9 @@ function ImageUnifierJPanel_6__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_6__m_propertyChange_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_6__m_propertyChange_1__pO__xPropertyChangeEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_6__u_columnsJTextFieldPropertyChange_1__hU(this, l_evt)
+                ImageUnifierJPanel_6__u_columnsJTextFieldPropertyChange_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -708,15 +708,15 @@ function ImageUnifierJPanel_7__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_7__m_keyPressed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_7__m_keyPressed_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_7__u_columnsJTextFieldKeyPressed_1__hU(this, l_evt)
+                ImageUnifierJPanel_7__u_columnsJTextFieldKeyPressed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageUnifierJPanel_7__m_keyTyped_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_7__m_keyTyped_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_7__u_columnsJTextFieldKeyTyped_1__hU(this, l_evt)
+                ImageUnifierJPanel_7__u_columnsJTextFieldKeyTyped_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -738,9 +738,9 @@ function ImageUnifierJPanel_8__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_8__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_8__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_8__u_rowsJTextFieldActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_8__u_rowsJTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -762,9 +762,9 @@ function ImageUnifierJPanel_9__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_9__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_9__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_9__u_cellWidthJTextFieldActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_9__u_cellWidthJTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -786,9 +786,9 @@ function ImageUnifierJPanel_10__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_10__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_10__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_10__u_cellHeightJTextFieldActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_10__u_cellHeightJTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -810,9 +810,9 @@ function ImageUnifierJPanel_11__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_11__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_11__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_11__u_jButton2ActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_11__u_jButton2ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -834,9 +834,9 @@ function ImageUnifierJPanel_12__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageUnifierJPanel_12__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageUnifierJPanel_12__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageUnifierJPanel_12__u_jButtonOrderActionPerformed_1__hU(this, l_evt)
+                ImageUnifierJPanel_12__u_jButtonOrderActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

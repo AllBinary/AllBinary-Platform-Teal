@@ -57,12 +57,12 @@ function KeyboardActionScriptInput__init_1(this: integer, p_node: integer): inte
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N71479: boolean = true
+                local jfirst_N72799: boolean = true
                 while true do
-                    if not jfirst_N71479 then
+                    if not jfirst_N72799 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71479 = false
+                    jfirst_N72799 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                     do
                 local l_childNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -70,7 +70,7 @@ function KeyboardActionScriptInput__init_1(this: integer, p_node: integer): inte
                 if jt(jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY())) then
                     local l_keyString: integer = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if jexc ~= 0 then do break end end
-                    jm_add_1__hU(l_vector, Integer__s_valueOfString_1(l_keyString))
+                    jm_add_1__hU__xInteger(l_vector, Integer__s_valueOfString_1(l_keyString))
                     if jexc ~= 0 then do break end end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) == 0)) then
                     local l_time: integer = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
@@ -92,11 +92,11 @@ function KeyboardActionScriptInput__init_1(this: integer, p_node: integer): inte
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N71479::
+                ::jcl_N72799::
                 end
             end
             if jexc ~= 0 then do return 0 end end
-            jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector))))
+            jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector))))
             if jexc ~= 0 then do return 0 end end
         else
             jthrow(Exception__new_1(jr_str("Action Script Input Node Null")))
@@ -184,7 +184,7 @@ function KeyboardActionScriptInput__m_getKeyArray_0(this: integer): integer
         do return KeyboardActionScriptInput__uget_keyArray(this) end
     return 0
 end
-function KeyboardActionScriptInput__m_setKeyArray_1__pA(this: integer, p_keyArray: integer): integer
+function KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA(this: integer, p_keyArray: integer): integer
     local l_keyArray: integer = p_keyArray
         if jt(jb(l_keyArray ~= 0)) then
             jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOfLong(jr_alen(l_keyArray))), this, jr_str("setKeyArray"))
@@ -208,7 +208,7 @@ function KeyboardActionScriptInput__m_setText_1__pS(this: integer, p_text: integ
         if jexc ~= 0 then do return 0 end end
         local l_integerArray: integer = jm_integerArrayValue_1__hS(this, l_text)
         if jexc ~= 0 then do return 0 end end
-        jm_setKeyArray_1__hA(this, l_integerArray)
+        jm_setKeyArray_1__hA__xIntegerA(this, l_integerArray)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -231,7 +231,7 @@ function KeyboardActionScriptInput__s_getText_1__pA(p_integerArray: integer): in
             end
             l_index = ji(l_index + 1)
             end
-            ::jcl_N73824::
+            ::jcl_N75144::
         end
         if jexc ~= 0 then do return 0 end end
         do return jm_toString_0(l_stringBuffer) end
@@ -257,11 +257,11 @@ function KeyboardActionScriptInput__m_integerArrayValue_1__pS(this: integer, p_t
                         if jexc ~= 0 then do break end end
                         jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(" Char String: ")), l_nextCharString), this, jr_str("integerArrayValue"))
                         if jexc ~= 0 then do break end end
-                        jm_add_1__hU(l_vector, Integer__s_valueOfString_1(jm_substring_2__hII(l_nextCharString, l_index, jm_length_0(l_nextCharString))))
+                        jm_add_1__hU__xInteger(l_vector, Integer__s_valueOfString_1(jm_substring_2__hII(l_nextCharString, l_index, jm_length_0(l_nextCharString))))
                         if jexc ~= 0 then do break end end
                         l_index = ji(ji(l_index + jm_length_0(l_nextCharString)) + 3)
                         if jexc ~= 0 then do break end end
-                        goto jcl_N74287
+                        goto jcl_N75607
                     end
                 end
             end
@@ -269,10 +269,10 @@ function KeyboardActionScriptInput__m_integerArrayValue_1__pS(this: integer, p_t
             if jexc ~= 0 then do break end end
             l_index = ji(l_index + 1)
             end
-            ::jcl_N74287::
+            ::jcl_N75607::
         end
         if jexc ~= 0 then do return 0 end end
-        local l_integerArray: integer = jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector)))
+        local l_integerArray: integer = jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector)))
         if jexc ~= 0 then do return 0 end end
         do return l_integerArray end
     return 0
@@ -282,18 +282,18 @@ function KeyboardActionScriptInput__m_toHashMap_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N75165: boolean = true
+            local jfirst_N76485: boolean = true
             while true do
-                if not jfirst_N75165 then
+                if not jfirst_N76485 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75165 = false
+                jfirst_N76485 = false
                 if not jt(jb(l_index < jr_alen(jm_getKeyArray_0(this)))) then break end
                 do
             jm_put_2__hSS(l_hashMap, jr_concat(KeyboardActionScriptInputData__sget_KEY(), jr_strOfLong(l_index)), jr_strOfLong(jr_aget(jm_getKeyArray_0(this), l_index)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75165::
+            ::jcl_N76485::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -308,16 +308,16 @@ function KeyboardActionScriptInput__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function KeyboardActionScriptInput__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this, l_document)
         if jexc ~= 0 then do return 0 end end
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)))
+        jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)))
         if jexc ~= 0 then do return 0 end end
         do return l_node end
     return 0
 end
-function KeyboardActionScriptInput__m_process_1__pO(this: integer, p_frame: integer): integer
+function KeyboardActionScriptInput__m_process_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         KeyboardInputAutomationProcessor__s_process_1__hO(this)
         if jexc ~= 0 then do return 0 end end
@@ -335,7 +335,7 @@ function KeyboardActionScriptInput__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" Text: "))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getText_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getText_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" isPress: "))
         if jexc ~= 0 then do return 0 end end

@@ -15,8 +15,18 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.business.init
 -- jclass InstallerInfo extends Object
--- jfield InstallerInfo logUtil
+-- jfield InstallerInfo lockObject logUtil
 global InstallerInfo__sinit: integer = 0
+global InstallerInfo__sv_CLASS_LOCK_OBJECT: integer = 0
+function InstallerInfo__sget_CLASS_LOCK_OBJECT(): integer
+    InstallerInfo__clinit()
+    return InstallerInfo__sv_CLASS_LOCK_OBJECT
+end
+function InstallerInfo__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    InstallerInfo__clinit()
+    InstallerInfo__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global InstallerInfo__sv_instance: integer = 0
 function InstallerInfo__sget_instance(): integer
     InstallerInfo__clinit()
@@ -81,6 +91,7 @@ function InstallerInfo__clinit(): integer
     if InstallerInfo__sinit ~= 0 then return 0 end
     InstallerInfo__sinit = 1
     Object__clinit()
+    InstallerInfo__sv_CLASS_LOCK_OBJECT = Object__new_0()
     InstallerInfo__sv_instance = InstallerInfo__new_0()
     InstallerInfo__sv_INITFILENAME = jr_str("installerdata.dat")
     InstallerInfo__sv_PACKAGE = jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())
@@ -90,6 +101,8 @@ function InstallerInfo__clinit(): integer
     return 0
 end
 function InstallerInfo__initFields(this: integer): integer
+    InstallerInfo__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     InstallerInfo__uset_logUtil(this, LogUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     return 0
@@ -108,81 +121,87 @@ function InstallerInfo__new_0(): integer
     return this
 end
 function InstallerInfo__m_write_0(this: integer): integer
-        local l_FILEABPATH: integer = AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), InstallerInfo__sget_PACKAGE()), InstallerInfo__sget_INITFILENAME())
-        if jexc ~= 0 then do return 0 end end
-        while true do
-            local l_newFile: integer = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
-            if jexc ~= 0 then do break end end
-            jm_createNewFile_0(l_newFile)
-            if jexc ~= 0 then do break end end
-            local l_dataOutputStream: integer = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
-            if jexc ~= 0 then do break end end
-            local l_cryptedUserName: integer = jm_getBytes_0(jm_encrypt_1__hO(WeakCrypt__new_1(1), jm_getUserName_0(this)))
-            if jexc ~= 0 then do break end end
-            local l_cryptedPassword: integer = jm_getBytes_0(jm_encrypt_1__hO(WeakCrypt__new_1(2), jm_getPassword_0(this)))
-            if jexc ~= 0 then do break end end
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedUserName))
-            if jexc ~= 0 then do break end end
-            jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA(l_cryptedPassword))
-            if jexc ~= 0 then do break end end
-            InstallerInfo__sset_hasRead(0)
-            break
-        end
-        if jexc ~= 0 and (jr_catch(jcid_Exception)) then
-            local l_e: integer = jexc
-            jexc = 0
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) then
-                jm_putF_3__hSOS(InstallerInfo__uget_logUtil(this), jr_str("Failed"), this, jr_str("write"))
+        do
+            local l_FILEABPATH: integer = AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), InstallerInfo__sget_PACKAGE()), InstallerInfo__sget_INITFILENAME())
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_newFile: integer = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
+                if jexc ~= 0 then goto jtr_N72974 end
+                jm_createNewFile_0(l_newFile)
+                if jexc ~= 0 then goto jtr_N72974 end
+                local l_dataOutputStream: integer = jm_getInstanceForAbFile_1__hO__xAbFile(DataOutputStreamFactory__s_getInstance_0(), l_newFile)
+                if jexc ~= 0 then goto jtr_N72974 end
+                local l_cryptedUserName: integer = jm_getBytes_0(jm_encrypt_1__hO(WeakCrypt__new_1(1), jm_getUserName_0(this)))
+                if jexc ~= 0 then goto jtr_N72974 end
+                local l_cryptedPassword: integer = jm_getBytes_0(jm_encrypt_1__hO(WeakCrypt__new_1(2), jm_getPassword_0(this)))
+                if jexc ~= 0 then goto jtr_N72974 end
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName))
+                if jexc ~= 0 then goto jtr_N72974 end
+                jm_writeUTF_1__hS(l_dataOutputStream, DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword))
+                if jexc ~= 0 then goto jtr_N72974 end
+                InstallerInfo__sset_hasRead(0)
+            end
+            ::jtr_N72974::
+            if jexc ~= 0 and (jr_catch(jcid_Exception)) then
+                local l_e: integer = jexc
+                jexc = 0
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+                    jm_putF_3__hSOS(InstallerInfo__uget_logUtil(this), jr_str("Failed"), this, jr_str("write"))
+                    if jexc ~= 0 then do return 0 end end
+                end
+                jthrow(l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            jthrow(l_e)
             if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function InstallerInfo__m_read_0(this: integer): integer
-        local l_FILEABPATH: integer = AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), InstallerInfo__sget_PACKAGE()), InstallerInfo__sget_INITFILENAME())
-        if jexc ~= 0 then do return 0 end end
-        while true do
-            local l_file: integer = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
-            if jexc ~= 0 then do break end end
-            if jt(jm_isFile_0(l_file)) then
-                local l_iFile: integer = AbFileLocalInputStream__new_1(l_file)
-                if jexc ~= 0 then do break end end
-                local l_iData: integer = AbDataInputStream__new_1(l_iFile)
-                if jexc ~= 0 then do break end end
-                local l_decryptedUserName: integer = jr_newString1(DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData)))
-                if jexc ~= 0 then do break end end
-                local l_decryptedPassword: integer = jr_newString1(DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData)))
-                if jexc ~= 0 then do break end end
-                jm_setUserName_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_decryptedUserName))
-                if jexc ~= 0 then do break end end
-                jm_setPassword_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(2), l_decryptedPassword))
-                if jexc ~= 0 then do break end end
-            else
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) then
-                    jm_putF_3__hSOS(InstallerInfo__uget_logUtil(this), jr_concat(jr_str("Not a File - Failed Loading: "), jm_toString_0(l_FILEABPATH)), this, jr_str("read"))
-                    if jexc ~= 0 then do break end end
+        do
+            local l_FILEABPATH: integer = AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), InstallerInfo__sget_PACKAGE()), InstallerInfo__sget_INITFILENAME())
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_file: integer = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
+                if jexc ~= 0 then goto jtr_N73699 end
+                if jt(jm_isFile_0(l_file)) then
+                    local l_iFile: integer = AbFileLocalInputStream__new_1(l_file)
+                    if jexc ~= 0 then goto jtr_N73699 end
+                    local l_iData: integer = AbDataInputStream__new_1(l_iFile)
+                    if jexc ~= 0 then goto jtr_N73699 end
+                    local l_decryptedUserName: integer = jr_newString1(DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData)))
+                    if jexc ~= 0 then goto jtr_N73699 end
+                    local l_decryptedPassword: integer = jr_newString1(DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData)))
+                    if jexc ~= 0 then goto jtr_N73699 end
+                    jm_setUserName_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(1), l_decryptedUserName))
+                    if jexc ~= 0 then goto jtr_N73699 end
+                    jm_setPassword_1__hU(this, jm_decrypt_1__hS(WeakCrypt__new_1(2), l_decryptedPassword))
+                    if jexc ~= 0 then goto jtr_N73699 end
+                else
+                    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) then
+                        jm_putF_3__hSOS(InstallerInfo__uget_logUtil(this), jr_concat(jr_str("Not a File - Failed Loading: "), jm_toString_0(l_FILEABPATH)), this, jr_str("read"))
+                        if jexc ~= 0 then goto jtr_N73699 end
+                    end
                 end
             end
-            break
-        end
-        if jexc ~= 0 and (jr_catch(jcid_Exception)) then
-            local l_e: integer = jexc
-            jexc = 0
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) then
-                jm_putF_3__hSOS(InstallerInfo__uget_logUtil(this), jr_str("Failed"), this, jr_str("read"))
-                if jexc ~= 0 then do return 0 end end
+            ::jtr_N73699::
+            if jexc ~= 0 and (jr_catch(jcid_Exception)) then
+                local l_e: integer = jexc
+                jexc = 0
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+                    jm_putF_3__hSOS(InstallerInfo__uget_logUtil(this), jr_str("Failed"), this, jr_str("read"))
+                    if jexc ~= 0 then do return 0 end end
+                end
             end
+            if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function InstallerInfo__s_setHasRead_1__pZ(p_value: integer): integer
     InstallerInfo__clinit()
     local l_value: integer = p_value
-        InstallerInfo__sset_hasRead(l_value)
+        do
+            InstallerInfo__sset_hasRead(l_value)
+        end
     return 0
 end
 function InstallerInfo__m_setUserName_1__pS(this: integer, p_userName: integer): integer
@@ -196,14 +215,16 @@ function InstallerInfo__m_setPassword_1__pS(this: integer, p_password: integer):
     return 0
 end
 function InstallerInfo__m_updateIfNeeded_0(this: integer): integer
-        if jt(jnot(InstallerInfo__sget_hasRead())) then
-            InstallerInfo__sset_hasRead(1)
-            jm_read_0(this)
-            if jexc ~= 0 then do return 0 end end
-            if jt(jb(jt(jb(InstallerInfo__sget_userName() == 0)) or jt(jb(InstallerInfo__sget_password() == 0)))) then
-                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) then
-                    jm_putF_3__hSOS(InstallerInfo__uget_logUtil(this), jr_str("Failed"), this, jr_str("updateIfNeeded"))
-                    if jexc ~= 0 then do return 0 end end
+        do
+            if jt(jnot(InstallerInfo__sget_hasRead())) then
+                InstallerInfo__sset_hasRead(1)
+                jm_read_0(this)
+                if jexc ~= 0 then do return 0 end end
+                if jt(jb(jt(jb(InstallerInfo__sget_userName() == 0)) or jt(jb(InstallerInfo__sget_password() == 0)))) then
+                    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) then
+                        jm_putF_3__hSOS(InstallerInfo__uget_logUtil(this), jr_str("Failed"), this, jr_str("updateIfNeeded"))
+                        if jexc ~= 0 then do return 0 end end
+                    end
                 end
             end
         end

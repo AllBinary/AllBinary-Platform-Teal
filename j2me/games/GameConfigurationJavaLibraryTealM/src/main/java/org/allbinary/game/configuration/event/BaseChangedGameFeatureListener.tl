@@ -46,13 +46,13 @@ function BaseChangedGameFeatureListener__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BaseChangedGameFeatureListener__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this: integer, p_gameFeatureEvent: integer): integer
+function BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent(this: integer, p_gameFeatureEvent: integer): integer
     local l_gameFeatureEvent: integer = p_gameFeatureEvent
         jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_FEATURE_CHANGED(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))), jm_getWhatChanged_0(l_gameFeatureEvent))), this, jgetf_ON_GAME_FEATURE_CHANGE(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this)))
         if jexc ~= 0 then do return 0 end end
@@ -62,13 +62,13 @@ function BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BaseChangedGameFeatureListener__m_add_1__pO(this: integer, p_gameFeature: integer): integer
+function BaseChangedGameFeatureListener__m_add_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BaseChangedGameFeatureListener__m_remove_1__pO(this: integer, p_gameFeature: integer): integer
+function BaseChangedGameFeatureListener__m_remove_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
         if jexc ~= 0 then do return 0 end end
@@ -83,7 +83,7 @@ function BaseChangedGameFeatureListener__m_setChanged_1__pZ(this: integer, p_ini
         end
     return 0
 end
-function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this: integer, p_gameFeature: integer): integer
+function BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         local l_isChanged: integer = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
         if jexc ~= 0 then do return 0 end end

@@ -63,23 +63,23 @@ function CategoryEntity__new_0(): integer
 end
 function CategoryEntity__m_insert_1__pO__xCategory(this: integer, p_category: integer): integer
     local l_category: integer = p_category
-        while true do
+        do
             local l_categoryVector: integer = jm_toVector_0(l_category)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74138 end
             local l_values: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74138 end
             jm_add_1__hU(l_values, jm_get_1__hI(l_categoryVector, 0))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74138 end
             jm_add_1__hU(l_values, jm_get_1__hI(l_categoryVector, 1))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74138 end
             AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74138 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOU(CategoryEntity__uget_logUtil(this), jgetf_SUCCESS(CategoryEntity__uget_commonStrings(this)), this, CategoryEntity__uget_INSERT(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74138 end
             end
-            break
         end
+        ::jtr_N74138::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -93,15 +93,15 @@ function CategoryEntity__m_insert_1__pO__xCategory(this: integer, p_category: in
 end
 function CategoryEntity__m_delete_1__pS(this: integer, p_value: integer): integer
     local l_value: integer = p_value
-        while true do
+        do
             AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_NAME(CategoryData__s_getInstance_0()), l_value)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74673 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CategoryEntity__uget_logUtil(this), jgetf_SUCCESS(CategoryEntity__uget_commonStrings(this)), this, jgetf_delete(CategoryEntity__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74673 end
             end
-            break
         end
+        ::jtr_N74673::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -143,7 +143,7 @@ function CategoryEntity__m_createTable_0(this: integer): integer
         do return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this)) end
     return 0
 end
-function CategoryEntity__m_update_1__pO(this: integer, p_updatedValues: integer): integer
+function CategoryEntity__m_update_1__pO__xHashMap(this: integer, p_updatedValues: integer): integer
     local l_updatedValues: integer = p_updatedValues
         AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_NAME(CategoryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(CategoryData__s_getInstance_0())), l_updatedValues)
         if jexc ~= 0 then do return 0 end end

@@ -39,7 +39,7 @@ function SpecialFireGameInputInterfaceProcessor__new_1(p_collidableDestroyableDa
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function SpecialFireGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
         jm_fire_2__hOO__xAllBinaryLayerManager_GameKeyEvent(SpecialFireGameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent)

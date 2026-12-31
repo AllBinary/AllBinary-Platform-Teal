@@ -53,7 +53,7 @@ function AbstractInputAutomationFactory__init_2(this: integer, p_name: integer, 
     AbstractInputAutomationFactory__initFields(this)
         AbstractInputAutomationFactory__uset_name(this, l_name)
         AbstractInputAutomationFactory__uset_jPanel(this, l_jPanel)
-        local l_url: integer = jm_getResource_1__hS(jr_classNameOf(this), jr_str("/help/Help.hs"))
+        local l_url: integer = jm_getResource_1__hS(Object__m_getClass_0(this), jr_str("/help/Help.hs"))
         if jexc ~= 0 then do return 0 end end
         AbstractInputAutomationFactory__uset_helpSet(this, jm_getHelpSet_1__hO__xURL(JavaHelpUtil__s_getInstance_0(), l_url))
         if jexc ~= 0 then do return 0 end end

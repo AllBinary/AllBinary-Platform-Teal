@@ -50,21 +50,21 @@ function ShippingAddressesView__m_getRequest_0(this: integer): integer
         do return ShippingAddressesView__uget_request(this) end
     return 0
 end
-function ShippingAddressesView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ShippingAddressesView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
-            local l_billingAddressesNode: integer = jm_createElement_1__hS(l_document, ShippingAddressData__sget_MULTIPLE())
-            if jexc ~= 0 then do break end end
+        do
+            local l_billingAddressesNode: integer = jm_createElement_1__hU(l_document, ShippingAddressData__sget_MULTIPLE())
+            if jexc ~= 0 then goto jtr_N72383 end
             local l_size: integer = jm_size_0(ShippingAddressesView__uget_streetAddressList(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72383 end
             do
                 local l_index: integer = 0
-                local jfirst_N71362: boolean = true
+                local jfirst_N72495: boolean = true
                 while true do
-                    if not jfirst_N71362 then
+                    if not jfirst_N72495 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71362 = false
+                    jfirst_N72495 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_streetAddress: integer = jm_get_1__hI(ShippingAddressesView__uget_streetAddressList(this), l_index)
@@ -72,15 +72,15 @@ function ShippingAddressesView__m_toXmlNode_1__pO(this: integer, p_document: int
                 jm_appendChild_1__hU(l_billingAddressesNode, jm_toXmlNode_1__hO__xDocument(l_streetAddress, l_document))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71362::
+                ::jcl_N72495::
                 end
             end
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(ShippingAddressesView__uget_streetAddressList(this))))))
-            if jexc ~= 0 then do break end end
-            do return l_billingAddressesNode end
-            break
+            if jexc ~= 0 then goto jtr_N72383 end
+            jm_appendChild_1__hU__xNode(l_billingAddressesNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_NUMBEROFADDRESSES(), jm_toString_0(Integer__new_1(jm_size_0(ShippingAddressesView__uget_streetAddressList(this))))))
+            if jexc ~= 0 then goto jtr_N72383 end
+            do local jreturn: integer = l_billingAddressesNode if jexc ~= 0 then goto jtr_N72383 end do return jreturn end end
         end
+        ::jtr_N72383::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -100,12 +100,12 @@ function ShippingAddressesView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function ShippingAddressesView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N73092 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N73092 end do return jreturn end end
         end
+        ::jtr_N73092::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

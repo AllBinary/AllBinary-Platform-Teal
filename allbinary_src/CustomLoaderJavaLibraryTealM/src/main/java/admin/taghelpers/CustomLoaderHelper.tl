@@ -59,10 +59,10 @@ function CustomLoaderHelper__new_0(): integer
     return this
 end
 function CustomLoaderHelper__m_getWebappPath_0(this: integer): integer
-        while true do
-            do return URLGLOBALS__s_getWebappPath_0() end
-            break
+        do
+            do local jreturn: integer = URLGLOBALS__s_getWebappPath_0() if jexc ~= 0 then goto jtr_N68569 end do return jreturn end end
         end
+        ::jtr_N68569::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -73,15 +73,15 @@ function CustomLoaderHelper__m_getWebappPath_0(this: integer): integer
 end
 function CustomLoaderHelper__m_setWebappPath_1__pS(this: integer, p_path: integer): integer
     local l_path: integer = p_path
-        while true do
+        do
             local l_urlGlobals: integer = AppUrlGlobals__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68683 end
             jm_setWebappPath_1__hS(l_urlGlobals, l_path)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68683 end
             URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68683 end
         end
+        ::jtr_N68683::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

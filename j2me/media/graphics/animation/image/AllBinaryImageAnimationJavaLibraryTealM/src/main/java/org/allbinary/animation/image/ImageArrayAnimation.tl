@@ -38,7 +38,7 @@ function ImageArrayAnimation__init_2(this: integer, p_imageArray: integer, p_ani
         IndexedAnimation__init_1(this, l_animationBehavior)
         if jexc ~= 0 then return 0 end
         ImageArrayAnimation__initFields(this)
-        jm_setImageArray_1__hA(this, l_imageArray)
+        jm_setImageArray_1__hA__xImageA(this, l_imageArray)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -77,7 +77,7 @@ function ImageArrayAnimation__m_getSize_0(this: integer): integer
         do return ImageArrayAnimation__uget_totalFrames(this) end
     return 0
 end
-function ImageArrayAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function ImageArrayAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -94,7 +94,7 @@ function ImageArrayAnimation__m_getImageArray_0(this: integer): integer
         do return ImageArrayAnimation__uget_imageArray(this) end
     return 0
 end
-function ImageArrayAnimation__m_setImageArray_1__pA(this: integer, p_imageArray: integer): integer
+function ImageArrayAnimation__m_setImageArray_1__pA__xImageA(this: integer, p_imageArray: integer): integer
     local l_imageArray: integer = p_imageArray
         ImageArrayAnimation__uset_imageArray(this, l_imageArray)
         ImageArrayAnimation__uset_totalFrames(this, jr_alen(l_imageArray))
@@ -102,7 +102,7 @@ function ImageArrayAnimation__m_setImageArray_1__pA(this: integer, p_imageArray:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageArrayAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

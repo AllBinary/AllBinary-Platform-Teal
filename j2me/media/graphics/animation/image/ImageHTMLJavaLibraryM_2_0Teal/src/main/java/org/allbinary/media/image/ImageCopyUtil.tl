@@ -61,12 +61,12 @@ function ImageCopyUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageCopyUtil__m_createImageForRotation_1__pO(this: integer, p_originalImage: integer): integer
+function ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this: integer, p_originalImage: integer): integer
     local l_originalImage: integer = p_originalImage
         do return jm_createImage_1__hO__xImage(this, l_originalImage) end
     return 0
 end
-function ImageCopyUtil__m_createImage_1__pO(this: integer, p_originalImage: integer): integer
+function ImageCopyUtil__m_createImage_1__pO__xImage(this: integer, p_originalImage: integer): integer
     local l_originalImage: integer = p_originalImage
         local l_image: integer = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
         if jexc ~= 0 then do return 0 end end
@@ -80,7 +80,7 @@ function ImageCopyUtil__m_createImage_1__pO(this: integer, p_originalImage: inte
         end
     return 0
 end
-function ImageCopyUtil__m_createImageScale_3__pODZ(this: integer, p_originalImage: integer, p_canvasScale: integer, p_resize: integer): integer
+function ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this: integer, p_originalImage: integer, p_canvasScale: integer, p_resize: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_canvasScale: integer = p_canvasScale
     local l_resize: integer = p_resize

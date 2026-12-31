@@ -40,7 +40,7 @@ function FilePathUtil__new_0(): integer
 end
 function FilePathUtil__s_adjust_1__pS(p_path: integer): integer
     FilePathUtil__clinit()
-    local l_path: integer = p_path
+    local l_path: integer = p_path p_path = 0
         local l_abPathData: integer = AbPathData__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
         local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()

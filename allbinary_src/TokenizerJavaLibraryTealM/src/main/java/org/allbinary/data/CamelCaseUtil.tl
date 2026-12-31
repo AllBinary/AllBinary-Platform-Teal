@@ -56,7 +56,7 @@ function CamelCaseUtil__s_getInstance_0(): integer
         do return CamelCaseUtil__sget_instance() end
     return 0
 end
-function CamelCaseUtil__m_getAsCamelCase_2__pSO(this: integer, p_string: integer, p_stringBuilder: integer): integer
+function CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(this: integer, p_string: integer, p_stringBuilder: integer): integer
     local l_string: integer = p_string
     local l_stringBuilder: integer = p_stringBuilder
         local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
@@ -74,12 +74,12 @@ function CamelCaseUtil__m_getAsCamelCase_2__pSO(this: integer, p_string: integer
         local l_word: integer = 0
         do
             local l_i: integer = 0
-            local jfirst_N68086: boolean = true
+            local jfirst_N69269: boolean = true
             while true do
-                if not jfirst_N68086 then
+                if not jfirst_N69269 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N68086 = false
+                jfirst_N69269 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             l_word = jm_get_1__hI(l_list, l_i)
@@ -89,7 +89,7 @@ function CamelCaseUtil__m_getAsCamelCase_2__pSO(this: integer, p_string: integer
             jm_append_1__hS(l_stringBuilder, l_word)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68086::
+            ::jcl_N69269::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics.color
 -- jclass BasicColorCacheFactory extends Object
--- jfield BasicColorCacheFactory hashtable
+-- jfield BasicColorCacheFactory lockObject hashtable
 global BasicColorCacheFactory__sinit: integer = 0
 global BasicColorCacheFactory__sv_instance: integer = 0
 function BasicColorCacheFactory__sget_instance(): integer
@@ -35,6 +35,8 @@ function BasicColorCacheFactory__clinit(): integer
     return 0
 end
 function BasicColorCacheFactory__initFields(this: integer): integer
+    BasicColorCacheFactory__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     BasicColorCacheFactory__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()))
     if jexc ~= 0 then return 0 end
     return 0
@@ -57,23 +59,25 @@ function BasicColorCacheFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicColorCacheFactory__m_add_1__pO(this: integer, p_basicDefaultColor: integer): integer
+function BasicColorCacheFactory__m_add_1__pO__xBasicColor(this: integer, p_basicDefaultColor: integer): integer
     local l_basicDefaultColor: integer = p_basicDefaultColor
         jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicColorCacheFactory__m_getAndOrCreate_1__pO(this: integer, p_integer: integer): integer
+function BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger(this: integer, p_integer: integer): integer
     local l_integer: integer = p_integer
-        local l_basicColor: integer = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer)
-        if jexc ~= 0 then do return 0 end end
-        if jt(jb(l_basicColor == 0)) then
-            l_basicColor = jm_createInstance_1__hI(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer))
+        do
+            local l_basicColor: integer = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer)
             if jexc ~= 0 then do return 0 end end
-            jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
-            if jexc ~= 0 then do return 0 end end
+            if jt(jb(l_basicColor == 0)) then
+                l_basicColor = jm_createInstance_1__hI(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer))
+                if jexc ~= 0 then do return 0 end end
+                jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor)
+                if jexc ~= 0 then do return 0 end end
+            end
+            do return l_basicColor end
         end
-        do return l_basicColor end
     return 0
 end
 

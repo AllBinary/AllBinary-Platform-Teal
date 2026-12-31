@@ -69,7 +69,7 @@ function UserConfiguration__m_getUserEmailConfigurationInterface_0(this: integer
         do return UserConfiguration__uget_userEmailConfigurationInterface(this) end
     return 0
 end
-function UserConfiguration__m_setUserEmailConfigurationInterface_1__pO(this: integer, p_userEmailConfigurationInterface: integer): integer
+function UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface(this: integer, p_userEmailConfigurationInterface: integer): integer
     local l_userEmailConfigurationInterface: integer = p_userEmailConfigurationInterface
         UserConfiguration__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface)
     return 0
@@ -82,12 +82,12 @@ function UserConfiguration__m_getTimeLastModified_0(this: integer): integer
         do return UserConfiguration__uget_timeLastModified(this) end
     return 0
 end
-function UserConfiguration__m_setTimeCreated_1__pO(this: integer, p_timeCreated: integer): integer
+function UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated(this: integer, p_timeCreated: integer): integer
     local l_timeCreated: integer = p_timeCreated
         UserConfiguration__uset_timeCreated(this, l_timeCreated)
     return 0
 end
-function UserConfiguration__m_setTimeLastModified_1__pO(this: integer, p_timeLastModified: integer): integer
+function UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified(this: integer, p_timeLastModified: integer): integer
     local l_timeLastModified: integer = p_timeLastModified
         UserConfiguration__uset_timeLastModified(this, l_timeLastModified)
     return 0

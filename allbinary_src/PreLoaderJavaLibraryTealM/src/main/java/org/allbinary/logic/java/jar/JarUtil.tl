@@ -44,11 +44,11 @@ end
 function JarUtil__m_show_0(this: integer): integer
         local l_cache: integer = jr_newArray(1024)
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_conn: integer = jm_openConnection_0(JarUtil__uget_jarURL(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67097 end
             local l_jis: integer = JarInputStream__new_1(jm_getInputStream_0(l_conn))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67097 end
             while jt(1) do
                 do
                 local l_entry: integer = jm_getNextJarEntry_0(l_jis)
@@ -57,7 +57,7 @@ function JarUtil__m_show_0(this: integer): integer
                     if jt(jnot(jm_isDirectory_0(l_entry))) then
                         local l_offset: integer = 0
                         local l_i: integer = 0
-                        while jt(jb(((function(): integer l_i = jm_read_3__hAII(l_jis, l_cache, l_offset, ji(jr_alen(l_cache) - l_offset)) return l_i end)()) ~= (-1))) do
+                        while jt(jb(((function(): integer l_i = jm_read_3__hAII__xbyteA_int_int(l_jis, l_cache, l_offset, ji(jr_alen(l_cache) - l_offset)) return l_i end)()) ~= (-1))) do
                             do
                             l_offset = ji(l_offset + l_i)
                             if jt(jb(l_offset >= jr_alen(l_cache))) then
@@ -84,9 +84,9 @@ function JarUtil__m_show_0(this: integer): integer
                 end
                 ::jcl_N67209::
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67097 end
         end
+        ::jtr_N67097::
         if jexc ~= 0 and (jr_catch(jcid_IOException)) then
             local l_ex: integer = jexc
             jexc = 0

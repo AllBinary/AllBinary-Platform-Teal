@@ -40,7 +40,7 @@ function ImageArrayBaseRotationAnimation__init_3(this: integer, p_originalImageA
         if jexc ~= 0 then return 0 end
         ImageArrayBaseRotationAnimation__initFields(this)
         ImageArrayBaseRotationAnimation__uset_originalImageArray(this, l_originalImageArray)
-        jm_setImageArray_1__hU(this, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
+        jm_setImageArray_1__hU(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
         if jexc ~= 0 then do return 0 end end
         ImageArrayBaseRotationAnimation__uset_currentImage(this, jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), jm_getIndex_0(ImageArrayBaseRotationAnimation__uget_circularIndexUtil(this))))
         if jexc ~= 0 then do return 0 end end
@@ -105,7 +105,7 @@ function ImageArrayBaseRotationAnimation__m_setFrame_1__pI(this: integer, p_inde
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageArrayBaseRotationAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -113,7 +113,7 @@ function ImageArrayBaseRotationAnimation__m_getSequence_0(this: integer): intege
         do return PrimitiveIntUtil__s_getArrayInstance_0() end
     return 0
 end
-function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this: integer, p_imageArray: integer): integer
+function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(this: integer, p_imageArray: integer): integer
     local l_imageArray: integer = p_imageArray
         ImageArrayBaseRotationAnimation__uset_imageArray(this, l_imageArray)
         ImageArrayBaseRotationAnimation__uset_totalFrames(this, jr_alen(l_imageArray))
@@ -121,7 +121,7 @@ function ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this: integer, p
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -135,36 +135,36 @@ function ImageArrayBaseRotationAnimation__m_close_0(this: integer): integer
         local l_size2: integer = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N75155: boolean = true
+            local jfirst_N75233: boolean = true
             while true do
-                if not jfirst_N75155 then
+                if not jfirst_N75233 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75155 = false
+                jfirst_N75233 = false
                 if not jt(jb(l_index < l_size2)) then break end
                 do
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75155::
+            ::jcl_N75233::
             end
         end
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N75324: boolean = true
+            local jfirst_N75402: boolean = true
             while true do
-                if not jfirst_N75324 then
+                if not jfirst_N75402 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75324 = false
+                jfirst_N75402 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75324::
+            ::jcl_N75402::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -178,36 +178,36 @@ function ImageArrayBaseRotationAnimation__m_finalize_0(this: integer): integer
         local l_size2: integer = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N75613: boolean = true
+            local jfirst_N75691: boolean = true
             while true do
-                if not jfirst_N75613 then
+                if not jfirst_N75691 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75613 = false
+                jfirst_N75691 = false
                 if not jt(jb(l_index < l_size2)) then break end
                 do
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75613::
+            ::jcl_N75691::
             end
         end
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N75782: boolean = true
+            local jfirst_N75860: boolean = true
             while true do
-                if not jfirst_N75782 then
+                if not jfirst_N75860 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75782 = false
+                jfirst_N75860 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75782::
+            ::jcl_N75860::
             end
         end
         if jexc ~= 0 then do return 0 end end

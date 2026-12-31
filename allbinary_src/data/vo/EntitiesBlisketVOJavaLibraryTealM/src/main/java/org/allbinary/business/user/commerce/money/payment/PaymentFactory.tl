@@ -43,10 +43,10 @@ function PaymentFactory__s_getInstance_1__pO(p_request: integer): integer
     local l_request: integer = p_request
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
-            do return Payment__new_b_1(l_request) end
-            break
+        do
+            do local jreturn: integer = Payment__new_b_1(l_request) if jexc ~= 0 then goto jtr_N69045 end do return jreturn end end
         end
+        ::jtr_N69045::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

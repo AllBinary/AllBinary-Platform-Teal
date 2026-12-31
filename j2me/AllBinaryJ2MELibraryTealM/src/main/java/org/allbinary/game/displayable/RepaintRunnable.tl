@@ -42,13 +42,13 @@ function RepaintRunnable__new_1(p_canvas: integer): integer
     return this
 end
 function RepaintRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_repaint_0(RepaintRunnable__uget_canvas(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74633 end
             jm_process_0(DisplayInfoSingleton__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N74633 end
         end
+        ::jtr_N74633::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -83,25 +83,25 @@ end
 function ImageCacheRunnable__m_run_0(this: integer): integer
             local l_logUtil: integer = LogUtil__s_getInstance_0()
             if jexc ~= 0 then do return 0 end end
-            while true do
+            do
                 jm_setRunning_1__hZ(this, 1)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81628 end
                 jm_waitForLoadNow_0(ImageCacheRunnable__uget_imageCache(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81628 end
                 jm_loadImages_0(ImageCacheRunnable__uget_imageCache(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81628 end
                 jm_loadRemainingAnimations_0(ImageCacheRunnable__uget_imageCache(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81628 end
                 jm_setRunning_1__hZ(this, 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81628 end
                 local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81628 end
                 if jt(jnot(jgetf_inProgress(l_progressCanvas))) then
                     jm_endFromInitialLazyLoadingComplete_0(l_progressCanvas)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N81628 end
                 end
-                break
             end
+            ::jtr_N81628::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

@@ -47,7 +47,7 @@ function ScoreComparator__m_getBestScore_0(this: integer): integer
         do return (jt(ScoreComparator__uget_isHighestBest(this)) and Long__sget_MAX_VALUE() or 0) end
     return 0
 end
-function ScoreComparator__m_compare_2__pAA(this: integer, p_recordOne: integer, p_recordTwo: integer): integer
+function ScoreComparator__m_compare_2__pAA__xbyteA_byteA(this: integer, p_recordOne: integer, p_recordTwo: integer): integer
     local l_recordOne: integer = p_recordOne
     local l_recordTwo: integer = p_recordTwo
         local l_byteArrayInputStreamOne: integer = ByteArrayInputStream__new_1(l_recordOne)
@@ -60,17 +60,17 @@ function ScoreComparator__m_compare_2__pAA(this: integer, p_recordOne: integer, 
         if jexc ~= 0 then do return 0 end end
         local l_scoreOne: integer = 0
         local l_scoreTwo: integer = 0
-        while true do
+        do
             jm_readUTF_0(l_inputStreamOne)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69722 end
             jm_readUTF_0(l_inputStreamTwo)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69722 end
             l_scoreOne = jm_readLong_0(l_inputStreamOne)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69722 end
             l_scoreTwo = jm_readLong_0(l_inputStreamTwo)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69722 end
         end
+        ::jtr_N69722::
         if jexc ~= 0 and (jr_catch(jcid_EOFException)) then
             local l_e: integer = jexc
             jexc = 0

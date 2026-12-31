@@ -49,7 +49,7 @@ function StoreFrontView__new_1(p_storeFrontInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function StoreFrontView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function StoreFrontView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_hashMap: integer = jm_toHashMap_0(StoreFrontView__uget_storeFrontInterface(this))
         if jexc ~= 0 then do return 0 end end

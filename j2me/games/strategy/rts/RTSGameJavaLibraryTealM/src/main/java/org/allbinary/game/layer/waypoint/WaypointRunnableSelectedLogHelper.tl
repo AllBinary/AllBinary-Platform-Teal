@@ -58,13 +58,13 @@ function WaypointRunnableSelectedLogHelper__s_getInstance_0(): integer
         do return WaypointRunnableSelectedLogHelper__sget_instanceC() end
     return 0
 end
-function WaypointRunnableSelectedLogHelper__m_start_1__pO(this: integer, p_pathFindingLayerInterface: integer): integer
+function WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface(this: integer, p_pathFindingLayerInterface: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
         jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_START_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this)))), this, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointRunnableSelectedLogHelper__m_end_1__pO(this: integer, p_pathFindingLayerInterface: integer): integer
+function WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface(this: integer, p_pathFindingLayerInterface: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
         jm_putF_3__hSOS(WaypointRunnableSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_pathFindingLayerInterface)), jgetf_END_RUNNABLE(WaypointRunnableSelectedLogHelper__uget_commonStrings(this)))), this, jgetf_RUN(WaypointRunnableSelectedLogHelper__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end

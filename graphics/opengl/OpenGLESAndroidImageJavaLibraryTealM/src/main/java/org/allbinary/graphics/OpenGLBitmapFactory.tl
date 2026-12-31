@@ -42,19 +42,19 @@ function OpenGLBitmapFactory__s_getInstance_0(): integer
         do return OpenGLBitmapFactory__sget_instance() end
     return 0
 end
-function OpenGLBitmapFactory__m_createBitmap_3__pIIO(this: integer, p_width: integer, p_height: integer, p_config: integer): integer
+function OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig(this: integer, p_width: integer, p_height: integer, p_config: integer): integer
     local l_width: integer = p_width
     local l_height: integer = p_height
     local l_config: integer = p_config
         do return OpenGLBitmap__new_1(Bitmap__s_createBitmap_3__hIIU(l_width, l_height, jgetf_bitmapConfig(l_config))) end
     return 0
 end
-function OpenGLBitmapFactory__m_decodeStream_1__pO(this: integer, p_inputStream: integer): integer
+function OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream(this: integer, p_inputStream: integer): integer
     local l_inputStream: integer = p_inputStream
         do return OpenGLBitmap__new_1(BitmapFactory__s_decodeStream_1__hO__xInputStream(l_inputStream)) end
     return 0
 end
-function OpenGLBitmapFactory__m_createBitmap_1__pO(this: integer, p_image: integer): integer
+function OpenGLBitmapFactory__m_createBitmap_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         do return OpenGLBitmap__new_1(jm_getBitmap_0((l_image))) end
     return 0

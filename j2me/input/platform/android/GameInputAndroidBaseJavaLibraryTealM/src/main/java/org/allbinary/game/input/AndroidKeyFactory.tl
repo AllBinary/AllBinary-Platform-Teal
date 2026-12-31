@@ -265,7 +265,7 @@ function AndroidKeyFactory__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AndroidKeyFactory__m_isSubmission_1__pO(this: integer, p_input: integer): integer
+function AndroidKeyFactory__m_isSubmission_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == AndroidKeyFactory__uget_ENTER(this))) then
             do return 1 end
@@ -275,12 +275,12 @@ function AndroidKeyFactory__m_isSubmission_1__pO(this: integer, p_input: integer
         do return 0 end
     return 0
 end
-function AndroidKeyFactory__m_isDelete_1__pO(this: integer, p_input: integer): integer
+function AndroidKeyFactory__m_isDelete_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         do return 0 end
     return 0
 end
-function AndroidKeyFactory__m_isBackSpace_1__pO(this: integer, p_input: integer): integer
+function AndroidKeyFactory__m_isBackSpace_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == AndroidKeyFactory__uget_DEL(this))) then
             do return 1 end
@@ -288,7 +288,7 @@ function AndroidKeyFactory__m_isBackSpace_1__pO(this: integer, p_input: integer)
         do return 0 end
     return 0
 end
-function AndroidKeyFactory__m_isLeft_1__pO(this: integer, p_input: integer): integer
+function AndroidKeyFactory__m_isLeft_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == AndroidKeyFactory__uget_DPAD_LEFT(this))) then
             do return 1 end
@@ -296,7 +296,7 @@ function AndroidKeyFactory__m_isLeft_1__pO(this: integer, p_input: integer): int
         do return 0 end
     return 0
 end
-function AndroidKeyFactory__m_isRight_1__pO(this: integer, p_input: integer): integer
+function AndroidKeyFactory__m_isRight_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == AndroidKeyFactory__uget_DPAD_RIGHT(this))) then
             do return 1 end
@@ -304,7 +304,7 @@ function AndroidKeyFactory__m_isRight_1__pO(this: integer, p_input: integer): in
         do return 0 end
     return 0
 end
-function AndroidKeyFactory__m_isUp_1__pO(this: integer, p_input: integer): integer
+function AndroidKeyFactory__m_isUp_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == AndroidKeyFactory__uget_DPAD_UP(this))) then
             do return 1 end
@@ -312,7 +312,7 @@ function AndroidKeyFactory__m_isUp_1__pO(this: integer, p_input: integer): integ
         do return 0 end
     return 0
 end
-function AndroidKeyFactory__m_isDown_1__pO(this: integer, p_input: integer): integer
+function AndroidKeyFactory__m_isDown_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == AndroidKeyFactory__uget_DPAD_DOWN(this))) then
             do return 1 end
@@ -320,7 +320,7 @@ function AndroidKeyFactory__m_isDown_1__pO(this: integer, p_input: integer): int
         do return 0 end
     return 0
 end
-function AndroidKeyFactory__m_isEnter_1__pO(this: integer, p_input: integer): integer
+function AndroidKeyFactory__m_isEnter_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == AndroidKeyFactory__uget_DPAD_CENTER(this))) then
             do return 1 end

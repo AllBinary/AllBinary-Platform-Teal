@@ -85,7 +85,7 @@ function HeadingValidation__new_b_1(p_hashMap: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HeadingValidation__m_getFormData_1__pO(this: integer, p_hashMap: integer): integer
+function HeadingValidation__m_getFormData_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         HeadingValidation__uset_title(this, TitleValidation__new_b_1(l_hashMap))
         if jexc ~= 0 then do return 0 end end
@@ -94,33 +94,33 @@ function HeadingValidation__m_getFormData_1__pO(this: integer, p_hashMap: intege
     return 0
 end
 function HeadingValidation__m_isValid_0(this: integer): integer
-        while true do
-            local l_valid: integer = 1
-            local l_titleValid: integer = 1
-            local l_logoValid: integer = 1
+        do
+            local l_valid: integer = Boolean__sget_TRUE()
+            local l_titleValid: integer = Boolean__sget_TRUE()
+            local l_logoValid: integer = Boolean__sget_TRUE()
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(HeadingValidation__uget_logUtil(this), jgetf_START(HeadingValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(HeadingValidation__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71806 end
             end
             if jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_title(this))))) then
-                l_titleValid = 0
+                l_titleValid = Boolean__sget_FALSE()
             end
             if jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_logo(this))))) then
-                l_logoValid = 0
+                l_logoValid = Boolean__sget_FALSE()
             else
                 jm_processLogoFile_0(HeadingValidation__uget_logo(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71806 end
             end
             if jt(jb(jt(jnot(jm_booleanValue_0(l_titleValid))) and jt(jnot(jm_booleanValue_0(l_logoValid))))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(HeadingValidation__uget_logUtil(this), jr_concat(jr_str("HeadingValidation: "), jr_strOf(l_valid)), this, jgetf_IS_VALID(HeadingValidation__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71806 end
             end
-            do return l_valid end
-            break
+            do local jreturn: integer = l_valid if jexc ~= 0 then goto jtr_N71806 end do return jreturn end end
         end
+        ::jtr_N71806::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -128,34 +128,34 @@ function HeadingValidation__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(HeadingValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(HeadingValidation__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function HeadingValidation__m_validationInfo_0(this: integer): integer
-        while true do
-            local l_valid: integer = 1
-            local l_titleValid: integer = 1
-            local l_logoValid: integer = 1
+        do
+            local l_valid: integer = Boolean__sget_TRUE()
+            local l_titleValid: integer = Boolean__sget_TRUE()
+            local l_logoValid: integer = Boolean__sget_TRUE()
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72690 end
             if jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_title(this))))) then
-                l_titleValid = 0
+                l_titleValid = Boolean__sget_FALSE()
             end
             if jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_logo(this))))) then
-                l_logoValid = 0
+                l_logoValid = Boolean__sget_FALSE()
             end
             if jt(jb(jt(jnot(jm_booleanValue_0(l_titleValid))) and jt(jnot(jm_booleanValue_0(l_logoValid))))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jnot(jm_booleanValue_0(l_valid))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Include a title and/or logo for the header."))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72690 end
             end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N72690 end do return jreturn end end
         end
+        ::jtr_N72690::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -172,12 +172,12 @@ function HeadingValidation__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function HeadingValidation__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function HeadingValidation__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
 end
-function HeadingValidation__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function HeadingValidation__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, HeadingData__sget_NAME())
         if jexc ~= 0 then do return 0 end end

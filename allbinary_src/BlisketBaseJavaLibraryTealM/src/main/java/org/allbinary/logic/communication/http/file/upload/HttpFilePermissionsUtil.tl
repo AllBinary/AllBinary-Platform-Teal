@@ -53,7 +53,7 @@ function HttpFilePermissionsUtil__s_getInstance_0(): integer
         do return HttpFilePermissionsUtil__sget_instance() end
     return 0
 end
-function HttpFilePermissionsUtil__m_create_1__pO(this: integer, p_path: integer): integer
+function HttpFilePermissionsUtil__m_create_1__pO__xAbPath(this: integer, p_path: integer): integer
     local l_path: integer = p_path
         local l_file: integer = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path)
         if jexc ~= 0 then do return 0 end end

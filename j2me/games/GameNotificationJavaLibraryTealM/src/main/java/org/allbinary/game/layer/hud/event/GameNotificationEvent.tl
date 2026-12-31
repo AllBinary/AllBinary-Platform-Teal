@@ -75,7 +75,7 @@ function GameNotificationEvent__m_setString_1__pS(this: integer, p_string: integ
         GameNotificationEvent__uset_string(this, l_string)
     return 0
 end
-function GameNotificationEvent__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         GameNotificationEvent__uset_basicColor(this, l_basicColor)
     return 0

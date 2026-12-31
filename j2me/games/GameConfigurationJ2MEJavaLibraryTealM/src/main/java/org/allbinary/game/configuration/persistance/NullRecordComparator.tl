@@ -48,7 +48,7 @@ function NullRecordComparator__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullRecordComparator__m_compare_2__pAA(this: integer, p_rec1: integer, p_rec2: integer): integer
+function NullRecordComparator__m_compare_2__pAA__xbyteA_byteA(this: integer, p_rec1: integer, p_rec2: integer): integer
     local l_rec1: integer = p_rec1
     local l_rec2: integer = p_rec2
         do return 0 end

@@ -41,7 +41,7 @@ function TextItemUserIdentifierVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TextItemUserIdentifierVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function TextItemUserIdentifierVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         local l_value: integer = l_anyType
         if jt(jb(jm_length_0(l_value) < 2)) then
@@ -54,11 +54,11 @@ function TextItemUserIdentifierVisitor__m_visit_1__pO(this: integer, p_anyType: 
             elseif jt(jm_isLetter_1__hC(this, l_charValue)) then
                 do return jgetf_TRUE(BooleanFactory__s_getInstance_0()) end
             else
-                while true do
+                do
                     jm_fireError_1__hS(TextNotificationUtil__s_getInstance_0(), jr_str("Only Letters & Numbers Allowed"))
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N68721 end
                 end
+                ::jtr_N68721::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0

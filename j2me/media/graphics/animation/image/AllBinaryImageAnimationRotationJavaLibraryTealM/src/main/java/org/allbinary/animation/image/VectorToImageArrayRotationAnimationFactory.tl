@@ -32,7 +32,7 @@ function VectorToImageArrayRotationAnimationFactory__init_3(this: integer, p_vec
     local l_vectorInfo: integer = p_vectorInfo
     local l_basicColor: integer = p_basicColor
     local l_animationBehaviorFactory: integer = p_animationBehaviorFactory
-        BaseImageAnimationFactory__init_7(this, jm_getInstanceTranslate_3__hIIU(AnimationFrameToImageUtil__s_getInstance_0(), jm_getWidth_0(l_vectorInfo), jm_getHeight_0(l_vectorInfo), VectorAnimation__s_createVectorAnimation_3__hUOU(jm_getPoints_0(l_vectorInfo), l_basicColor, jm_getOrCreateInstance_0(l_animationBehaviorFactory))), PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory)
+        BaseImageAnimationFactory__init_7(this, jm_getInstanceTranslate_3__hIIU__xint_int_VectorAnimation(AnimationFrameToImageUtil__s_getInstance_0(), jm_getWidth_0(l_vectorInfo), jm_getHeight_0(l_vectorInfo), VectorAnimation__s_createVectorAnimation_3__hUOU(jm_getPoints_0(l_vectorInfo), l_basicColor, jm_getOrCreateInstance_0(l_animationBehaviorFactory))), PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory)
         if jexc ~= 0 then return 0 end
         VectorToImageArrayRotationAnimationFactory__initFields(this)
         jm_init_0(this)
@@ -68,7 +68,7 @@ function VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0(this:
         do return VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this) end
     return 0
 end
-function VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

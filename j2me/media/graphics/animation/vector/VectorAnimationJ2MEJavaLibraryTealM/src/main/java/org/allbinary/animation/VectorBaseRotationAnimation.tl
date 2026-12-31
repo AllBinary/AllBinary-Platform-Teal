@@ -36,7 +36,7 @@ function VectorBaseRotationAnimation__init_4(this: integer, p_angleInfo: integer
         RotationAnimation__init_3(this, l_angleInfo, CircularIndexUtil__s_createInstance_1__hI(jidiv(360, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(l_angleInfo)))), l_animationBehavior)
         if jexc ~= 0 then return 0 end
         VectorBaseRotationAnimation__initFields(this)
-        jm_setPoints_1__hA(this, l_currentPoints)
+        jm_setPoints_1__hA__xintAAA(this, l_currentPoints)
         if jexc ~= 0 then do return 0 end end
         jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if jexc ~= 0 then do return 0 end end
@@ -77,7 +77,7 @@ function VectorBaseRotationAnimation__m_getSize_0(this: integer): integer
         do return jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this)) end
     return 0
 end
-function VectorBaseRotationAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function VectorBaseRotationAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -85,19 +85,19 @@ function VectorBaseRotationAnimation__m_getSequence_0(this: integer): integer
         do return PrimitiveIntUtil__s_getArrayInstance_0() end
     return 0
 end
-function VectorBaseRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
         jm_setBasicColorP_2__hOU(VectorBaseRotationAnimation__uget_basicSetColorUtil(this), l_graphics, VectorBaseRotationAnimation__uget_basicColor(this))
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_nextPointX: integer = 0
             local l_nextPointY: integer = 0
             local l_nextPoint: integer = 0
             local l_point: integer = 0
             local l_currentPointsFrame: integer = jr_aget(VectorBaseRotationAnimation__uget_currentPoints(this), jm_getIndex_0(VectorBaseRotationAnimation__uget_circularIndexUtil(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69622 end
             local l_size: integer = jr_alen(l_currentPointsFrame)
             local l_index: integer = ji(l_size - 2)
             while jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) do
@@ -117,11 +117,11 @@ function VectorBaseRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphic
                     l_index = ji(l_index - 1)
                 end
                 end
-                ::jcl_N69892::
+                ::jcl_N69908::
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69622 end
         end
+        ::jtr_N69622::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -136,7 +136,7 @@ function VectorBaseRotationAnimation__m_getPoints_1__pI(this: integer, p_frame: 
         do return jr_aget(VectorBaseRotationAnimation__uget_currentPoints(this), l_frame) end
     return 0
 end
-function VectorBaseRotationAnimation__m_setPoints_1__pA(this: integer, p_currentPoints: integer): integer
+function VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(this: integer, p_currentPoints: integer): integer
     local l_currentPoints: integer = p_currentPoints
         VectorBaseRotationAnimation__uset_currentPoints(this, l_currentPoints)
         VectorBaseRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this))))
@@ -147,7 +147,7 @@ function VectorBaseRotationAnimation__m_getBasicColorP_0(this: integer): integer
         do return RotationAnimation__m_getBasicColorP_0(this) end
     return 0
 end
-function VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if jexc ~= 0 then do return 0 end end

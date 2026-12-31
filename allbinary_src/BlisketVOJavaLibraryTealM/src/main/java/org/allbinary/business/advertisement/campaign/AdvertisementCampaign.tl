@@ -61,7 +61,7 @@ function AdvertisementCampaign__m_setName_1__pS(this: integer, p_name: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvertisementCampaign__m_search_1__pO(this: integer, p_advertisementSearchInterface: integer): integer
+function AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface(this: integer, p_advertisementSearchInterface: integer): integer
     local l_advertisementSearchInterface: integer = p_advertisementSearchInterface
         do return 0 end
     return 0

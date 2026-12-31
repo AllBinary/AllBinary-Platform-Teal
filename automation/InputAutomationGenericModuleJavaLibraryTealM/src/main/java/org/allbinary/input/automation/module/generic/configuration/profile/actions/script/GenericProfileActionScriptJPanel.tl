@@ -64,7 +64,7 @@ function GenericProfileActionScriptJPanel__m_getGenericProfileActionScript_0(thi
         do return GenericProfileActionScriptJPanel__uget_genericProfileActionScript(this) end
     return 0
 end
-function GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO(this: integer, p_genericProfileActionScript: integer): integer
+function GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(this: integer, p_genericProfileActionScript: integer): integer
     local l_genericProfileActionScript: integer = p_genericProfileActionScript
         GenericProfileActionScriptJPanel__uset_genericProfileActionScript(this, l_genericProfileActionScript)
     return 0
@@ -73,7 +73,7 @@ function GenericProfileActionScriptJPanel__m_getActionScriptJTree_0(this: intege
         do return GenericProfileActionScriptJPanel__uget_actionScriptJTree(this) end
     return 0
 end
-function GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO(this: integer, p_actionScriptJTree: integer): integer
+function GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree(this: integer, p_actionScriptJTree: integer): integer
     local l_actionScriptJTree: integer = p_actionScriptJTree
         GenericProfileActionScriptJPanel__uset_actionScriptJTree(this, l_actionScriptJTree)
     return 0
@@ -95,7 +95,7 @@ function GenericProfileActionScriptJPanel__m_initComponents_0(this: integer): in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         local l_button: integer = jm_getButton_0(l_evt)
         if jexc ~= 0 then do return 0 end end
@@ -116,7 +116,7 @@ function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__p
         end
     return 0
 end
-function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
@@ -138,15 +138,15 @@ function GenericProfileActionScriptJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU(this, l_evt)
+                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO(this: integer, p_evt: integer): integer
+function GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU(this, l_evt)
+                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

@@ -62,12 +62,12 @@ function CssPropertyValues__init_1(this: integer, p_node: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70629: boolean = true
+            local jfirst_N71954: boolean = true
             while true do
-                if not jfirst_N70629 then
+                if not jfirst_N71954 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70629 = false
+                jfirst_N71954 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_cssPropertyValueNode: integer = jm_get_1__hI(l_cssPropertyNodeVector, l_index)
@@ -87,7 +87,7 @@ function CssPropertyValues__init_1(this: integer, p_node: integer): integer
             jm_put_2__hSS(l_indexPropertyValueHashMap, l_indexValue, l_propertyValue)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70629::
+            ::jcl_N71954::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -95,12 +95,12 @@ function CssPropertyValues__init_1(this: integer, p_node: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71238: boolean = true
+            local jfirst_N72563: boolean = true
             while true do
-                if not jfirst_N71238 then
+                if not jfirst_N72563 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71238 = false
+                jfirst_N72563 = false
                 if not jt(jb(l_index < l_size2)) then break end
                 do
             local l_indexInt: integer = Integer__new_1(l_index)
@@ -110,7 +110,7 @@ function CssPropertyValues__init_1(this: integer, p_node: integer): integer
             jm_add_1__hS(CssPropertyValues__uget_propertyValueVector(this), l_propertyValue)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71238::
+            ::jcl_N72563::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -136,12 +136,12 @@ function CssPropertyValues__m_toHashMap_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71776: boolean = true
+            local jfirst_N73101: boolean = true
             while true do
-                if not jfirst_N71776 then
+                if not jfirst_N73101 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71776 = false
+                jfirst_N73101 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_value: integer = jm_get_1__hI(CssPropertyValues__uget_propertyValueVector(this), l_index)
@@ -160,14 +160,14 @@ function CssPropertyValues__m_toHashMap_0(this: integer): integer
             if jexc ~= 0 then do break end end
             l_index = ji(l_index + 1)
                 end
-            ::jcl_N71776::
+            ::jcl_N73101::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_hashMap end
     return 0
 end
-function CssPropertyValues__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function CssPropertyValues__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
             local l_hashMap: integer = jm_toHashMap_0(this)

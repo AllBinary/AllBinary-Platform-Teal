@@ -16,6 +16,16 @@
 -- jpackage org.allbinary.animation
 -- jclass AnimationEventHandler extends BasicEventHandler
 global AnimationEventHandler__sinit: integer = 0
+global AnimationEventHandler__sv_CLASS_LOCK_OBJECT: integer = 0
+function AnimationEventHandler__sget_CLASS_LOCK_OBJECT(): integer
+    AnimationEventHandler__clinit()
+    return AnimationEventHandler__sv_CLASS_LOCK_OBJECT
+end
+function AnimationEventHandler__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    AnimationEventHandler__clinit()
+    AnimationEventHandler__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global AnimationEventHandler__sv_eventHandler: integer = 0
 function AnimationEventHandler__sget_eventHandler(): integer
     AnimationEventHandler__clinit()
@@ -30,6 +40,7 @@ function AnimationEventHandler__clinit(): integer
     if AnimationEventHandler__sinit ~= 0 then return 0 end
     AnimationEventHandler__sinit = 1
     BasicEventHandler__clinit()
+    AnimationEventHandler__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     AnimationEventHandler__sv_eventHandler = AnimationEventHandler__new_0()
     return 0
 end
@@ -51,7 +62,9 @@ function AnimationEventHandler__new_0(): integer
 end
 function AnimationEventHandler__s_getInstance_0(): integer
     AnimationEventHandler__clinit()
-        do return AnimationEventHandler__sget_eventHandler() end
+        do
+            do return AnimationEventHandler__sget_eventHandler() end
+        end
     return 0
 end
 

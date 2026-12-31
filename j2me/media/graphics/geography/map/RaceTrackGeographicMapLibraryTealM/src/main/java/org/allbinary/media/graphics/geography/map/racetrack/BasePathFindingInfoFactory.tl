@@ -40,7 +40,7 @@ function BasePathFindingInfoFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasePathFindingInfoFactory__m_init_3__pOOA(this: integer, p_geographicMapInterface: integer, p_pathFindingInfo: integer, p_mapArray: integer): integer
+function BasePathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(this: integer, p_geographicMapInterface: integer, p_pathFindingInfo: integer, p_mapArray: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_pathFindingInfo: integer = p_pathFindingInfo
     local l_mapArray: integer = p_mapArray
@@ -49,21 +49,21 @@ function BasePathFindingInfoFactory__m_init_3__pOOA(this: integer, p_geographicM
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO(this: integer, p_pathFindingInfo: integer, p_startGeographicMapCellPosition: integer): integer
+function BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition(this: integer, p_pathFindingInfo: integer, p_startGeographicMapCellPosition: integer): integer
     local l_pathFindingInfo: integer = p_pathFindingInfo
     local l_startGeographicMapCellPosition: integer = p_startGeographicMapCellPosition
         jm_addStartPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO(this: integer, p_pathFindingInfo: integer, p_endGeographicMapCellPosition: integer): integer
+function BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition(this: integer, p_pathFindingInfo: integer, p_endGeographicMapCellPosition: integer): integer
     local l_pathFindingInfo: integer = p_pathFindingInfo
     local l_endGeographicMapCellPosition: integer = p_endGeographicMapCellPosition
         jm_addEndPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: integer, p_geographicMapInterface: integer, p_graphArray: integer): integer
+function BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(this: integer, p_geographicMapInterface: integer, p_graphArray: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_graphArray: integer = p_graphArray
         jthrow(RuntimeException__new_0())
@@ -110,42 +110,42 @@ function RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(p_pathFindi
     if jexc ~= 0 then return 0 end
     return this
 end
-function RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this: integer, p_tiledLayer: integer, p_cellPosition: integer): integer
+function RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(this: integer, p_tiledLayer: integer, p_cellPosition: integer): integer
     local l_tiledLayer: integer = p_tiledLayer
     local l_cellPosition: integer = p_cellPosition
                 local l_row: integer = jm_getRow_0(l_cellPosition)
                 if jexc ~= 0 then do return 0 end end
                 local l_column: integer = jm_getColumn_0(l_cellPosition)
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     local l_cellTypeId: integer = jr_aget(jr_aget(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this), l_row), l_column)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71396 end
                     local l_geographicCellType: integer = jm_getCellTypeFromMapCellTypeInt_1__hI(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this), l_cellTypeId)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71396 end
                     if jt(jb(l_geographicCellType == RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId(this))) then
                         jm_addStartPathFindingNode_2__hOO(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo(this), l_cellPosition)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71396 end
                     end
                     if jt(jb(l_geographicCellType == RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_finishLineId(this))) then
                         if jt(jb(l_geographicCellType == RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId(this))) then
                             jm_addEndPathFindingNode_2__hOU(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo(this), jm_getInstance_7__hOIIIIII(jm_getGeographicMapCellPositionFactoryInterface_0(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this)), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this), jm_getColumn_0(l_cellPosition), jm_getRow_0(l_cellPosition), jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer), jm_getCellWidth_0(l_tiledLayer), jm_getCellHeight_0(l_tiledLayer)))
-                            if jexc ~= 0 then do break end end
+                            if jexc ~= 0 then goto jtr_N71396 end
                         else
                             jm_addEndPathFindingNode_2__hOO(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo(this), l_cellPosition)
-                            if jexc ~= 0 then do break end end
+                            if jexc ~= 0 then goto jtr_N71396 end
                         end
                     end
                     local l_raceTrackGeographicMapCellTypeFactory: integer = jm_getGeographicMapCellTypeFactory_0(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71396 end
                     local l_geographicMapCellTypeFactory: integer = GeographicMapCellTypeFactory__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71396 end
                     if jt(jm_isPath_1__hU(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType))) then
                         jm_track_1__hO__xGeographicMapCellPosition(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71396 end
                     else
                     end
-                    break
                 end
+                ::jtr_N71396::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0

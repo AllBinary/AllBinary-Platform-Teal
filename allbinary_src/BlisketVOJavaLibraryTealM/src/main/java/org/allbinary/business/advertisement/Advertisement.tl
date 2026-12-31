@@ -98,7 +98,7 @@ function Advertisement__m_getListPrice_0(this: integer): integer
         do return Advertisement__uget_listPrice(this) end
     return 0
 end
-function Advertisement__m_setListPrice_1__pO(this: integer, p_listPrice: integer): integer
+function Advertisement__m_setListPrice_1__pO__xMoney(this: integer, p_listPrice: integer): integer
     local l_listPrice: integer = p_listPrice
         Advertisement__uset_listPrice(this, l_listPrice)
     return 0
@@ -107,7 +107,7 @@ function Advertisement__m_getOurPrice_0(this: integer): integer
         do return Advertisement__uget_ourPrice(this) end
     return 0
 end
-function Advertisement__m_setOurPrice_1__pO(this: integer, p_ourPrice: integer): integer
+function Advertisement__m_setOurPrice_1__pO__xMoney(this: integer, p_ourPrice: integer): integer
     local l_ourPrice: integer = p_ourPrice
         Advertisement__uset_ourPrice(this, l_ourPrice)
     return 0
@@ -125,7 +125,7 @@ function Advertisement__m_getImage_0(this: integer): integer
         do return Advertisement__uget_image(this) end
     return 0
 end
-function Advertisement__m_setImage_1__pO(this: integer, p_image: integer): integer
+function Advertisement__m_setImage_1__pO__xAdvertisementImageInterface(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         Advertisement__uset_image(this, l_image)
     return 0
@@ -134,7 +134,7 @@ function Advertisement__m_getProduct_0(this: integer): integer
         do return Advertisement__uget_product(this) end
     return 0
 end
-function Advertisement__m_setProduct_1__pO(this: integer, p_product: integer): integer
+function Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface(this: integer, p_product: integer): integer
     local l_product: integer = p_product
         Advertisement__uset_product(this, l_product)
     return 0
@@ -143,7 +143,7 @@ function Advertisement__m_getThumbnail_0(this: integer): integer
         do return Advertisement__uget_thumbnail(this) end
     return 0
 end
-function Advertisement__m_setThumbnail_1__pO(this: integer, p_thumbnail: integer): integer
+function Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface(this: integer, p_thumbnail: integer): integer
     local l_thumbnail: integer = p_thumbnail
         Advertisement__uset_thumbnail(this, l_thumbnail)
     return 0

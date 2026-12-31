@@ -85,13 +85,13 @@ function MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(this: integer, p_r
         end
     return 0
 end
-function MyRandomFactory__m_shuffle_1__pA(this: integer, p_intArray: integer): integer
+function MyRandomFactory__m_shuffle_1__pA__xintA(this: integer, p_intArray: integer): integer
     local l_intArray: integer = p_intArray
-        jm_shuffleTotal_2__hAI(this, l_intArray, ji(jr_alen(l_intArray) * 7))
+        jm_shuffleTotal_2__hAI__xintA_int(this, l_intArray, ji(jr_alen(l_intArray) * 7))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MyRandomFactory__m_shuffleTotal_2__pAI(this: integer, p_intArray: integer, p_shuffleTotal: integer): integer
+function MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(this: integer, p_intArray: integer, p_shuffleTotal: integer): integer
     local l_intArray: integer = p_intArray
     local l_shuffleTotal: integer = p_shuffleTotal
         local l_size: integer = jr_alen(l_intArray)
@@ -125,14 +125,14 @@ function MyRandomFactory__m_shuffleTotal_2__pAI(this: integer, p_intArray: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MyRandomFactory__m_shuffle2_2__pAA(this: integer, p_intArray: integer, p_intArray2: integer): integer
+function MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(this: integer, p_intArray: integer, p_intArray2: integer): integer
     local l_intArray: integer = p_intArray
     local l_intArray2: integer = p_intArray2
-        jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, ji(jr_alen(l_intArray) * 7))
+        jm_shuffle2Total_3__hAAI__xintA_intA_int(this, l_intArray, l_intArray2, ji(jr_alen(l_intArray) * 7))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MyRandomFactory__m_shuffle2Total_3__pAAI(this: integer, p_intArray: integer, p_intArray2: integer, p_shuffleTotal: integer): integer
+function MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this: integer, p_intArray: integer, p_intArray2: integer, p_shuffleTotal: integer): integer
     local l_intArray: integer = p_intArray
     local l_intArray2: integer = p_intArray2
     local l_shuffleTotal: integer = p_shuffleTotal
@@ -229,7 +229,7 @@ function MyRandomFactory__s_main_1__pA(p_args: integer): integer
             end
         end
         if jexc ~= 0 then do return 0 end end
-        jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2)
+        jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0

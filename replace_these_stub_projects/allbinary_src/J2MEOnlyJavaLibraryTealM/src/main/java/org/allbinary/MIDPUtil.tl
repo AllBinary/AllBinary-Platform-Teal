@@ -59,25 +59,25 @@ function MIDPUtil__m_createImageWH_2__pII(this: integer, p_width: integer, p_hei
         do return Image__s_createImageWH_2(l_width, l_height) end
     return 0
 end
-function MIDPUtil__m_createImageFromByteArray_3__pAII(this: integer, p_imageData: integer, p_imageOffset: integer, p_imageLength: integer): integer
+function MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int(this: integer, p_imageData: integer, p_imageOffset: integer, p_imageLength: integer): integer
     local l_imageData: integer = p_imageData
     local l_imageOffset: integer = p_imageOffset
     local l_imageLength: integer = p_imageLength
         do return Image__s_createImageFromByteArray_3(l_imageData, l_imageOffset, l_imageLength) end
     return 0
 end
-function MIDPUtil__m_createImageFromInputStream_1__pO(this: integer, p_inputStream: integer): integer
+function MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream(this: integer, p_inputStream: integer): integer
     local l_inputStream: integer = p_inputStream
         do return Image__s_createImageFromInputStream_1(l_inputStream) end
     return 0
 end
-function MIDPUtil__m_createPlayerFromInputStream_2__pOS(this: integer, p_inputStream: integer, p_type: integer): integer
+function MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String(this: integer, p_inputStream: integer, p_type: integer): integer
     local l_inputStream: integer = p_inputStream
     local l_type: integer = p_type
         do return Manager__s_createPlayerFromInputStream_2(l_inputStream, l_type) end
     return 0
 end
-function MIDPUtil__m_appendItem_2__pOO(this: integer, p_form: integer, p_item: integer): integer
+function MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem(this: integer, p_form: integer, p_item: integer): integer
     local l_form: integer = p_form
     local l_item: integer = p_item
         do return jm_appendItem_1(l_form, l_item) end

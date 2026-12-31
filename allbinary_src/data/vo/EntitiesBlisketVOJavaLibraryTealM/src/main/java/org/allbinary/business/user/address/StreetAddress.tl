@@ -287,18 +287,18 @@ function StreetAddress__m_isEmpty_0(this: integer): integer
         local l_EMPTY_STRING: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jm_getName_0(this) == 0)) and jt(jb(jm_compareTo_1__hS(jm_getName_0(this), l_EMPTY_STRING) == 0)))) and jt(jb(jm_getStreet_0(this) == 0)))) and jt(jb(jm_compareTo_1__hS(jm_getStreet_0(this), l_EMPTY_STRING) == 0)))) and jt(jb(jm_getCity_0(this) == 0)))) and jt(jb(jm_compareTo_1__hS(jm_getCity_0(this), l_EMPTY_STRING) == 0)))) and jt(jb(jm_getState_0(this) == 0)))) and jt(jb(jm_compareTo_1__hS(jm_getState_0(this), l_EMPTY_STRING) == 0)))) and jt(jb(jm_getCode_0(this) == 0)))) and jt(jb(jm_compareTo_1__hS(jm_getCode_0(this), l_EMPTY_STRING) == 0)))) and jt(jb(jm_getCountry_0(this) == 0)))) and jt(jb(jm_compareTo_1__hS(jm_getCountry_0(this), l_EMPTY_STRING) == 0)))) then
-            do return 1 end
+            do return Boolean__sget_TRUE() end
         end
-        do return 0 end
+        do return Boolean__sget_FALSE() end
     return 0
 end
 function StreetAddress__m_isValid_0(this: integer): integer
         local l_EMPTY_STRING: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jm_getName_0(this) == 0)) or jt(jb(jm_compareTo_1__hS(jm_getName_0(this), l_EMPTY_STRING) == 0)))) or jt(jb(jm_getStreet_0(this) == 0)))) or jt(jb(jm_compareTo_1__hS(jm_getStreet_0(this), l_EMPTY_STRING) == 0)))) or jt(jb(jm_getCity_0(this) == 0)))) or jt(jb(jm_compareTo_1__hS(jm_getCity_0(this), l_EMPTY_STRING) == 0)))) or jt(jb(jm_getState_0(this) == 0)))) or jt(jb(jm_compareTo_1__hS(jm_getState_0(this), l_EMPTY_STRING) == 0)))) or jt(jb(jm_getCode_0(this) == 0)))) or jt(jb(jm_compareTo_1__hS(jm_getCode_0(this), l_EMPTY_STRING) == 0)))) or jt(jb(jm_getCountry_0(this) == 0)))) or jt(jb(jm_compareTo_1__hS(jm_getCountry_0(this), l_EMPTY_STRING) == 0)))) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function StreetAddress__m_validationInfo_0(this: integer): integer
@@ -351,16 +351,16 @@ function StreetAddress__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function StreetAddress__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function StreetAddress__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_node: integer = jm_createElement_1__hS(l_document, StreetAddressData__sget_FORM())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78171 end
             jm_appendChild_1__hO(l_node, jm_toXmlNode_1__hO__xDocument(this, l_document))
-            if jexc ~= 0 then do break end end
-            do return l_node end
-            break
+            if jexc ~= 0 then goto jtr_N78171 end
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N78171 end do return jreturn end end
         end
+        ::jtr_N78171::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -395,7 +395,7 @@ function StreetAddress__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function StreetAddress__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function StreetAddress__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_stringUtil: integer = StringUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -410,22 +410,22 @@ function StreetAddress__m_toXmlNode_1__pO(this: integer, p_document: integer): i
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N77957: boolean = true
+            local jfirst_N79282: boolean = true
             while true do
-                if not jfirst_N77957 then
+                if not jfirst_N79282 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N77957 = false
+                jfirst_N79282 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_name: integer = jr_aget(l_keyArray, l_i)
             if jexc ~= 0 then do break end end
             local l_value: integer = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hS(l_hashMap, l_name))
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77957::
+            ::jcl_N79282::
             end
         end
         if jexc ~= 0 then do return 0 end end

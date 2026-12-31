@@ -56,7 +56,7 @@ function OpenGLESImageExclusionUtil__s_getInstance_0(): integer
         do return OpenGLESImageExclusionUtil__sget_instance() end
     return 0
 end
-function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this: integer, p_image: integer): integer
+function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         do return 0 end
     return 0

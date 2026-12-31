@@ -49,7 +49,7 @@ function CapturedImageWorkerResultsEvent__m_getBufferedImage_0(this: integer): i
         do return CapturedImageWorkerResultsEvent__uget_bufferedImage(this) end
     return 0
 end
-function CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO(this: integer, p_bufferedImage: integer): integer
+function CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage(this: integer, p_bufferedImage: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
         CapturedImageWorkerResultsEvent__uset_bufferedImage(this, l_bufferedImage)
     return 0

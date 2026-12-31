@@ -57,7 +57,7 @@ function ImageAnalysis__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageAnalysis__m_process_2__pAO(this: integer, p_bufferedImageArray: integer, p_colorRangeInterface: integer): integer
+function ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface(this: integer, p_bufferedImageArray: integer, p_colorRangeInterface: integer): integer
     local l_bufferedImageArray: integer = p_bufferedImageArray
     local l_colorRangeInterface: integer = p_colorRangeInterface
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()

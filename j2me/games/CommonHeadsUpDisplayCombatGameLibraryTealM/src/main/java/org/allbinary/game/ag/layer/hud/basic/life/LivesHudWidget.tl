@@ -60,18 +60,18 @@ function LivesHudWidget__m_updateMeasurement_1__pO__xGraphics(this: integer, p_g
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69194: boolean = true
+            local jfirst_N69842: boolean = true
             while true do
-                if not jfirst_N69194 then
+                if not jfirst_N69842 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69194 = false
+                jfirst_N69842 = false
                 if not jt(jb(l_index < l_maxLives)) then break end
                 do
             jr_aset(LivesHudWidget__uget_xArray(this), l_index, ji(jm_getX_0(this) + (ji(l_index * 16))))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69194::
+            ::jcl_N69842::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -97,15 +97,15 @@ function LivesHudWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: int
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jm_get_0(jm_getLifeInterface_0(this))
-            local jfirst_N69660: boolean = true
+            local jfirst_N70308: boolean = true
             while true do
-                jfirst_N69660 = false
+                jfirst_N70308 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69660::
+            ::jcl_N70308::
             end
         end
         if jexc ~= 0 then do return 0 end end

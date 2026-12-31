@@ -54,7 +54,7 @@ function PostGameCommandFactory__s_getInstance_0(): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PostGameCommandFactory__m_addCommands_1__pO(this: integer, p_canvas: integer): integer
+function PostGameCommandFactory__m_addCommands_1__pO__xCanvas(this: integer, p_canvas: integer): integer
     local l_canvas: integer = p_canvas
     return 0
 end

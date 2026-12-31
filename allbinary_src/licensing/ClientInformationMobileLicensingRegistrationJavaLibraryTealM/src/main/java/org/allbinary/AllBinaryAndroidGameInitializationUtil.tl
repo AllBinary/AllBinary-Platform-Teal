@@ -45,11 +45,11 @@ function AllBinaryAndroidGameInitializationUtil__s_init_0(): integer
         if jexc ~= 0 then do return 0 end end
         local l_licenseInitInfoUtil: integer = LicenseInitInfoUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        jm_addResource_2__hSU(l_resourceUtil, jgetf_INITFILENAME(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_licenseinitdata(jgetf_raw(l_androidResources))))
+        jm_addResource_2__hSU__xString_Integer(l_resourceUtil, jgetf_INITFILENAME(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_licenseinitdata(jgetf_raw(l_androidResources))))
         if jexc ~= 0 then do return 0 end end
-        jm_addResource_2__hSU(l_resourceUtil, jgetf_FILE_NAME(PartnerIdentifierFileUtil__s_getInstance_0()), Integer__s_valueOf_1__hI(jgetf_partner(jgetf_raw(l_androidResources))))
+        jm_addResource_2__hSU__xString_Integer(l_resourceUtil, jgetf_FILE_NAME(PartnerIdentifierFileUtil__s_getInstance_0()), Integer__s_valueOf_1__hI(jgetf_partner(jgetf_raw(l_androidResources))))
         if jexc ~= 0 then do return 0 end end
-        jm_addResource_2__hSU(l_resourceUtil, jgetf_ABOUT(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_about(jgetf_raw(l_androidResources))))
+        jm_addResource_2__hSU__xString_Integer(l_resourceUtil, jgetf_ABOUT(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_about(jgetf_raw(l_androidResources))))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

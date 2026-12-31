@@ -42,7 +42,7 @@ function PathFinderGraphHackVisitor__new_4(p_geographicMapInterface: integer, p_
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathFinderGraphHackVisitor__m_visit_3__pOOO(this: integer, p_graph: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer): integer
+function PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(this: integer, p_graph: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer): integer
     local l_graph: integer = p_graph
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
@@ -54,31 +54,31 @@ function PathFinderGraphHackVisitor__m_visit_3__pOOO(this: integer, p_graph: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphHackVisitor__m_fixStart_2__pOO(this: integer, p_graph: integer, p_startPathFindingNodeList: integer): integer
+function PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList(this: integer, p_graph: integer, p_startPathFindingNodeList: integer): integer
     local l_graph: integer = p_graph
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     return 0
 end
-function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(this: integer, p_graph: integer, p_endPathFindingNodeList: integer): integer
+function PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList(this: integer, p_graph: integer, p_endPathFindingNodeList: integer): integer
     local l_graph: integer = p_graph
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
     return 0
 end
-function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(this: integer, p_graph: integer): integer
+function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny(this: integer, p_graph: integer): integer
     local l_graph: integer = p_graph
     return 0
 end
-function PathFinderGraphHackVisitor__m_fixPath_3__pOOO(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_pathList: integer): integer
+function PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_pathList: integer): integer
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
     local l_pathList: integer = p_pathList
     return 0
 end
-function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(this: integer, p_pathList: integer): integer
+function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList(this: integer, p_pathList: integer): integer
     local l_pathList: integer = p_pathList
     return 0
 end
-function PathFinderGraphHackVisitor__m_isValid_1__pO(this: integer, p_graphPath: integer): integer
+function PathFinderGraphHackVisitor__m_isValid_1__pO__xAny(this: integer, p_graphPath: integer): integer
     local l_graphPath: integer = p_graphPath
         do return 0 end
     return 0

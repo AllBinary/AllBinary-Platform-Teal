@@ -133,7 +133,7 @@ function LogConfig__m_getDoc_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getFileName_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getFileName_0(this))
         if jexc ~= 0 then do return 0 end end
         local l_file: integer = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer))
         if jexc ~= 0 then do return 0 end end
@@ -157,12 +157,12 @@ function LogConfig__m_getTypeVector_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N73083: boolean = true
+            local jfirst_N74391: boolean = true
             while true do
-                if not jfirst_N73083 then
+                if not jfirst_N74391 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N73083 = false
+                jfirst_N74391 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_node: integer = jm_get_1__hI(l_logConfigTypeNodeVector, l_i)
@@ -172,7 +172,7 @@ function LogConfig__m_getTypeVector_0(this: integer): integer
             jm_add_1__hO__xLogConfigType(l_logKeyVector, l_logType)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73083::
+            ::jcl_N74391::
             end
         end
         if jexc ~= 0 then do return 0 end end

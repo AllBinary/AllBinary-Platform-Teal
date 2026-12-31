@@ -37,7 +37,7 @@ function PathFinderGraphVisitorBase__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathFinderGraphVisitorBase__m_visit_3__pOOO(this: integer, p_graph: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer): integer
+function PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(this: integer, p_graph: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer): integer
     local l_graph: integer = p_graph
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
@@ -45,7 +45,7 @@ function PathFinderGraphVisitorBase__m_visit_3__pOOO(this: integer, p_graph: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphVisitorBase__m_fixPath_3__pOOO(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_pathList: integer): integer
+function PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_pathList: integer): integer
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
     local l_pathList: integer = p_pathList
@@ -53,13 +53,13 @@ function PathFinderGraphVisitorBase__m_fixPath_3__pOOO(this: integer, p_startPat
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphVisitorBase__m_isValid_1__pO(this: integer, p_graphPath: integer): integer
+function PathFinderGraphVisitorBase__m_isValid_1__pO__xAny(this: integer, p_graphPath: integer): integer
     local l_graphPath: integer = p_graphPath
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphVisitorBase__m_getInvalidReason_1__pO(this: integer, p_graphPath: integer): integer
+function PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny(this: integer, p_graphPath: integer): integer
     local l_graphPath: integer = p_graphPath
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

@@ -53,7 +53,7 @@ function AlphaProcessor__s_getInstance_0(): integer
         do return AlphaProcessor__sget_instanceC() end
     return 0
 end
-function AlphaProcessor__m_updateAlpha_5__pOOOII(this: integer, p_imageModifierUtil: integer, p_originalImage: integer, p_imageToShow: integer, p_index: integer, p_alpha: integer): integer
+function AlphaProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int(this: integer, p_imageModifierUtil: integer, p_originalImage: integer, p_imageToShow: integer, p_index: integer, p_alpha: integer): integer
     local l_imageModifierUtil: integer = p_imageModifierUtil
     local l_originalImage: integer = p_originalImage
     local l_imageToShow: integer = p_imageToShow

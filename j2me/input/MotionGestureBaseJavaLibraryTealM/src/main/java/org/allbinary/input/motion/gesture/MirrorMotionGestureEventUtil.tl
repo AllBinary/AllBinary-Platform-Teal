@@ -52,7 +52,7 @@ function MirrorMotionGestureEventUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this: integer, p_motionGestureEvent: integer, p_halfWidth: integer): integer
+function MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int(this: integer, p_motionGestureEvent: integer, p_halfWidth: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
     local l_halfWidth: integer = p_halfWidth
         local l_event: integer = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent))

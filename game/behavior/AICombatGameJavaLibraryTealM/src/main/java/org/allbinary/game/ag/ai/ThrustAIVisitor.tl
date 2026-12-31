@@ -43,14 +43,14 @@ function ThrustAIVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ThrustAIVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function ThrustAIVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
-        while true do
+        do
             local l_basicAI: integer = l_anyType
             jm_processKeyAI_1__hU(l_basicAI, Canvas__sget_UP())
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N75514 end
         end
+        ::jtr_N75514::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

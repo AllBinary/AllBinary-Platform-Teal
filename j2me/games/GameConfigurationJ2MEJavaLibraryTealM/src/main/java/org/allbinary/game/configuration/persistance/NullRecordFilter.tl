@@ -48,7 +48,7 @@ function NullRecordFilter__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullRecordFilter__m_matches_1__pA(this: integer, p_candidate: integer): integer
+function NullRecordFilter__m_matches_1__pA__xbyteA(this: integer, p_candidate: integer): integer
     local l_candidate: integer = p_candidate
         do return 1 end
     return 0

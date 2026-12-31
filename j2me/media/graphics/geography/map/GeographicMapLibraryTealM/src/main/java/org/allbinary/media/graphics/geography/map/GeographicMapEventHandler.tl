@@ -57,7 +57,7 @@ function GeographicMapEventHandler__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeographicMapEventHandler__m_addListener_1__pO(this: integer, p_gameLayer: integer): integer
+function GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer(this: integer, p_gameLayer: integer): integer
     local l_gameLayer: integer = p_gameLayer
         if jt(jnot(jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer))) then
             jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer)
@@ -72,7 +72,7 @@ function GeographicMapEventHandler__m_removeAllListeners_0(this: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeographicMapEventHandler__m_removeListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -83,18 +83,18 @@ end
 function GeographicMapEventHandler__m_fireEvent_0(this: integer): integer
         do
             local l_index: integer = jm_size_0(GeographicMapEventHandler__uget_list(this))
-            local jfirst_N69961: boolean = true
+            local jfirst_N69987: boolean = true
             while true do
-                jfirst_N69961 = false
+                jfirst_N69987 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
-            while true do
+            do
                 local l_gameLayer: integer = jm_get_1__hI(GeographicMapEventHandler__uget_list(this), l_index)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69995 end
                 jm_move_0(l_gameLayer)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N69995 end
             end
+            ::jtr_N69995::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -103,7 +103,7 @@ function GeographicMapEventHandler__m_fireEvent_0(this: integer): integer
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69961::
+            ::jcl_N69987::
             end
         end
         if jexc ~= 0 then do return 0 end end

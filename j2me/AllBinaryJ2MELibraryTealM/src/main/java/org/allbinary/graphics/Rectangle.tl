@@ -49,7 +49,7 @@ function Rectangle__m_getPoint_0(this: integer): integer
         do return Rectangle__uget_point(this) end
     return 0
 end
-function Rectangle__m_setPoint_1__pO(this: integer, p_point: integer): integer
+function Rectangle__m_setPoint_1__pO__xGPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         Rectangle__uset_point(this, l_point)
     return 0

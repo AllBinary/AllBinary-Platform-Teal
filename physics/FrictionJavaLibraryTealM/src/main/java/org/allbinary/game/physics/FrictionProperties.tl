@@ -38,7 +38,7 @@ function FrictionProperties__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function FrictionProperties__m_friction_2__pOI(this: integer, p_velocityProperties: integer, p_nominator: integer): integer
+function FrictionProperties__m_friction_2__pOI__xVelocityProperties_int(this: integer, p_velocityProperties: integer, p_nominator: integer): integer
     local l_velocityProperties: integer = p_velocityProperties
     local l_nominator: integer = p_nominator
         jm_reduce_3__hOII__xVelocityProperties_int_int(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0())

@@ -60,12 +60,12 @@ function MultiKeyPressesAI__m_update_0(this: integer): integer
         if jt(jm_isOn_0(this)) then
             do
                 local l_index: integer = 0
-                local jfirst_N72978: boolean = true
+                local jfirst_N71864: boolean = true
                 while true do
-                    if not jfirst_N72978 then
+                    if not jfirst_N71864 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N72978 = false
+                    jfirst_N71864 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_key: integer = jm_intValue_0(jr_aget(l_keys, l_index))
@@ -75,19 +75,19 @@ function MultiKeyPressesAI__m_update_0(this: integer): integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N72978::
+                ::jcl_N71864::
                 end
             end
             if jexc ~= 0 then do return 0 end end
         else
             do
                 local l_index: integer = 0
-                local jfirst_N72757: boolean = true
+                local jfirst_N71643: boolean = true
                 while true do
-                    if not jfirst_N72757 then
+                    if not jfirst_N71643 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N72757 = false
+                    jfirst_N71643 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_key: integer = jm_intValue_0(jr_aget(l_keys, l_index))
@@ -97,7 +97,7 @@ function MultiKeyPressesAI__m_update_0(this: integer): integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N72757::
+                ::jcl_N71643::
                 end
             end
             if jexc ~= 0 then do return 0 end end

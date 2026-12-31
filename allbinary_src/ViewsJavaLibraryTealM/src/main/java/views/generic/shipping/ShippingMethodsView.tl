@@ -46,31 +46,31 @@ function ShippingMethodsView__new_1(p_transformInfoInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ShippingMethodsView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ShippingMethodsView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_shippingMethodsNode: integer = jm_createElement_1__hS(l_document, ShippingMethodsData__sget_SHIPPINGMETHODSORDERSUMMARIES())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74505 end
             local l_order: integer = jm_getOrder_0(jm_getWeblisketSession_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74505 end
             local l_basket: integer = jm_getBasket_0(jm_getOrder_0(jm_getWeblisketSession_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74505 end
             local l_shippingAddressesEntityInterface: integer = jm_getInstance_1__hS(ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(jm_getWeblisketSession_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74505 end
             local l_streetAddress: integer = jm_getDefault_0(l_shippingAddressesEntityInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74505 end
             local l_shippingVector: integer = jm_get_0(ShippingMethodsView__uget_shippingMethods(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74505 end
             local l_size: integer = jm_size_0(l_shippingVector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74505 end
             do
                 local l_index: integer = 0
-                local jfirst_N73750: boolean = true
+                local jfirst_N74883: boolean = true
                 while true do
-                    if not jfirst_N73750 then
+                    if not jfirst_N74883 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73750 = false
+                    jfirst_N74883 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_shippingMethodNode: integer = jm_createElement_1__hS(l_document, ShippingMethodsData__sget_SHIPPINGMETHODORDERSUMMARY())
@@ -100,28 +100,28 @@ function ShippingMethodsView__m_toXmlNode_1__pO(this: integer, p_document: integ
                 if jexc ~= 0 then do break end end
                 jm_add_1__hS(l_total, jm_toString_0(l_tax))
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)))
+                jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost)))
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)))
+                jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate)))
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)))
+                jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal)))
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOUS(l_document, ShippingMethodsData__sget_TAX(), jm_toString_0(l_tax)))
+                jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOUS(l_document, ShippingMethodsData__sget_TAX(), jm_toString_0(l_tax)))
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)))
+                jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total)))
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this)))))
+                jm_appendChild_1__hU__xNode(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(ShippingMethodsView__uget_shippingMethods(this)))))
                 if jexc ~= 0 then do break end end
                 jm_appendChild_1__hO__xNode(l_shippingMethodsNode, l_shippingMethodNode)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N73750::
+                ::jcl_N74883::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_shippingMethodsNode end
-            break
+            if jexc ~= 0 then goto jtr_N74505 end
+            do local jreturn: integer = l_shippingMethodsNode if jexc ~= 0 then goto jtr_N74505 end do return jreturn end end
         end
+        ::jtr_N74505::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -141,12 +141,12 @@ function ShippingMethodsView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function ShippingMethodsView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N76485 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N76485 end do return jreturn end end
         end
+        ::jtr_N76485::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

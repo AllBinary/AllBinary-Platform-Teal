@@ -48,7 +48,7 @@ function PopupCommandFormInputProcessor__m_processInput_1__pI(this: integer, p_k
         do return CommandFormInputProcessor__m_processInput_1__hI(this, l_key) end
     return 0
 end
-function PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this: integer, p_motionGestureEvent: integer): integer
+function PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: integer, p_motionGestureEvent: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
         CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
         if jexc ~= 0 then do return 0 end end

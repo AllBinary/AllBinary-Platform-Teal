@@ -43,15 +43,15 @@ function InputAutomationGenericModuleServiceFactory__init_0(this: integer): inte
     InputAutomationModuleServiceFactory__init_0(this)
     if jexc ~= 0 then return 0 end
     InputAutomationGenericModuleServiceFactory__initFields(this)
-        while true do
+        do
             local l_inputAutomationModuleInterfaceArray: integer = jr_newArray(1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67661 end
             jr_aset(l_inputAutomationModuleInterfaceArray, 0, GenericModuleFactory__new_0())
-            if jexc ~= 0 then do break end end
-            jm_setInputAutomationModuleInterfaceArray_1__hA(this, l_inputAutomationModuleInterfaceArray)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67661 end
+            jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this, l_inputAutomationModuleInterfaceArray)
+            if jexc ~= 0 then goto jtr_N67661 end
         end
+        ::jtr_N67661::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

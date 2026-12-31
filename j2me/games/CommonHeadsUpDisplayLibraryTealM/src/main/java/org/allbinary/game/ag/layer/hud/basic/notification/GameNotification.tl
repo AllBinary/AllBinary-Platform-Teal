@@ -55,7 +55,7 @@ function GameNotification__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameNotification__m_add_3__pSOO(this: integer, p_string: integer, p_seconds: integer, p_basicColor: integer): integer
+function GameNotification__m_add_3__pSOO__xString_Integer_BasicColor(this: integer, p_string: integer, p_seconds: integer, p_basicColor: integer): integer
     local l_string: integer = p_string
     local l_seconds: integer = p_seconds
     local l_basicColor: integer = p_basicColor

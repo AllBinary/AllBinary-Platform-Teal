@@ -37,12 +37,12 @@ function NoCrypt__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoCrypt__m_encrypt_1__pA(this: integer, p_array: integer): integer
+function NoCrypt__m_encrypt_1__pA__xbyteA(this: integer, p_array: integer): integer
     local l_array: integer = p_array
         do return l_array end
     return 0
 end
-function NoCrypt__m_decrypt_1__pA(this: integer, p_array: integer): integer
+function NoCrypt__m_decrypt_1__pA__xbyteA(this: integer, p_array: integer): integer
     local l_array: integer = p_array
         do return l_array end
     return 0

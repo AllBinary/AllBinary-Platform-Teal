@@ -40,7 +40,7 @@ function HealthBarTwodAnimation__new_2(p_layerInterface: integer, p_location: in
     if jexc ~= 0 then return 0 end
     return this
 end
-function HealthBarTwodAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function HealthBarTwodAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

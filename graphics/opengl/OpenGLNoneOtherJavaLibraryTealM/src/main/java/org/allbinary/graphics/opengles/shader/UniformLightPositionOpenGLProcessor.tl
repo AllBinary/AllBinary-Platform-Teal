@@ -40,7 +40,7 @@ function UniformLightPositionOpenGLProcessor__new_2(p_shaderComposite: integer, 
     if jexc ~= 0 then return 0 end
     return this
 end
-function UniformLightPositionOpenGLProcessor__m_process_2__pOO(this: integer, p_gl: integer, p_unused: integer): integer
+function UniformLightPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any(this: integer, p_gl: integer, p_unused: integer): integer
     local l_gl: integer = p_gl
     local l_unused: integer = p_unused
     return 0

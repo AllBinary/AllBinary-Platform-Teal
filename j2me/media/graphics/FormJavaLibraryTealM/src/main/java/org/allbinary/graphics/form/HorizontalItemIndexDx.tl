@@ -41,7 +41,7 @@ function HorizontalItemIndexDx__new_1(p_scrollCurrentSelectionForm: integer): in
     if jexc ~= 0 then return 0 end
     return this
 end
-function HorizontalItemIndexDx__m_getDx_4__pIOII(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+function HorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
     local l_index: integer = p_index
     local l_item: integer = p_item
     local l_dx: integer = p_dx

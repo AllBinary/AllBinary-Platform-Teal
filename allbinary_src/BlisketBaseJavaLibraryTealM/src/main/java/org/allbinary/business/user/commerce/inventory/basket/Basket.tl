@@ -94,12 +94,12 @@ function Basket__m_getTotalWeight_0(this: integer): integer
             local l_size: integer = jr_alen(l_itemArray)
             do
                 local l_index: integer = 0
-                local jfirst_N73207: boolean = true
+                local jfirst_N73239: boolean = true
                 while true do
-                    if not jfirst_N73207 then
+                    if not jfirst_N73239 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73207 = false
+                    jfirst_N73239 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_product = jr_newString1(jr_aget(l_itemArray, l_index))
@@ -111,7 +111,7 @@ function Basket__m_getTotalWeight_0(this: integer): integer
                 jm_add_1__hS(l_totalWeight, jm_toString_0(l_weightFloat))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N73207::
+                ::jcl_N73239::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -157,12 +157,12 @@ function Basket__m_getSubTotal_0(this: integer): integer
             local l_size: integer = jr_alen(l_itemArray)
             do
                 local l_index: integer = 0
-                local jfirst_N74283: boolean = true
+                local jfirst_N74315: boolean = true
                 while true do
-                    if not jfirst_N74283 then
+                    if not jfirst_N74315 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N74283 = false
+                    jfirst_N74315 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_product: integer = jr_newString1(jr_aget(l_itemArray, l_index))
@@ -176,7 +176,7 @@ function Basket__m_getSubTotal_0(this: integer): integer
                 jm_add_1__hS(l_subTotal, jm_toString_0(l_productTotal))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N74283::
+                ::jcl_N74315::
                 end
             end
             if jexc ~= 0 then do return 0 end end

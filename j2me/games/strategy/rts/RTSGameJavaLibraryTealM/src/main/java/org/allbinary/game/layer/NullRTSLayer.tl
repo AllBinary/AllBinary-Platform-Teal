@@ -53,7 +53,7 @@ function NullRTSLayer__m_getName_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullRTSLayer__m_processInput_1__pO(this: integer, p_layerManager: integer): integer
+function NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -74,7 +74,7 @@ function NullRTSLayer__m_getCurrentScrollSelectionForm_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO(this: integer, p_currentScrollSelectionForm: integer): integer
+function NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm(this: integer, p_currentScrollSelectionForm: integer): integer
     local l_currentScrollSelectionForm: integer = p_currentScrollSelectionForm
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -90,19 +90,19 @@ function NullRTSLayer__m_getPlayerGameInput_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullRTSLayer__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullRTSLayer__m_onDestroyed_1__pO(this: integer, p_destroyedEvent: integer): integer
+function NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent(this: integer, p_destroyedEvent: integer): integer
     local l_destroyedEvent: integer = p_destroyedEvent
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullRTSLayer__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -117,7 +117,7 @@ function NullRTSLayer__m_getRTSFormInput_0(this: integer): integer
         do return NullRTSFormInputFactory__s_getInstance_0() end
     return 0
 end
-function NullRTSLayer__m_add_1__pO(this: integer, p_sound: integer): integer
+function NullRTSLayer__m_add_1__pO__xSound(this: integer, p_sound: integer): integer
     local l_sound: integer = p_sound
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

@@ -73,7 +73,7 @@ function GameSkill__m_getGameSkillType_0(this: integer): integer
         do return GameSkill__uget_gameSkillType(this) end
     return 0
 end
-function GameSkill__m_setGameSkillType_1__pO(this: integer, p_gameSkillType: integer): integer
+function GameSkill__m_setGameSkillType_1__pO__xGameSkillType(this: integer, p_gameSkillType: integer): integer
     local l_gameSkillType: integer = p_gameSkillType
         GameSkill__uset_gameSkillType(this, l_gameSkillType)
     return 0
@@ -96,7 +96,7 @@ function GameSkill__m_setTime_1__pI(this: integer, p_time: integer): integer
         GameSkill__uset_time(this, l_time)
     return 0
 end
-function GameSkill__m_addProperty_1__pO(this: integer, p_gameSkillPropertyInterface: integer): integer
+function GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface(this: integer, p_gameSkillPropertyInterface: integer): integer
     local l_gameSkillPropertyInterface: integer = p_gameSkillPropertyInterface
         jm_add_1__hO__xGameSkillPropertyInterface(GameSkill__uget_vector(this), l_gameSkillPropertyInterface)
         if jexc ~= 0 then do return 0 end end
@@ -126,7 +126,7 @@ function GameSkill__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, GameSkill__uget_EXTRA_LABEL(this))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getExtra_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getExtra_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps))
         if jexc ~= 0 then do return 0 end end

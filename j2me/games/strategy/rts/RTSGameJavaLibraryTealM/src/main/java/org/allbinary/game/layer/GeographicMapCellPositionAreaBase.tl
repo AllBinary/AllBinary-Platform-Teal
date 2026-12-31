@@ -63,7 +63,7 @@ function GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPos
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeographicMapCellPositionAreaBase__m_update_1__pO(this: integer, p_geographicMapInterface: integer): integer
+function GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap(this: integer, p_geographicMapInterface: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

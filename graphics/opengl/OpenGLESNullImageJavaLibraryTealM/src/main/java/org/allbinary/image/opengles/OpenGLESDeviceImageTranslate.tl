@@ -46,7 +46,7 @@ function OpenGLESDeviceImageTranslate__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLESDeviceImageTranslate__m_translate_4__pOODD(this: integer, p_gl: integer, p_openGLESImage: integer, p_x: integer, p_y: integer): integer
+function OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float(this: integer, p_gl: integer, p_openGLESImage: integer, p_x: integer, p_y: integer): integer
     local l_gl: integer = p_gl
     local l_openGLESImage: integer = p_openGLESImage
     local l_x: integer = p_x
@@ -55,7 +55,7 @@ function OpenGLESDeviceImageTranslate__m_translate_4__pOODD(this: integer, p_gl:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLESDeviceImageTranslate__m_translate2_2__pOO(this: integer, p_gl: integer, p_openGLESImage: integer): integer
+function OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage(this: integer, p_gl: integer, p_openGLESImage: integer): integer
     local l_gl: integer = p_gl
     local l_openGLESImage: integer = p_openGLESImage
         jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(this), OpenGLESDeviceImageTranslate__uget_translateY2(this))

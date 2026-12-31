@@ -23,11 +23,11 @@ function CompleteMotionGestureInputEventListener__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CompleteMotionGestureInputEventListener__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
     return 0
 end
-function CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this: integer, p_completeMotionGestureInputEvent: integer): integer
+function CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this: integer, p_completeMotionGestureInputEvent: integer): integer
     local l_completeMotionGestureInputEvent: integer = p_completeMotionGestureInputEvent
     return 0
 end

@@ -59,13 +59,13 @@ function PlatformInputMappingFactory__s_getInstance_0(): integer
     return 0
 end
 function PlatformInputMappingFactory__m_getPersistentInputMappingInstance_0(this: integer): integer
-        while true do
+        do
             if jt(jb(PlatformInputMappingFactory__uget_inputToGameKeyMapping(this) == PersistentInputMapping__s_getNullInstance_0())) then
                 PlatformInputMappingFactory__uset_inputToGameKeyMapping(this, MotionJ2MEGameInputMapping__new_0())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68217 end
             end
-            break
         end
+        ::jtr_N68217::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

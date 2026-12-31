@@ -45,12 +45,12 @@ function UserEmailEventsConfigurationView__init_1(this: integer, p_node: integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69887: boolean = true
+            local jfirst_N71020: boolean = true
             while true do
-                if not jfirst_N69887 then
+                if not jfirst_N71020 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69887 = false
+                jfirst_N71020 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_userEmailConfigurationNode: integer = jm_get_1__hI(l_emailEventConfigurationNodeVector, l_index)
@@ -60,7 +60,7 @@ function UserEmailEventsConfigurationView__init_1(this: integer, p_node: integer
             jm_addUserEmailEventConfiguration_1__hU(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this), jm_getUserEmailEventConfigurationInterface_0(l_userEmailEventConfigurationView))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69887::
+            ::jcl_N71020::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -92,7 +92,7 @@ function UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInte
         do return UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this) end
     return 0
 end
-function UserEmailEventsConfigurationView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_userEmailConfigurationMapping: integer = UserEmailEventsConfigurationMapping__new_1(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this))
         if jexc ~= 0 then do return 0 end end
@@ -111,12 +111,12 @@ function UserEmailEventsConfigurationView__m_toXmlNode_1__pO(this: integer, p_do
         local l_size: integer = jr_alen(l_eventNameArray)
         do
             local l_index: integer = 0
-            local jfirst_N70731: boolean = true
+            local jfirst_N71864: boolean = true
             while true do
-                if not jfirst_N70731 then
+                if not jfirst_N71864 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70731 = false
+                jfirst_N71864 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_eventName: integer = jr_aget(l_eventNameArray, l_index)
@@ -128,7 +128,7 @@ function UserEmailEventsConfigurationView__m_toXmlNode_1__pO(this: integer, p_do
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailEventConfigurationView, l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70731::
+            ::jcl_N71864::
             end
         end
         if jexc ~= 0 then do return 0 end end

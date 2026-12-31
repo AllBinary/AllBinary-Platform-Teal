@@ -71,40 +71,42 @@ function HighScoresCanvasLevelChangeInputProcessor__m_close_0(this: integer): in
     return 0
 end
 function HighScoresCanvasLevelChangeInputProcessor__m_update_0(this: integer): integer
-        local l_list: integer = jm_getGameKeyEventList_0(this)
-        if jexc ~= 0 then do return 0 end end
-        local l_size: integer = jm_size_0(l_list)
-        if jexc ~= 0 then do return 0 end end
         do
-            local l_index: integer = 0
-            local jfirst_N85928: boolean = true
-            while true do
-                if not jfirst_N85928 then
-                    l_index = ji(l_index + 1)
-                end
-                jfirst_N85928 = false
-                if not jt(jb(l_index < l_size)) then break end
-                do
-            local l_anyType: integer = jr_aget(jgetf_objectArray(l_list), l_index)
-            if jexc ~= 0 then do break end end
-            local l_key: integer = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
-            if jexc ~= 0 then do break end end
-            if jt(jb(l_key == Canvas__sget_RIGHT())) then
-                jm_nextGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this)))
+            local l_list: integer = jm_getGameKeyEventList_0(this)
+            if jexc ~= 0 then do return 0 end end
+            local l_size: integer = jm_size_0(l_list)
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_index: integer = 0
+                local jfirst_N80171: boolean = true
+                while true do
+                    if not jfirst_N80171 then
+                        l_index = ji(l_index + 1)
+                    end
+                    jfirst_N80171 = false
+                    if not jt(jb(l_index < l_size)) then break end
+                    do
+                local l_anyType: integer = jr_aget(jgetf_objectArray(l_list), l_index)
                 if jexc ~= 0 then do break end end
-            elseif jt(jb(l_key == Canvas__sget_LEFT())) then
-                jm_previousGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this)))
+                local l_key: integer = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType)
                 if jexc ~= 0 then do break end end
-            end
-            jm_executeUpdate_0(jm_getHighScoresCanvas_0(this))
-            if jexc ~= 0 then do break end end
+                if jt(jb(l_key == Canvas__sget_RIGHT())) then
+                    jm_nextGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this)))
+                    if jexc ~= 0 then do break end end
+                elseif jt(jb(l_key == Canvas__sget_LEFT())) then
+                    jm_previousGameLevel_0(jm_getGameInfo_0(jm_getHighScoresCanvas_0(this)))
+                    if jexc ~= 0 then do break end end
                 end
-            ::jcl_N85928::
+                jm_executeUpdate_0(jm_getHighScoresCanvas_0(this))
+                if jexc ~= 0 then do break end end
+                    end
+                ::jcl_N80171::
+                end
             end
+            if jexc ~= 0 then do return 0 end end
+            jm_clear_0(l_list)
+            if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
-        jm_clear_0(l_list)
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer

@@ -107,7 +107,7 @@ function InterfaceUtil__s_isImplemented_2__pOO(p_clazz: integer, p_anyType: inte
     InterfaceUtil__clinit()
     local l_clazz: integer = p_clazz
     local l_anyType: integer = p_anyType
-        local l_classes: integer = jm_getInterfaces_0(jr_classNameOf(l_anyType))
+        local l_classes: integer = jm_getInterfaces_0(Object__m_getClass_0(l_anyType))
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
@@ -134,7 +134,7 @@ function InterfaceUtil__s_isImplemented_2__pSO(p_className: integer, p_anyType: 
     InterfaceUtil__clinit()
     local l_className: integer = p_className
     local l_anyType: integer = p_anyType
-        local l_classes: integer = jm_getInterfaces_0(jr_classNameOf(l_anyType))
+        local l_classes: integer = jm_getInterfaces_0(Object__m_getClass_0(l_anyType))
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
@@ -163,7 +163,7 @@ function InterfaceUtil__s_isImplementedView_2__pOO(p_clazz: integer, p_anyType: 
     local l_anyType: integer = p_anyType
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        local l_classes: integer = jm_getInterfaces_0(jr_classNameOf(l_anyType))
+        local l_classes: integer = jm_getInterfaces_0(Object__m_getClass_0(l_anyType))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str("isImplementedView: \n"))
         if jexc ~= 0 then do return 0 end end

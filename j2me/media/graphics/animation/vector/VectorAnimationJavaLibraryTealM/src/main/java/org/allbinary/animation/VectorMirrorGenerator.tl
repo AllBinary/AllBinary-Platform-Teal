@@ -59,18 +59,18 @@ function VectorMirrorGenerator__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function VectorMirrorGenerator__m_getInstance_2__pAI(this: integer, p_points: integer, p_width: integer): integer
+function VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(this: integer, p_points: integer, p_width: integer): integer
     local l_points: integer = p_points
     local l_width: integer = p_width
-        while true do
+        do
             local l_pointFactory: integer = PointFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68466 end
             local l_pointBasicArrayList: integer = 0
             local l_nextPoints: integer = 0
             local l_size2: integer = 0
             local l_size: integer = jr_alen(l_points)
             local l_pointsBasicArrayList: integer = BasicArrayListS__new_1(l_size)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68466 end
             do
                 local l_frame: integer = 0
                 local jfirst_N68710: boolean = true
@@ -109,7 +109,7 @@ function VectorMirrorGenerator__m_getInstance_2__pAI(this: integer, p_points: in
                 ::jcl_N68710::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68466 end
             do
                 local l_index: integer = 0
                 local jfirst_N69097: boolean = true
@@ -126,12 +126,12 @@ function VectorMirrorGenerator__m_getInstance_2__pAI(this: integer, p_points: in
                 ::jcl_N69097::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68466 end
             local l_newPoints: integer = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList)
-            if jexc ~= 0 then do break end end
-            do return l_newPoints end
-            break
+            if jexc ~= 0 then goto jtr_N68466 end
+            do local jreturn: integer = l_newPoints if jexc ~= 0 then goto jtr_N68466 end do return jreturn end end
         end
+        ::jtr_N68466::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -144,7 +144,7 @@ function VectorMirrorGenerator__m_getInstance_2__pAI(this: integer, p_points: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VectorMirrorGenerator__m_getInstance_2__pOI(this: integer, p_pointBasicArrayList: integer, p_width: integer): integer
+function VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int(this: integer, p_pointBasicArrayList: integer, p_width: integer): integer
     local l_pointBasicArrayList: integer = p_pointBasicArrayList
     local l_width: integer = p_width
         local l_graphicsPipe: integer = BasicGraphicsPipeline__new_1(l_pointBasicArrayList)

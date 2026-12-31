@@ -139,7 +139,7 @@ function AllBinarySpriteRotationAnimationFactory__m_getInstance_1__pI(this: inte
         end
     return 0
 end
-function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO(this: integer, p_animationInterface: integer): integer
+function AllBinarySpriteRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         do return jm_getInstance_1__hI(this, 0) end
     return 0

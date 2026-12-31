@@ -93,7 +93,7 @@ function HtmlTable__new_4(p_before: integer, p_cellpadding: integer, p_cellspaci
     if jexc ~= 0 then return 0 end
     return this
 end
-function HtmlTable__m_addRow_1__pO(this: integer, p_htmlRow: integer): integer
+function HtmlTable__m_addRow_1__pO__xHtmlRow(this: integer, p_htmlRow: integer): integer
     local l_htmlRow: integer = p_htmlRow
         if jt(jb(HtmlTable__uget_numberOfColumns(this) < jm_getNumberOfColumns_0(l_htmlRow))) then
             HtmlTable__uset_numberOfColumns(this, jm_getNumberOfColumns_0(l_htmlRow))
@@ -114,12 +114,12 @@ function HtmlTable__m_toString_0(this: integer): integer
         l_result = jr_concat(l_result, jr_str(" "))
         do
             local l_i: integer = 0
-            local jfirst_N69551: boolean = true
+            local jfirst_N69573: boolean = true
             while true do
-                if not jfirst_N69551 then
+                if not jfirst_N69573 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N69551 = false
+                jfirst_N69573 = false
                 if not jt(jb(l_i < jr_alen(l_attributeKeys))) then break end
                 do
             local l_key: integer = jr_aget(l_attributeKeys, l_i)
@@ -133,7 +133,7 @@ function HtmlTable__m_toString_0(this: integer): integer
                 l_result = jr_concat(l_result, jr_str("\" "))
             end
                 end
-            ::jcl_N69551::
+            ::jcl_N69573::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -142,19 +142,19 @@ function HtmlTable__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N70003: boolean = true
+            local jfirst_N70025: boolean = true
             while true do
-                if not jfirst_N70003 then
+                if not jfirst_N70025 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N70003 = false
+                jfirst_N70025 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             l_result = jr_concat(l_result, jm_toString_0(jm_get_1__hI(HtmlTable__uget_htmlRowsVector(this), l_i)))
             if jexc ~= 0 then do break end end
             l_result = jr_concat(l_result, jr_str(" "))
                 end
-            ::jcl_N70003::
+            ::jcl_N70025::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -50,7 +50,7 @@ function CompositeRTSFormInput__new_3(p_groupInterface: integer, p_isPrimaryWayp
     if jexc ~= 0 then return 0 end
     return this
 end
-function CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -60,24 +60,24 @@ function CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integ
         local l_size: integer = jr_alen(CompositeRTSFormInput__uget_rtsFormInputArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N80912: boolean = true
+            local jfirst_N81709: boolean = true
             while true do
-                if not jfirst_N80912 then
+                if not jfirst_N81709 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N80912 = false
+                jfirst_N81709 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), l_index), l_allBinaryGameLayerManager)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N80912::
+            ::jcl_N81709::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CompositeRTSFormInput__m_processAtPoint_4__pOOOO(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
+function CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -97,7 +97,7 @@ function CompositeRTSFormInput__m_processAtPoint_4__pOOOO(this: integer, p_assoc
         end
     return 0
 end
-function CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
+function CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -118,7 +118,7 @@ function CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p
         end
     return 0
 end
-function CompositeRTSFormInput__m_processSticky_4__pOOOO(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
+function CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -126,7 +126,7 @@ function CompositeRTSFormInput__m_processSticky_4__pOOOO(this: integer, p_associ
         do return jm_processSticky_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point) end
     return 0
 end
-function CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
+function CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -154,7 +154,7 @@ function CompositeRTSFormInput__m_getSelectedStickyItem_0(this: integer): intege
         do return jm_getSelectedStickyItem_0(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0)) end
     return 0
 end
-function CompositeRTSFormInput__m_setSelectedStickyItem_1__pO(this: integer, p_selectedStickyItem: integer): integer
+function CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem(this: integer, p_selectedStickyItem: integer): integer
     local l_selectedStickyItem: integer = p_selectedStickyItem
         jm_setSelectedStickyItem_1__hO__xABCustomItem(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0), l_selectedStickyItem)
         if jexc ~= 0 then do return 0 end end

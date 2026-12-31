@@ -71,18 +71,18 @@ function InventoryHelper__m_getFormData_0(this: integer): integer
     return 0
 end
 function InventoryHelper__m_viewSummary_0(this: integer): integer
-        while true do
+        do
             local l_inventoryViewSearchInterface: integer = InventoryViewFactory__s_getInstance_1__hO(InventoryHelper__uget_searchRequest(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73170 end
             local l_result: integer = jm_getProduct_1__hS(l_inventoryViewSearchInterface, InventoryHelper__uget_id(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73170 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), jr_str("Successfull Inventory View Summary"), this, jr_str("viewSummary()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73170 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N73170 end do return jreturn end end
         end
+        ::jtr_N73170::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -97,25 +97,25 @@ function InventoryHelper__m_viewSummary_0(this: integer): integer
     return 0
 end
 function InventoryHelper__m_search_0(this: integer): integer
-        while true do
+        do
             local l_stringUtil: integer = StringUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73672 end
             local l_keywords: integer = jm_get_1__hS(jm_get_0(jm_getParams_0(InventoryHelper__uget_searchRequest(this))), jgetf_KEYWORDS(InventoryHelper__uget_basicItemData(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73672 end
             if jt(jb(jt(jb(l_keywords == 0)) or jt(jb(jm_compareTo_1__hS(l_keywords, jgetf_EMPTY_STRING(l_stringUtil)) == 0)))) then
-                do return jr_str("Please enter a keyword in the search field above the Search button.") end
+                do local jreturn: integer = jr_str("Please enter a keyword in the search field above the Search button.") if jexc ~= 0 then goto jtr_N73672 end do return jreturn end end
             end
             local l_inventoryViewSearchInterface: integer = InventoryViewFactory__s_getInstance_1__hO(InventoryHelper__uget_searchRequest(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73672 end
             local l_result: integer = jm_searchSingleDynamicPage_0(l_inventoryViewSearchInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73672 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(InventoryHelper__uget_logUtil(this), jr_str("Successful Inventory Dynamic Search"), this, jr_str("searchSingleDynamicPage()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73672 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N73672 end do return jreturn end end
         end
+        ::jtr_N73672::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

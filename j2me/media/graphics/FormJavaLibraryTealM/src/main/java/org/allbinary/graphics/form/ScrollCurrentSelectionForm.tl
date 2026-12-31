@@ -107,12 +107,12 @@ function ScrollCurrentSelectionForm__m_processHorizontalForm_0(this: integer): i
         local l_item: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N77907: boolean = true
+            local jfirst_N75137: boolean = true
             while true do
-                if not jfirst_N77907 then
+                if not jfirst_N75137 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77907 = false
+                jfirst_N75137 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_item = jm_get_1__hI(this, l_index)
@@ -120,7 +120,7 @@ function ScrollCurrentSelectionForm__m_processHorizontalForm_0(this: integer): i
             l_totalWidth = ji(l_totalWidth + ji(jm_getMinimumWidth_0(l_item) + ScrollCurrentSelectionForm__uget_border(this)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77907::
+            ::jcl_N75137::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -143,12 +143,12 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(this: integer): int
         local l_item2: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N78464: boolean = true
+            local jfirst_N75694: boolean = true
             while true do
-                if not jfirst_N78464 then
+                if not jfirst_N75694 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78464 = false
+                jfirst_N75694 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_item2 = jm_get_1__hI(this, l_index)
@@ -160,7 +160,7 @@ function ScrollCurrentSelectionForm__m_processVerticalForm_0(this: integer): int
             l_totalHeight = ji(l_totalHeight + ji(jm_getMinimumHeight_0(l_item2) + ScrollCurrentSelectionForm__uget_border(this)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78464::
+            ::jcl_N75694::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -219,27 +219,27 @@ function ScrollCurrentSelectionForm__m_getDy_0(this: integer): integer
 end
 function ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
-        while true do
+        do
             jm_process_0(ScrollCurrentSelectionForm__uget_processor(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76906 end
             local l_delta: integer = 0
             local l_deltaX: integer = jm_getDx_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76906 end
             local l_deltaY: integer = jm_getDy_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76906 end
             local l_size: integer = jm_size_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76906 end
             local l_formTypeFactory: integer = FormTypeFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76906 end
             local l_item: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N79920: boolean = true
+                local jfirst_N77150: boolean = true
                 while true do
-                    if not jfirst_N79920 then
+                    if not jfirst_N77150 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N79920 = false
+                    jfirst_N77150 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_item = jm_get_1__hI(this, l_index)
@@ -267,12 +267,12 @@ function ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this: integer, p_g
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N79920::
+                ::jcl_N77150::
                 end
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N76906 end
         end
+        ::jtr_N76906::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

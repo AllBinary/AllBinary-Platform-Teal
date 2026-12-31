@@ -79,7 +79,7 @@ function MotionGestureEvent__m_getMotionGesture_0(this: integer): integer
         do return MotionGestureEvent__uget_motionGesture(this) end
     return 0
 end
-function MotionGestureEvent__m_setMotionGesture_1__pO(this: integer, p_motionGesture: integer): integer
+function MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput(this: integer, p_motionGesture: integer): integer
     local l_motionGesture: integer = p_motionGesture
         MotionGestureEvent__uset_motionGesture(this, l_motionGesture)
     return 0
@@ -88,7 +88,7 @@ function MotionGestureEvent__m_getPreviousPoint_0(this: integer): integer
         do return MotionGestureEvent__uget_previousPoint(this) end
     return 0
 end
-function MotionGestureEvent__m_setPreviousPoint_1__pO(this: integer, p_previousPoint: integer): integer
+function MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint(this: integer, p_previousPoint: integer): integer
     local l_previousPoint: integer = p_previousPoint
         MotionGestureEvent__uset_previousPoint(this, l_previousPoint)
     return 0
@@ -97,7 +97,7 @@ function MotionGestureEvent__m_getCurrentPoint_0(this: integer): integer
         do return MotionGestureEvent__uget_currentPoint(this) end
     return 0
 end
-function MotionGestureEvent__m_setCurrentPoint_1__pO(this: integer, p_currentPoint: integer): integer
+function MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint(this: integer, p_currentPoint: integer): integer
     local l_currentPoint: integer = p_currentPoint
         MotionGestureEvent__uset_currentPoint(this, l_currentPoint)
     return 0

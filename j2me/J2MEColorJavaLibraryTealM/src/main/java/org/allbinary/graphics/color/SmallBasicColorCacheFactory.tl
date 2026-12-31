@@ -63,7 +63,7 @@ function SmallBasicColorCacheFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SmallBasicColorCacheFactory__m_add_1__pO(this: integer, p_basicDefaultColor: integer): integer
+function SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(this: integer, p_basicDefaultColor: integer): integer
     local l_basicDefaultColor: integer = p_basicDefaultColor
         jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor)
         if jexc ~= 0 then do return 0 end end

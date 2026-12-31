@@ -43,7 +43,7 @@ function MediaUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MediaUtil__m_saveImageFile_6__pOSSOII(this: integer, p_originalImageFile: integer, p_newImageFileName: integer, p_category: integer, p_mediaData: integer, p_newWidth: integer, p_newHeight: integer): integer
+function MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int(this: integer, p_originalImageFile: integer, p_newImageFileName: integer, p_category: integer, p_mediaData: integer, p_newWidth: integer, p_newHeight: integer): integer
     local l_originalImageFile: integer = p_originalImageFile
     local l_newImageFileName: integer = p_newImageFileName
     local l_category: integer = p_category
@@ -111,11 +111,11 @@ function MediaUtil__m_saveImageFile_6__pOSSOII(this: integer, p_originalImageFil
             if jexc ~= 0 then do return 0 end end
             jm_append_1__hS(l_stringBuffer, jr_str("\nFile Length: "))
             if jexc ~= 0 then do return 0 end end
-            jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_originalImageFile))
+            jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_originalImageFile))
             if jexc ~= 0 then do return 0 end end
             jm_append_1__hS(l_stringBuffer, jr_str("\nNew File Length: "))
             if jexc ~= 0 then do return 0 end end
-            jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_imageFile))
+            jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_imageFile))
             if jexc ~= 0 then do return 0 end end
             jm_putF_3__hSOS(MediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("saveImageFile()"))
             if jexc ~= 0 then do return 0 end end
@@ -132,12 +132,12 @@ function MediaUtil__s_getImageBufferPropertyHashMap_1__pO(p_bufferedImage: integ
         if jt(jb(l_propertyStringArray ~= 0)) then
             do
                 local l_index: integer = 0
-                local jfirst_N73765: boolean = true
+                local jfirst_N73792: boolean = true
                 while true do
-                    if not jfirst_N73765 then
+                    if not jfirst_N73792 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73765 = false
+                    jfirst_N73792 = false
                     if not jt(jb(l_index < jr_alen(l_propertyStringArray))) then break end
                     do
                 local l_propertyObject: integer = jm_getProperty_1__hS(l_bufferedImage, jr_aget(l_propertyStringArray, l_index))
@@ -145,7 +145,7 @@ function MediaUtil__s_getImageBufferPropertyHashMap_1__pO(p_bufferedImage: integ
                 jm_put_2__hSS(l_hashMap, jr_aget(l_propertyStringArray, l_index), jm_toString_0(l_propertyObject))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N73765::
+                ::jcl_N73792::
                 end
             end
             if jexc ~= 0 then do return 0 end end

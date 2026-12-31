@@ -75,7 +75,7 @@ function ImageSegmentAnimation__m_getSize_0(this: integer): integer
         do return jm_getSize_0(ImageSegmentAnimation__uget_circularIndexUtil(this)) end
     return 0
 end
-function ImageSegmentAnimation__m_setSequence_1__pA(this: integer, p_sequenceArray: integer): integer
+function ImageSegmentAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequenceArray: integer): integer
     local l_sequenceArray: integer = p_sequenceArray
         ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray)
     return 0
@@ -84,7 +84,7 @@ function ImageSegmentAnimation__m_getSequence_0(this: integer): integer
         do return ImageSegmentAnimation__uget_sequenceArray(this) end
     return 0
 end
-function ImageSegmentAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

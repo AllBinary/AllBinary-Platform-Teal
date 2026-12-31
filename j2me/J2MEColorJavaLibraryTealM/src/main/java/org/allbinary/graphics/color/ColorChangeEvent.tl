@@ -42,7 +42,7 @@ function ColorChangeEvent__new_1(p_anyType: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ColorChangeEvent__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         ColorChangeEvent__uset_basicColor(this, l_basicColor)
     return 0

@@ -77,12 +77,12 @@ function AndroidServicesUtil__m_isServiceRunning_1__pS(this: integer, p_name: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N77343: boolean = true
+            local jfirst_N77687: boolean = true
             while true do
-                if not jfirst_N77343 then
+                if not jfirst_N77687 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77343 = false
+                jfirst_N77687 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_runningServiceInfo = jm_get_1__hI(l_runningServicesList, l_index)
@@ -94,7 +94,7 @@ function AndroidServicesUtil__m_isServiceRunning_1__pS(this: integer, p_name: in
                 do return 1 end
             end
                 end
-            ::jcl_N77343::
+            ::jcl_N77687::
             end
         end
         if jexc ~= 0 then do return 0 end end

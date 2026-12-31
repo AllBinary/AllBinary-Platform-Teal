@@ -45,7 +45,7 @@ function ImageWaitCompleteUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageWaitCompleteUtil__m_waitForImage_2__pOS(this: integer, p_image: integer, p_name: integer): integer
+function ImageWaitCompleteUtil__m_waitForImage_2__pOS__xImage_String(this: integer, p_image: integer, p_name: integer): integer
     local l_image: integer = p_image
     local l_name: integer = p_name
         jm_setStartTimeTNT_0(ImageWaitCompleteUtil__uget_timeDelayHelper(this))
@@ -62,7 +62,7 @@ function ImageWaitCompleteUtil__m_handleTimeout_1__pS(this: integer, p_name: int
         end
     return 0
 end
-function ImageWaitCompleteUtil__m_waitForATime_3__pOSO(this: integer, p_image: integer, p_name: integer, p_timeDelayHelper: integer): integer
+function ImageWaitCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper(this: integer, p_image: integer, p_name: integer, p_timeDelayHelper: integer): integer
     local l_image: integer = p_image
     local l_name: integer = p_name
     local l_timeDelayHelper: integer = p_timeDelayHelper
@@ -76,7 +76,7 @@ function ImageWaitCompleteUtil__m_waitForATime_3__pOSO(this: integer, p_image: i
                 if jexc ~= 0 then do break end end
             end
             end
-            ::jcl_N73315::
+            ::jcl_N73419::
         end
         if jexc ~= 0 then do return 0 end end
         if jt(jnot(jm_isReady_0(l_image))) then
@@ -97,18 +97,18 @@ function ImageWaitCompleteUtil__m_waitForAll_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N73918: boolean = true
+            local jfirst_N74022: boolean = true
             while true do
-                if not jfirst_N73918 then
+                if not jfirst_N74022 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73918 = false
+                jfirst_N74022 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_waitForATime_3__hOOO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageWaitCompleteUtil__uget_allTimeDelayHelper(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73918::
+            ::jcl_N74022::
             end
         end
         if jexc ~= 0 then do return 0 end end

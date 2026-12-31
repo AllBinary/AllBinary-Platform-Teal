@@ -75,7 +75,7 @@ function BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0(this: intege
         end
     return 0
 end
-function BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO(this: integer, p_list: integer): integer
+function BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)

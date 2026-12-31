@@ -58,7 +58,7 @@ function ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipL
         do return l_listCanBeNull end
     return 0
 end
-function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this: integer, p_resource: integer, p_hardPoint: integer): integer
+function ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship(this: integer, p_resource: integer, p_hardPoint: integer): integer
     local l_resource: integer = p_resource
     local l_hardPoint: integer = p_hardPoint
         local l_list: integer = jm_getResourceRelativeRelationshipList_1__hS(this, l_resource)

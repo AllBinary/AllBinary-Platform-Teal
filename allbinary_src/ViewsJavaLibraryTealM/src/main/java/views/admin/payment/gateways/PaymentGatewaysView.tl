@@ -44,23 +44,23 @@ function PaymentGatewaysView__new_2(p_transformInfoInterface: integer, p_gateway
     if jexc ~= 0 then return 0 end
     return this
 end
-function PaymentGatewaysView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function PaymentGatewaysView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_storeName: integer = jm_getStoreName_0(jm_getTransformInfoInterface_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72294 end
             local l_paymentGatewaysNode: integer = jm_createElement_1__hU(l_document, PaymentGatewaysData__sget_NAME())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72294 end
             local l_size: integer = jm_size_0(PaymentGatewaysView__uget_paymentGatewayVector(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72294 end
             do
                 local l_index: integer = 0
-                local jfirst_N71319: boolean = true
+                local jfirst_N72452: boolean = true
                 while true do
-                    if not jfirst_N71319 then
+                    if not jfirst_N72452 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71319 = false
+                    jfirst_N72452 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_paymentType: integer = jm_get_1__hI(PaymentGatewaysView__uget_paymentGatewayVector(this), l_index)
@@ -74,13 +74,13 @@ function PaymentGatewaysView__m_toXmlNode_1__pO(this: integer, p_document: integ
                 jm_appendChild_1__hO__xNode(l_paymentGatewaysNode, l_paymentGatewayNode)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71319::
+                ::jcl_N72452::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_paymentGatewaysNode end
-            break
+            if jexc ~= 0 then goto jtr_N72294 end
+            do local jreturn: integer = l_paymentGatewaysNode if jexc ~= 0 then goto jtr_N72294 end do return jreturn end end
         end
+        ::jtr_N72294::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -100,12 +100,12 @@ function PaymentGatewaysView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function PaymentGatewaysView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N73156 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N73156 end do return jreturn end end
         end
+        ::jtr_N73156::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -53,7 +53,7 @@ function TileLayerPositionIntoViewPosition__m_getZ_0(this: integer): integer
         do return ji(ViewPosition__m_getZ_0(this) - jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))) end
     return 0
 end
-function TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO(this: integer, p_tiledLayer: integer): integer
+function TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(this: integer, p_tiledLayer: integer): integer
     local l_tiledLayer: integer = p_tiledLayer
         TileLayerPositionIntoViewPosition__uset_tiledLayer(this, l_tiledLayer)
     return 0

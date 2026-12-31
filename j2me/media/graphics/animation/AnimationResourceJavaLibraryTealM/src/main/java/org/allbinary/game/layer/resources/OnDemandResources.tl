@@ -58,7 +58,7 @@ end
 function OnDemandResources__m_init_0(this: integer): integer
     return 0
 end
-function OnDemandResources__m_initAt_5__pOOISI(this: integer, p_imageCache: integer, p_resourceAnimationInterfaceFactoryInterfaceFactory: integer, p_portion: integer, p_loadingString: integer, p_index: integer): integer
+function OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int(this: integer, p_imageCache: integer, p_resourceAnimationInterfaceFactoryInterfaceFactory: integer, p_portion: integer, p_loadingString: integer, p_index: integer): integer
     local l_imageCache: integer = p_imageCache
     local l_resourceAnimationInterfaceFactoryInterfaceFactory: integer = p_resourceAnimationInterfaceFactoryInterfaceFactory
     local l_portion: integer = p_portion

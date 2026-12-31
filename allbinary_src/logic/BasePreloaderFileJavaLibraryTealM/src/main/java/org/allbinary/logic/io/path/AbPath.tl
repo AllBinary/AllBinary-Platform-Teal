@@ -57,12 +57,12 @@ function AbPath__initFields(this: integer): integer
 end
 function AbPath__s_createAbPath_0(): integer
     AbPath__clinit()
-        while true do
+        do
             local l_EMPTY_STRING: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            do local jreturn: integer = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING) if jexc ~= 0 then do break end end do return jreturn end end
-            break
+            if jexc ~= 0 then goto jtr_N67001 end
+            do local jreturn: integer = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING) if jexc ~= 0 then goto jtr_N67001 end do return jreturn end end
         end
+        ::jtr_N67001::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_ex: integer = jexc
             jexc = 0
@@ -147,7 +147,7 @@ function AbPath__m_getPathFromPath_1__pS(this: integer, p_aPath: integer): integ
                         if jexc ~= 0 then do break end end
                     end
                     end
-                    ::jcl_N68272::
+                    ::jcl_N68619::
                 end
                 if jexc ~= 0 then do return 0 end end
                 l_tempPath = jm_substring_2__hII(l_tempPath, l_beginIndex, jm_length_0(l_tempPath))

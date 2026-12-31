@@ -63,38 +63,38 @@ function PlatformFormInputMappingFactory__s_getInstance_0(): integer
     return 0
 end
 function PlatformFormInputMappingFactory__m_getOrCreate_0(this: integer): integer
-        while true do
+        do
             if jt(jb(PlatformFormInputMappingFactory__uget_inputToGameKeyMapping(this) == InputToGameKeyMapping__s_getNullInstance_0())) then
                 local l_pcKeyFactory: integer = PCKeyFactory__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 local l_inputToGameKeyMapping: integer = InputToGameKeyMapping__new_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 local l_gameKeyFactory: integer = GameKeyFactory__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 local l_basicTouchInputFactory: integer = BasicTouchInputFactory__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_DPAD_UP(l_pcKeyFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DPAD_DOWN(l_pcKeyFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_DPAD_LEFT(l_pcKeyFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_DPAD_RIGHT(l_pcKeyFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_ENTER(l_pcKeyFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_basicTouchInputFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_basicTouchInputFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_basicTouchInputFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_basicTouchInputFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70468 end
                 PlatformFormInputMappingFactory__uset_inputToGameKeyMapping(this, l_inputToGameKeyMapping)
             end
-            break
         end
+        ::jtr_N70468::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

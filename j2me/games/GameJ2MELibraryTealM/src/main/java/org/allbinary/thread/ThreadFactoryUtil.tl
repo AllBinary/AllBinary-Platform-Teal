@@ -56,17 +56,17 @@ function ThreadFactoryUtil__s_getInstance_0(): integer
         do return ThreadFactoryUtil__sget_instance() end
     return 0
 end
-function ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this: integer, p_runnable: integer): integer
+function ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface(this: integer, p_runnable: integer): integer
     local l_runnable: integer = p_runnable
         do return jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this, l_runnable, jm_getType_0(l_runnable)) end
     return 0
 end
-function ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this: integer, p_runnable: integer): integer
+function ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable(this: integer, p_runnable: integer): integer
     local l_runnable: integer = p_runnable
         do return jm_getInstanceType_2__hOI__xABRunnable_int(this, l_runnable, jm_getType_0(l_runnable)) end
     return 0
 end
-function ThreadFactoryUtil__m_getInstanceType_2__pOI(this: integer, p_runnable: integer, p_type: integer): integer
+function ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int(this: integer, p_runnable: integer, p_type: integer): integer
     local l_runnable: integer = p_runnable
     local l_type: integer = p_type
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
@@ -97,7 +97,7 @@ function ThreadFactoryUtil__m_getInstanceType_2__pOI(this: integer, p_runnable: 
         do return l_thread end
     return 0
 end
-function ThreadFactoryUtil__m_start_1__pO(this: integer, p_thread: integer): integer
+function ThreadFactoryUtil__m_start_1__pO__xThread(this: integer, p_thread: integer): integer
     local l_thread: integer = p_thread
         jm_start_0(l_thread)
         if jexc ~= 0 then do return 0 end end

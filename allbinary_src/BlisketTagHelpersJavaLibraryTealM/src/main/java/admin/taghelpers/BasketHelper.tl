@@ -56,16 +56,16 @@ function BasketHelper__new_2(p_hashMap: integer, p_pageContext: integer): intege
     return this
 end
 function BasketHelper__m_isBasketEmpty_0(this: integer): integer
-        while true do
+        do
             local l_basket: integer = jm_getBasket_0(jm_getOrder_0(BasketHelper__uget_weblisketSession(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71095 end
             if jt(jb(jm_intValue_0(jm_getNumberOfItems_0(l_basket)) <= 0)) then
-                do return 1 end
+                do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N71095 end do return jreturn end end
             else
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71095 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N71095::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -73,7 +73,7 @@ function BasketHelper__m_isBasketEmpty_0(this: integer): integer
                 jm_put_4__hSOSU(BasketHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketHelper__uget_commonStrings(this)), this, jr_str("isBasketEmpty()"), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 1 end
+            do return Boolean__sget_TRUE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

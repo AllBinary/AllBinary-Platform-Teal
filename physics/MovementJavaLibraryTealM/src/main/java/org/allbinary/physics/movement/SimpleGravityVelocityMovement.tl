@@ -42,7 +42,7 @@ function SimpleGravityVelocityMovement__new_1(p_speedBasicDecimal: integer): int
     if jexc ~= 0 then return 0 end
     return this
 end
-function SimpleGravityVelocityMovement__m_process_1__pO(this: integer, p_layer: integer): integer
+function SimpleGravityVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: integer, p_layer: integer): integer
     local l_layer: integer = p_layer
         jm_process_2__hUI(SimpleGravityVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this)))
         if jexc ~= 0 then do return 0 end end

@@ -99,12 +99,12 @@ function StartIntermissionPaintable__m_paint_1__pO__xGraphics(this: integer, p_g
         local l_beginWidth: integer = 0
         do
             local l_index: integer = ji(jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1)
-            local jfirst_N89673: boolean = true
+            local jfirst_N83943: boolean = true
             while true do
-                if not jfirst_N89673 then
+                if not jfirst_N83943 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N89673 = false
+                jfirst_N83943 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             if jt(StartIntermissionPaintable__uget_hasChanged(this)) then
@@ -116,7 +116,7 @@ function StartIntermissionPaintable__m_paint_1__pO__xGraphics(this: integer, p_g
             jm_drawString_4__hSIII(l_graphics, jr_aget(StartIntermissionPaintable__uget_stringArray(this), l_index), ji(jm_getLastHalfWidth_0(l_displayInfo) - l_beginWidth), ji(jm_getLastHalfHeight_0(l_displayInfo) - jr_aget(StartIntermissionPaintable__uget_lineYOffsetArray(this), l_index)), StartIntermissionPaintable__uget_anchor(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N89673::
+            ::jcl_N83943::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -132,18 +132,18 @@ function StartIntermissionPaintable__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1)
-            local jfirst_N90419: boolean = true
+            local jfirst_N84689: boolean = true
             while true do
-                if not jfirst_N90419 then
+                if not jfirst_N84689 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N90419 = false
+                jfirst_N84689 = false
                 if not jt(jb(l_index >= 1)) then break end
                 do
             jr_aset(StartIntermissionPaintable__uget_stringArray(this), l_index, StartIntermissionPaintable__uget_EMPTY_STRING(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N90419::
+            ::jcl_N84689::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -60,7 +60,7 @@ function BasicCryptUtil__s_getInstance_0(): integer
         do return BasicCryptUtil__sget_instance() end
     return 0
 end
-function BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this: integer, p_inputStream: integer, p_cryptInterface: integer): integer
+function BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface(this: integer, p_inputStream: integer, p_cryptInterface: integer): integer
     local l_inputStream: integer = p_inputStream
     local l_cryptInterface: integer = p_cryptInterface
         local l_buffer: integer = ByteArrayOutputStream__new_0()

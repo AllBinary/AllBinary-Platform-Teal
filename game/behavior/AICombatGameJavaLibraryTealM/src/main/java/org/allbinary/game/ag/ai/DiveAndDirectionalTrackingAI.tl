@@ -315,6 +315,8 @@ function DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(this
             if jexc ~= 0 then do return 0 end end
             jm_removeListener_1__hO(DestroyedEventHandler__s_getInstance_0(), this)
             if jexc ~= 0 then do return 0 end end
+            jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this))
+            if jexc ~= 0 then do return 0 end end
         end
     return 0
 end

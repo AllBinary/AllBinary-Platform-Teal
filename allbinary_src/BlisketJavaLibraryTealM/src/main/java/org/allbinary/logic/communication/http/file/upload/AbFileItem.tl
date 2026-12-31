@@ -80,10 +80,10 @@ function AbFileItem__m_getString_1__pS(this: integer, p_encoding: integer): inte
     return 0
 end
 function AbFileItem__m_getString_0(this: integer): integer
-        while true do
-            do return jm_getString_1__hA(FileItemUtil__s_getInstance_0(), AbFileItem__uget_byteArray(this)) end
-            break
+        do
+            do local jreturn: integer = jm_getString_1__hA(FileItemUtil__s_getInstance_0(), AbFileItem__uget_byteArray(this)) if jexc ~= 0 then goto jtr_N72063 end do return jreturn end end
         end
+        ::jtr_N72063::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -144,7 +144,7 @@ function AbFileItem__m_getHeaders_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbFileItem__m_setHeaders_1__pO(this: integer, p_fih: integer): integer
+function AbFileItem__m_setHeaders_1__pO__xFileItemHeaders(this: integer, p_fih: integer): integer
     local l_fih: integer = p_fih
         jthrow(RuntimeException__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end

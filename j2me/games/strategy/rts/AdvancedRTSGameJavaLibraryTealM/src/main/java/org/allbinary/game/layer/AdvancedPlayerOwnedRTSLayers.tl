@@ -54,7 +54,7 @@ function AdvancedPlayerOwnedRTSLayers__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO(this: integer, p_rtsLayer: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_rtsLayer)
         if jexc ~= 0 then do return 0 end end
@@ -62,7 +62,7 @@ function AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO(this: integer, p_rtsLayer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO(this: integer, p_rtsLayer: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_rtsLayer)
         if jexc ~= 0 then do return 0 end end
@@ -70,7 +70,7 @@ function AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO(this: integer, p_rtsL
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO(this: integer, p_rtsLayer: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_baseList(this), l_rtsLayer)
         if jexc ~= 0 then do return 0 end end
@@ -80,7 +80,7 @@ function AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO(this: integer, p_rtsLayer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO(this: integer, p_rtsLayer: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this), l_rtsLayer)
         if jexc ~= 0 then do return 0 end end
@@ -90,7 +90,7 @@ function AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO(this: integer, p_rtsL
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO(this: integer, p_rtsLayer: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_houseList(this), l_rtsLayer)
         if jexc ~= 0 then do return 0 end end
@@ -100,7 +100,7 @@ function AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO(this: integer, p_rtsLaye
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO(this: integer, p_rtsLayer: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_labList(this), l_rtsLayer)
         if jexc ~= 0 then do return 0 end end
@@ -110,7 +110,7 @@ function AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO(this: integer, p_rtsLayer:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO(this: integer, p_rtsLayer: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         jm_add_1__hO__xRTSLayer(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this), l_rtsLayer)
         if jexc ~= 0 then do return 0 end end
@@ -120,7 +120,7 @@ function AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO(this: integer, p_rtsLa
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO(this: integer, p_gameLayer: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer(this: integer, p_gameLayer: integer): integer
     local l_gameLayer: integer = p_gameLayer
         jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_unitsList(this), l_gameLayer)
         if jexc ~= 0 then do return 0 end end
@@ -128,7 +128,7 @@ function AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO(this: integer, p_gameL
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO(this: integer, p_gameLayer: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer(this: integer, p_gameLayer: integer): integer
     local l_gameLayer: integer = p_gameLayer
         jm_remove_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this), l_gameLayer)
         if jexc ~= 0 then do return 0 end end
@@ -168,7 +168,7 @@ function AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0(this: integer): int
         do return ji(ji(ji(ji(jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_baseList(this)) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_houseList(this))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_labList(this))) + jm_size_0(AdvancedPlayerOwnedRTSLayers__uget_factoryList(this))) end
     return 0
 end
-function AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO(this: integer, p_layerInterface: integer): integer
+function AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         jm_add_1__hO__xAllBinaryGameLayer(AdvancedPlayerOwnedRTSLayers__uget_buildingList(this), l_layerInterface)
         if jexc ~= 0 then do return 0 end end

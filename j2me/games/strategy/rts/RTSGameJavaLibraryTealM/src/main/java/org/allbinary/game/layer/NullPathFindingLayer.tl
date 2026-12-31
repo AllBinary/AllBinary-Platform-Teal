@@ -73,7 +73,7 @@ function NullPathFindingLayer__m_getHudPaintable_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullPathFindingLayer__m_handleCost_1__pO(this: integer, p_ownerLayer: integer): integer
+function NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this: integer, p_ownerLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -89,32 +89,32 @@ function NullPathFindingLayer__m_getRTSLayer2LogHelper_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullPathFindingLayer__m_setTarget_1__pO(this: integer, p_targetGameLayer: integer): integer
+function NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface(this: integer, p_targetGameLayer: integer): integer
     local l_targetGameLayer: integer = p_targetGameLayer
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullPathFindingLayer__m_init_2__pOO(this: integer, p_geographicMapCellHistory: integer, p_geographicMapCellPositionBasicArrayList: integer): integer
+function NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this: integer, p_geographicMapCellHistory: integer, p_geographicMapCellPositionBasicArrayList: integer): integer
     local l_geographicMapCellHistory: integer = p_geographicMapCellHistory
     local l_geographicMapCellPositionBasicArrayList: integer = p_geographicMapCellPositionBasicArrayList
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO(this: integer, p_pathsList: integer): integer
+function NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this: integer, p_pathsList: integer): integer
     local l_pathsList: integer = p_pathsList
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullPathFindingLayer__m_teleportTo_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -159,7 +159,7 @@ function NullPathFindingLayer__m_trackToDXY_2__pII(this: integer, p_dx: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullPathFindingLayer__m_buildingChase_2__pOO(this: integer, p_allbinaryLayer: integer, p_cellPosition: integer): integer
+function NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: integer, p_allbinaryLayer: integer, p_cellPosition: integer): integer
     local l_allbinaryLayer: integer = p_allbinaryLayer
     local l_cellPosition: integer = p_cellPosition
         jthrow(RuntimeException__new_0())

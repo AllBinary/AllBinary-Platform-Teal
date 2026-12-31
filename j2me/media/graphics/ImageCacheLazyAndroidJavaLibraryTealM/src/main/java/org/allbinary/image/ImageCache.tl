@@ -89,7 +89,7 @@ function ImageCache__m_get_3__pSII(this: integer, p_caller: integer, p_width: in
         do return l_image end
     return 0
 end
-function ImageCache__m_get_1__pO(this: integer, p_key: integer): integer
+function ImageCache__m_get_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         local l_resourceUtil: integer = ResourceUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -99,13 +99,13 @@ function ImageCache__m_get_1__pO(this: integer, p_key: integer): integer
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_image == NullImage__sget_NULL_IMAGE())) then
             local l_inputStream: integer = 0
-            while true do
+            do
                 jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77005 end
                 l_image = jm_createImage_2__hOO__xAny_InputStream(this, l_key, l_inputStream)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N77005 end
             end
+            ::jtr_N77005::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -131,7 +131,7 @@ function ImageCache__m_get_1__pO(this: integer, p_key: integer): integer
         do return l_image end
     return 0
 end
-function ImageCache__m_getIndex_1__pO(this: integer, p_key: integer): integer
+function ImageCache__m_getIndex_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         local l_gdResources: integer = GDResources__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -139,19 +139,19 @@ function ImageCache__m_getIndex_1__pO(this: integer, p_key: integer): integer
         local l_size: integer = jr_alen(l_resourceStringArray)
         do
             local l_index: integer = 0
-            local jfirst_N77521: boolean = true
+            local jfirst_N77792: boolean = true
             while true do
-                if not jfirst_N77521 then
+                if not jfirst_N77792 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77521 = false
+                jfirst_N77792 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jr_aget(l_resourceStringArray, l_index) == l_key)) then
                 do return l_index end
             end
                 end
-            ::jcl_N77521::
+            ::jcl_N77792::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -161,7 +161,7 @@ function ImageCache__m_getIndex_1__pO(this: integer, p_key: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageCache__m_createImage_2__pOO(this: integer, p_key: integer, p_inputStream: integer): integer
+function ImageCache__m_createImage_2__pOO__xAny_InputStream(this: integer, p_key: integer, p_inputStream: integer): integer
     local l_key: integer = p_key
     local l_inputStream: integer = p_inputStream
         do return Image__s_createImageLater_3__hOII__xString_int_int(l_key, (-1), (-1)) end

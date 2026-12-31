@@ -54,7 +54,7 @@ function BuildingEventHandler__s_getInstance_0(): integer
         do return BuildingEventHandler__sget_eventHandler() end
     return 0
 end
-function BuildingEventHandler__m_process_2__pOO(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
+function BuildingEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
     local l_eventObject: integer = p_eventObject
     local l_eventListenerInterface: integer = p_eventListenerInterface
         local l_buildingEventListenerInterface: integer = (l_eventListenerInterface)

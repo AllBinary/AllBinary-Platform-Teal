@@ -55,12 +55,12 @@ function ColorAtActionScriptCondition__init_1(this: integer, p_node: integer): i
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N72220: boolean = true
+                local jfirst_N73540: boolean = true
                 while true do
-                    if not jfirst_N72220 then
+                    if not jfirst_N73540 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N72220 = false
+                    jfirst_N73540 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                     do
                 local l_childNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -78,36 +78,36 @@ function ColorAtActionScriptCondition__init_1(this: integer, p_node: integer): i
                 elseif jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_RED()) == 0)) then
                     local l_string: integer = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if jexc ~= 0 then do break end end
-                    jm_setMinRed_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMinRed_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if jexc ~= 0 then do break end end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_RED()) == 0)) then
                     local l_string: integer = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if jexc ~= 0 then do break end end
-                    jm_setMaxRed_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMaxRed_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if jexc ~= 0 then do break end end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_GREEN()) == 0)) then
                     local l_string: integer = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if jexc ~= 0 then do break end end
-                    jm_setMinGreen_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMinGreen_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if jexc ~= 0 then do break end end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_GREEN()) == 0)) then
                     local l_string: integer = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if jexc ~= 0 then do break end end
-                    jm_setMaxGreen_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMaxGreen_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if jexc ~= 0 then do break end end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MIN_BLUE()) == 0)) then
                     local l_string: integer = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if jexc ~= 0 then do break end end
-                    jm_setMinBlue_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMinBlue_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if jexc ~= 0 then do break end end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ColorAtActionScriptConditionData__sget_MAX_BLUE()) == 0)) then
                     local l_string: integer = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode)
                     if jexc ~= 0 then do break end end
-                    jm_setMaxBlue_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMaxBlue_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N72220::
+                ::jcl_N73540::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -152,7 +152,7 @@ function ColorAtActionScriptCondition__m_getPoint_0(this: integer): integer
         do return ColorAtActionScriptCondition__uget_point(this) end
     return 0
 end
-function ColorAtActionScriptCondition__m_setPoint_1__pO(this: integer, p_point: integer): integer
+function ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         ColorAtActionScriptCondition__uset_point(this, l_point)
     return 0
@@ -186,11 +186,11 @@ function ColorAtActionScriptCondition__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function ColorAtActionScriptCondition__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document)
         if jexc ~= 0 then do return 0 end end
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
+        jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
         if jexc ~= 0 then do return 0 end end
         do return l_node end
     return 0
@@ -226,7 +226,7 @@ function ColorAtActionScriptCondition__m_getColorRangeInterface_0(this: integer)
         do return ColorAtActionScriptCondition__uget_colorRangeInterface(this) end
     return 0
 end
-function ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO(this: integer, p_colorRangeInterface: integer): integer
+function ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface(this: integer, p_colorRangeInterface: integer): integer
     local l_colorRangeInterface: integer = p_colorRangeInterface
         ColorAtActionScriptCondition__uset_colorRangeInterface(this, l_colorRangeInterface)
     return 0

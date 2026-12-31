@@ -61,13 +61,13 @@ function CompositeShaderUpdater__new_4(p_uniformBlockArray: integer, p_uniformAr
     if jexc ~= 0 then return 0 end
     return this
 end
-function CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(this: integer, p_gl: integer, p_eglConfig: integer, p_programHandle: integer): integer
+function CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int(this: integer, p_gl: integer, p_eglConfig: integer, p_programHandle: integer): integer
     local l_gl: integer = p_gl
     local l_eglConfig: integer = p_eglConfig
     local l_programHandle: integer = p_programHandle
     return 0
 end
-function CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(this: integer, p_gl: integer): integer
+function CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end

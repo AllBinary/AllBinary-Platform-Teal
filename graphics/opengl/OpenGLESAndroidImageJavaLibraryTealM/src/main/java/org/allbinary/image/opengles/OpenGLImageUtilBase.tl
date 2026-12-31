@@ -37,7 +37,7 @@ function OpenGLImageUtilBase__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLImageUtilBase__m_paint_3__pOOI(this: integer, p_alphaBitmap: integer, p_originalBitmap: integer, p_index: integer): integer
+function OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int(this: integer, p_alphaBitmap: integer, p_originalBitmap: integer, p_index: integer): integer
     local l_alphaBitmap: integer = p_alphaBitmap
     local l_originalBitmap: integer = p_originalBitmap
     local l_index: integer = p_index
@@ -45,7 +45,7 @@ function OpenGLImageUtilBase__m_paint_3__pOOI(this: integer, p_alphaBitmap: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLImageUtilBase__m_paint_4__pOOIO(this: integer, p_colorBitmap: integer, p_originalBitmap: integer, p_alpha: integer, p_basicColor: integer): integer
+function OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor(this: integer, p_colorBitmap: integer, p_originalBitmap: integer, p_alpha: integer, p_basicColor: integer): integer
     local l_colorBitmap: integer = p_colorBitmap
     local l_originalBitmap: integer = p_originalBitmap
     local l_alpha: integer = p_alpha
@@ -60,7 +60,7 @@ function OpenGLImageUtilBase__m_createImage_1__pS(this: integer, p_name: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO(this: integer, p_inputStream: integer): integer
+function OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream(this: integer, p_inputStream: integer): integer
     local l_inputStream: integer = p_inputStream
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

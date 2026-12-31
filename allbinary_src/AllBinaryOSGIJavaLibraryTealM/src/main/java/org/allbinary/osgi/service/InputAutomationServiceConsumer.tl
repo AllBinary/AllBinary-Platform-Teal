@@ -95,7 +95,7 @@ function InputAutomationServiceConsumer__m_getBundleContext_0(this: integer): in
         do return InputAutomationServiceConsumer__uget_bundleContext(this) end
     return 0
 end
-function InputAutomationServiceConsumer__m_setBundleContext_1__pO(this: integer, p_aBundleContext: integer): integer
+function InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext(this: integer, p_aBundleContext: integer): integer
     local l_aBundleContext: integer = p_aBundleContext
         InputAutomationServiceConsumer__uset_bundleContext(this, l_aBundleContext)
     return 0
@@ -113,7 +113,7 @@ function InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0(this
         do return InputAutomationServiceConsumer__uget_osgiServiceVisitorInterface(this) end
     return 0
 end
-function InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO(this: integer, p_osgiServiceVisitorInterface: integer): integer
+function InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface(this: integer, p_osgiServiceVisitorInterface: integer): integer
     local l_osgiServiceVisitorInterface: integer = p_osgiServiceVisitorInterface
         InputAutomationServiceConsumer__uset_osgiServiceVisitorInterface(this, l_osgiServiceVisitorInterface)
     return 0

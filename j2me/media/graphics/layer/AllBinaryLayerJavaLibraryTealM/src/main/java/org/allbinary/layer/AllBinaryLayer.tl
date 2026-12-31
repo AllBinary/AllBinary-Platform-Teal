@@ -60,7 +60,7 @@ function AllBinaryLayer__init_3(this: integer, p_name: integer, p_rectangle: int
         if jexc ~= 0 then return 0 end
         AllBinaryLayer__initFields(this)
         local l_localName: integer = 0
-        l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
+        l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
         if jexc ~= 0 then do return 0 end end
         AllBinaryLayer__uset_name(this, l_localName)
         local l_point: integer = jm_getPoint_0(l_rectangle)
@@ -141,6 +141,9 @@ function AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this: integer
 end
 function AllBinaryLayer__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
+    return 0
+end
+function AllBinaryLayer__m_release_0(this: integer): integer
     return 0
 end
 function AllBinaryLayer__m_getX2_0(this: integer): integer

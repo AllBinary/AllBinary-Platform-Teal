@@ -150,7 +150,7 @@ function JOGL10__m_glColorMask_4__pZZZZ(this: integer, p_red: integer, p_green: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glColorPointer_4__pIIIO(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
+function JOGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
     local l_size: integer = p_size
     local l_type: integer = p_type
     local l_stride: integer = p_stride
@@ -159,7 +159,7 @@ function JOGL10__m_glColorPointer_4__pIIIO(this: integer, p_size: integer, p_typ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: integer, p_target: integer, p_level: integer, p_internalformat: integer, p_width: integer, p_height: integer, p_border: integer, p_imageSize: integer, p_data: integer): integer
+function JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(this: integer, p_target: integer, p_level: integer, p_internalformat: integer, p_width: integer, p_height: integer, p_border: integer, p_imageSize: integer, p_data: integer): integer
     local l_target: integer = p_target
     local l_level: integer = p_level
     local l_internalformat: integer = p_internalformat
@@ -172,7 +172,7 @@ function JOGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: integer, p_target: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(this: integer, p_target: integer, p_level: integer, p_xoffset: integer, p_yoffset: integer, p_width: integer, p_height: integer, p_format: integer, p_imageSize: integer, p_data: integer): integer
+function JOGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: integer, p_target: integer, p_level: integer, p_xoffset: integer, p_yoffset: integer, p_width: integer, p_height: integer, p_format: integer, p_imageSize: integer, p_data: integer): integer
     local l_target: integer = p_target
     local l_level: integer = p_level
     local l_xoffset: integer = p_xoffset
@@ -218,15 +218,15 @@ function JOGL10__m_glCullFace_1__pI(this: integer, p_mode: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glDeleteTextures_3__pIAI(this: integer, p_n: integer, p_textures: integer, p_offset: integer): integer
+function JOGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(this: integer, p_n: integer, p_textures: integer, p_offset: integer): integer
     local l_n: integer = p_n
     local l_textures: integer = p_textures
     local l_offset: integer = p_offset
-        jm_glDeleteTextures_3__hIAI(JOGL10__uget_gl10(this), l_n, l_textures, l_offset)
+        jm_glDeleteTextures_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this), l_n, l_textures, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glDeleteTextures_2__pIO(this: integer, p_n: integer, p_textures: integer): integer
+function JOGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(this: integer, p_n: integer, p_textures: integer): integer
     local l_n: integer = p_n
     local l_textures: integer = p_textures
         jm_glDeleteTextures_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this), l_n, l_textures)
@@ -272,7 +272,7 @@ function JOGL10__m_glDrawArrays_3__pIII(this: integer, p_mode: integer, p_first:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glDrawElements_4__pIIIO(this: integer, p_mode: integer, p_count: integer, p_type: integer, p_indices: integer): integer
+function JOGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(this: integer, p_mode: integer, p_count: integer, p_type: integer, p_indices: integer): integer
     local l_mode: integer = p_mode
     local l_count: integer = p_count
     local l_type: integer = p_type
@@ -310,15 +310,15 @@ function JOGL10__m_glFogf_2__pID(this: integer, p_pname: integer, p_param: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glFogfv_3__pIAI(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function JOGL10__m_glFogfv_3__pIAI__xint_floatA_int(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
-        jm_glFogfv_3__hIAI(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
+        jm_glFogfv_3__hIAI__xint_floatA_int(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glFogfv_2__pIO(this: integer, p_pname: integer, p_params: integer): integer
+function JOGL10__m_glFogfv_2__pIO__xint_FloatBuffer(this: integer, p_pname: integer, p_params: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
         jm_glFogfv_2__hIO__xint_FloatBuffer(JOGL10__uget_gl10(this), l_pname, l_params)
@@ -342,15 +342,15 @@ function JOGL10__m_glFrustumf_6__pDDDDDD(this: integer, p_left: integer, p_right
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glGenTextures_3__pIAI(this: integer, p_n: integer, p_textures: integer, p_offset: integer): integer
+function JOGL10__m_glGenTextures_3__pIAI__xint_intA_int(this: integer, p_n: integer, p_textures: integer, p_offset: integer): integer
     local l_n: integer = p_n
     local l_textures: integer = p_textures
     local l_offset: integer = p_offset
-        jm_glGenTextures_3__hIAI(JOGL10__uget_gl10(this), l_n, l_textures, l_offset)
+        jm_glGenTextures_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this), l_n, l_textures, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glGenTextures_2__pIO(this: integer, p_n: integer, p_textures: integer): integer
+function JOGL10__m_glGenTextures_2__pIO__xint_IntBuffer(this: integer, p_n: integer, p_textures: integer): integer
     local l_n: integer = p_n
     local l_textures: integer = p_textures
         jm_glGenTextures_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this), l_n, l_textures)
@@ -361,15 +361,15 @@ function JOGL10__m_glGetError_0(this: integer): integer
         do return jm_glGetError_0(JOGL10__uget_gl10(this)) end
     return 0
 end
-function JOGL10__m_glGetIntegerv_3__pIAI(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function JOGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
-        jm_glGetIntegerv_3__hIAI(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
+        jm_glGetIntegerv_3__hIAI__xint_intA_int(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glGetIntegerv_2__pIO(this: integer, p_pname: integer, p_params: integer): integer
+function JOGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(this: integer, p_pname: integer, p_params: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
         jm_glGetIntegerv_2__hIO__xint_IntBuffer(JOGL10__uget_gl10(this), l_pname, l_params)
@@ -395,15 +395,15 @@ function JOGL10__m_glLightModelf_2__pID(this: integer, p_pname: integer, p_param
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glLightModelfv_3__pIAI(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function JOGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
-        jm_glLightModelfv_3__hIAI(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
+        jm_glLightModelfv_3__hIAI__xint_floatA_int(JOGL10__uget_gl10(this), l_pname, l_params, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glLightModelfv_2__pIO(this: integer, p_pname: integer, p_params: integer): integer
+function JOGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(this: integer, p_pname: integer, p_params: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
         jm_glLightModelfv_2__hIO__xint_FloatBuffer(JOGL10__uget_gl10(this), l_pname, l_params)
@@ -418,16 +418,16 @@ function JOGL10__m_glLightf_3__pIID(this: integer, p_light: integer, p_pname: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glLightfv_4__pIIAI(this: integer, p_light: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function JOGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(this: integer, p_light: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_light: integer = p_light
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
-        jm_glLightfv_4__hIIAI(JOGL10__uget_gl10(this), l_light, l_pname, l_params, l_offset)
+        jm_glLightfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this), l_light, l_pname, l_params, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glLightfv_3__pIIO(this: integer, p_light: integer, p_pname: integer, p_params: integer): integer
+function JOGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(this: integer, p_light: integer, p_pname: integer, p_params: integer): integer
     local l_light: integer = p_light
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -446,14 +446,14 @@ function JOGL10__m_glLoadIdentity_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glLoadMatrixf_2__pAI(this: integer, p_m: integer, p_offset: integer): integer
+function JOGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(this: integer, p_m: integer, p_offset: integer): integer
     local l_m: integer = p_m
     local l_offset: integer = p_offset
-        jm_glLoadMatrixf_2__hAI(JOGL10__uget_gl10(this), l_m, l_offset)
+        jm_glLoadMatrixf_2__hAI__xfloatA_int(JOGL10__uget_gl10(this), l_m, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glLoadMatrixf_1__pO(this: integer, p_m: integer): integer
+function JOGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(this: integer, p_m: integer): integer
     local l_m: integer = p_m
         jm_glLoadMatrixf_1__hO__xFloatBuffer(JOGL10__uget_gl10(this), l_m)
         if jexc ~= 0 then do return 0 end end
@@ -473,16 +473,16 @@ function JOGL10__m_glMaterialf_3__pIID(this: integer, p_face: integer, p_pname: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glMaterialfv_4__pIIAI(this: integer, p_face: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function JOGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(this: integer, p_face: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_face: integer = p_face
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
-        jm_glMaterialfv_4__hIIAI(JOGL10__uget_gl10(this), l_face, l_pname, l_params, l_offset)
+        jm_glMaterialfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this), l_face, l_pname, l_params, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glMaterialfv_3__pIIO(this: integer, p_face: integer, p_pname: integer, p_params: integer): integer
+function JOGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(this: integer, p_face: integer, p_pname: integer, p_params: integer): integer
     local l_face: integer = p_face
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -496,14 +496,14 @@ function JOGL10__m_glMatrixMode_1__pI(this: integer, p_mode: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glMultMatrixf_2__pAI(this: integer, p_m: integer, p_offset: integer): integer
+function JOGL10__m_glMultMatrixf_2__pAI__xfloatA_int(this: integer, p_m: integer, p_offset: integer): integer
     local l_m: integer = p_m
     local l_offset: integer = p_offset
-        jm_glMultMatrixf_2__hAI(JOGL10__uget_gl10(this), l_m, l_offset)
+        jm_glMultMatrixf_2__hAI__xfloatA_int(JOGL10__uget_gl10(this), l_m, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glMultMatrixf_1__pO(this: integer, p_m: integer): integer
+function JOGL10__m_glMultMatrixf_1__pO__xFloatBuffer(this: integer, p_m: integer): integer
     local l_m: integer = p_m
         jm_glMultMatrixf_1__hO__xFloatBuffer(JOGL10__uget_gl10(this), l_m)
         if jexc ~= 0 then do return 0 end end
@@ -527,7 +527,7 @@ function JOGL10__m_glNormal3f_3__pDDD(this: integer, p_nx: integer, p_ny: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glNormalPointer_3__pIIO(this: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
+function JOGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(this: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
     local l_type: integer = p_type
     local l_stride: integer = p_stride
     local l_pointer: integer = p_pointer
@@ -576,7 +576,7 @@ function JOGL10__m_glPushMatrix_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glReadPixels_7__pIIIIIIO(this: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
+function JOGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(this: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
     local l_x: integer = p_x
     local l_y: integer = p_y
     local l_width: integer = p_width
@@ -666,7 +666,7 @@ function JOGL10__m_glStencilOp_3__pIII(this: integer, p_fail: integer, p_zfail: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glTexCoordPointer_4__pIIIO(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
+function JOGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
     local l_size: integer = p_size
     local l_type: integer = p_type
     local l_stride: integer = p_stride
@@ -683,16 +683,16 @@ function JOGL10__m_glTexEnvf_3__pIID(this: integer, p_target: integer, p_pname: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glTexEnvfv_4__pIIAI(this: integer, p_target: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function JOGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(this: integer, p_target: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_target: integer = p_target
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
-        jm_glTexEnvfv_4__hIIAI(JOGL10__uget_gl10(this), l_target, l_pname, l_params, l_offset)
+        jm_glTexEnvfv_4__hIIAI__xint_int_floatA_int(JOGL10__uget_gl10(this), l_target, l_pname, l_params, l_offset)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glTexEnvfv_3__pIIO(this: integer, p_target: integer, p_pname: integer, p_params: integer): integer
+function JOGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(this: integer, p_target: integer, p_pname: integer, p_params: integer): integer
     local l_target: integer = p_target
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -700,7 +700,7 @@ function JOGL10__m_glTexEnvfv_3__pIIO(this: integer, p_target: integer, p_pname:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glTexImage2D_9__pIIIIIIIIO(this: integer, p_target: integer, p_level: integer, p_internalformat: integer, p_width: integer, p_height: integer, p_border: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
+function JOGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: integer, p_target: integer, p_level: integer, p_internalformat: integer, p_width: integer, p_height: integer, p_border: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
     local l_target: integer = p_target
     local l_level: integer = p_level
     local l_internalformat: integer = p_internalformat
@@ -730,7 +730,7 @@ function JOGL10__m_glTexParameteri_3__pIII(this: integer, p_target: integer, p_p
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO(this: integer, p_target: integer, p_level: integer, p_xoffset: integer, p_yoffset: integer, p_width: integer, p_height: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
+function JOGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: integer, p_target: integer, p_level: integer, p_xoffset: integer, p_yoffset: integer, p_width: integer, p_height: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
     local l_target: integer = p_target
     local l_level: integer = p_level
     local l_xoffset: integer = p_xoffset
@@ -752,7 +752,7 @@ function JOGL10__m_glTranslatef_3__pDDD(this: integer, p_x: integer, p_y: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function JOGL10__m_glVertexPointer_4__pIIIO(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
+function JOGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
     local l_size: integer = p_size
     local l_type: integer = p_type
     local l_stride: integer = p_stride

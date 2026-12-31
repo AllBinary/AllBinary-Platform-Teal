@@ -60,27 +60,27 @@ function AndroidOperatingSystemFactory__new_0(): integer
     return this
 end
 function AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0(this: integer): integer
-        while true do
+        do
             local l_GenericOperatingSystem: integer = 0
             local l_systemProperties: integer = SystemProperties__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68494 end
             local l_osName: integer = jm_getName_0(l_systemProperties)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68494 end
             if jt(jb(jm_compareTo_2__hSS(AndroidOperatingSystemFactory__uget_tsUtil(this), l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) == 0)) then
                 l_GenericOperatingSystem = AndroidOS__new_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68494 end
             else
                 if jt(jm_isUnknownSpecificOSAllowed_0(OperatingSystems__s_getInstance_0())) then
                     l_GenericOperatingSystem = AndroidOS__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N68494 end
                 else
                     jthrow(Exception__new_1(jr_concat(jr_str("Specific Android OS Not Supported: "), l_osName)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N68494 end
                 end
             end
-            do return l_GenericOperatingSystem end
-            break
+            do local jreturn: integer = l_GenericOperatingSystem if jexc ~= 0 then goto jtr_N68494 end do return jreturn end end
         end
+        ::jtr_N68494::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

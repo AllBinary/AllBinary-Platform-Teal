@@ -52,7 +52,7 @@ function ImageComparisonResultFrameCacheable__m_getFrame_0(this: integer): integ
         do return ImageComparisonResultFrameCacheable__uget_frame(this) end
     return 0
 end
-function ImageComparisonResultFrameCacheable__m_setFrame_1__pO(this: integer, p_frame: integer): integer
+function ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         ImageComparisonResultFrameCacheable__uset_frame(this, l_frame)
     return 0
@@ -61,7 +61,7 @@ function ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0(this:
         do return ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this) end
     return 0
 end
-function ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO(this: integer, p_imageComparisonResult: integer): integer
+function ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult(this: integer, p_imageComparisonResult: integer): integer
     local l_imageComparisonResult: integer = p_imageComparisonResult
         ImageComparisonResultFrameCacheable__uset_imageComparisonResult(this, l_imageComparisonResult)
     return 0
@@ -69,7 +69,7 @@ end
 function ImageComparisonResultFrameCacheable__m_toString_0(this: integer): integer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(this)))
+        jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(this)))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" Frame: "))
         if jexc ~= 0 then do return 0 end end

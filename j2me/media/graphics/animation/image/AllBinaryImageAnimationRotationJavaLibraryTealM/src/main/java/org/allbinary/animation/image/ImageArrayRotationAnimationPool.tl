@@ -55,7 +55,7 @@ function ImageArrayRotationAnimationPool__s_getInstance_0(): integer
         do return ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL() end
     return 0
 end
-function ImageArrayRotationAnimationPool__m_remove_1__pO(this: integer, p_key: integer): integer
+function ImageArrayRotationAnimationPool__m_remove_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         local l_cacheableInterface: integer = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key)
         if jexc ~= 0 then do return 0 end end

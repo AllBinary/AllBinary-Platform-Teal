@@ -57,16 +57,16 @@ function DomDocumentHelper__s_init_0(): integer
 end
 function DomDocumentHelper__s_create_0(): integer
     DomDocumentHelper__clinit()
-        while true do
+        do
             local l_factory: integer = DocumentBuilderFactory__s_newInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69962 end
             local l_builder: integer = jm_newDocumentBuilder_0(l_factory)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69962 end
             local l_document: integer = jm_newDocument_0(l_builder)
-            if jexc ~= 0 then do break end end
-            do return l_document end
-            break
+            if jexc ~= 0 then goto jtr_N69962 end
+            do local jreturn: integer = l_document if jexc ~= 0 then goto jtr_N69962 end do return jreturn end end
         end
+        ::jtr_N69962::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -78,16 +78,16 @@ end
 function DomDocumentHelper__s_create_1__pO(p_inputStream: integer): integer
     DomDocumentHelper__clinit()
     local l_inputStream: integer = p_inputStream
-        while true do
+        do
             local l_factory: integer = DocumentBuilderFactory__s_newInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70186 end
             local l_builder: integer = jm_newDocumentBuilder_0(l_factory)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70186 end
             local l_document: integer = jm_parse_1__hO__xInputStream(l_builder, l_inputStream)
-            if jexc ~= 0 then do break end end
-            do return l_document end
-            break
+            if jexc ~= 0 then goto jtr_N70186 end
+            do local jreturn: integer = l_document if jexc ~= 0 then goto jtr_N70186 end do return jreturn end end
         end
+        ::jtr_N70186::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -100,16 +100,16 @@ end
 function DomDocumentHelper__s_create_1__pS(p_xmlString: integer): integer
     DomDocumentHelper__clinit()
     local l_xmlString: integer = p_xmlString
-        while true do
+        do
             local l_factory: integer = DocumentBuilderFactory__s_newInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70461 end
             local l_builder: integer = jm_newDocumentBuilder_0(l_factory)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70461 end
             local l_document: integer = jm_parse_1__hO__xStringBufferInputStream(l_builder, StringBufferInputStream__new_1(l_xmlString))
-            if jexc ~= 0 then do break end end
-            do return l_document end
-            break
+            if jexc ~= 0 then goto jtr_N70461 end
+            do local jreturn: integer = l_document if jexc ~= 0 then goto jtr_N70461 end do return jreturn end end
         end
+        ::jtr_N70461::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

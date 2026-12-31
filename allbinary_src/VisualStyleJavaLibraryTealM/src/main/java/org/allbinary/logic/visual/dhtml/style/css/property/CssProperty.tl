@@ -83,7 +83,7 @@ function CssProperty__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function CssProperty__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function CssProperty__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_hashMap: integer = jm_toHashMap_0(this)
         if jexc ~= 0 then do return 0 end end

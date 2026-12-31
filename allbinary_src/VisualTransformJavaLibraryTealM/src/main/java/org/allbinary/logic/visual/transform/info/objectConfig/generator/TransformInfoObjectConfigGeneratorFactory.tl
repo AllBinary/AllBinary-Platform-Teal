@@ -57,7 +57,7 @@ function TransformInfoObjectConfigGeneratorFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(this: integer, p_transformInfoInterface: integer): integer
+function TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface(this: integer, p_transformInfoInterface: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
         local l_type: integer = jm_getOutputTypeName_0(jm_getObjectConfigInterface_0(l_transformInfoInterface))
         if jexc ~= 0 then do return 0 end end

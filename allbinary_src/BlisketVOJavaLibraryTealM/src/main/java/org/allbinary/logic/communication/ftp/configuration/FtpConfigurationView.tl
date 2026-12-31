@@ -76,7 +76,7 @@ function FtpConfigurationView__new_b_1(p_ftpConfigurationInterface: integer): in
     if jexc ~= 0 then return 0 end
     return this
 end
-function FtpConfigurationView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function FtpConfigurationView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_ftpConfigurationMapping: integer = FtpConfigurationMapping__new_1(jm_getFtpConfigurationInterface_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -91,7 +91,7 @@ function FtpConfigurationView__m_getFtpConfigurationInterface_0(this: integer): 
         do return FtpConfigurationView__uget_ftpConfigurationInterface(this) end
     return 0
 end
-function FtpConfigurationView__m_setFtpConfigurationInterface_1__pO(this: integer, p_ftpConfigurationInterface: integer): integer
+function FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface(this: integer, p_ftpConfigurationInterface: integer): integer
     local l_ftpConfigurationInterface: integer = p_ftpConfigurationInterface
         FtpConfigurationView__uset_ftpConfigurationInterface(this, l_ftpConfigurationInterface)
     return 0

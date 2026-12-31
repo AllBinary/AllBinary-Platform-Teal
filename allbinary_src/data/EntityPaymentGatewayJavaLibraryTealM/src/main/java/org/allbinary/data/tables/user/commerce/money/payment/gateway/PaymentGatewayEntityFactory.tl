@@ -42,10 +42,10 @@ function PaymentGatewayEntityFactory__s_getInstance_0(): integer
     PaymentGatewayEntityFactory__clinit()
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
-            do return PaymentGatewayEntity__new_0() end
-            break
+        do
+            do local jreturn: integer = PaymentGatewayEntity__new_0() if jexc ~= 0 then goto jtr_N71564 end do return jreturn end end
         end
+        ::jtr_N71564::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

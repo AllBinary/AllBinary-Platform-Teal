@@ -67,13 +67,13 @@ function HtmlForm__m_setGet_0(this: integer): integer
         HtmlForm__uset_method(this, HtmlForm__uget_GET(this))
     return 0
 end
-function HtmlForm__m_addInput_1__pO(this: integer, p_htmlInput: integer): integer
+function HtmlForm__m_addInput_1__pO__xHtmlInput(this: integer, p_htmlInput: integer): integer
     local l_htmlInput: integer = p_htmlInput
         jm_add_1__hO__xHtmlInput(HtmlForm__uget_inputs(this), l_htmlInput)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HtmlForm__m_addTable_1__pO(this: integer, p_htmlTable: integer): integer
+function HtmlForm__m_addTable_1__pO__xHtmlTable(this: integer, p_htmlTable: integer): integer
     local l_htmlTable: integer = p_htmlTable
         jm_add_1__hO__xHtmlTable(HtmlForm__uget_inputs(this), l_htmlTable)
         if jexc ~= 0 then do return 0 end end
@@ -96,19 +96,19 @@ function HtmlForm__m_toString_0(this: integer): integer
         l_result = jr_concat(l_result, HtmlForm__uget_END(this))
         do
             local l_i: integer = 0
-            local jfirst_N69034: boolean = true
+            local jfirst_N69056: boolean = true
             while true do
-                if not jfirst_N69034 then
+                if not jfirst_N69056 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N69034 = false
+                jfirst_N69056 = false
                 if not jt(jb(l_i < l_inputSize)) then break end
                 do
             l_result = jr_concat(l_result, jm_toString_0(jr_aget(l_inputArray, l_i)))
             if jexc ~= 0 then do break end end
             l_result = jr_concat(l_result, jr_str(" "))
                 end
-            ::jcl_N69034::
+            ::jcl_N69056::
             end
         end
         if jexc ~= 0 then do return 0 end end

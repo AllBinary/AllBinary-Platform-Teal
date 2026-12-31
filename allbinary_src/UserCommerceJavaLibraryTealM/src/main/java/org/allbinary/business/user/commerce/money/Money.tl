@@ -101,7 +101,7 @@ function Money__m_isValid_0(this: integer): integer
         end
     return 0
 end
-function Money__m_add_1__pO(this: integer, p_moreMoney: integer): integer
+function Money__m_add_1__pO__xMoney(this: integer, p_moreMoney: integer): integer
     local l_moreMoney: integer = p_moreMoney
         jm_add_1__hS(this, jm_toString_0(l_moreMoney))
         if jexc ~= 0 then do return 0 end end
@@ -119,7 +119,7 @@ function Money__m_subtract_1__pS(this: integer, p_usDollarStr: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Money__m_multiply_1__pO(this: integer, p_multiplier: integer): integer
+function Money__m_multiply_1__pO__xFloat(this: integer, p_multiplier: integer): integer
     local l_multiplier: integer = p_multiplier
         Money__uset_units(this, Long__new_1(jm_longValue_0(Float__new_1(jd2f(jd(jf(jd2f(jl2d(jm_longValue_0(Money__uget_units(this))))) * jf(jm_floatValue_0(l_multiplier))))))))
         if jexc ~= 0 then do return 0 end end

@@ -44,20 +44,20 @@ function ShowVirtualKeyboardRunnable__new_1(p_activity: integer): integer
     return this
 end
 function ShowVirtualKeyboardRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             local l_inputMethodManager: integer = jm_getSystemService_1__hU(ShowVirtualKeyboardRunnable__uget_activity(this), Context__sget_INPUT_METHOD_SERVICE())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69126 end
             local l_viewCompositeInterface: integer = ShowVirtualKeyboardRunnable__uget_activity(this)
             if jt(jb(l_viewCompositeInterface == 0)) then
                 ForcedLogUtil__s_log_2__hSO(jr_str("Activity Null"), this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69126 end
             end
             local l_view: integer = jm_getView_0(l_viewCompositeInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69126 end
             jm_toggleSoftInputFromWindow_3__hUUI(l_inputMethodManager, jm_getWindowToken_0(l_view), InputMethodManager__sget_SHOW_FORCED(), 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69126 end
         end
+        ::jtr_N69126::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

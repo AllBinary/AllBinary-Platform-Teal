@@ -59,12 +59,12 @@ function FileFactory__s_getInstance_0(): integer
 end
 function FileFactory__m_isFile_1__pS(this: integer, p_path: integer): integer
     local l_path: integer = p_path
-        while true do
+        do
             jm_openFileInput_1__hS(FileFactory__uget_context(this), l_path)
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N69541 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N69541 end do return jreturn end end
         end
+        ::jtr_N69541::
         if jexc ~= 0 and (jr_catch(jcid_FileNotFoundException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -82,7 +82,7 @@ function FileFactory__m_getFile_1__pS(this: integer, p_filePath: integer): integ
         do return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath) end
     return 0
 end
-function FileFactory__m_getInstance_2__pOS(this: integer, p_file: integer, p_childFilePath: integer): integer
+function FileFactory__m_getInstance_2__pOS__xAbFile_String(this: integer, p_file: integer, p_childFilePath: integer): integer
     local l_file: integer = p_file
     local l_childFilePath: integer = p_childFilePath
         do return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath) end

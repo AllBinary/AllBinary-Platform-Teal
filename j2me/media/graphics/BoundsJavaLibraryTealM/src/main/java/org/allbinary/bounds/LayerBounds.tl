@@ -47,17 +47,17 @@ function LayerBounds__m_getRectangleP_0(this: integer): integer
         do return LayerBounds__uget_rectangle(this) end
     return 0
 end
-function LayerBounds__m_visit_1__pO(this: integer, p_boundsVisitorInterface: integer): integer
+function LayerBounds__m_visit_1__pO__xBoundsVisitorInterface(this: integer, p_boundsVisitorInterface: integer): integer
     local l_boundsVisitorInterface: integer = p_boundsVisitorInterface
     return 0
 end
-function LayerBounds__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerBounds__m_onBoundsChangeEvent_1__pO(this: integer, p_boundsChangeEvent: integer): integer
+function LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent(this: integer, p_boundsChangeEvent: integer): integer
     local l_boundsChangeEvent: integer = p_boundsChangeEvent
         LayerBounds__uset_rectangle(this, jm_getRectangle_0(l_boundsChangeEvent))
         if jexc ~= 0 then do return 0 end end

@@ -53,10 +53,10 @@ function AdvertisementsEntityFactory__s_getInstance_0(): integer
     AdvertisementsEntityFactory__clinit()
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
-            do return AdvertisementsEntity__new_0() end
-            break
+        do
+            do local jreturn: integer = AdvertisementsEntity__new_0() if jexc ~= 0 then goto jtr_N71130 end do return jreturn end end
         end
+        ::jtr_N71130::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

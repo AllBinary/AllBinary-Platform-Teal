@@ -79,19 +79,19 @@ function PlayerGameNotificationHud__new_4(p_location: integer, p_direction: inte
 end
 function PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
-        while true do
+        do
             GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74115 end
             local l_font: integer = jm_getFont_0(l_graphics)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74115 end
             PlayerGameNotificationHud__uset_width(this, jm_stringWidth_1__hS(l_font, PlayerGameNotificationHud__uget_string(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74115 end
             jm_process_0(PlayerGameNotificationHud__uget_processor(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74115 end
             PlayerGameNotificationHud__uset_processor(this, Processor__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N74115 end
         end
+        ::jtr_N74115::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -163,6 +163,7 @@ function PlayerGameNotificationHud__m_setAndRemove_0(this: integer): integer
         PlayerGameNotificationHud__uset_string(this, jm_removeAt_1__hI(jgetf_stringList(PlayerGameNotificationHud__uget_gameNotification(this)), 0))
         if jexc ~= 0 then do return 0 end end
         PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_setAndRemoveProcessor(this))
+        PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this))
     return 0
 end
 function PlayerGameNotificationHud__m_setAndRemoveProcess_0(this: integer): integer
@@ -190,6 +191,7 @@ function PlayerGameNotificationHud__m_setNextUnremoveable_0(this: integer): inte
         PlayerGameNotificationHud__uset_string(this, jr_aget(jgetf_objectArray(jgetf_stringList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index))
         if jexc ~= 0 then do return 0 end end
         PlayerGameNotificationHud__uset_processor(this, PlayerGameNotificationHud__uget_nextUnremoveableProcessor(this))
+        PlayerGameNotificationHud__uset_myFontProcessor(this, PlayerGameNotificationHud__uget_updateMyFontProcessor(this))
     return 0
 end
 function PlayerGameNotificationHud__m_setNextUnremoveableProcess_0(this: integer): integer

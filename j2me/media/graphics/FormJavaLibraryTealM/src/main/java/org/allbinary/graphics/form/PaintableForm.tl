@@ -57,7 +57,7 @@ function PaintableForm__new_4(p_title: integer, p_items: integer, p_backgroundBa
     if jexc ~= 0 then return 0 end
     return this
 end
-function PaintableForm__m_init_2__pOO(this: integer, p_rectangle: integer, p_formType: integer): integer
+function PaintableForm__m_init_2__pOO__xRectangle_FormType(this: integer, p_rectangle: integer, p_formType: integer): integer
     local l_rectangle: integer = p_rectangle
     local l_formType: integer = p_formType
         PaintableForm__uset_rectangle(this, l_rectangle)

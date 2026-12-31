@@ -53,7 +53,7 @@ function LocationPaintable__s_getInstance_0(): integer
         do return LocationPaintable__sget_instance() end
     return 0
 end
-function LocationPaintable__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function LocationPaintable__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

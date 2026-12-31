@@ -53,7 +53,7 @@ function SetColorProcessor__s_getInstance_0(): integer
         do return SetColorProcessor__sget_instanceC() end
     return 0
 end
-function SetColorProcessor__m_updateColor_5__pOOOIO(this: integer, p_imageModifierUtil: integer, p_originalImage: integer, p_imageToShow: integer, p_index: integer, p_basicColor: integer): integer
+function SetColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(this: integer, p_imageModifierUtil: integer, p_originalImage: integer, p_imageToShow: integer, p_index: integer, p_basicColor: integer): integer
     local l_imageModifierUtil: integer = p_imageModifierUtil
     local l_originalImage: integer = p_originalImage
     local l_imageToShow: integer = p_imageToShow

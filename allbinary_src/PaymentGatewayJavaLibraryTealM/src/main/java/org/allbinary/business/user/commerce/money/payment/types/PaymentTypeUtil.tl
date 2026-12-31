@@ -99,7 +99,7 @@ function PaymentTypeUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PaymentTypeUtil__m_add_1__pO(this: integer, p_paymentType: integer): integer
+function PaymentTypeUtil__m_add_1__pO__xPaymentType(this: integer, p_paymentType: integer): integer
     local l_paymentType: integer = p_paymentType
         jm_add_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
         if jexc ~= 0 then do return 0 end end
@@ -111,12 +111,12 @@ function PaymentTypeUtil__m_get_1__pS(this: integer, p_paymentTypeString: intege
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N72947: boolean = true
+            local jfirst_N74272: boolean = true
             while true do
-                if not jfirst_N72947 then
+                if not jfirst_N74272 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N72947 = false
+                jfirst_N74272 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_paymentType: integer = jm_get_1__hI(PaymentTypeUtil__uget_paymentTypeVector(this), l_i)
@@ -125,7 +125,7 @@ function PaymentTypeUtil__m_get_1__pS(this: integer, p_paymentTypeString: intege
                 do return l_paymentType end
             end
                 end
-            ::jcl_N72947::
+            ::jcl_N74272::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -162,12 +162,12 @@ function PaymentTypeUtil__m_initDefault_1__pS(this: integer, p_storeName: intege
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N73966: boolean = true
+                local jfirst_N75291: boolean = true
                 while true do
-                    if not jfirst_N73966 then
+                    if not jfirst_N75291 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73966 = false
+                    jfirst_N75291 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                     do
                 local l_node: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -184,7 +184,7 @@ function PaymentTypeUtil__m_initDefault_1__pS(this: integer, p_storeName: intege
                     PaymentTypeUtil__uset_defaultName(this, l_defaultPaymentGatewayNodeValue)
                 end
                     end
-                ::jcl_N73966::
+                ::jcl_N75291::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -206,12 +206,12 @@ function PaymentTypeUtil__m_getDefault_1__pS(this: integer, p_storeName: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PaymentTypeUtil__m_isContain_1__pO(this: integer, p_paymentType: integer): integer
+function PaymentTypeUtil__m_isContain_1__pO__xPaymentType(this: integer, p_paymentType: integer): integer
     local l_paymentType: integer = p_paymentType
         do return jm_contains_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType) end
     return 0
 end
-function PaymentTypeUtil__m_difference_1__pO(this: integer, p_a_PaymentTypeVector: integer): integer
+function PaymentTypeUtil__m_difference_1__pO__xBasicArrayList(this: integer, p_a_PaymentTypeVector: integer): integer
     local l_a_PaymentTypeVector: integer = p_a_PaymentTypeVector
         local l_diff: integer = BasicArrayListD__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -219,12 +219,12 @@ function PaymentTypeUtil__m_difference_1__pO(this: integer, p_a_PaymentTypeVecto
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N74984: boolean = true
+            local jfirst_N76309: boolean = true
             while true do
-                if not jfirst_N74984 then
+                if not jfirst_N76309 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N74984 = false
+                jfirst_N76309 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_paymentType: integer = jm_get_1__hI(PaymentTypeUtil__uget_paymentTypeVector(this), l_i)
@@ -234,7 +234,7 @@ function PaymentTypeUtil__m_difference_1__pO(this: integer, p_a_PaymentTypeVecto
             if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N74984::
+            ::jcl_N76309::
             end
         end
         if jexc ~= 0 then do return 0 end end

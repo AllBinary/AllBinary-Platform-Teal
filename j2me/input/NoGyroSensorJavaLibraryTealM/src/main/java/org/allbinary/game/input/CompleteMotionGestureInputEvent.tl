@@ -40,11 +40,11 @@ function CompleteMotionGestureInputEvent__init_2(this: integer, p_name: integer,
         CompleteMotionGestureInputEvent__initFields(this)
         jm_setName_1__hS(this, l_name)
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67965 end
         end
+        ::jtr_N67965::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -72,7 +72,7 @@ function CompleteMotionGestureInputEvent__m_getName_0(this: integer): integer
         do return CompleteMotionGestureInputEvent__uget_name(this) end
     return 0
 end
-function CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this: integer, p_motionGestureInput: integer): integer
+function CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(this: integer, p_motionGestureInput: integer): integer
     local l_motionGestureInput: integer = p_motionGestureInput
         CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput)
     return 0

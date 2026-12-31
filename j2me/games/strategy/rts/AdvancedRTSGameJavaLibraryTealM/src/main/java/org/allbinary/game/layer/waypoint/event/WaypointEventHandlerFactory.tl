@@ -60,18 +60,18 @@ function WaypointEventHandlerFactory__s_removeAll_0(): integer
     WaypointEventHandlerFactory__clinit()
         do
             local l_index: integer = ji(jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1)
-            local jfirst_N67895: boolean = true
+            local jfirst_N69110: boolean = true
             while true do
-                if not jfirst_N67895 then
+                if not jfirst_N69110 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N67895 = false
+                jfirst_N69110 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67895::
+            ::jcl_N69110::
             end
         end
         if jexc ~= 0 then do return 0 end end

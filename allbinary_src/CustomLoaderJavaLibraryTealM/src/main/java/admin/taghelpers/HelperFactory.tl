@@ -50,26 +50,26 @@ function HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_
     local l_httpServletRequest: integer = p_httpServletRequest
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_params: integer = jr_newArray(2)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69435 end
             local l_classes: integer = jr_newArray(2)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69435 end
             local l_abeFactory: integer = AbeFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
-            jr_aset(l_classes, 0, jr_classNameOf(l_hashMap))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69435 end
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap))
+            if jexc ~= 0 then goto jtr_N69435 end
             jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(l_abeFactory, l_abeClientInformation, jr_str("javax.servlet.http.HttpServletRequest")))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69435 end
             jr_aset(l_params, 0, l_hashMap)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69435 end
             jr_aset(l_params, 1, l_httpServletRequest)
-            if jexc ~= 0 then do break end end
-            local l_anyType: integer = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
-            if jexc ~= 0 then do break end end
-            do return l_anyType end
-            break
+            if jexc ~= 0 then goto jtr_N69435 end
+            local l_anyType: integer = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
+            if jexc ~= 0 then goto jtr_N69435 end
+            do local jreturn: integer = l_anyType if jexc ~= 0 then goto jtr_N69435 end do return jreturn end end
         end
+        ::jtr_N69435::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -103,26 +103,26 @@ function HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_
     local l_pageContext: integer = p_pageContext
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_params: integer = jr_newArray(2)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70536 end
             local l_classes: integer = jr_newArray(2)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70536 end
             local l_abeFactory: integer = AbeFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
-            jr_aset(l_classes, 0, jr_classNameOf(l_hashMap))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70536 end
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap))
+            if jexc ~= 0 then goto jtr_N70536 end
             jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(l_abeFactory, l_abeClientInformation, jr_str("javax.servlet.jsp.PageContext")))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70536 end
             jr_aset(l_params, 0, l_hashMap)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70536 end
             jr_aset(l_params, 1, l_pageContext)
-            if jexc ~= 0 then do break end end
-            local l_anyType: integer = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
-            if jexc ~= 0 then do break end end
-            do return l_anyType end
-            break
+            if jexc ~= 0 then goto jtr_N70536 end
+            local l_anyType: integer = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
+            if jexc ~= 0 then goto jtr_N70536 end
+            do local jreturn: integer = l_anyType if jexc ~= 0 then goto jtr_N70536 end do return jreturn end end
         end
+        ::jtr_N70536::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -158,30 +158,30 @@ function HelperFactory__s_getInstance_6__pOSSOOO(p_abeClientInformation: integer
     local l_pageContext: integer = p_pageContext
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_params: integer = jr_newArray(3)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71664 end
             local l_classes: integer = jr_newArray(3)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71664 end
             local l_abeFactory: integer = AbeFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
-            jr_aset(l_classes, 0, jr_classNameOf(l_hashMap))
-            if jexc ~= 0 then do break end end
-            jr_aset(l_classes, 1, jr_classNameOf(l_specialhashMap))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71664 end
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap))
+            if jexc ~= 0 then goto jtr_N71664 end
+            jr_aset(l_classes, 1, Object__m_getClass_0(l_specialhashMap))
+            if jexc ~= 0 then goto jtr_N71664 end
             jr_aset(l_classes, 2, jm_getClass_2__hOS__xAbeClientInformationInterface_String(l_abeFactory, l_abeClientInformation, jr_str("javax.servlet.jsp.PageContext")))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71664 end
             jr_aset(l_params, 0, l_hashMap)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71664 end
             jr_aset(l_params, 1, l_specialhashMap)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71664 end
             jr_aset(l_params, 2, l_pageContext)
-            if jexc ~= 0 then do break end end
-            local l_anyType: integer = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
-            if jexc ~= 0 then do break end end
-            do return l_anyType end
-            break
+            if jexc ~= 0 then goto jtr_N71664 end
+            local l_anyType: integer = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
+            if jexc ~= 0 then goto jtr_N71664 end
+            do local jreturn: integer = l_anyType if jexc ~= 0 then goto jtr_N71664 end do return jreturn end end
         end
+        ::jtr_N71664::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -214,12 +214,12 @@ function HelperFactory__s_getInstance_3__pOSS(p_abeClientInformation: integer, p
     local l_className: integer = p_className
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className)
-            if jexc ~= 0 then do break end end
-            do return l_anyType end
-            break
+            if jexc ~= 0 then goto jtr_N72902 end
+            do local jreturn: integer = l_anyType if jexc ~= 0 then goto jtr_N72902 end do return jreturn end end
         end
+        ::jtr_N72902::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

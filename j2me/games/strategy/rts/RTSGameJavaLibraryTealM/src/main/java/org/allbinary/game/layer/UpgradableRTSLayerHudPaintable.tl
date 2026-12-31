@@ -61,7 +61,7 @@ function UpgradableRTSLayerHudPaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -121,7 +121,7 @@ function UpgradableRTSLayerHudPaintable__m_updateInfo_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UpgradableRTSLayerHudPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -135,7 +135,7 @@ function UpgradableRTSLayerHudPaintable__m_paint_1__pO(this: integer, p_graphics
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO(this: integer, p_rtsLayer: integer): integer
+function UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         UpgradableRTSLayerHudPaintable__uset_rtsLayer(this, l_rtsLayer)
     return 0

@@ -60,7 +60,7 @@ function WaypointBase__m_getSound_0(this: integer): integer
         do return WaypointBase__uget_sound(this) end
     return 0
 end
-function WaypointBase__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         WaypointBase__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
     return 0
@@ -69,19 +69,19 @@ function WaypointBase__m_getConnectedWaypointList_0(this: integer): integer
         do return WaypointBase__uget_connectedWaypointList(this) end
     return 0
 end
-function WaypointBase__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointBase__m_getPathFindingInfo_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointBase__m_getPathsList_3__pOOO(this: integer, p_geographicMapCellPosition: integer, p_pathFindingInfo: integer, p_multipassState: integer): integer
+function WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState(this: integer, p_geographicMapCellPosition: integer, p_pathFindingInfo: integer, p_multipassState: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
     local l_pathFindingInfo: integer = p_pathFindingInfo
     local l_multipassState: integer = p_multipassState
@@ -89,19 +89,19 @@ function WaypointBase__m_getPathsList_3__pOOO(this: integer, p_geographicMapCell
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointBase__m_getPathsListRunnable_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointBase__m_getPathsListFromCacheOnly_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointBase__m_visit_1__pO(this: integer, p_unitLayer: integer): integer
+function WaypointBase__m_visit_1__pO__xPathFindingLayerInterface(this: integer, p_unitLayer: integer): integer
     local l_unitLayer: integer = p_unitLayer
     return 0
 end

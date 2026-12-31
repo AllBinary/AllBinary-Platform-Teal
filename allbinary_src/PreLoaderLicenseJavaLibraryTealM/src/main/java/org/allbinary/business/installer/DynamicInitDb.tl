@@ -30,7 +30,7 @@ function DynamicInitDb__init_1(this: integer, p_abeClientInformation: integer): 
     InitDb__init_0(this)
     if jexc ~= 0 then return 0 end
     DynamicInitDb__initFields(this)
-        jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface(l_abeClientInformation))
+        jm_setHelper_1__hU__xAny(this, InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface(l_abeClientInformation))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -47,7 +47,7 @@ function DynamicInitDb__init_2(this: integer, p_abeClientInformation: integer, p
     InitDb__init_0(this)
     if jexc ~= 0 then return 0 end
     DynamicInitDb__initFields(this)
-        jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface(l_abeClientInformation, l_databaseConnectionInfoInterface))
+        jm_setHelper_1__hU__xAny(this, InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface(l_abeClientInformation, l_databaseConnectionInfoInterface))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

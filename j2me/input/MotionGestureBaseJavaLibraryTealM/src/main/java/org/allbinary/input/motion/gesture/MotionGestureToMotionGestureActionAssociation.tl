@@ -47,7 +47,7 @@ function MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0(thi
         do return MotionGestureToMotionGestureActionAssociation__uget_list(this) end
     return 0
 end
-function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO(this: integer, p_list: integer): integer
+function MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         MotionGestureToMotionGestureActionAssociation__uset_list(this, l_list)
     return 0
@@ -56,12 +56,12 @@ function MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0(thi
         do return MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this) end
     return 0
 end
-function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO(this: integer, p_commandAction: integer): integer
+function MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent(this: integer, p_commandAction: integer): integer
     local l_commandAction: integer = p_commandAction
         MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this, l_commandAction)
     return 0
 end
-function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO(this: integer, p_aList: integer): integer
+function MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList(this: integer, p_aList: integer): integer
     local l_aList: integer = p_aList
         local l_size: integer = jm_size_0(l_aList)
         if jexc ~= 0 then do return 0 end end

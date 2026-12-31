@@ -53,7 +53,7 @@ function ImageCompleteUtil__s_getInstance_0(): integer
         do return ImageCompleteUtil__sget_instance() end
     return 0
 end
-function ImageCompleteUtil__m_waitForImage_2__pOS(this: integer, p_image: integer, p_name: integer): integer
+function ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this: integer, p_image: integer, p_name: integer): integer
     local l_image: integer = p_image
     local l_name: integer = p_name
     return 0

@@ -44,16 +44,16 @@ function KeylessBasicArrayListCache__new_0(): integer
     return this
 end
 function KeylessBasicArrayListCache__m_get_0(this: integer): integer
-        while true do
+        do
             if jt(jb(KeylessBasicArrayListCache__uget_index(this) >= jm_size_0(KeylessBasicArrayListCache__uget_list(this)))) then
                 jm_addDefault_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68061 end
             end
             local l_list: integer = jm_getAt_1__hU(this, ji(KeylessBasicArrayListCache__uset_index(this, ji(KeylessBasicArrayListCache__uget_index(this) + 1)) - 1))
-            if jexc ~= 0 then do break end end
-            do return l_list end
-            break
+            if jexc ~= 0 then goto jtr_N68061 end
+            do local jreturn: integer = l_list if jexc ~= 0 then goto jtr_N68061 end do return jreturn end end
         end
+        ::jtr_N68061::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

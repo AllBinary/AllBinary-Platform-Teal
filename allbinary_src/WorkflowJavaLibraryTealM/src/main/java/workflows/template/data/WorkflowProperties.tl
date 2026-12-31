@@ -13,6 +13,7 @@
  *  
  ]==]
 -- Generated Code Do Not Modify
+-- jbinary WorkflowProperties workflows.template.data.Properties
 -- jpackage workflows.template.data
 -- jclass WorkflowProperties extends Object
 -- jfield WorkflowProperties logUtil commonStrings propertiesHashMap

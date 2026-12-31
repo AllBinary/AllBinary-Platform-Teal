@@ -50,7 +50,7 @@ function PopupMenuInputProcessor__new_4(p_gameKeyEventList: integer, p_playerInp
     if jexc ~= 0 then return 0 end
     return this
 end
-function PopupMenuInputProcessor__m_init_1__pO(this: integer, p_rectangle: integer): integer
+function PopupMenuInputProcessor__m_init_1__pO__xRectangle(this: integer, p_rectangle: integer): integer
     local l_rectangle: integer = p_rectangle
         PopupMenuInputProcessor__uset_rectangle(this, l_rectangle)
     return 0
@@ -68,23 +68,23 @@ function PopupMenuInputProcessor__m_processInput_1__pI(this: integer, p_key: int
     return 0
 end
 function PopupMenuInputProcessor__m_processInputList_0(this: integer): integer
-        while true do
+        do
             local l_motionInputsIndex: integer = jm_processMotionInputs_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82797 end
             local l_list: integer = jm_getGameKeyEventList_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82797 end
             local l_size: integer = jm_size_0(l_list)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82797 end
             local l_key: integer = 0
             local l_gameKeyEvent: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N82819: boolean = true
+                local jfirst_N82991: boolean = true
                 while true do
-                    if not jfirst_N82819 then
+                    if not jfirst_N82991 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N82819 = false
+                    jfirst_N82991 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -97,19 +97,19 @@ function PopupMenuInputProcessor__m_processInputList_0(this: integer): integer
                     end
                 end
                     end
-                ::jcl_N82819::
+                ::jcl_N82991::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82797 end
             jm_clear_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82797 end
             if jt(jb(jt(jb(l_size > 0)) or jt(jb(l_motionInputsIndex >= 0)))) then
-                do return 1 end
+                do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N82797 end do return jreturn end end
             else
-                do return (-1) end
+                do local jreturn: integer = (-1) if jexc ~= 0 then goto jtr_N82797 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N82797::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -134,7 +134,7 @@ function PopupMenuInputProcessor__m_processMotionInputs_0(this: integer): intege
         do return l_lastIndex end
     return 0
 end
-function PopupMenuInputProcessor__m_processMotionInput_1__pO(this: integer, p_motionGestureEvent: integer): integer
+function PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this: integer, p_motionGestureEvent: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
         if jt(jb(l_motionGestureEvent == 0)) then
             jm_putF_3__hSOS(PopupMenuInputProcessor__uget_logUtil(this), jr_str("Exception: Bug"), this, jgetf_PROCESS_MOTION_INPUT(PopupMenuInputProcessor__uget_gameInputStrings(this)))

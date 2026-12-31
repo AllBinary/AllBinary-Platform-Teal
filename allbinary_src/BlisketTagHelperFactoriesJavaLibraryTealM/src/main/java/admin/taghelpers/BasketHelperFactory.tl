@@ -41,13 +41,13 @@ function BasketHelperFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasketHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMap: integer, p_pageContext: integer): integer
+function BasketHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: integer, p_hashMap: integer, p_pageContext: integer): integer
     local l_hashMap: integer = p_hashMap
     local l_pageContext: integer = p_pageContext
-        while true do
-            do return BasketHelper__new_2(l_hashMap, l_pageContext) end
-            break
+        do
+            do local jreturn: integer = BasketHelper__new_2(l_hashMap, l_pageContext) if jexc ~= 0 then goto jtr_N69245 end do return jreturn end end
         end
+        ::jtr_N69245::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

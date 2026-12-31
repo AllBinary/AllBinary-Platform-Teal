@@ -43,13 +43,13 @@ function DelayedConstantVelocityMovement__new_2(p_basicDecimal: integer, p_veloc
     if jexc ~= 0 then return 0 end
     return this
 end
-function DelayedConstantVelocityMovement__m_init_3__pOII(this: integer, p_speedBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
+function DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this: integer, p_speedBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_speedBasicDecimal: integer = p_speedBasicDecimal
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
     return 0
 end
-function DelayedConstantVelocityMovement__m_process_1__pO(this: integer, p_layer: integer): integer
+function DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: integer, p_layer: integer): integer
     local l_layer: integer = p_layer
         if jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) then
             BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer)

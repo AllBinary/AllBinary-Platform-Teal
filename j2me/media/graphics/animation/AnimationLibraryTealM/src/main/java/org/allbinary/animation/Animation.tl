@@ -53,7 +53,7 @@ end
 function Animation__m_nextFrame_0(this: integer): integer
     return 0
 end
-function Animation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function Animation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -61,7 +61,7 @@ function Animation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Animation__m_paintThreedXYZ_4__pOIII(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -76,14 +76,14 @@ function Animation__m_getBasicColorP_0(this: integer): integer
         do return Animation__uget_basicColor(this) end
     return 0
 end
-function Animation__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function Animation__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         Animation__uset_basicColor(this, l_basicColor)
         Animation__uset_colorP(this, jm_intValue_0(Animation__uget_basicColor(this)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Animation__m_setBackgroundBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
     return 0
 end
@@ -91,7 +91,7 @@ function Animation__m_getChangeBasicColor_0(this: integer): integer
         do return Animation__uget_changeBasicColorP(this) end
     return 0
 end
-function Animation__m_changeBasicColor_1__pO(this: integer, p_basicColor: integer): integer
+function Animation__m_changeBasicColor_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         Animation__uset_changeBasicColorP(this, l_basicColor)
         Animation__uset_changeColorP(this, jm_intValue_0(Animation__uget_changeBasicColorP(this)))
@@ -116,7 +116,7 @@ function Animation__m_setMaxScale_2__pDD(this: integer, p_maxScaleX: integer, p_
     local l_maxScaleY: integer = p_maxScaleY
     return 0
 end
-function Animation__m_set_1__pO(this: integer, p_gl: integer): integer
+function Animation__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end

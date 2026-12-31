@@ -141,7 +141,7 @@ function TransformInfoHttp__new_1(p_parentViewOfThisTransformInfoInterface: inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformInfoHttp__m_set_1__pO(this: integer, p_hashMap: integer): integer
+function TransformInfoHttp__m_set_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
             jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str("Properties HashMap: "), jm_toString_0(l_hashMap)), this, jr_str("set()"))

@@ -35,7 +35,7 @@ function FullScreenPaintableFactory__clinit(): integer
     return 0
 end
 function FullScreenPaintableFactory__initFields(this: integer): integer
-    FullScreenPaintableFactory__uset_paintable(this, NullPaintable__s_getInstance_0())
+    FullScreenPaintableFactory__uset_paintable(this, FullScreenPaintable__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     return 0
 end

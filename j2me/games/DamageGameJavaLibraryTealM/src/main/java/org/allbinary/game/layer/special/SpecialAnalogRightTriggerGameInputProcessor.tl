@@ -39,7 +39,7 @@ function SpecialAnalogRightTriggerGameInputProcessor__new_1(p_collidableDestroya
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer, p_yAnalogValue: integer): integer
+function SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer, p_yAnalogValue: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
     local l_yAnalogValue: integer = p_yAnalogValue

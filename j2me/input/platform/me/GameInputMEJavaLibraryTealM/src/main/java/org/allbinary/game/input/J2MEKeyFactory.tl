@@ -77,7 +77,7 @@ function J2MEKeyFactory__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function J2MEKeyFactory__m_isSubmission_1__pO(this: integer, p_input: integer): integer
+function J2MEKeyFactory__m_isSubmission_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)))) then
             do return 1 end
@@ -85,7 +85,7 @@ function J2MEKeyFactory__m_isSubmission_1__pO(this: integer, p_input: integer): 
         do return 0 end
     return 0
 end
-function J2MEKeyFactory__m_isDelete_1__pO(this: integer, p_input: integer): integer
+function J2MEKeyFactory__m_isDelete_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(this)))) then
             do return 1 end
@@ -93,12 +93,12 @@ function J2MEKeyFactory__m_isDelete_1__pO(this: integer, p_input: integer): inte
         do return 0 end
     return 0
 end
-function J2MEKeyFactory__m_isBackSpace_1__pO(this: integer, p_input: integer): integer
+function J2MEKeyFactory__m_isBackSpace_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         do return 0 end
     return 0
 end
-function J2MEKeyFactory__m_isUp_1__pO(this: integer, p_input: integer): integer
+function J2MEKeyFactory__m_isUp_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this)))) then
             do return 1 end
@@ -106,7 +106,7 @@ function J2MEKeyFactory__m_isUp_1__pO(this: integer, p_input: integer): integer
         do return 0 end
     return 0
 end
-function J2MEKeyFactory__m_isDown_1__pO(this: integer, p_input: integer): integer
+function J2MEKeyFactory__m_isDown_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this)))) then
             do return 1 end
@@ -114,7 +114,7 @@ function J2MEKeyFactory__m_isDown_1__pO(this: integer, p_input: integer): intege
         do return 0 end
     return 0
 end
-function J2MEKeyFactory__m_isLeft_1__pO(this: integer, p_input: integer): integer
+function J2MEKeyFactory__m_isLeft_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(this)))) then
             do return 1 end
@@ -122,7 +122,7 @@ function J2MEKeyFactory__m_isLeft_1__pO(this: integer, p_input: integer): intege
         do return 0 end
     return 0
 end
-function J2MEKeyFactory__m_isRight_1__pO(this: integer, p_input: integer): integer
+function J2MEKeyFactory__m_isRight_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this)))) then
             do return 1 end
@@ -130,7 +130,7 @@ function J2MEKeyFactory__m_isRight_1__pO(this: integer, p_input: integer): integ
         do return 0 end
     return 0
 end
-function J2MEKeyFactory__m_isEnter_1__pO(this: integer, p_input: integer): integer
+function J2MEKeyFactory__m_isEnter_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this)))) then
             do return 1 end

@@ -60,12 +60,12 @@ function TerrainEvent__m_getBasicTerrainInfo_0(this: integer): integer
         do return TerrainEvent__uget_basicTerrainInfo(this) end
     return 0
 end
-function TerrainEvent__m_setBasicTerrainInfo_1__pO(this: integer, p_basicTerrainInfo: integer): integer
+function TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo(this: integer, p_basicTerrainInfo: integer): integer
     local l_basicTerrainInfo: integer = p_basicTerrainInfo
         TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo)
     return 0
 end
-function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO(this: integer, p_basicTerrainInfo: integer): integer
+function TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo(this: integer, p_basicTerrainInfo: integer): integer
     local l_basicTerrainInfo: integer = p_basicTerrainInfo
         TerrainEvent__uset_basicTerrainInfo(this, l_basicTerrainInfo)
     return 0

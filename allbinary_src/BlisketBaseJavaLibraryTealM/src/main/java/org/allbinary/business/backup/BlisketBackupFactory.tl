@@ -72,25 +72,25 @@ function BlisketBackupFactory__m_getFileBasicArrayList_1__pS(this: integer, p_pa
     return 0
 end
 function BlisketBackupFactory__m_backup_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str("backup()"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74362 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74362 end
             jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74362 end
             jm_append_1__hS(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74362 end
             local l_backupPath: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74362 end
             local l_path: integer = AbPath__new_2(l_backupPath, jgetf_EMPTY_STRING(BlisketBackupFactory__uget_stringUtil(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74362 end
             local l_fileBasicArrayList: integer = jm_getFileBasicArrayList_1__hS(this, l_backupPath)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74362 end
             jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backup.zip")))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N74362 end
         end
+        ::jtr_N74362::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -101,37 +101,37 @@ function BlisketBackupFactory__m_backup_0(this: integer): integer
     return 0
 end
 function BlisketBackupFactory__m_backupViews_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str("backupViews()"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             jm_append_1__hS(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             local l_backupPath: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             local l_path: integer = AbPath__new_2(l_backupPath, jgetf_EMPTY_STRING(BlisketBackupFactory__uget_stringUtil(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             local l_fileBasicArrayList: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             local l_storeFrontsEntity: integer = jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             local l_storeFrontNamesBasicArrayList: integer = jm_getStoreFrontNames_0(l_storeFrontsEntity)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             local l_size: integer = jm_size_0(l_storeFrontNamesBasicArrayList)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             local l_nextStore: integer = 0
             local l_viewsPath: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N75444: boolean = true
+                local jfirst_N75454: boolean = true
                 while true do
-                    if not jfirst_N75444 then
+                    if not jfirst_N75454 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N75444 = false
+                    jfirst_N75454 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_nextStore = jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index)
@@ -161,14 +161,14 @@ function BlisketBackupFactory__m_backupViews_0(this: integer): integer
                 jm_addAllList_1__hO(l_fileBasicArrayList, jm_getFileBasicArrayList_1__hS(this, l_viewsPath))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N75444::
+                ::jcl_N75454::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74878 end
             jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupViews.zip")))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N74878 end
         end
+        ::jtr_N74878::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -179,38 +179,38 @@ function BlisketBackupFactory__m_backupViews_0(this: integer): integer
     return 0
 end
 function BlisketBackupFactory__m_backupResources_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str("backupResources()"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             jm_append_1__hS(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             local l_backupPath: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             local l_path: integer = AbPath__new_2(l_backupPath, jgetf_EMPTY_STRING(BlisketBackupFactory__uget_stringUtil(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             local l_fileBasicArrayList: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             local l_storeFrontsEntity: integer = jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             local l_storeFrontNamesBasicArrayList: integer = jm_getStoreFrontNames_0(l_storeFrontsEntity)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             local l_size: integer = jm_size_0(l_storeFrontNamesBasicArrayList)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             local l_nextStore: integer = 0
             local l_storeFrontInterface: integer = 0
             local l_resourcesPath: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N76794: boolean = true
+                local jfirst_N76804: boolean = true
                 while true do
-                    if not jfirst_N76794 then
+                    if not jfirst_N76804 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N76794 = false
+                    jfirst_N76804 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_nextStore = jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index)
@@ -242,14 +242,14 @@ function BlisketBackupFactory__m_backupResources_0(this: integer): integer
                 jm_addAllList_1__hO(l_fileBasicArrayList, jm_getFileBasicArrayList_1__hS(this, l_resourcesPath))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N76794::
+                ::jcl_N76804::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76201 end
             jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupResources.zip")))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N76201 end
         end
+        ::jtr_N76201::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -260,36 +260,36 @@ function BlisketBackupFactory__m_backupResources_0(this: integer): integer
     return 0
 end
 function BlisketBackupFactory__m_backupJsps_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(BlisketBackupFactory__uget_logUtil(this), jgetf_START(BlisketBackupFactory__uget_commonStrings(this)), this, jr_str("backupJsps()"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             jm_append_1__hS(l_stringBuffer, jgetf_BACKUP_PATH(PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             local l_backupPath: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             local l_path: integer = AbPath__new_2(l_backupPath, jgetf_EMPTY_STRING(BlisketBackupFactory__uget_stringUtil(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             local l_fileBasicArrayList: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             local l_storeFrontsEntity: integer = jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             local l_storeFrontNamesBasicArrayList: integer = jm_getStoreFrontNames_0(l_storeFrontsEntity)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             local l_size: integer = jm_size_0(l_storeFrontNamesBasicArrayList)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             local l_nextStore: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N78134: boolean = true
+                local jfirst_N78144: boolean = true
                 while true do
-                    if not jfirst_N78134 then
+                    if not jfirst_N78144 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N78134 = false
+                    jfirst_N78144 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_nextStore = jm_get_1__hI(l_storeFrontNamesBasicArrayList, l_index)
@@ -305,14 +305,14 @@ function BlisketBackupFactory__m_backupJsps_0(this: integer): integer
                 jm_addAllList_1__hO(l_fileBasicArrayList, jm_getFileBasicArrayList_1__hS(this, jm_toString_0(l_stringBuffer)))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N78134::
+                ::jcl_N78144::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77595 end
             jm_backup_2__hOS__xBasicArrayList_String(this, l_fileBasicArrayList, jr_concat(jm_toFileSystemString_0(l_path), jr_str("backupJsps.zip")))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N77595 end
         end
+        ::jtr_N77595::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -322,30 +322,30 @@ function BlisketBackupFactory__m_backupJsps_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BlisketBackupFactory__m_backup_2__pOS(this: integer, p_fileBasicArrayList: integer, p_zipFile: integer): integer
+function BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String(this: integer, p_fileBasicArrayList: integer, p_zipFile: integer): integer
     local l_fileBasicArrayList: integer = p_fileBasicArrayList
     local l_zipFile: integer = p_zipFile
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78661 end
             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78661 end
             jm_append_1__hS(l_stringBuffer, jr_str("ZipFile: "))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78661 end
             jm_append_1__hS(l_stringBuffer, l_zipFile)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78661 end
             jm_append_1__hS(l_stringBuffer, jr_str(" BasicArrayList: "))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78661 end
             jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_fileBasicArrayList))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78661 end
             PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Creating Backup Zip File: "), jm_toString_0(l_stringBuffer)), this, jr_str("backup()"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78661 end
             jm_create_2__hSO__xString_BasicArrayList(ZipFileUtil__s_getInstance_0(), l_zipFile, l_fileBasicArrayList)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78661 end
             jm_putF_3__hSOS(BlisketBackupFactory__uget_logUtil(this), jr_str("Created Backup Zip File"), this, jr_str("backup()"))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N78661 end
         end
+        ::jtr_N78661::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

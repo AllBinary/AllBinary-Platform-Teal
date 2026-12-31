@@ -46,18 +46,18 @@ function PaymentGatewayTag__new_0(): integer
     return this
 end
 function PaymentGatewayTag__m_process_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(PaymentGatewayHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), PaymentGatewayTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_helperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70159 end
+            local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N70159 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(PaymentGatewayTag__uget_commonStrings(this)), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70159 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70159 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70159 end do return jreturn end end
         end
+        ::jtr_N70159::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -79,27 +79,27 @@ function PaymentGatewayTag__m_process_0(this: integer): integer
     return 0
 end
 function PaymentGatewayTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_isEnabled_0(this)) then
                 if jt(jb(jt(jb(jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) or jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY()) == 0)))) or jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)))) then
                     local l_output: integer = jm_process_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70760 end
                     do
                         jm_print_1__hS(jm_getOut_0(PaymentGatewayTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N70760 end
                     end
                     if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) then
-                        do return PaymentGatewayTag__uget_SKIP_BODY(this) end
+                        do local jreturn: integer = PaymentGatewayTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N70760 end do return jreturn end end
                     else
-                        do return PaymentGatewayTag__uget_EVAL_BODY_INCLUDE(this) end
+                        do local jreturn: integer = PaymentGatewayTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N70760 end do return jreturn end end
                     end
                 else
-                    do return TableTag__m_doStartTag_0(this) end
+                    do local jreturn: integer = TableTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N70760 end do return jreturn end end
                 end
             end
-            do return PaymentGatewayTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = PaymentGatewayTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N70760 end do return jreturn end end
         end
+        ::jtr_N70760::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

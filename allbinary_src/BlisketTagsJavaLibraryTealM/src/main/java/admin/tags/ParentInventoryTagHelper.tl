@@ -53,7 +53,7 @@ function ParentInventoryTagHelper__s_getInstance_0(): integer
         do return ParentInventoryTagHelper__sget_instance() end
     return 0
 end
-function ParentInventoryTagHelper__m_isValid_2__pOO(this: integer, p_tagClass: integer, p_parentTag: integer): integer
+function ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag(this: integer, p_tagClass: integer, p_parentTag: integer): integer
     local l_tagClass: integer = p_tagClass
     local l_parentTag: integer = p_parentTag
         if jt(jb(l_parentTag == 0)) then
@@ -70,7 +70,7 @@ function ParentInventoryTagHelper__m_isValid_2__pOO(this: integer, p_tagClass: i
             if jexc ~= 0 then do return 0 end end
             jm_append_1__hS(l_stringBuffer, jr_str("and not: "))
             if jexc ~= 0 then do return 0 end end
-            jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(l_parentTag)))
+            jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(l_parentTag)))
             if jexc ~= 0 then do return 0 end end
             jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
             if jexc ~= 0 then do return 0 end end

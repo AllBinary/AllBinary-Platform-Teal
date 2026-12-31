@@ -47,19 +47,19 @@ function CustomTextBoxIndexedAnimation__new_1(p_customTextBox: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(this: integer, p_text: integer, p_textChangeListener: integer): integer
+function CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: integer, p_text: integer, p_textChangeListener: integer): integer
     local l_text: integer = p_text
     local l_textChangeListener: integer = p_textChangeListener
         jm_setText_1__hS(this, l_text)
@@ -67,7 +67,7 @@ function CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(this: inte
         CustomTextBoxIndexedAnimation__uset_textChangeListener(this, l_textChangeListener)
     return 0
 end
-function CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -79,7 +79,7 @@ function CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO(this: integer,
 end
 function CustomTextBoxIndexedAnimation__m_setText_1__pS(this: integer, p_text: integer): integer
     local l_text: integer = p_text
-        if jt(jb(CustomTextBoxIndexedAnimation__uget_lastText(this) ~= l_text)) then
+        if jt(jb(jt(jb(CustomTextBoxIndexedAnimation__uget_lastText(this) ~= l_text)) or jt((jb(jt(jb(l_text ~= 0)) and jt(jnot(jm_equals_1__hO(l_text, jm_getText_0(this))))))))) then
             CustomTextBoxIndexedAnimation__uset_hasChanged(this, 1)
             CustomTextBoxIndexedAnimation__uset_lastText(this, l_text)
             jm_setString_1__hS(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_text)
@@ -103,7 +103,7 @@ function CustomTextBoxIndexedAnimation__m_getFontHeight_0(this: integer): intege
         do return jm_getFontHeight_0(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this))) end
     return 0
 end
-function CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -111,7 +111,7 @@ function CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this: integer, p_graph
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

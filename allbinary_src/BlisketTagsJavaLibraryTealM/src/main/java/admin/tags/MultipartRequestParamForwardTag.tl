@@ -48,28 +48,28 @@ function MultipartRequestParamForwardTag__m_setCommand_1__pS(this: integer, p_co
         MultipartRequestParamForwardTag__uset_command(this, l_command)
     return 0
 end
-function MultipartRequestParamForwardTag__m_setParamVector_1__pO(this: integer, p_paramVector: integer): integer
+function MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList(this: integer, p_paramVector: integer): integer
     local l_paramVector: integer = p_paramVector
         MultipartRequestParamForwardTag__uset_paramVector(this, l_paramVector)
     return 0
 end
 function MultipartRequestParamForwardTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             local l_parentTag: integer = jm_getParent_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69231 end
             jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69231 end
             local l_hashMap: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69231 end
             jm_put_2__hSO__xString_HelperTag(l_hashMap, AbTagData__sget_PARENT(), l_parentTag)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69231 end
             local l_multipartRequestParamForwardHelper: integer = MultipartRequestParamForwardHelper__new_5(l_parentTag, MultipartRequestParamForwardTag__uget_page(this), MultipartRequestParamForwardTag__uget_command(this), MultipartRequestParamForwardTag__uget_paramVector(this), MultipartRequestParamForwardTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69231 end
             jm_forward_0(l_multipartRequestParamForwardHelper)
-            if jexc ~= 0 then do break end end
-            do return Tag__sget_SKIP_BODY() end
-            break
+            if jexc ~= 0 then goto jtr_N69231 end
+            do local jreturn: integer = Tag__sget_SKIP_BODY() if jexc ~= 0 then goto jtr_N69231 end do return jreturn end end
         end
+        ::jtr_N69231::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

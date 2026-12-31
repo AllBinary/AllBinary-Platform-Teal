@@ -56,7 +56,7 @@ function LayerCoveringCellPositionsUtil__s_getInstance_0(): integer
         do return LayerCoveringCellPositionsUtil__sget_instance() end
     return 0
 end
-function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this: integer, p_geographicMapInterface: integer, p_layerInterface: integer, p_x: integer, p_y: integer, p_reusableList: integer): integer
+function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(this: integer, p_geographicMapInterface: integer, p_layerInterface: integer, p_x: integer, p_y: integer, p_reusableList: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_layerInterface: integer = p_layerInterface
     local l_x: integer = p_x
@@ -67,7 +67,7 @@ function LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO(this: integer, p_g
         do return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList) end
     return 0
 end
-function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO(this: integer, p_geographicMapInterface: integer, p_topLeftGeographicMapCellPosition: integer, p_layerInterface: integer, p_reusableList: integer): integer
+function LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this: integer, p_geographicMapInterface: integer, p_topLeftGeographicMapCellPosition: integer, p_layerInterface: integer, p_reusableList: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_topLeftGeographicMapCellPosition: integer = p_topLeftGeographicMapCellPosition
     local l_layerInterface: integer = p_layerInterface

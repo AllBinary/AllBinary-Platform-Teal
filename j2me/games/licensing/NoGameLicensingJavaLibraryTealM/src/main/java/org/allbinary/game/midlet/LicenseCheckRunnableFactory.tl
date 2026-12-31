@@ -37,7 +37,7 @@ function LicenseCheckRunnableFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LicenseCheckRunnableFactory__m_getInstance_1__pO(this: integer, p_specialDemoGameMidlet: integer): integer
+function LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet(this: integer, p_specialDemoGameMidlet: integer): integer
     local l_specialDemoGameMidlet: integer = p_specialDemoGameMidlet
         do return NullABRunnable__s_getInstance_0() end
     return 0

@@ -57,15 +57,15 @@ function GameOptionsFormFactory__s_getInstance_0(): integer
         do return GameOptionsFormFactory__sget_instance() end
     return 0
 end
-function GameOptionsFormFactory__m_init_4__pOSOO(this: integer, p_commandListener: integer, p_title: integer, p_backgrounBasicColor: integer, p_foregroundBasicColor: integer): integer
+function GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor(this: integer, p_commandListener: integer, p_title: integer, p_backgrounBasicColor: integer, p_foregroundBasicColor: integer): integer
     local l_commandListener: integer = p_commandListener
     local l_title: integer = p_title
     local l_backgrounBasicColor: integer = p_backgrounBasicColor
     local l_foregroundBasicColor: integer = p_foregroundBasicColor
-        while true do
-            do return GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor) end
-            break
+        do
+            do local jreturn: integer = GameOptionsForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor) if jexc ~= 0 then goto jtr_N76108 end do return jreturn end end
         end
+        ::jtr_N76108::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

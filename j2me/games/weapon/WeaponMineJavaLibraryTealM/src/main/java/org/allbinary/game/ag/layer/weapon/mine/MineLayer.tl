@@ -61,7 +61,7 @@ function MineLayer__m_initXYZ_3__pIII(this: integer, p_x: integer, p_y: integer,
         if jexc ~= 0 then do return 0 end end
         jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this), this)
         if jexc ~= 0 then do return 0 end end
-        jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0())
+        jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end

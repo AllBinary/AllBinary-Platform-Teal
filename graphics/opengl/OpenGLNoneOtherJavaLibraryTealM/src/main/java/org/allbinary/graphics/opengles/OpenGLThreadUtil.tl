@@ -39,7 +39,7 @@ function OpenGLThreadUtil__s_getInstance_0(): integer
         do return OpenGLThreadUtil__sget_instance() end
     return 0
 end
-function OpenGLThreadUtil__m_set_1__pO(this: integer, p_glSurfaceView: integer): integer
+function OpenGLThreadUtil__m_set_1__pO__xAny(this: integer, p_glSurfaceView: integer): integer
     local l_glSurfaceView: integer = p_glSurfaceView
     return 0
 end

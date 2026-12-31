@@ -43,12 +43,12 @@ function GenericProfile__init_1(this: integer, p_node: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71119: boolean = true
+            local jfirst_N72439: boolean = true
             while true do
-                if not jfirst_N71119 then
+                if not jfirst_N72439 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71119 = false
+                jfirst_N72439 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                 do
             local l_profileNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -62,7 +62,7 @@ function GenericProfile__init_1(this: integer, p_node: integer): integer
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N71119::
+            ::jcl_N72439::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -97,7 +97,7 @@ function GenericProfile__m_getGenericProfileDataWorkerTypeVector_0(this: integer
         do return GenericProfile__uget_vector(this) end
     return 0
 end
-function GenericProfile__m_add_1__pO(this: integer, p_genericProfileDataWorkerType: integer): integer
+function GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType(this: integer, p_genericProfileDataWorkerType: integer): integer
     local l_genericProfileDataWorkerType: integer = p_genericProfileDataWorkerType
         if jt(jnot(jm_contains_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType))) then
             jm_add_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)
@@ -105,13 +105,13 @@ function GenericProfile__m_add_1__pO(this: integer, p_genericProfileDataWorkerTy
         end
     return 0
 end
-function GenericProfile__m_remove_1__pO(this: integer, p_genericProfileDataWorkerType: integer): integer
+function GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType(this: integer, p_genericProfileDataWorkerType: integer): integer
     local l_genericProfileDataWorkerType: integer = p_genericProfileDataWorkerType
         jm_remove_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericProfile__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function GenericProfile__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this))
         if jexc ~= 0 then do return 0 end end
@@ -119,12 +119,12 @@ function GenericProfile__m_toXmlNode_1__pO(this: integer, p_document: integer): 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71978: boolean = true
+            local jfirst_N73298: boolean = true
             while true do
-                if not jfirst_N71978 then
+                if not jfirst_N73298 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71978 = false
+                jfirst_N73298 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_genericProfileDataWorkerType: integer = jm_get_1__hI(GenericProfile__uget_vector(this), l_index)
@@ -132,7 +132,7 @@ function GenericProfile__m_toXmlNode_1__pO(this: integer, p_document: integer): 
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfileDataWorkerType, l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71978::
+            ::jcl_N73298::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -152,7 +152,7 @@ function GenericProfile__m_getGenericProfileActions_0(this: integer): integer
         do return GenericProfile__uget_genericProfileActions(this) end
     return 0
 end
-function GenericProfile__m_setGenericProfileActions_1__pO(this: integer, p_genericProfileActions: integer): integer
+function GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions(this: integer, p_genericProfileActions: integer): integer
     local l_genericProfileActions: integer = p_genericProfileActions
         GenericProfile__uset_genericProfileActions(this, l_genericProfileActions)
     return 0

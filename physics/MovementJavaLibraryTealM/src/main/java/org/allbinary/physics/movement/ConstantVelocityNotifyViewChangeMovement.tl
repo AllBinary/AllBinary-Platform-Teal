@@ -44,7 +44,7 @@ function ConstantVelocityNotifyViewChangeMovement__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this: integer, p_speedBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
+function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(this: integer, p_speedBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_speedBasicDecimal: integer = p_speedBasicDecimal
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -55,7 +55,7 @@ function ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this: integer, p_layer: integer, p_radius: integer, p_angle: integer, p_otherAngle: integer): integer
+function ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this: integer, p_layer: integer, p_radius: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_layer: integer = p_layer
     local l_radius: integer = p_radius
     local l_angle: integer = p_angle
@@ -72,7 +72,7 @@ function ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this: integer, p_layer: integer): integer
+function ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(this: integer, p_layer: integer): integer
     local l_layer: integer = p_layer
         local l_x: integer = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this)))
         if jexc ~= 0 then do return 0 end end

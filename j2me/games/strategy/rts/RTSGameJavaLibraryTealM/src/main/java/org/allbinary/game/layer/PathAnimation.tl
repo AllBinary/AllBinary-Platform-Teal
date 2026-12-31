@@ -53,7 +53,7 @@ function PathAnimation__new_2(p_pathFindingLayer: integer, p_linePathAnimation: 
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathAnimation__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         PathAnimation__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
     return 0
@@ -61,38 +61,38 @@ end
 function PathAnimation__m_nextFrame_0(this: integer): integer
     return 0
 end
-function PathAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function PathAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
-        while true do
+        do
             local l_waypointBehaviorBase: integer = jm_getWaypointBehavior_0(PathAnimation__uget_pathFindingLayer(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76429 end
             if jt(jb(l_waypointBehaviorBase ~= 0)) then
                 local l_geographicMapCellHistory: integer = jm_getCurrentGeographicMapCellHistory_0(l_waypointBehaviorBase)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76429 end
                 local l_list: integer = jm_getTracked_0(l_geographicMapCellHistory)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76429 end
                 local l_size: integer = jm_size_0(l_list)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76429 end
                 if jt(jb(l_size > 0)) then
                     local l_geographicMapCompositeInterface: integer = PathAnimation__uget_allBinaryGameLayerManagerP(this)
                     local l_geographicMapInterface: integer = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N76429 end
                     local l_tiledLayer: integer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N76429 end
                     local l_geographicMapCellPosition: integer = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
                     local l_nextPoint: integer = 0
                     local l_point: integer = 0
                     local l_start: integer = ji(l_size - 2)
                     do
                         local l_index: integer = 0
-                        local jfirst_N76923: boolean = true
+                        local jfirst_N76999: boolean = true
                         while true do
-                            if not jfirst_N76923 then
+                            if not jfirst_N76999 then
                                 l_index = ji(l_index + 1)
                             end
-                            jfirst_N76923 = false
+                            jfirst_N76999 = false
                             if not jt(jb(l_index < ji(l_size - 1))) then break end
                             do
                         if jt(jb(l_index == l_start)) then
@@ -122,14 +122,14 @@ function PathAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_
                         jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer)
                         if jexc ~= 0 then do break end end
                             end
-                        ::jcl_N76923::
+                        ::jcl_N76999::
                         end
                     end
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N76429 end
                 end
             end
-            break
         end
+        ::jtr_N76429::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

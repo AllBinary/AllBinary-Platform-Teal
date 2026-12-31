@@ -64,7 +64,7 @@ function SelectionTool__new_1(p_canvasJPanel: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SelectionTool__m_setColor_1__pO(this: integer, p_color: integer): integer
+function SelectionTool__m_setColor_1__pO__xColor(this: integer, p_color: integer): integer
     local l_color: integer = p_color
     return 0
 end
@@ -76,7 +76,7 @@ function SelectionTool__m_getPointsInterface_0(this: integer): integer
         do return 0 end
     return 0
 end
-function SelectionTool__m_setPointsInterface_1__pO(this: integer, p_points: integer): integer
+function SelectionTool__m_setPointsInterface_1__pO__xPoints(this: integer, p_points: integer): integer
     local l_points: integer = p_points
     return 0
 end
@@ -94,7 +94,7 @@ end
 function SelectionTool__m_activate_0(this: integer): integer
     return 0
 end
-function SelectionTool__m_setFulcrumPoint_1__pO(this: integer, p_point: integer): integer
+function SelectionTool__m_setFulcrumPoint_1__pO__xGPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
     return 0
 end
@@ -139,12 +139,12 @@ function SelectionTool__m_makeSelection_0(this: integer): integer
         local l_size: integer = jr_alen(l_graphicItemArray)
         do
             local l_index: integer = 0
-            local jfirst_N77172: boolean = true
+            local jfirst_N78334: boolean = true
             while true do
-                if not jfirst_N77172 then
+                if not jfirst_N78334 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77172 = false
+                jfirst_N78334 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_item: integer = jm_get_1__hO(l_hashMap, jr_aget(l_graphicItemArray, l_index))
@@ -163,7 +163,7 @@ function SelectionTool__m_makeSelection_0(this: integer): integer
                 end
             end
                 end
-            ::jcl_N77172::
+            ::jcl_N78334::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -193,7 +193,7 @@ function SelectionTool__m_getYRect_0(this: integer): integer
         do return l_yRect end
     return 0
 end
-function SelectionTool__m_paint_5__pOOOII(this: integer, p_g: integer, p_canvasAngle: integer, p_dimension: integer, p_x: integer, p_y: integer): integer
+function SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int(this: integer, p_g: integer, p_canvasAngle: integer, p_dimension: integer, p_x: integer, p_y: integer): integer
     local l_g: integer = p_g
     local l_canvasAngle: integer = p_canvasAngle
     local l_dimension: integer = p_dimension
@@ -213,7 +213,7 @@ function SelectionTool__m_paint_5__pOOOII(this: integer, p_g: integer, p_canvasA
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SelectionTool__m_toDom_1__pO(this: integer, p_canvasDom: integer): integer
+function SelectionTool__m_toDom_1__pO__xCanvasDom(this: integer, p_canvasDom: integer): integer
     local l_canvasDom: integer = p_canvasDom
         do return 0 end
     return 0
@@ -222,7 +222,7 @@ function SelectionTool__m_removePoint_0(this: integer): integer
         do return 0 end
     return 0
 end
-function SelectionTool__m_addPoint_1__pO(this: integer, p_point: integer): integer
+function SelectionTool__m_addPoint_1__pO__xGPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
     return 0
 end
@@ -235,27 +235,27 @@ function SelectionTool__s_getStaticName_0(): integer
         do return SelectionTool__sget_NAME() end
     return 0
 end
-function SelectionTool__m_mouseClicked_3__pOII(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
+function SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
     local l_mouseEvent: integer = p_mouseEvent
     local l_xPixelsPerCell: integer = p_xPixelsPerCell
     local l_yPixelsPerCell: integer = p_yPixelsPerCell
     return 0
 end
-function SelectionTool__m_mouseMoved_3__pOII(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
+function SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
     local l_mouseEvent: integer = p_mouseEvent
     local l_xPixelsPerCell: integer = p_xPixelsPerCell
     local l_yPixelsPerCell: integer = p_yPixelsPerCell
     return 0
 end
-function SelectionTool__m_mouseEntered_1__pO(this: integer, p_mouseEvent: integer): integer
+function SelectionTool__m_mouseEntered_1__pO__xMouseEvent(this: integer, p_mouseEvent: integer): integer
     local l_mouseEvent: integer = p_mouseEvent
     return 0
 end
-function SelectionTool__m_mouseExited_1__pO(this: integer, p_mouseEvent: integer): integer
+function SelectionTool__m_mouseExited_1__pO__xMouseEvent(this: integer, p_mouseEvent: integer): integer
     local l_mouseEvent: integer = p_mouseEvent
     return 0
 end
-function SelectionTool__m_mousePressed_3__pOII(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
+function SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
     local l_mouseEvent: integer = p_mouseEvent
     local l_xPixelsPerCell: integer = p_xPixelsPerCell
     local l_yPixelsPerCell: integer = p_yPixelsPerCell
@@ -266,7 +266,7 @@ function SelectionTool__m_mousePressed_3__pOII(this: integer, p_mouseEvent: inte
         SelectionTool__uset_endPoint(this, SelectionTool__uget_startPoint(this))
     return 0
 end
-function SelectionTool__m_mouseReleased_3__pOII(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
+function SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
     local l_mouseEvent: integer = p_mouseEvent
     local l_xPixelsPerCell: integer = p_xPixelsPerCell
     local l_yPixelsPerCell: integer = p_yPixelsPerCell
@@ -279,7 +279,7 @@ function SelectionTool__m_mouseReleased_3__pOII(this: integer, p_mouseEvent: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SelectionTool__m_mouseDragged_3__pOII(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
+function SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int(this: integer, p_mouseEvent: integer, p_xPixelsPerCell: integer, p_yPixelsPerCell: integer): integer
     local l_mouseEvent: integer = p_mouseEvent
     local l_xPixelsPerCell: integer = p_xPixelsPerCell
     local l_yPixelsPerCell: integer = p_yPixelsPerCell
@@ -287,21 +287,21 @@ function SelectionTool__m_mouseDragged_3__pOII(this: integer, p_mouseEvent: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SelectionTool__m_keyPressed_1__pO(this: integer, p_keyEvent: integer): integer
+function SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent(this: integer, p_keyEvent: integer): integer
     local l_keyEvent: integer = p_keyEvent
         if jt(jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent))) then
             SelectionTool__uset_controlIdDown(this, 1)
         end
     return 0
 end
-function SelectionTool__m_keyReleased_1__pO(this: integer, p_keyEvent: integer): integer
+function SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent(this: integer, p_keyEvent: integer): integer
     local l_keyEvent: integer = p_keyEvent
         if jt(jb(jm_getKeyCode_0(l_keyEvent) == jgetf_VK_CONTROL(l_keyEvent))) then
             SelectionTool__uset_controlIdDown(this, 0)
         end
     return 0
 end
-function SelectionTool__m_keyTyped_1__pO(this: integer, p_keyEvent: integer): integer
+function SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent(this: integer, p_keyEvent: integer): integer
     local l_keyEvent: integer = p_keyEvent
     return 0
 end

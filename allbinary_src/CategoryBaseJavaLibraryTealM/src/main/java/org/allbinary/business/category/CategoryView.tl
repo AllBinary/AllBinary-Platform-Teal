@@ -47,7 +47,7 @@ function CategoryView__m_getCategoryInterface_0(this: integer): integer
         do return CategoryView__uget_categoryInterface(this) end
     return 0
 end
-function CategoryView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function CategoryView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
@@ -61,12 +61,12 @@ function CategoryView__m_toXmlNode_1__pO(this: integer, p_document: integer): in
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N69977: boolean = true
+            local jfirst_N71110: boolean = true
             while true do
-                if not jfirst_N69977 then
+                if not jfirst_N71110 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N69977 = false
+                jfirst_N71110 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_anyType: integer = jm_get_1__hI(l_childCategoryVector, l_i)
@@ -79,7 +79,7 @@ function CategoryView__m_toXmlNode_1__pO(this: integer, p_document: integer): in
                 l_categoryPropertiesInterface = jm_getProperties_0(l_categoryInterface)
                 if jexc ~= 0 then do break end end
             else
-                local l_isImpl: integer = InterfaceUtil__s_viewAll_2__hUS(jr_classNameOf(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
+                local l_isImpl: integer = InterfaceUtil__s_viewAll_2__hUS(Object__m_getClass_0(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
                 if jexc ~= 0 then do break end end
                 jthrow(Exception__new_1(jr_concat(jr_concat(jr_str("CategoryView found unknown object.\n"), jr_str("Show Testing:")), l_isImpl)))
                 if jexc ~= 0 then do break end end
@@ -89,7 +89,7 @@ function CategoryView__m_toXmlNode_1__pO(this: integer, p_document: integer): in
             jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69977::
+            ::jcl_N71110::
             end
         end
         if jexc ~= 0 then do return 0 end end

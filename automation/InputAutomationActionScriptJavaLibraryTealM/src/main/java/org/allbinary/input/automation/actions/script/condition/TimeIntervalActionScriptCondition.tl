@@ -51,12 +51,12 @@ function TimeIntervalActionScriptCondition__init_1(this: integer, p_node: intege
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N70347: boolean = true
+                local jfirst_N71667: boolean = true
                 while true do
-                    if not jfirst_N70347 then
+                    if not jfirst_N71667 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70347 = false
+                    jfirst_N71667 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                     do
                 local l_childNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -71,7 +71,7 @@ function TimeIntervalActionScriptCondition__init_1(this: integer, p_node: intege
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70347::
+                ::jcl_N71667::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -127,11 +127,11 @@ function TimeIntervalActionScriptCondition__m_toHashMap_0(this: integer): intege
         do return l_hashMap end
     return 0
 end
-function TimeIntervalActionScriptCondition__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document)
         if jexc ~= 0 then do return 0 end end
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, TimeIntervalActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
+        jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, TimeIntervalActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
         if jexc ~= 0 then do return 0 end end
         do return l_node end
     return 0
@@ -145,12 +145,12 @@ function TimeIntervalActionScriptCondition__m_getTimeDelayHelper_0(this: integer
         do return TimeIntervalActionScriptCondition__uget_timeHelper(this) end
     return 0
 end
-function TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO(this: integer, p_timeHelper: integer): integer
+function TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO__xTimeDelayHelper(this: integer, p_timeHelper: integer): integer
     local l_timeHelper: integer = p_timeHelper
         TimeIntervalActionScriptCondition__uset_timeHelper(this, l_timeHelper)
     return 0
 end
-function TimeIntervalActionScriptCondition__m_shouldProcess_1__pO(this: integer, p_frame: integer): integer
+function TimeIntervalActionScriptCondition__m_shouldProcess_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         local l_timeHelper: integer = jm_getTimeDelayHelper_0(this)
         if jexc ~= 0 then do return 0 end end

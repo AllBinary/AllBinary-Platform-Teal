@@ -58,7 +58,7 @@ function Aggression__m_getRam_0(this: integer): integer
         do return Aggression__uget_ram(this) end
     return 0
 end
-function Aggression__m_setRam_1__pO(this: integer, p_ram: integer): integer
+function Aggression__m_setRam_1__pO__xInteger(this: integer, p_ram: integer): integer
     local l_ram: integer = p_ram
         Aggression__uset_ram(this, l_ram)
     return 0
@@ -67,7 +67,7 @@ function Aggression__m_getProjectile_0(this: integer): integer
         do return Aggression__uget_projectile(this) end
     return 0
 end
-function Aggression__m_setProjectile_1__pO(this: integer, p_projectile: integer): integer
+function Aggression__m_setProjectile_1__pO__xInteger(this: integer, p_projectile: integer): integer
     local l_projectile: integer = p_projectile
         Aggression__uset_projectile(this, l_projectile)
     return 0
@@ -76,7 +76,7 @@ function Aggression__m_getDrops_0(this: integer): integer
         do return Aggression__uget_drops(this) end
     return 0
 end
-function Aggression__m_setDrops_1__pO(this: integer, p_drops: integer): integer
+function Aggression__m_setDrops_1__pO__xInteger(this: integer, p_drops: integer): integer
     local l_drops: integer = p_drops
         Aggression__uset_drops(this, l_drops)
     return 0

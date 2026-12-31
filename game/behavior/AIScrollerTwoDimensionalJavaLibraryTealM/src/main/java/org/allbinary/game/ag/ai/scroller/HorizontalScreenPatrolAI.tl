@@ -73,7 +73,7 @@ function HorizontalScreenPatrolAI__new_3(p_hashtable: integer, p_ownerLayerInter
     if jexc ~= 0 then return 0 end
     return this
 end
-function HorizontalScreenPatrolAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         BasicAI__m_processKeyAI_1__hI(this, HorizontalScreenPatrolAI__uget_keyDirection(this))
         if jexc ~= 0 then do return 0 end end

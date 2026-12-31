@@ -39,15 +39,15 @@ function ImageComparisonResultCacheSingleton__clinit(): integer
         if jexc ~= 0 then do return 0 end end
         local l_STATIC_BLOCK: integer = jr_str("Static Block")
         local l_instance: integer = jr_str("ImageComparisonCacheSingleton")
-        while true do
+        do
             jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67905 end
             ImageComparisonResultCacheSingleton__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hUU(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_ONE_MINUTE_FIVE_MAX(CachePolicyFactory__s_getInstance_0())))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67905 end
             jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67905 end
         end
+        ::jtr_N67905::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

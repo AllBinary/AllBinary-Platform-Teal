@@ -51,18 +51,18 @@ function ShippingAddressTag__m_setValue_1__pS(this: integer, p_value: integer): 
     return 0
 end
 function ShippingAddressTag__m_set_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(ShippingAddressHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), ShippingAddressTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70042 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N70042 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("set"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70042 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70042 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70042 end do return jreturn end end
         end
+        ::jtr_N70042::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -82,18 +82,18 @@ function ShippingAddressTag__m_set_0(this: integer): integer
     return 0
 end
 function ShippingAddressTag__m_setToBillingAddress_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(ShippingAddressHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), ShippingAddressTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70579 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N70579 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("setToBillingAddress"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70579 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70579 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70579 end do return jreturn end end
         end
+        ::jtr_N70579::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -113,24 +113,24 @@ function ShippingAddressTag__m_setToBillingAddress_0(this: integer): integer
     return 0
 end
 function ShippingAddressTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_isEnabled_0(this)) then
                 if jt(jb(jm_getCommand_0(this) ~= 0)) then
                     if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SELECT()) == 0)) then
                         jm_set_0(this)
-                        if jexc ~= 0 then do break end end
-                        do return ShippingAddressTag__uget_EVAL_BODY_INCLUDE(this) end
+                        if jexc ~= 0 then goto jtr_N71116 end
+                        do local jreturn: integer = ShippingAddressTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N71116 end do return jreturn end end
                     elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), ShippingAddressData__sget_SETTOBILLINGADDRESS()) == 0)) then
                         jm_setToBillingAddress_0(this)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71116 end
                     else
-                        do return TableTag__m_doStartTag_0(this) end
+                        do local jreturn: integer = TableTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N71116 end do return jreturn end end
                     end
                 end
             end
-            do return ShippingAddressTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = ShippingAddressTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N71116 end do return jreturn end end
         end
+        ::jtr_N71116::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

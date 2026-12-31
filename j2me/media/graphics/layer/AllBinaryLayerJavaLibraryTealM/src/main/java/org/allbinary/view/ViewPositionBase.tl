@@ -64,7 +64,7 @@ function ViewPositionBase__m_getZ2_0(this: integer): integer
         do return jm_getZ_0(this) end
     return 0
 end
-function ViewPositionBase__m_setAllbinaryLayer_1__pO(this: integer, p_allbinaryLayer: integer): integer
+function ViewPositionBase__m_setAllbinaryLayer_1__pO__xAny(this: integer, p_allbinaryLayer: integer): integer
     local l_allbinaryLayer: integer = p_allbinaryLayer
     return 0
 end

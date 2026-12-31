@@ -48,7 +48,7 @@ function StringMaker__m_appendchar_1__pC(this: integer, p_c: integer): integer
         do return this end
     return 0
 end
-function StringMaker__m_appendCharArray_3__pAII(this: integer, p_charArray: integer, p_start: integer, p_end: integer): integer
+function StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this: integer, p_charArray: integer, p_start: integer, p_end: integer): integer
     local l_charArray: integer = p_charArray
     local l_start: integer = p_start
     local l_end: integer = p_end

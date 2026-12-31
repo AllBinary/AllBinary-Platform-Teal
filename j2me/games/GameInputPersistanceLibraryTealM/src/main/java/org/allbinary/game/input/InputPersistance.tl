@@ -44,29 +44,29 @@ function InputPersistance__new_1(p_name: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputPersistance__m_loadAll_1__pO(this: integer, p_abeClientInformation: integer): integer
+function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         local l_recordStore: integer = NullRecordStore__sget_NULL_RECORD_STORE()
-        while true do
+        do
             l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72914 end
             local l_recordEnum: integer = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72914 end
             local l_gameActionInputId: integer = 0
             local l_inputId: integer = 0
             local l_gameActionInput: integer = 0
             local l_input: integer = 0
             local l_hashtable: integer = 0
             local l_gameKeyFactory: integer = GameKeyMappingFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72914 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72914 end
             local l_inputFactory: integer = InputFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72914 end
             local l_smallIntegerSingletonFactory: integer = SmallIntegerSingletonFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72914 end
             local l_stdUtil: integer = StdUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72914 end
             local l_recordAsBytes: integer = 0
             local l_byteArrayInputStream: integer = 0
             local l_inputStream: integer = 0
@@ -138,7 +138,7 @@ function InputPersistance__m_loadAll_1__pO(this: integer, p_abeClientInformation
                         jm_put_2__hOO__xInput_Input(l_hashtable, l_input, l_gameActionInput)
                         if jexc ~= 0 then do break end end
                         end
-                        ::jcl_N74040::
+                        ::jcl_N74105::
                     end
                     if jexc ~= 0 then do break end end
                     jm_add_1__hO__xABHashtable(InputPersistance__uget_valueList(this), l_hashtable)
@@ -148,19 +148,20 @@ function InputPersistance__m_loadAll_1__pO(this: integer, p_abeClientInformation
                 else
                 end
                 end
-                ::jcl_N73604::
+                ::jcl_N73669::
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72914 end
         end
+        ::jtr_N72914::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jthrow(l_e)
-            if jexc ~= 0 then do return 0 end end
+            if jexc ~= 0 then goto jfin_N72914 end
         end
+        ::jfin_N72914::
         do
-            local jsave_N72849: integer = jexc
+            local jsave_N72914: integer = jexc
             jexc = 0
             if jt(jb(l_recordStore ~= 0)) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)))
@@ -168,45 +169,45 @@ function InputPersistance__m_loadAll_1__pO(this: integer, p_abeClientInformation
                 jm_closeRecordStore_0(l_recordStore)
                 if jexc ~= 0 then do return 0 end end
             end
-            if jexc == 0 then jexc = jsave_N72849 end
+            if jexc == 0 then jexc = jsave_N72914 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputPersistance__m_save_2__pOO(this: integer, p_abeClientInformation: integer, p_hashtable: integer): integer
+function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this: integer, p_abeClientInformation: integer, p_hashtable: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_hashtable: integer = p_hashtable
         local l_recordStore: integer = NullRecordStore__sget_NULL_RECORD_STORE()
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75432 end
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75432 end
             l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75432 end
             local l_byteArrayOutputStream: integer = ByteArrayOutputStream__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75432 end
             local l_outputStream: integer = DataOutputStream__new_1(l_byteArrayOutputStream)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75432 end
             local l_gameActionInput: integer = 0
             local l_list: integer = 0
             local l_input: integer = 0
             local l_savedGameBytes: integer = 0
             local l_commonSeps: integer = CommonSeps__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75432 end
             local l_smallIntegerSingletonFactory: integer = SmallIntegerSingletonFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75432 end
             local l_inputObjectArray: integer = jm_getKeysAsArray_1__hO__xABHashtable(InputPersistance__uget_hashtableUtil(this), l_hashtable)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75432 end
             local l_size: integer = jr_alen(l_inputObjectArray)
             do
                 local l_index: integer = 0
-                local jfirst_N76155: boolean = true
+                local jfirst_N76220: boolean = true
                 while true do
-                    if not jfirst_N76155 then
+                    if not jfirst_N76220 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N76155 = false
+                    jfirst_N76220 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_gameActionInput = jr_aget(l_inputObjectArray, l_index)
@@ -215,12 +216,12 @@ function InputPersistance__m_save_2__pOO(this: integer, p_abeClientInformation: 
                 if jexc ~= 0 then do break end end
                 do
                     local l_index2: integer = 0
-                    local jfirst_N76292: boolean = true
+                    local jfirst_N76357: boolean = true
                     while true do
-                        if not jfirst_N76292 then
+                        if not jfirst_N76357 then
                             l_index2 = ji(l_index2 + 1)
                         end
-                        jfirst_N76292 = false
+                        jfirst_N76357 = false
                         if not jt(jb(l_index2 < jm_size_0(l_list))) then break end
                         do
                     local l_gameActionInputIdAsString: integer = jm_toString_0(jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getId_0(l_gameActionInput)))
@@ -236,29 +237,30 @@ function InputPersistance__m_save_2__pOO(this: integer, p_abeClientInformation: 
                     jm_writeUTF_1__hS(l_outputStream, l_inputIdAsString)
                     if jexc ~= 0 then do break end end
                         end
-                    ::jcl_N76292::
+                    ::jcl_N76357::
                     end
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N76155::
+                ::jcl_N76220::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75432 end
             l_savedGameBytes = jm_toByteArray_0(l_byteArrayOutputStream)
-            if jexc ~= 0 then do break end end
-            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N75432 end
+            jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+            if jexc ~= 0 then goto jtr_N75432 end
         end
+        ::jtr_N75432::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jthrow(l_e)
-            if jexc ~= 0 then do return 0 end end
+            if jexc ~= 0 then goto jfin_N75432 end
         end
+        ::jfin_N75432::
         do
-            local jsave_N75367: integer = jexc
+            local jsave_N75432: integer = jexc
             jexc = 0
             if jt(jb(l_recordStore ~= 0)) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
@@ -266,7 +268,7 @@ function InputPersistance__m_save_2__pOO(this: integer, p_abeClientInformation: 
                 jm_closeRecordStore_0(l_recordStore)
                 if jexc ~= 0 then do return 0 end end
             end
-            if jexc == 0 then jexc = jsave_N75367 end
+            if jexc == 0 then jexc = jsave_N75432 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

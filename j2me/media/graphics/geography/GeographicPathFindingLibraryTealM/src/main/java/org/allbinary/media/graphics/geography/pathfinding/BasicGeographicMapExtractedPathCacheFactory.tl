@@ -75,7 +75,7 @@ function BasicGeographicMapExtractedPathCacheFactory__m_getPath_0(this: integer)
         end
     return 0
 end
-function BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO(this: integer, p_list: integer): integer
+function BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         jm_clear_0(l_list)
         if jexc ~= 0 then do return 0 end end

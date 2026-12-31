@@ -16,6 +16,16 @@
 -- jpackage org.allbinary.media.audio
 -- jclass AllBinaryMediaManager extends Object
 global AllBinaryMediaManager__sinit: integer = 0
+global AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT: integer = 0
+function AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT(): integer
+    AllBinaryMediaManager__clinit()
+    return AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT
+end
+function AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    AllBinaryMediaManager__clinit()
+    AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global AllBinaryMediaManager__sv_THIS: integer = 0
 function AllBinaryMediaManager__sget_THIS(): integer
     AllBinaryMediaManager__clinit()
@@ -40,6 +50,7 @@ function AllBinaryMediaManager__clinit(): integer
     if AllBinaryMediaManager__sinit ~= 0 then return 0 end
     AllBinaryMediaManager__sinit = 1
     Object__clinit()
+    AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     AllBinaryMediaManager__sv_THIS = jr_str("AllBinaryMediaManagerAndroid")
     AllBinaryMediaManager__sv_mostUsedTotal = 0
     return 0
@@ -115,12 +126,12 @@ function AllBinaryMediaManager__s_shutdown_1__pO(p_soundsFactoryInterface: integ
             local l_androidMediaPlayerWrapper: integer = 0
             do
                 local l_i: integer = 0
-                local jfirst_N76307: boolean = true
+                local jfirst_N76421: boolean = true
                 while true do
-                    if not jfirst_N76307 then
+                    if not jfirst_N76421 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N76307 = false
+                    jfirst_N76421 = false
                     if not jt(jb(l_i < jr_alen(l_soundInterfaceArray))) then break end
                     do
                 if jt(jb(jr_aget(l_soundInterfaceArray, l_i) ~= 0)) then
@@ -134,13 +145,13 @@ function AllBinaryMediaManager__s_shutdown_1__pO(p_soundsFactoryInterface: integ
                             jm_waitForMediaPlayer_1__hU(MediaPlayerUtil__s_getInstance_0(), jm_getMediaPlayer_0(l_androidMediaPlayerWrapper))
                             if jexc ~= 0 then do break end end
                         else
-                            jthrow(Exception__new_1(jr_concat(jr_str("Unknown Property Player: "), jr_strOf(jr_classNameOf(l_player)))))
+                            jthrow(Exception__new_1(jr_concat(jr_str("Unknown Property Player: "), jr_strOf(Object__m_getClass_0(l_player)))))
                             if jexc ~= 0 then do break end end
                         end
                     end
                 end
                     end
-                ::jcl_N76307::
+                ::jcl_N76421::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -163,10 +174,10 @@ function AllBinaryMediaManager__s_createPlayer_1__pS(p_resource: integer): integ
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
         if jt(jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) then
-            while true do
-                do return AndroidMediaPlayerWrapper__new_1(l_resource) end
-                break
+            do
+                do local jreturn: integer = AndroidMediaPlayerWrapper__new_1(l_resource) if jexc ~= 0 then goto jtr_N77246 end do return jreturn end end
             end
+            ::jtr_N77246::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -193,8 +204,10 @@ function AllBinaryMediaManager__s_playTone_3__pIII(p_frequency: integer, p_time:
     local l_frequency: integer = p_frequency
     local l_time: integer = p_time
     local l_volume: integer = p_volume
-        jthrow(MediaException__new_1(jr_str("No Tone Player")))
-        if jexc ~= 0 then do return 0 end end
+        do
+            jthrow(MediaException__new_1(jr_str("No Tone Player")))
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function AllBinaryMediaManager__s_isInitialized_0(): integer

@@ -72,7 +72,7 @@ function SpriteSplitterUtil__s_getInstance_0(): integer
         do return SpriteSplitterUtil__sget_instance() end
     return 0
 end
-function SpriteSplitterUtil__m_process_9__pOIIIIIISO(this: integer, p_imageProcessorInput: integer, p_totalFrames: integer, p_totalAnimations: integer, p_widthReduction: integer, p_heightReduction: integer, p_increaseWidth: integer, p_increaseHeight: integer, p_spriteType: integer, p_visitor: integer): integer
+function SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor(this: integer, p_imageProcessorInput: integer, p_totalFrames: integer, p_totalAnimations: integer, p_widthReduction: integer, p_heightReduction: integer, p_increaseWidth: integer, p_increaseHeight: integer, p_spriteType: integer, p_visitor: integer): integer
     local l_imageProcessorInput: integer = p_imageProcessorInput
     local l_totalFrames: integer = p_totalFrames
     local l_totalAnimations: integer = p_totalAnimations
@@ -164,9 +164,9 @@ function SpriteSplitterUtil__m_process_9__pOIIIIIISO(this: integer, p_imageProce
                 if jexc ~= 0 then do break end end
                 local l_imageUnifierProperties: integer = ImageUnifierProperties__new_0()
                 if jexc ~= 0 then do break end end
-                jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
+                jm_setRows_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
                 if jexc ~= 0 then do break end end
-                jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
+                jm_setColumns_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
                 if jexc ~= 0 then do break end end
                 local l_imageUnifierCell: integer = ImageUnifierCell__new_2(Integer__s_valueOf_1__hI(ji(l_cellWidth - (ji(2 * l_widthReduction)))), Integer__s_valueOf_1__hI(ji(l_cellHeight - (ji(2 * l_heightReduction)))))
                 if jexc ~= 0 then do break end end
@@ -204,7 +204,7 @@ function SpriteSplitterUtil__m_process_9__pOIIIIIISO(this: integer, p_imageProce
                         end
                     end
                     if jexc ~= 0 then do break end end
-                    local l_generatedBufferedImage: integer = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
+                    local l_generatedBufferedImage: integer = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
                     if jexc ~= 0 then do break end end
                     jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
                     if jexc ~= 0 then do break end end
@@ -273,9 +273,9 @@ function SpriteSplitterUtil__m_process_9__pOIIIIIISO(this: integer, p_imageProce
                 if jexc ~= 0 then do break end end
                 local l_imageUnifierProperties: integer = ImageUnifierProperties__new_0()
                 if jexc ~= 0 then do break end end
-                jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
+                jm_setRows_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
                 if jexc ~= 0 then do break end end
-                jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
+                jm_setColumns_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
                 if jexc ~= 0 then do break end end
                 local l_imageUnifierCell: integer = ImageUnifierCell__new_2(ji(Integer__s_valueOf_1__hI(ji(l_cellWidth - (ji(2 * l_widthReduction)))) + l_increaseWidth), Integer__s_valueOf_1__hI(ji(ji(l_cellHeight - (ji(2 * l_heightReduction))) + l_increaseHeight)))
                 if jexc ~= 0 then do break end end
@@ -315,7 +315,7 @@ function SpriteSplitterUtil__m_process_9__pOIIIIIISO(this: integer, p_imageProce
                         end
                     end
                     if jexc ~= 0 then do break end end
-                    local l_generatedBufferedImage: integer = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
+                    local l_generatedBufferedImage: integer = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
                     if jexc ~= 0 then do break end end
                     jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
                     if jexc ~= 0 then do break end end

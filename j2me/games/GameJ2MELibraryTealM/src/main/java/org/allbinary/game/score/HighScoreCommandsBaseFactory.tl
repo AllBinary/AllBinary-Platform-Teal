@@ -43,46 +43,46 @@ function HighScoreCommandsBaseFactory__new_1(p_HIGH_SCORE_COMMANDS: integer): in
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this: integer, p_command: integer): integer
+function HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
         do
             local l_index: integer = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)
-            local jfirst_N69092: boolean = true
+            local jfirst_N69178: boolean = true
             while true do
-                if not jfirst_N69092 then
+                if not jfirst_N69178 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69092 = false
+                jfirst_N69178 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             if jt(jb(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) then
                 do return 1 end
             end
                 end
-            ::jcl_N69092::
+            ::jcl_N69178::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return 0 end
     return 0
 end
-function HighScoreCommandsBaseFactory__m_getIndex_1__pO(this: integer, p_command: integer): integer
+function HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
         do
             local l_index: integer = ji(jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1)
-            local jfirst_N69295: boolean = true
+            local jfirst_N69381: boolean = true
             while true do
-                if not jfirst_N69295 then
+                if not jfirst_N69381 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69295 = false
+                jfirst_N69381 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             if jt(jb(l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) then
                 do return l_index end
             end
                 end
-            ::jcl_N69295::
+            ::jcl_N69381::
             end
         end
         if jexc ~= 0 then do return 0 end end

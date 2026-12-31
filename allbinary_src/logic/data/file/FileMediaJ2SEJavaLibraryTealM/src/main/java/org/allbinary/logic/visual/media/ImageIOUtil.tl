@@ -26,7 +26,7 @@ end
 function ImageIOUtil__s_read_1__pO(p_file: integer): integer
     ImageIOUtil__clinit()
     local l_file: integer = p_file
-        do return ImageIO__s_read_1__hU(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)) end
+        do return ImageIO__s_read_1__hU__xFile(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)) end
     return 0
 end
 function ImageIOUtil__s_write_3__pOSO(p_renderedImage: integer, p_name: integer, p_file: integer): integer
@@ -34,7 +34,7 @@ function ImageIOUtil__s_write_3__pOSO(p_renderedImage: integer, p_name: integer,
     local l_renderedImage: integer = p_renderedImage
     local l_name: integer = p_name
     local l_file: integer = p_file
-        do return ImageIO__s_write_3__hOSU(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)) end
+        do return ImageIO__s_write_3__hOSU__xRenderedImage_String_File(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)) end
     return 0
 end
 

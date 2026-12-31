@@ -37,21 +37,13 @@ function OpenGLESStrings__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLESStrings__m_set_1__pO(this: integer, p_gl: integer): integer
+function OpenGLESStrings__m_set_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLESStrings__m_initFont_3__pOII(this: integer, p_gl: integer, p_width: integer, p_height: integer): integer
-    local l_gl: integer = p_gl
-    local l_width: integer = p_width
-    local l_height: integer = p_height
-        jthrow(RuntimeException__new_0())
-        if jexc ~= 0 then do return 0 end end
-    return 0
-end
-function OpenGLESStrings__m_update_3__pOII(this: integer, p_gl: integer, p_width: integer, p_height: integer): integer
+function OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int(this: integer, p_gl: integer, p_width: integer, p_height: integer): integer
     local l_gl: integer = p_gl
     local l_width: integer = p_width
     local l_height: integer = p_height
@@ -59,7 +51,15 @@ function OpenGLESStrings__m_update_3__pOII(this: integer, p_gl: integer, p_width
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLESStrings__m_drawChar_6__pOOCIII(this: integer, p_gl: integer, p_graphics: integer, p_character: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
+function OpenGLESStrings__m_update_3__pOII__xGL10_int_int(this: integer, p_gl: integer, p_width: integer, p_height: integer): integer
+    local l_gl: integer = p_gl
+    local l_width: integer = p_width
+    local l_height: integer = p_height
+        jthrow(RuntimeException__new_0())
+        if jexc ~= 0 then do return 0 end end
+    return 0
+end
+function OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int(this: integer, p_gl: integer, p_graphics: integer, p_character: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
     local l_gl: integer = p_gl
     local l_graphics: integer = p_graphics
     local l_character: integer = p_character
@@ -70,7 +70,7 @@ function OpenGLESStrings__m_drawChar_6__pOOCIII(this: integer, p_gl: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLESStrings__m_drawChars_8__pOOAIIIII(this: integer, p_gl: integer, p_graphics: integer, p_data: integer, p_offset: integer, p_length: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
+function OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int(this: integer, p_gl: integer, p_graphics: integer, p_data: integer, p_offset: integer, p_length: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
     local l_gl: integer = p_gl
     local l_graphics: integer = p_graphics
     local l_data: integer = p_data
@@ -83,7 +83,7 @@ function OpenGLESStrings__m_drawChars_8__pOOAIIIII(this: integer, p_gl: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLESStrings__m_drawString_6__pOOSIII(this: integer, p_gl: integer, p_graphics: integer, p_string: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
+function OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int(this: integer, p_gl: integer, p_graphics: integer, p_string: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
     local l_gl: integer = p_gl
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
@@ -94,7 +94,7 @@ function OpenGLESStrings__m_drawString_6__pOOSIII(this: integer, p_gl: integer, 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(this: integer, p_gl: integer, p_graphics: integer, p_string: integer, p_offset: integer, p_len: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
+function OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int(this: integer, p_gl: integer, p_graphics: integer, p_string: integer, p_offset: integer, p_len: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
     local l_gl: integer = p_gl
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
@@ -113,7 +113,7 @@ function OpenGLESStrings__m_charWidth_1__pC(this: integer, p_ch: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLESStrings__m_charsWidth_3__pAII(this: integer, p_ch: integer, p_offset: integer, p_length: integer): integer
+function OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int(this: integer, p_ch: integer, p_offset: integer, p_length: integer): integer
     local l_ch: integer = p_ch
     local l_offset: integer = p_offset
     local l_length: integer = p_length

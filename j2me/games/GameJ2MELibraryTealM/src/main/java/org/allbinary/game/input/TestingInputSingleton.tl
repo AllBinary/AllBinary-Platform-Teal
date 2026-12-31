@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.input
 -- jclass TestingInputSingleton extends AllBinaryGameLayer implements GameInputInterface
--- jfield TestingInputSingleton inputProcessorArray testInputPaintable
+-- jfield TestingInputSingleton lockObject inputProcessorArray testInputPaintable
 global TestingInputSingleton__sinit: integer = 0
 global TestingInputSingleton__sv_instance: integer = 0
 function TestingInputSingleton__sget_instance(): integer
@@ -35,6 +35,8 @@ function TestingInputSingleton__clinit(): integer
     return 0
 end
 function TestingInputSingleton__initFields(this: integer): integer
+    TestingInputSingleton__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     TestingInputSingleton__uset_inputProcessorArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())))
     if jexc ~= 0 then return 0 end
     TestingInputSingleton__uset_testInputPaintable(this, NullPaintable__s_getInstance_0())
@@ -87,39 +89,43 @@ end
 function TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(this: integer, p_allbinaryLayerManager: integer, p_list: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_list: integer = p_list
-        local l_key: integer = 0
-        local l_gameKeyEvent: integer = 0
-        local l_size: integer = jm_size_0(l_list)
-        if jexc ~= 0 then do return 0 end end
         do
-            local l_index: integer = 0
-            local jfirst_N84374: boolean = true
-            while true do
-                if not jfirst_N84374 then
-                    l_index = ji(l_index + 1)
+            local l_key: integer = 0
+            local l_gameKeyEvent: integer = 0
+            local l_size: integer = jm_size_0(l_list)
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_index: integer = 0
+                local jfirst_N79351: boolean = true
+                while true do
+                    if not jfirst_N79351 then
+                        l_index = ji(l_index + 1)
+                    end
+                    jfirst_N79351 = false
+                    if not jt(jb(l_index < l_size)) then break end
+                    do
+                l_gameKeyEvent = (jr_aget(jgetf_objectArray(l_list), l_index))
+                if jexc ~= 0 then do break end end
+                l_key = jm_getKey_0(l_gameKeyEvent)
+                if jexc ~= 0 then do break end end
+                jm_processEvent_2__hOU(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE())
+                if jexc ~= 0 then do break end end
+                    end
+                ::jcl_N79351::
                 end
-                jfirst_N84374 = false
-                if not jt(jb(l_index < l_size)) then break end
-                do
-            l_gameKeyEvent = (jr_aget(jgetf_objectArray(l_list), l_index))
-            if jexc ~= 0 then do break end end
-            l_key = jm_getKey_0(l_gameKeyEvent)
-            if jexc ~= 0 then do break end end
-            jm_processEvent_2__hOU(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE())
-            if jexc ~= 0 then do break end end
-                end
-            ::jcl_N84374::
             end
+            if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_allbinaryLayerManager: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
-        jm_processInputList_2__hOU(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this))
-        if jexc ~= 0 then do return 0 end end
-        jm_clear_0(jm_getGameKeyEventList_0(this))
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_processInputList_2__hOU(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this))
+            if jexc ~= 0 then do return 0 end end
+            jm_clear_0(jm_getGameKeyEventList_0(this))
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function TestingInputSingleton__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer

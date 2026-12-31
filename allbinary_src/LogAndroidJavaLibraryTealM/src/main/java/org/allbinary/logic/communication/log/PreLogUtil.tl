@@ -65,14 +65,14 @@ function PreLogUtil__s_putOE_4__pSOSO(p_specialMessage: integer, p_anyType: inte
     local l_functionName: integer = p_functionName
     local l_exception: integer = p_exception
         local l_className: integer = PreLogUtil__sget_LABEL()
-        local l_actualClassName: integer = jr_strOf(jr_classNameOf(l_anyType))
+        local l_actualClassName: integer = jr_strOf(Object__m_getClass_0(l_anyType))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_actualClassName ~= 0)) then
             l_className = l_actualClassName
         end
         local l_message: integer = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
         if jexc ~= 0 then do return 0 end end
-        jm_i_2__hSS(jgetf_Log(android__sget_util()), PreLogUtil__sget_LABEL(), l_message)
+        Log__s_i_2__hSS(PreLogUtil__sget_LABEL(), l_message)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -93,7 +93,7 @@ function PreLogUtil__s_putSE_4__pSSSO(p_specialMessage: integer, p_className: in
     local l_exception: integer = p_exception
         local l_message: integer = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)
         if jexc ~= 0 then do return 0 end end
-        jm_i_2__hSS(jgetf_Log(android__sget_util()), l_className, l_message)
+        Log__s_i_2__hSS(l_className, l_message)
         if jexc ~= 0 then do return 0 end end
     return 0
 end

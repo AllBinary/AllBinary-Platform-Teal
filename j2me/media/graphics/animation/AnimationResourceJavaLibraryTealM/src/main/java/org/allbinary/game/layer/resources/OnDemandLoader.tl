@@ -73,9 +73,9 @@ function OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this: integer, p_i
         local l_onDemandResources: integer = 0
         do
             local l_onDemandIndex: integer = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
-            local jfirst_N69161: boolean = true
+            local jfirst_N70819: boolean = true
             while true do
-                jfirst_N69161 = false
+                jfirst_N70819 = false
                 if not jt(jb((function(): integer l_onDemandIndex = ji(l_onDemandIndex - 1) return l_onDemandIndex end)() >= 0)) then break end
                 do
             l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex)
@@ -85,7 +85,7 @@ function OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this: integer, p_i
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N69161::
+            ::jcl_N70819::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -107,9 +107,9 @@ function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArra
         local l_onDemandResources: integer = 0
         do
             local l_onDemandIndex: integer = jr_alen(l_onDemandArray)
-            local jfirst_N69785: boolean = true
+            local jfirst_N71443: boolean = true
             while true do
-                jfirst_N69785 = false
+                jfirst_N71443 = false
                 if not jt(jb((function(): integer l_onDemandIndex = ji(l_onDemandIndex - 1) return l_onDemandIndex end)() >= 0)) then break end
                 do
             l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex))
@@ -119,7 +119,7 @@ function OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArra
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N69785::
+            ::jcl_N71443::
             end
         end
         if jexc ~= 0 then do return 0 end end

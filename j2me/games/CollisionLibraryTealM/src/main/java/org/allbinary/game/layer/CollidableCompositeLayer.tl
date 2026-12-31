@@ -79,7 +79,7 @@ function CollidableCompositeLayer__m_getCollidableInferface_0(this: integer): in
         do return CollidableCompositeLayer__uget_collidableInferface(this) end
     return 0
 end
-function CollidableCompositeLayer__m_setCollidableInferface_1__pO(this: integer, p_collidableInferface: integer): integer
+function CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this: integer, p_collidableInferface: integer): integer
     local l_collidableInferface: integer = p_collidableInferface
         CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface)
     return 0
@@ -88,7 +88,7 @@ function CollidableCompositeLayer__m_implmentsCollidableInterface_0(this: intege
         do return 1 end
     return 0
 end
-function CollidableCompositeLayer__m_toStringAppend_1__pO(this: integer, p_stringBuffer: integer): integer
+function CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(this: integer, p_stringBuffer: integer): integer
     local l_stringBuffer: integer = p_stringBuffer
         local l_commonSeps: integer = CommonSeps__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end

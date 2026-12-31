@@ -58,7 +58,7 @@ function QuoteHelper__new_2(p_hashMap: integer, p_pageContext: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function QuoteHelper__m_emailUser_1__pO(this: integer, p_quoteRequest: integer): integer
+function QuoteHelper__m_emailUser_1__pO__xQuoteRequest(this: integer, p_quoteRequest: integer): integer
     local l_quoteRequest: integer = p_quoteRequest
         local l_user: integer = jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_quoteRequest))
         if jexc ~= 0 then do return 0 end end
@@ -83,7 +83,7 @@ function QuoteHelper__m_emailUser_1__pO(this: integer, p_quoteRequest: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function QuoteHelper__m_emailAdmins_1__pO(this: integer, p_quoteRequest: integer): integer
+function QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest(this: integer, p_quoteRequest: integer): integer
     local l_quoteRequest: integer = p_quoteRequest
         local l_adminEmailSubject: integer = jr_str("Quote Request")
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -129,24 +129,24 @@ function QuoteHelper__m_emailAdmins_1__pO(this: integer, p_quoteRequest: integer
     return 0
 end
 function QuoteHelper__m_email_0(this: integer): integer
-        while true do
+        do
             local l_quoteRequestEntity: integer = jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79385 end
             local l_userName: integer = jm_getUserName_0(QuoteHelper__uget_weblisketSession(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79385 end
             local l_vector: integer = jm_getIds_1__hS(l_quoteRequestEntity, l_userName)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79385 end
             local l_id: integer = 0
             local l_size: integer = jm_size_0(l_vector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79385 end
             do
                 local l_index: integer = 0
-                local jfirst_N79497: boolean = true
+                local jfirst_N79642: boolean = true
                 while true do
-                    if not jfirst_N79497 then
+                    if not jfirst_N79642 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N79497 = false
+                    jfirst_N79642 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_nextId: integer = jm_intValue_0((jm_get_1__hI(l_vector, l_index)))
@@ -155,24 +155,24 @@ function QuoteHelper__m_email_0(this: integer): integer
                     l_id = l_nextId
                 end
                     end
-                ::jcl_N79497::
+                ::jcl_N79642::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79385 end
             local l_quoteRequest: integer = jm_get_2__hSI(l_quoteRequestEntity, l_userName, l_id)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79385 end
             if jt(jb(l_quoteRequest ~= 0)) then
                 jm_emailUser_1__hO__xQuoteRequest(this, l_quoteRequest)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N79385 end
                 jm_emailAdmins_1__hO__xQuoteRequest(this, l_quoteRequest)
-                if jexc ~= 0 then do break end end
-                do return jr_str("Thank You For Your Business.<p/>") end
+                if jexc ~= 0 then goto jtr_N79385 end
+                do local jreturn: integer = jr_str("Thank You For Your Business.<p/>") if jexc ~= 0 then goto jtr_N79385 end do return jreturn end end
             else
                 jthrow(Exception__new_1(jr_str("No Quote Request")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N79385 end
             end
-            break
         end
+        ::jtr_N79385::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -186,16 +186,16 @@ function QuoteHelper__m_email_0(this: integer): integer
     return 0
 end
 function QuoteHelper__m_drop_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_dropTable_0(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80231 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jgetf_DROP(QuoteHelper__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80231 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N80231 end do return jreturn end end
         end
+        ::jtr_N80231::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -210,16 +210,16 @@ function QuoteHelper__m_drop_0(this: integer): integer
     return 0
 end
 function QuoteHelper__m_create_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_createTable_0(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80672 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_str("create()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80672 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N80672 end do return jreturn end end
         end
+        ::jtr_N80672::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -234,17 +234,17 @@ function QuoteHelper__m_create_0(this: integer): integer
     return 0
 end
 function QuoteHelper__m_restore_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_result: integer = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), QuoteHelper__uget_portion(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81083 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_str("restore()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81083 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N81083 end do return jreturn end end
         end
+        ::jtr_N81083::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -259,17 +259,17 @@ function QuoteHelper__m_restore_0(this: integer): integer
     return 0
 end
 function QuoteHelper__m_backup_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_result: integer = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81566 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_str("backup()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81566 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N81566 end do return jreturn end end
         end
+        ::jtr_N81566::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -58,22 +58,22 @@ function CommandUriAction__s_getInstance_0(): integer
         do return CommandUriAction__sget_instance() end
     return 0
 end
-function CommandUriAction__m_add_2__pOS(this: integer, p_command: integer, p_url: integer): integer
+function CommandUriAction__m_add_2__pOS__xCommand_String(this: integer, p_command: integer, p_url: integer): integer
     local l_command: integer = p_command
     local l_url: integer = p_url
         jm_put_2__hOS__xCommand_String(CommandUriAction__uget_hashtable(this), l_command, l_url)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CommandUriAction__m_process_1__pO(this: integer, p_command: integer): integer
+function CommandUriAction__m_process_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
-        while true do
+        do
             local l_intent: integer = jm_getIntent_1__hO__xCommand(this, l_command)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71843 end
             jm_startActivity_1__hO__xIntent(jm_getContext_0(ResourceUtil__s_getInstance_0()), l_intent)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71843 end
         end
+        ::jtr_N71843::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -85,7 +85,7 @@ function CommandUriAction__m_process_1__pO(this: integer, p_command: integer): i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CommandUriAction__m_getIntent_1__pO(this: integer, p_command: integer): integer
+function CommandUriAction__m_getIntent_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
         local l_url: integer = jm_get_1__hO__xCommand(CommandUriAction__uget_hashtable(this), l_command)
         if jexc ~= 0 then do return 0 end end

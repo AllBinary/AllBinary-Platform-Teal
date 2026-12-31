@@ -72,12 +72,12 @@ function DisplaysUtil__m_getScreenSizesAsRectangleArray_0(this: integer): intege
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N67116: boolean = true
+            local jfirst_N67128: boolean = true
             while true do
-                if not jfirst_N67116 then
+                if not jfirst_N67128 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67116 = false
+                jfirst_N67128 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_graphicsDevice = jr_aget(l_graphicsDeviceArray, l_index)
@@ -89,7 +89,7 @@ function DisplaysUtil__m_getScreenSizesAsRectangleArray_0(this: integer): intege
             jr_aset(l_rectangleArray, l_index, l_rectangle)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67116::
+            ::jcl_N67128::
             end
         end
         if jexc ~= 0 then do return 0 end end

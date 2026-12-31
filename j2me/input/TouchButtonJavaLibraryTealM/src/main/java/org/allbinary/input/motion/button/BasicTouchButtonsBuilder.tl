@@ -41,36 +41,36 @@ function BasicTouchButtonsBuilder__new_0(): integer
     return this
 end
 function BasicTouchButtonsBuilder__m_getList_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(BasicTouchButtonsBuilder__uget_logUtil(this), jgetf_START(BasicTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicTouchButtonsBuilder__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             local l_list: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             local l_commonButtons: integer = CommonButtons__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             local l_touchButtonLocationHelper: integer = TouchButtonLocationHelper__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             local l_basicTouchButtonCellPositionFactory: integer = BasicTouchButtonCellPositionFactory__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             local l_UP: integer = TouchButton__s_createButton_6__hUUUUII(jgetf_UP(BasicTouchInputFactory__s_getInstance_0()), TouchButtonUpResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_BOTTOM_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             local l_DOWN: integer = TouchButton__s_createButton_6__hUUUUII(jgetf_DOWN(BasicTouchInputFactory__s_getInstance_0()), TouchButtonDownResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_BOTTOM_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             local l_LEFT: integer = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_FOUR(BasicTouchInputFactory__s_getInstance_0()), TouchButtonTurnLeftResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_BOTTOM_SECOND_FROM_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             local l_RIGHT: integer = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_THREE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonTurnRightResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_BOTTOM_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             jm_add_1__hO__xTouchButton(l_list, l_UP)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             jm_add_1__hO__xTouchButton(l_list, l_LEFT)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             jm_add_1__hO__xTouchButton(l_list, l_RIGHT)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69278 end
             jm_add_1__hO__xTouchButton(l_list, l_DOWN)
-            if jexc ~= 0 then do break end end
-            do return l_list end
-            break
+            if jexc ~= 0 then goto jtr_N69278 end
+            do local jreturn: integer = l_list if jexc ~= 0 then goto jtr_N69278 end do return jreturn end end
         end
+        ::jtr_N69278::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

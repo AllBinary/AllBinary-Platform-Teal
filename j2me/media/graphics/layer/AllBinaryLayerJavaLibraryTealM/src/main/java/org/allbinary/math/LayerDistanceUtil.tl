@@ -56,7 +56,7 @@ function LayerDistanceUtil__s_getInstance_0(): integer
         do return LayerDistanceUtil__sget_instance() end
     return 0
 end
-function LayerDistanceUtil__m_getDistance_2__pOO(this: integer, p_layerInterface: integer, p_layerInterface2: integer): integer
+function LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: integer, p_layerInterface: integer, p_layerInterface2: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_layerInterface2: integer = p_layerInterface2
         local l_dx: integer = ji((ji(jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface))) - (ji(jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))
@@ -66,7 +66,7 @@ function LayerDistanceUtil__m_getDistance_2__pOO(this: integer, p_layerInterface
         do return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy)))) end
     return 0
 end
-function LayerDistanceUtil__m_getDistance3D_2__pOO(this: integer, p_layerInterface: integer, p_layerInterface2: integer): integer
+function LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer(this: integer, p_layerInterface: integer, p_layerInterface2: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_layerInterface2: integer = p_layerInterface2
         local l_dx: integer = ji((ji(jm_getXP_0(l_layerInterface) + jm_getHalfWidth_0(l_layerInterface))) - (ji(jm_getXP_0(l_layerInterface2) + jm_getHalfWidth_0(l_layerInterface2))))
@@ -78,7 +78,7 @@ function LayerDistanceUtil__m_getDistance3D_2__pOO(this: integer, p_layerInterfa
         do return jm_sqrt_1__hI(LayerDistanceUtil__uget_mathUtil(this), ji(ji((ji(l_dx * l_dx)) + (ji(l_dy * l_dy))) + (ji(l_dz * l_dz)))) end
     return 0
 end
-function LayerDistanceUtil__m_getDistanceAt_2__pOO(this: integer, p_layerInterface: integer, p_point: integer): integer
+function LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint(this: integer, p_layerInterface: integer, p_point: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_point: integer = p_point
         local l_dx: integer = ji(jm_getXP_0(l_layerInterface) - jm_getX_0(l_point))

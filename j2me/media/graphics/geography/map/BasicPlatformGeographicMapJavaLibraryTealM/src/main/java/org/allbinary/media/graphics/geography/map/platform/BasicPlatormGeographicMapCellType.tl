@@ -51,24 +51,24 @@ function BasicPlatormGeographicMapCellType__init_1(this: integer, p_types: integ
         local l_type: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N67208: boolean = true
+            local jfirst_N67325: boolean = true
             while true do
-                if not jfirst_N67208 then
+                if not jfirst_N67325 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67208 = false
+                jfirst_N67325 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_typeAsInteger = (jm_get_1__hI(l_types, l_index))
             if jexc ~= 0 then do break end end
             l_type = jm_intValue_0(l_typeAsInteger)
             if jexc ~= 0 then do break end end
-            GeographicMapCellType__new_2(l_type, 0)
+            GeographicMapCellTypeFactory__s_getOrCreate_1__hI(l_type)
             if jexc ~= 0 then do break end end
             jr_aset(l_typeArray, l_index, l_type)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67208::
+            ::jcl_N67325::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -82,7 +82,7 @@ function BasicPlatormGeographicMapCellType__new_1(p_types: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicPlatormGeographicMapCellType__m_isType_1__pO(this: integer, p_type: integer): integer
+function BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(this: integer, p_type: integer): integer
     local l_type: integer = p_type
         do return jm_hasType_1__hI(this, jm_getType_0(l_type)) end
     return 0
@@ -92,19 +92,19 @@ function BasicPlatormGeographicMapCellType__m_hasType_1__pI(this: integer, p_typ
         local l_size: integer = jr_alen(BasicPlatormGeographicMapCellType__uget_types(this))
         do
             local l_index: integer = 0
-            local jfirst_N67657: boolean = true
+            local jfirst_N67774: boolean = true
             while true do
-                if not jfirst_N67657 then
+                if not jfirst_N67774 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67657 = false
+                jfirst_N67774 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jr_aget(BasicPlatormGeographicMapCellType__uget_types(this), l_index) == l_type)) then
                 do return 1 end
             end
                 end
-            ::jcl_N67657::
+            ::jcl_N67774::
             end
         end
         if jexc ~= 0 then do return 0 end end

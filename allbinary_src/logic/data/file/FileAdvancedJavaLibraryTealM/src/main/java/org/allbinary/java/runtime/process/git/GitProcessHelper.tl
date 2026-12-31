@@ -90,12 +90,12 @@ function GitProcessHelper__m_trackedFiles_3__pSSS(this: integer, p_rootAsString:
         local l_relativePath: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N78428: boolean = true
+            local jfirst_N78452: boolean = true
             while true do
-                if not jfirst_N78428 then
+                if not jfirst_N78452 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78428 = false
+                jfirst_N78452 = false
                 if not jt(jb(l_index < jr_alen(l_output))) then break end
                 do
             if jt(jb(jr_aget(l_output, l_index) == 0)) then
@@ -108,27 +108,27 @@ function GitProcessHelper__m_trackedFiles_3__pSSS(this: integer, p_rootAsString:
                 l_start = ji(l_index + 1)
             end
                 end
-            ::jcl_N78428::
+            ::jcl_N78452::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_files end
     return 0
 end
-function GitProcessHelper__m_isTracked_1__pO(this: integer, p_file: integer): integer
+function GitProcessHelper__m_isTracked_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
-        while true do
+        do
             local l_nativeFile: integer = AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78909 end
             local l_parentFile: integer = jm_getParentFile_0(l_nativeFile)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78909 end
             local l_process: integer = jm_start_0(jm_redirectErrorStream_1__hZ(ProcessBuilder__new_7(jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(this)), jm_getPath_0(l_parentFile), jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_ERROR_UNMATCH_OPTION(GitProcessHelper__uget_trackedStrings(this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(this)), jm_getName_0(l_nativeFile)), 1))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78909 end
             jm_readAllBytes_0(jm_getInputStream_0(l_process))
-            if jexc ~= 0 then do break end end
-            do return jb(jm_waitFor_0(l_process) == 0) end
-            break
+            if jexc ~= 0 then goto jtr_N78909 end
+            do local jreturn: integer = jb(jm_waitFor_0(l_process) == 0) if jexc ~= 0 then goto jtr_N78909 end do return jreturn end end
         end
+        ::jtr_N78909::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

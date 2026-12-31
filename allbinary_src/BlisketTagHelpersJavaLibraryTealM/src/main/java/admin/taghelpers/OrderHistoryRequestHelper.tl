@@ -59,7 +59,7 @@ function OrderHistoryRequestHelper__m_getFormData_0(this: integer): integer
     return 0
 end
 function OrderHistoryRequestHelper__m_setOrderStatus_0(this: integer): integer
-        while true do
+        do
             if jt(jb(jm_compareTo_1__hS(OrderHistoryRequestHelper__uget_groupId(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())) ~= 0)) then
                 if jt(jm_isEverythingShipped_1__hS(OrderItemsEntityFactory__s_getInstance_0(), OrderHistoryRequestHelper__uget_id(this))) then
                     OrderHistoryRequestHelper__uset_status(this, OrderHistoryData__sget_SHIPPED())
@@ -69,14 +69,14 @@ function OrderHistoryRequestHelper__m_setOrderStatus_0(this: integer): integer
             end
             local l_success: integer = jr_concat(jr_str("Status successfully set to: "), OrderHistoryRequestHelper__uget_status(this))
             jm_setStatus_2__hSS(OrderHistoryEntityFactory__s_getInstance_0(), OrderHistoryRequestHelper__uget_id(this), OrderHistoryRequestHelper__uget_status(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73920 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderHistoryRequestHelper__uget_logUtil(this), jr_str("Success"), this, jr_str("setOrderStatus()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73920 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N73920 end do return jreturn end end
         end
+        ::jtr_N73920::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -91,25 +91,25 @@ function OrderHistoryRequestHelper__m_setOrderStatus_0(this: integer): integer
     return 0
 end
 function OrderHistoryRequestHelper__m_setOrderStatus_1__pS(this: integer, p_newStatus: integer): integer
-    local l_newStatus: integer = p_newStatus
-        while true do
+    local l_newStatus: integer = p_newStatus p_newStatus = 0
+        do
             if jt(jb(l_newStatus == 0)) then
                 l_newStatus = OrderHistoryRequestHelper__uget_status(this)
             end
             local l_success: integer = jr_concat(jr_str("Status successfully set to: "), l_newStatus)
             jm_setStatus_2__hSS(OrderHistoryEntityFactory__s_getInstance_0(), OrderHistoryRequestHelper__uget_id(this), l_newStatus)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74566 end
             local l_orderHistory: integer = jm_getOrder_1__hS(OrderHistoryEntityFactory__s_getInstance_0(), OrderHistoryRequestHelper__uget_id(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74566 end
             jm_process_0(OrderStatusEmail__new_2(OrderHistoryRequestHelper__uget_abeClientInformation(this), l_orderHistory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74566 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderHistoryRequestHelper__uget_logUtil(this), jr_str("Success"), this, jr_str("setOrderStatus()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74566 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N74566 end do return jreturn end end
         end
+        ::jtr_N74566::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -65,7 +65,7 @@ function ImageFactory__m_createImage_3__pSII(this: integer, p_caller: integer, p
         do return jm_createImageWH_2__hII(MIDPUtil__s_getInstance_0(), l_width, l_height) end
     return 0
 end
-function ImageFactory__m_createImageFromInputStream_2__pOO(this: integer, p_key: integer, p_inputStream: integer): integer
+function ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: integer, p_key: integer, p_inputStream: integer): integer
     local l_key: integer = p_key
     local l_inputStream: integer = p_inputStream
         local l_image: integer = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream)
@@ -73,7 +73,7 @@ function ImageFactory__m_createImageFromInputStream_2__pOO(this: integer, p_key:
         do return l_image end
     return 0
 end
-function ImageFactory__m_createImageFromInputStream_1__pO(this: integer, p_inputStream: integer): integer
+function ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(this: integer, p_inputStream: integer): integer
     local l_inputStream: integer = p_inputStream
         do return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream) end
     return 0

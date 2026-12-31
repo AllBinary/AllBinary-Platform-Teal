@@ -58,7 +58,7 @@ function WaypointCellPositionHistory__s_getInstance_0(): integer
         do return WaypointCellPositionHistory__sget_SINGLETON() end
     return 0
 end
-function WaypointCellPositionHistory__m_add_2__pOO(this: integer, p_cellPosition: integer, p_layerInterface: integer): integer
+function WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer(this: integer, p_cellPosition: integer, p_layerInterface: integer): integer
     local l_cellPosition: integer = p_cellPosition
     local l_layerInterface: integer = p_layerInterface
         jm_add_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
@@ -67,29 +67,29 @@ function WaypointCellPositionHistory__m_add_2__pOO(this: integer, p_cellPosition
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointCellPositionHistory__m_addList_2__pOO(this: integer, p_list: integer, p_layerInterface: integer): integer
+function WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer(this: integer, p_list: integer, p_layerInterface: integer): integer
     local l_list: integer = p_list
     local l_layerInterface: integer = p_layerInterface
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)
-            local jfirst_N68961: boolean = true
+            local jfirst_N68982: boolean = true
             while true do
-                if not jfirst_N68961 then
+                if not jfirst_N68982 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N68961 = false
+                jfirst_N68982 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68961::
+            ::jcl_N68982::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointCellPositionHistory__m_remove_1__pO(this: integer, p_cellPosition: integer): integer
+function WaypointCellPositionHistory__m_remove_1__pO__xCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         local l_index: integer = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
         if jexc ~= 0 then do return 0 end end
@@ -101,7 +101,7 @@ function WaypointCellPositionHistory__m_remove_1__pO(this: integer, p_cellPositi
         end
     return 0
 end
-function WaypointCellPositionHistory__m_removeLayer_1__pO(this: integer, p_layerInterface: integer): integer
+function WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         local l_index: integer = 0
         while jt(jb(l_index ~= (-1))) do
@@ -115,7 +115,7 @@ function WaypointCellPositionHistory__m_removeLayer_1__pO(this: integer, p_layer
                 if jexc ~= 0 then do break end end
             end
             end
-            ::jcl_N69400::
+            ::jcl_N69421::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -127,35 +127,35 @@ function WaypointCellPositionHistory__m_clear_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO(this: integer, p_cellPosition: integer): integer
+function WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         do return jm_contains_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition) end
     return 0
 end
-function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: integer, p_list: integer): integer
+function WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)
-            local jfirst_N69772: boolean = true
+            local jfirst_N69793: boolean = true
             while true do
-                if not jfirst_N69772 then
+                if not jfirst_N69793 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69772 = false
+                jfirst_N69793 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index))) then
                 do return 1 end
             end
                 end
-            ::jcl_N69772::
+            ::jcl_N69793::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return 0 end
     return 0
 end
-function WaypointCellPositionHistory__m_getLayerInterface_1__pO(this: integer, p_cellPosition: integer): integer
+function WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         local l_index: integer = jm_indexOf_1__hO__xCellPosition(WaypointCellPositionHistory__uget_positionList(this), l_cellPosition)
         if jexc ~= 0 then do return 0 end end

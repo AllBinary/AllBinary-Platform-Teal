@@ -39,14 +39,14 @@ function PolygonRasterizer__s_getInstance_0(): integer
         do return PolygonRasterizer__sget_instance() end
     return 0
 end
-function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this: integer, p_svgPath: integer, p_pathX: integer, p_pathY: integer, p_pixelBuffer: integer, p_width: integer, p_height: integer): integer
+function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int(this: integer, p_svgPath: integer, p_pathX: integer, p_pathY: integer, p_pixelBuffer: integer, p_width: integer, p_height: integer): integer
     local l_svgPath: integer = p_svgPath
     local l_pathX: integer = p_pathX
     local l_pathY: integer = p_pathY
     local l_pixelBuffer: integer = p_pixelBuffer
     local l_width: integer = p_width
     local l_height: integer = p_height
-        local l_pointCount: integer = PathParser__s_parsePath_4__hSAAI(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX))
+        local l_pointCount: integer = PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int(l_svgPath, l_pathX, l_pathY, jr_alen(l_pathX))
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
@@ -65,12 +65,12 @@ function PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this: integer, p_svgPath
             end
         end
         if jexc ~= 0 then do return 0 end end
-        jm_fillPolygon_7__hAAIAIII(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(0xFFFF00FF))
+        jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int(PolygonRasterizer__s_getInstance_0(), l_pathX, l_pathY, l_pointCount, l_pixelBuffer, l_width, l_height, ji(0xFFFF00FF))
         if jexc ~= 0 then do return 0 end end
         do return l_pixelBuffer end
     return 0
 end
-function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: integer, p_polyX: integer, p_polyY: integer, p_numPoints: integer, p_buffer: integer, p_width: integer, p_height: integer, p_colorRGB: integer): integer
+function PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int(this: integer, p_polyX: integer, p_polyY: integer, p_numPoints: integer, p_buffer: integer, p_width: integer, p_height: integer, p_colorRGB: integer): integer
     local l_polyX: integer = p_polyX
     local l_polyY: integer = p_polyY
     local l_numPoints: integer = p_numPoints
@@ -255,7 +255,7 @@ function PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: integer, p_polyX: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PolygonRasterizer__m_main_1__pA(this: integer, p_args: integer): integer
+function PolygonRasterizer__m_main_1__pA__xStringA(this: integer, p_args: integer): integer
     local l_args: integer = p_args
         local l_width: integer = 100
         local l_height: integer = 100
@@ -266,7 +266,7 @@ function PolygonRasterizer__m_main_1__pA(this: integer, p_args: integer): intege
         local l_pixelBuffer: integer = jr_newArray(ji(l_width * l_height))
         if jexc ~= 0 then do return 0 end end
         local l_svgPath: integer = jr_str("M 32.139812,81.554575 14.450128,74.294372 V 50.000034 25.705697 l 17.73231,-7.268329 C 41.935209,14.439788 49.953112,11.168898 50,11.168723 c 0.04689,-1.74e-4 8.064791,3.270238 17.817562,7.267583 l 17.73231,7.267899 V 50 74.295795 l -17.73231,7.2679 c -9.752771,3.997344 -17.789855,7.264116 -17.860188,7.259492 -0.07033,-0.0046 -8.088235,-3.275499 -17.817562,-7.268612 z")
-        jm_getPixelBuffer_6__hSAAAII(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height)
+        jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int(PolygonRasterizer__s_getInstance_0(), l_svgPath, l_pathX, l_pathY, l_pixelBuffer, l_width, l_height)
         if jexc ~= 0 then do return 0 end end
     return 0
 end

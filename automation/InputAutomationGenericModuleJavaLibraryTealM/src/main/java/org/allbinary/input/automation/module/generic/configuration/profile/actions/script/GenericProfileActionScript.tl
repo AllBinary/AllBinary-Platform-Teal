@@ -57,22 +57,22 @@ function GenericProfileActionScript__init_2(this: integer, p_genericProfileActio
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N70421: boolean = true
+                local jfirst_N71741: boolean = true
                 while true do
-                    if not jfirst_N70421 then
+                    if not jfirst_N71741 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70421 = false
+                    jfirst_N71741 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                     do
                 local l_actionConditionNode: integer = jm_item_1__hI(l_nodeList, l_index)
                 if jexc ~= 0 then do break end end
                 if jt(jb(jm_getNodeType_0(l_actionConditionNode) == Node__sget_ELEMENT_NODE())) then
-                    jm_addCondition_1__hU(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionConditionNode))
+                    jm_addCondition_1__hU__xProfileActionScriptConditionInterface(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionConditionNode))
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70421::
+                ::jcl_N71741::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -106,7 +106,7 @@ function GenericProfileActionScript__new_1(p_genericProfileActionJPanel: integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericProfileActionScript__m_addCondition_1__pO(this: integer, p_profileActionScriptNodeInterface: integer): integer
+function GenericProfileActionScript__m_addCondition_1__pO__xProfileActionScriptNodeInterface(this: integer, p_profileActionScriptNodeInterface: integer): integer
     local l_profileActionScriptNodeInterface: integer = p_profileActionScriptNodeInterface
         jm_putF_3__hSOS(GenericProfileActionScript__uget_logUtil(this), jgetf_START(GenericProfileActionScript__uget_commonStrings(this)), this, jr_str("addCondition"))
         if jexc ~= 0 then do return 0 end end
@@ -116,7 +116,7 @@ function GenericProfileActionScript__m_addCondition_1__pO(this: integer, p_profi
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericProfileActionScript__m_removeCondition_1__pO(this: integer, p_profileActionScriptNodeInterface: integer): integer
+function GenericProfileActionScript__m_removeCondition_1__pO__xProfileActionScriptNodeInterface(this: integer, p_profileActionScriptNodeInterface: integer): integer
     local l_profileActionScriptNodeInterface: integer = p_profileActionScriptNodeInterface
         jm_putF_3__hSOS(GenericProfileActionScript__uget_logUtil(this), jgetf_START(GenericProfileActionScript__uget_commonStrings(this)), this, jr_str("removeCondition"))
         if jexc ~= 0 then do return 0 end end
@@ -138,12 +138,12 @@ function GenericProfileActionScript__m_getProfileActionConditionInterfaceVector_
         do return GenericProfileActionScript__uget_profileActionConditionInterfaceVector(this) end
     return 0
 end
-function GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO(this: integer, p_profileActionConditionInterfaceVector: integer): integer
+function GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList(this: integer, p_profileActionConditionInterfaceVector: integer): integer
     local l_profileActionConditionInterfaceVector: integer = p_profileActionConditionInterfaceVector
         GenericProfileActionScript__uset_profileActionConditionInterfaceVector(this, l_profileActionConditionInterfaceVector)
     return 0
 end
-function GenericProfileActionScript__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function GenericProfileActionScript__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, GenericProfileActionData__sget_SCRIPT())
         if jexc ~= 0 then do return 0 end end
@@ -153,12 +153,12 @@ function GenericProfileActionScript__m_toXmlNode_1__pO(this: integer, p_document
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71570: boolean = true
+            local jfirst_N72890: boolean = true
             while true do
-                if not jfirst_N71570 then
+                if not jfirst_N72890 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71570 = false
+                jfirst_N72890 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_profileActionConditionInterface: integer = jm_get_1__hI(l_vector, l_index)
@@ -166,7 +166,7 @@ function GenericProfileActionScript__m_toXmlNode_1__pO(this: integer, p_document
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_profileActionConditionInterface, l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71570::
+            ::jcl_N72890::
             end
         end
         if jexc ~= 0 then do return 0 end end

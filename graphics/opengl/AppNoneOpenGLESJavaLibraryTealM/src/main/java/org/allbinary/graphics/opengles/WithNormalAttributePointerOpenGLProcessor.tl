@@ -54,7 +54,7 @@ function WithNormalAttributePointerOpenGLProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO(this: integer, p_gl: integer, p_aObject3d: integer): integer
+function WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any(this: integer, p_gl: integer, p_aObject3d: integer): integer
     local l_gl: integer = p_gl
     local l_aObject3d: integer = p_aObject3d
         jthrow(RuntimeException__new_0())

@@ -44,23 +44,23 @@ function TransformInfoHttpFactory__s_getInstance_2__pOO(p_propertiesHashMap: int
     local l_pageContext: integer = p_pageContext
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_weblisketSession: integer = WeblisketSession__new_2(l_propertiesHashMap, l_pageContext)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71740 end
             if jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), jm_getStoreName_0(l_weblisketSession)))) then
                 local l_storeFrontInterface: integer = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_weblisketSession))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71740 end
                 if jt(jb(l_storeFrontInterface ~= 0)) then
-                    do return TransformInfoHttpStore__new_b_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext) end
+                    do local jreturn: integer = TransformInfoHttpStore__new_b_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext) if jexc ~= 0 then goto jtr_N71740 end do return jreturn end end
                 else
                     jthrow(Exception__new_1(jr_concat(jr_str("No StoreFront with: "), jm_getStoreName_0(l_weblisketSession))))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71740 end
                 end
             else
-                do return TransformInfoHttpContext__new_2(l_propertiesHashMap, l_pageContext) end
+                do local jreturn: integer = TransformInfoHttpContext__new_2(l_propertiesHashMap, l_pageContext) if jexc ~= 0 then goto jtr_N71740 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N71740::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

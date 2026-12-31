@@ -59,14 +59,14 @@ function DamageUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DamageUtil__m_process_2__pOO(this: integer, p_damageableInterface: integer, p_damageableInterface2: integer): integer
+function DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface(this: integer, p_damageableInterface: integer, p_damageableInterface2: integer): integer
     local l_damageableInterface: integer = p_damageableInterface
     local l_damageableInterface2: integer = p_damageableInterface2
         jm_damage_2__hII(l_damageableInterface, jm_getDamage_1__hI(l_damageableInterface2, 0), 0)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DamageUtil__m_debugDamage_2__pOO(this: integer, p_collidableInterfaceCompositeInterface1: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_collidableInterfaceCompositeInterface1: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_collidableInterfaceCompositeInterface1: integer = p_collidableInterfaceCompositeInterface1
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         local l_collidableDestroyableDamageableLayer: integer = l_collidableInterfaceCompositeInterface

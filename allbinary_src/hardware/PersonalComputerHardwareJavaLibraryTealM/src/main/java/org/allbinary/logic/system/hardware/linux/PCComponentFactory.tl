@@ -62,29 +62,29 @@ end
 function PCComponentFactory__m_getInstance_2__pSS(this: integer, p_component: integer, p_componentData: integer): integer
     local l_component: integer = p_component
     local l_componentData: integer = p_componentData
-        while true do
+        do
             if jt(jb(l_component ~= 0)) then
                 if jt(jb(jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this)))) == 0)) then
-                    do return Ethernet__new_1(l_componentData) end
+                    do local jreturn: integer = Ethernet__new_1(l_componentData) if jexc ~= 0 then goto jtr_N71449 end do return jreturn end end
                 elseif jt(jb(jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this)))) == 0)) then
-                    do return Bridge__new_1(l_componentData) end
+                    do local jreturn: integer = Bridge__new_1(l_componentData) if jexc ~= 0 then goto jtr_N71449 end do return jreturn end end
                 elseif jt(jb(jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this)))) == 0)) then
-                    do return HardDriveController__new_1(l_componentData) end
+                    do local jreturn: integer = HardDriveController__new_1(l_componentData) if jexc ~= 0 then goto jtr_N71449 end do return jreturn end end
                 elseif jt(jb(jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this)))) == 0)) then
-                    do return Media__new_1(l_componentData) end
+                    do local jreturn: integer = Media__new_1(l_componentData) if jexc ~= 0 then goto jtr_N71449 end do return jreturn end end
                 elseif jt(jb(jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this)))) == 0)) then
-                    do return HardDriveController__new_1(l_componentData) end
+                    do local jreturn: integer = HardDriveController__new_1(l_componentData) if jexc ~= 0 then goto jtr_N71449 end do return jreturn end end
                 elseif jt(jb(jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this)))) == 0)) then
-                    do return Usb__new_1(l_componentData) end
+                    do local jreturn: integer = Usb__new_1(l_componentData) if jexc ~= 0 then goto jtr_N71449 end do return jreturn end end
                 elseif jt(jb(jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this)))) == 0)) then
-                    do return Video__new_1(l_componentData) end
+                    do local jreturn: integer = Video__new_1(l_componentData) if jexc ~= 0 then goto jtr_N71449 end do return jreturn end end
                 elseif jt(jb(jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this)))) == 0)) then
-                    do return PCI__new_1(l_componentData) end
+                    do local jreturn: integer = PCI__new_1(l_componentData) if jexc ~= 0 then goto jtr_N71449 end do return jreturn end end
                 end
             end
-            do return Unknown__new_1(l_componentData) end
-            break
+            do local jreturn: integer = Unknown__new_1(l_componentData) if jexc ~= 0 then goto jtr_N71449 end do return jreturn end end
         end
+        ::jtr_N71449::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

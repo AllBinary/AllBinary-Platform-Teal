@@ -48,7 +48,7 @@ function MotionRectangle__m_getRectangle_0(this: integer): integer
         do return MotionRectangle__uget_rectangle(this) end
     return 0
 end
-function MotionRectangle__m_setRectangle_1__pO(this: integer, p_rectangle: integer): integer
+function MotionRectangle__m_setRectangle_1__pO__xRectangle(this: integer, p_rectangle: integer): integer
     local l_rectangle: integer = p_rectangle
         MotionRectangle__uset_rectangle(this, l_rectangle)
     return 0
@@ -57,7 +57,7 @@ function MotionRectangle__m_getPixelDeltaVector_0(this: integer): integer
         do return MotionRectangle__uget_pixelDeltaVector(this) end
     return 0
 end
-function MotionRectangle__m_setPixelDeltaVector_1__pO(this: integer, p_pixelDeltaVector: integer): integer
+function MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList(this: integer, p_pixelDeltaVector: integer): integer
     local l_pixelDeltaVector: integer = p_pixelDeltaVector
         MotionRectangle__uset_pixelDeltaVector(this, l_pixelDeltaVector)
     return 0

@@ -78,7 +78,7 @@ function GroupFactory__m_getNextGroupByName_1__pS(this: integer, p_name: integer
         do return l_group end
     return 0
 end
-function GroupFactory__m_init_2__pIA(this: integer, p_groups: integer, p_nameArray: integer): integer
+function GroupFactory__m_init_2__pIA__xshort_StringA(this: integer, p_groups: integer, p_nameArray: integer): integer
     local l_groups: integer = p_groups
     local l_nameArray: integer = p_nameArray
         local l_stringMaker: integer = StringMaker__new_0()
@@ -108,7 +108,7 @@ function GroupFactory__m_init_2__pIA(this: integer, p_groups: integer, p_nameArr
             if jexc ~= 0 then do break end end
             l_size = ji(l_size + 1)
             end
-            ::jcl_N69136::
+            ::jcl_N70346::
         end
         if jexc ~= 0 then do return 0 end end
     return 0

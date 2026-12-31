@@ -48,34 +48,34 @@ function WorkFlowRequestHelper__new_2(p_hashMap: integer, p_pageContext: integer
     return this
 end
 function WorkFlowRequestHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             local l_stringUtil: integer = StringUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70526 end
             jm_delete_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this)), jgetf_EMPTY_STRING(l_stringUtil))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70526 end
             local l_success: integer = jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Successfully Removed the workflow with "), jgetf_NAME(WorkFlowData__s_getInstance_0())), jr_str("= ")), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this))), jr_str(" from "))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70526 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(WorkFlowRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70526 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N70526 end do return jreturn end end
         end
+        ::jtr_N70526::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
-            while true do
+            do
                 local l_error: integer = jr_concat(jr_concat(jr_concat(jr_concat(jr_str("Failed to remove workflow with "), jgetf_NAME(WorkFlowData__s_getInstance_0())), jr_str("= ")), jm_getName_0(WorkFlowRequestHelper__uget_workFlowInterface(this))), jr_str(" from "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70895 end
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_put_4__hSOSU(WorkFlowRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowRequestHelper__uget_commonStrings(this)), this, jr_str("delete()"), l_e)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70895 end
                 end
                 jthrow(Exception__new_1(l_e))
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N70895 end
             end
+            ::jtr_N70895::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e2: integer = jexc
                 jexc = 0
@@ -92,15 +92,15 @@ function WorkFlowRequestHelper__m_delete_0(this: integer): integer
     return 0
 end
 function WorkFlowRequestHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("New User Successfully added to the Users Table")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(WorkFlowRequestHelper__uget_logUtil(this), l_success, this, jr_str("add()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71420 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N71420 end do return jreturn end end
         end
+        ::jtr_N71420::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -115,15 +115,15 @@ function WorkFlowRequestHelper__m_insert_0(this: integer): integer
     return 0
 end
 function WorkFlowRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Updated WorkFlow Successfully")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(WorkFlowRequestHelper__uget_logUtil(this), l_success, this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71807 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N71807 end do return jreturn end end
         end
+        ::jtr_N71807::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

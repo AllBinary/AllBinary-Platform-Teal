@@ -46,7 +46,7 @@ function TrackingEvent__new_1(p_allBinaryLayerInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TrackingEvent__m_init_1__pO(this: integer, p_anyType: integer): integer
+function TrackingEvent__m_init_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         jm_setSource_1__hO__xAny(this, l_anyType)
         if jexc ~= 0 then do return 0 end end
@@ -56,12 +56,12 @@ function TrackingEvent__m_getLayerInterface_0(this: integer): integer
         do return TrackingEvent__uget_layerInterface(this) end
     return 0
 end
-function TrackingEvent__m_setLayerInterface_1__pO(this: integer, p_layerInterface: integer): integer
+function TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         TrackingEvent__uset_layerInterface(this, l_layerInterface)
     return 0
 end
-function TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this: integer, p_layerInterface: integer): integer
+function TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         TrackingEvent__uset_layerInterface(this, l_layerInterface)
     return 0

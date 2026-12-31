@@ -53,7 +53,7 @@ function NoHardwareComponent__s_getInstance_0(): integer
         do return NoHardwareComponent__sget_instance() end
     return 0
 end
-function NoHardwareComponent__m_compareTo_1__pO(this: integer, p_componentInterface: integer): integer
+function NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(this: integer, p_componentInterface: integer): integer
     local l_componentInterface: integer = p_componentInterface
         if jt(jb(this == l_componentInterface)) then
             do return 1 end

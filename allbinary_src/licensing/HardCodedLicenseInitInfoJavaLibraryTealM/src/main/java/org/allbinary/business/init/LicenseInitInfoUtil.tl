@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.business.init
 -- jclass LicenseInitInfoUtil extends Object
--- jfield LicenseInitInfoUtil INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
+-- jfield LicenseInitInfoUtil lockObject INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
 global LicenseInitInfoUtil__sinit: integer = 0
 global LicenseInitInfoUtil__sv_instance: integer = 0
 function LicenseInitInfoUtil__sget_instance(): integer
@@ -35,6 +35,8 @@ function LicenseInitInfoUtil__clinit(): integer
     return 0
 end
 function LicenseInitInfoUtil__initFields(this: integer): integer
+    LicenseInitInfoUtil__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     LicenseInitInfoUtil__uset_INITFILENAME(this, jr_str("licenseinitdata.dat"))
     if jexc ~= 0 then return 0 end
     LicenseInitInfoUtil__uset_ABOUT(this, jr_str("about"))
@@ -52,6 +54,8 @@ function LicenseInitInfoUtil__s_getInstance_0(): integer
 end
 function LicenseInitInfoUtil__m_setFilePath_1__pS(this: integer, p_filePath: integer): integer
     local l_filePath: integer = p_filePath
+        do
+        end
     return 0
 end
 function LicenseInitInfoUtil__init_0(this: integer): integer
@@ -67,23 +71,29 @@ function LicenseInitInfoUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LicenseInitInfoUtil__m_write_1__pO(this: integer, p_initData: integer): integer
+function LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo(this: integer, p_initData: integer): integer
     local l_initData: integer = p_initData
+        do
+        end
     return 0
 end
 function LicenseInitInfoUtil__m_read_0(this: integer): integer
-        do return jm_readAgain_1__hI(this, 0) end
+        do
+            do return jm_readAgain_1__hI(this, 0) end
+        end
     return 0
 end
 function LicenseInitInfoUtil__m_readAgain_1__pI(this: integer, p_initializeCounter: integer): integer
     local l_initializeCounter: integer = p_initializeCounter
-        local l_licenseInitInfo: integer = LicenseInitInfo__new_0()
-        if jexc ~= 0 then do return 0 end end
-        jm_clearServers_0(l_licenseInitInfo)
-        if jexc ~= 0 then do return 0 end end
-        jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this))
-        if jexc ~= 0 then do return 0 end end
-        do return l_licenseInitInfo end
+        do
+            local l_licenseInitInfo: integer = LicenseInitInfo__new_0()
+            if jexc ~= 0 then do return 0 end end
+            jm_clearServers_0(l_licenseInitInfo)
+            if jexc ~= 0 then do return 0 end end
+            jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this))
+            if jexc ~= 0 then do return 0 end end
+            do return l_licenseInitInfo end
+        end
     return 0
 end
 

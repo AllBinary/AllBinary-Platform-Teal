@@ -47,31 +47,31 @@ function TransformInfoPropertiesDocument__new_1(p_filePath: integer): integer
     return this
 end
 function TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0(this: integer): integer
-        while true do
+        do
             local l_transformInfoPropertiesHashMap: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72650 end
             local l_transformInfosNode: integer = jm_item_1__hI(jm_getElementsByTagName_1__hS(TransformInfoPropertiesDocument__uget_document(this), jgetf_NAME(TransformInfosData__s_getInstance_0())), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72650 end
             local l_transformInfosChildNodeList: integer = jm_getChildNodes_0(l_transformInfosNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72650 end
             local l_transformInfoNodeVector: integer = DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72650 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(TransformInfoPropertiesDocument__uget_logUtil(this), jr_concat(jr_str("Size: "), jr_strOfLong(jm_size_0(l_transformInfoNodeVector))), this, jr_str("toTransformInfoPropertiesHashMap()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72650 end
             end
             local l_size: integer = jm_size_0(l_transformInfoNodeVector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72650 end
             local l_node: integer = 0
             local l_transformInfoProperties: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N71845: boolean = true
+                local jfirst_N73170: boolean = true
                 while true do
-                    if not jfirst_N71845 then
+                    if not jfirst_N73170 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71845 = false
+                    jfirst_N73170 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_node = jm_get_1__hI(l_transformInfoNodeVector, l_index)
@@ -81,13 +81,13 @@ function TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0(t
                 jm_put_2__hSO__xString_TransformInfoProperties(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71845::
+                ::jcl_N73170::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_transformInfoPropertiesHashMap end
-            break
+            if jexc ~= 0 then goto jtr_N72650 end
+            do local jreturn: integer = l_transformInfoPropertiesHashMap if jexc ~= 0 then goto jtr_N72650 end do return jreturn end end
         end
+        ::jtr_N72650::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

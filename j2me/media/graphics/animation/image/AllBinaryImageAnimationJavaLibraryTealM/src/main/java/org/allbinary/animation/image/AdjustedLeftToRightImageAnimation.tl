@@ -53,7 +53,7 @@ function AdjustedLeftToRightImageAnimation__m_init_2__pII(this: integer, p_dx: i
         AdjustedLeftToRightImageAnimation__uset_dy(this, l_dy)
     return 0
 end
-function AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function AdjustedLeftToRightImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

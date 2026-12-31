@@ -64,7 +64,7 @@ function GameFeatureUtil__s_getInstance_0(): integer
         do return GameFeatureUtil__sget_instance() end
     return 0
 end
-function GameFeatureUtil__m_setDefault_1__pO(this: integer, p_choiceGroup: integer): integer
+function GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this: integer, p_choiceGroup: integer): integer
     local l_choiceGroup: integer = p_choiceGroup
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -73,7 +73,7 @@ function GameFeatureUtil__m_setDefault_1__pO(this: integer, p_choiceGroup: integ
         local l_SELECTED_SEP: integer = jr_str("] = ")
         local l_selectedArray_return: integer = jr_newArray(jm_size_0(l_choiceGroup))
         if jexc ~= 0 then do return 0 end end
-        local l_total: integer = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+        local l_total: integer = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str("Multiple Total Choices: "))
         if jexc ~= 0 then do return 0 end end
@@ -85,12 +85,12 @@ function GameFeatureUtil__m_setDefault_1__pO(this: integer, p_choiceGroup: integ
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N75207: boolean = true
+            local jfirst_N75269: boolean = true
             while true do
-                if not jfirst_N75207 then
+                if not jfirst_N75269 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75207 = false
+                jfirst_N75269 = false
                 if not jt(jb(l_index < jr_alen(l_selectedArray_return))) then break end
                 do
             local l_isSelected: integer = jr_aget(l_selectedArray_return, l_index)
@@ -123,13 +123,13 @@ function GameFeatureUtil__m_setDefault_1__pO(this: integer, p_choiceGroup: integ
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N75207::
+            ::jcl_N75269::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameFeatureUtil__m_updateMultiple_1__pO(this: integer, p_choiceGroup: integer): integer
+function GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this: integer, p_choiceGroup: integer): integer
     local l_choiceGroup: integer = p_choiceGroup
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -138,7 +138,7 @@ function GameFeatureUtil__m_updateMultiple_1__pO(this: integer, p_choiceGroup: i
         local l_SELECTED_SEP: integer = jr_str("] = ")
         local l_selectedArray_return: integer = jr_newArray(jm_size_0(l_choiceGroup))
         if jexc ~= 0 then do return 0 end end
-        local l_total: integer = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+        local l_total: integer = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str("Multiple Total Choices: "))
         if jexc ~= 0 then do return 0 end end
@@ -150,12 +150,12 @@ function GameFeatureUtil__m_updateMultiple_1__pO(this: integer, p_choiceGroup: i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N76309: boolean = true
+            local jfirst_N76371: boolean = true
             while true do
-                if not jfirst_N76309 then
+                if not jfirst_N76371 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N76309 = false
+                jfirst_N76371 = false
                 if not jt(jb(l_index < jr_alen(l_selectedArray_return))) then break end
                 do
             local l_isSelected: integer = jr_aget(l_selectedArray_return, l_index)
@@ -184,13 +184,13 @@ function GameFeatureUtil__m_updateMultiple_1__pO(this: integer, p_choiceGroup: i
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N76309::
+            ::jcl_N76371::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: integer, p_choiceGroup: integer): integer
+function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this: integer, p_choiceGroup: integer): integer
     local l_choiceGroup: integer = p_choiceGroup
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -199,7 +199,7 @@ function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: integer, p
         local l_SELECTED_SEP: integer = jr_str("] = ")
         local l_selectedArray_return: integer = jr_newArray(jm_size_0(l_choiceGroup))
         if jexc ~= 0 then do return 0 end end
-        local l_total: integer = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return)
+        local l_total: integer = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return)
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str("Exclusive Total Choices: 1=="))
         if jexc ~= 0 then do return 0 end end
@@ -209,12 +209,12 @@ function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: integer, p
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N77365: boolean = true
+            local jfirst_N77427: boolean = true
             while true do
-                if not jfirst_N77365 then
+                if not jfirst_N77427 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77365 = false
+                jfirst_N77427 = false
                 if not jt(jb(l_index < jr_alen(l_selectedArray_return))) then break end
                 do
             local l_isSelected: integer = jr_aget(l_selectedArray_return, l_index)
@@ -238,7 +238,7 @@ function GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: integer, p
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N77365::
+            ::jcl_N77427::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -257,7 +257,7 @@ function GameFeatureUtil__m_isExclusive_1__pS(this: integer, p_itemLabel: intege
                 do return 1 end
             end
             end
-            ::jcl_N77958::
+            ::jcl_N78020::
         end
         if jexc ~= 0 then do return 0 end end
         do return 0 end
@@ -278,12 +278,12 @@ function GameFeatureUtil__m_updateExclusive_1__pS(this: integer, p_selectedChoic
         local l_size: integer = jr_alen(l_objectArray)
         do
             local l_index: integer = 0
-            local jfirst_N78590: boolean = true
+            local jfirst_N78652: boolean = true
             while true do
-                if not jfirst_N78590 then
+                if not jfirst_N78652 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78590 = false
+                jfirst_N78652 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_anyType = jr_aget(l_objectArray, l_index)
@@ -293,13 +293,13 @@ function GameFeatureUtil__m_updateExclusive_1__pS(this: integer, p_selectedChoic
             jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList(this, l_gameFeature, l_basicArrayList)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78590::
+            ::jcl_N78652::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameFeatureUtil__m_updateExclusiveList_2__pOO(this: integer, p_gameFeature: integer, p_list: integer): integer
+function GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this: integer, p_gameFeature: integer, p_list: integer): integer
     local l_gameFeature: integer = p_gameFeature
     local l_list: integer = p_list
         if jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature)) then
@@ -311,12 +311,12 @@ function GameFeatureUtil__m_updateExclusiveList_2__pOO(this: integer, p_gameFeat
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N79033: boolean = true
+                local jfirst_N79095: boolean = true
                 while true do
-                    if not jfirst_N79033 then
+                    if not jfirst_N79095 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N79033 = false
+                    jfirst_N79095 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 if jt(jb(l_addIndex ~= l_index)) then
@@ -327,7 +327,7 @@ function GameFeatureUtil__m_updateExclusiveList_2__pOO(this: integer, p_gameFeat
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N79033::
+                ::jcl_N79095::
                 end
             end
             if jexc ~= 0 then do return 0 end end

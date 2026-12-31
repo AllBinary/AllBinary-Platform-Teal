@@ -60,18 +60,18 @@ function MapSelectionGameInputProcessor__m_process_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MapSelectionGameInputProcessor__m_onInput_1__pO(this: integer, p_list: integer): integer
+function MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_size: integer = jm_size_0(l_list)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N85961: boolean = true
+            local jfirst_N86045: boolean = true
             while true do
-                if not jfirst_N85961 then
+                if not jfirst_N86045 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N85961 = false
+                jfirst_N86045 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_anyType: integer = jm_get_1__hI(l_list, l_index)
@@ -80,7 +80,7 @@ function MapSelectionGameInputProcessor__m_onInput_1__pO(this: integer, p_list: 
             if jexc ~= 0 then do break end end
             if jt(jb(jt(jb(jt(jb(jt(jb(l_key == Canvas__sget_LEFT())) or jt(jb(l_key == Canvas__sget_RIGHT())))) or jt(jb(l_key == Canvas__sget_UP())))) or jt(jb(l_key == Canvas__sget_DOWN())))) then
                 if jt(jm_isTimeTNT_0(MapSelectionGameInputProcessor__uget_inputTimeHelper(this))) then
-                    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
                     if jexc ~= 0 then do break end end
                     jm_processInputKey_1__hI(jm_getPreGameSelectionForm_0(MapSelectionGameInputProcessor__uget_preGameSelectorPaintable(this)), l_key)
                     if jexc ~= 0 then do break end end
@@ -105,13 +105,13 @@ function MapSelectionGameInputProcessor__m_onInput_1__pO(this: integer, p_list: 
             jm_clear_0(l_list)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N85961::
+            ::jcl_N86045::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MapSelectionGameInputProcessor__m_processInput_1__pO(this: integer, p_layerManager: integer): integer
+function MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
     return 0
 end
@@ -156,25 +156,25 @@ function MapSelectionRunnable__new_2(p_jouter: integer, p_inputProcessor: intege
     return this
 end
 function MapSelectionRunnable__m_run_0(this: integer): integer
-            while true do
+            do
                 jm_setRunning_1__hZ(this, 1)
-                if jexc ~= 0 then do break end end
-                jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84986 end
+                jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+                if jexc ~= 0 then goto jtr_N84986 end
                 local l_track: integer = ji(jm_getSelectedIndex_0(jm_getPreGameSelectionForm_0(jgetf_preGameSelectorPaintable(MapSelectionRunnable__uget_inputProcessor(this)))) + 1)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84986 end
                 local l_wave: integer = jm_getFirstWaveWithTrack_1__hI(jgetf_raceTrackGeographicMapInterfaceFactoryInterface(MapSelectionRunnable__uget_inputProcessor(this)), l_track)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84986 end
                 jm_setCurrentLevel_1__hI(jm_getGameInfo_0(jm_getLayerManager_0(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)))), l_wave)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84986 end
                 jm_buildGameInit_1__hZ(jgetf_gameCanvas(MapSelectionRunnable__uget_inputProcessor(this)), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84986 end
                 jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(MapSelectionRunnable__uget_inputProcessor(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84986 end
                 jm_setRunning_1__hZ(this, 0)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N84986 end
             end
+            ::jtr_N84986::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

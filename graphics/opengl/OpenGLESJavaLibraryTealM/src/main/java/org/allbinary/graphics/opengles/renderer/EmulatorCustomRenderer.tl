@@ -44,7 +44,7 @@ function EmulatorCustomRenderer__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this: integer, p_gl: integer, p_eglConfig: integer): integer
+function EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this: integer, p_gl: integer, p_eglConfig: integer): integer
     local l_gl: integer = p_gl
     local l_eglConfig: integer = p_eglConfig
         jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)))
@@ -52,7 +52,7 @@ function EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this: integer, p_gl: 
         local l_initEmulatorFactory: integer = InitEmulatorFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
         if jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) then
-            while true do
+            do
                 local l_WAIT_FOR_EMULATOR: integer = jr_str("Waiting on Emulator Initialization")
                 while jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) do
                     do
@@ -63,9 +63,9 @@ function EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this: integer, p_gl: 
                     end
                     ::jcl_N71364::
                 end
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N71318 end
             end
+            ::jtr_N71318::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

@@ -42,7 +42,7 @@ function WizardWebStoreAdminUserFactory__m_getInstance_0(this: integer): integer
         do return WizardWebStoreAdminUser__new_0() end
     return 0
 end
-function WizardWebStoreAdminUserFactory__m_getInstance_1__pO(this: integer, p_hashMap: integer): integer
+function WizardWebStoreAdminUserFactory__m_getInstance_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         do return WizardWebStoreAdminUser__new_1(l_hashMap) end
     return 0

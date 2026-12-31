@@ -50,19 +50,19 @@ function AbstractArrayListPool__m_clear_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbstractArrayListPool__m_remove_1__pO(this: integer, p_key: integer): integer
+function AbstractArrayListPool__m_remove_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbstractArrayListPool__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbstractArrayListPool__m_add_1__pO(this: integer, p_cacheableInterface: integer): integer
+function AbstractArrayListPool__m_add_1__pO__xCacheableInterface(this: integer, p_cacheableInterface: integer): integer
     local l_cacheableInterface: integer = p_cacheableInterface
         jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbstractArrayListPool__m_addArray_1__pA(this: integer, p_cacheableInterfaces: integer): integer
+function AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA(this: integer, p_cacheableInterfaces: integer): integer
     local l_cacheableInterfaces: integer = p_cacheableInterfaces
         do
             local l_index: integer = 0

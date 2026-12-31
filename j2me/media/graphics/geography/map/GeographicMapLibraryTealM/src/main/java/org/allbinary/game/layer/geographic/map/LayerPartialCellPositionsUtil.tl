@@ -48,7 +48,7 @@ function LayerPartialCellPositionsUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LayerPartialCellPositionsUtil__m_getAll_3__pOOO(this: integer, p_geographicMapInterface: integer, p_layerInterface: integer, p_reusableList: integer): integer
+function LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList(this: integer, p_geographicMapInterface: integer, p_layerInterface: integer, p_reusableList: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_layerInterface: integer = p_layerInterface
     local l_reusableList: integer = p_reusableList
@@ -81,7 +81,7 @@ function LayerPartialCellPositionsUtil__m_getAll_3__pOOO(this: integer, p_geogra
         do return l_reusableList end
     return 0
 end
-function LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO(this: integer, p_geographicMapInterface: integer, p_layerInterface: integer, p_dx: integer, p_dy: integer, p_reusableList: integer): integer
+function LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(this: integer, p_geographicMapInterface: integer, p_layerInterface: integer, p_dx: integer, p_dy: integer, p_reusableList: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_layerInterface: integer = p_layerInterface
     local l_dx: integer = p_dx

@@ -37,7 +37,7 @@ function GeographicMapCellPositionBaseFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeographicMapCellPositionBaseFactory__m_getInstance_1__pO(this: integer, p_geographicMapInterface: integer): integer
+function GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap(this: integer, p_geographicMapInterface: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
         do return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface) end
     return 0

@@ -47,15 +47,15 @@ function AbResponseHandler__s_sendJspTagRedirect_2__pOO(p_pageContext: integer, 
     local l_e: integer = p_e
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str("Jsp Tag Exception"), jr_str("AbResponseHandler"), jr_str("sendJspRedirect()"), l_e)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68238 end
             end
             AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68238 end
         end
+        ::jtr_N68238::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e2: integer = jexc
             jexc = 0
@@ -75,15 +75,15 @@ function AbResponseHandler__s_sendServletRedirect_2__pOO(p_pageContext: integer,
     local l_e: integer = p_e
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str("Jsp Tag Exception"), jr_str("AbResponseHandler"), jr_str("sendJspRedirect()"), l_e)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68702 end
             end
             AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_ERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68702 end
         end
+        ::jtr_N68702::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e2: integer = jexc
             jexc = 0
@@ -103,15 +103,15 @@ function AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO(p_pageContext: 
     local l_e: integer = p_e
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str("Licensing Exception"), jr_str("AbResponseHandler"), jr_str("sendJspTagLicensingRedirect()"), l_e)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69166 end
             end
             AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69166 end
         end
+        ::jtr_N69166::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e2: integer = jexc
             jexc = 0
@@ -131,15 +131,15 @@ function AbResponseHandler__s_sendServletLicensingRedirect_2__pOO(p_pageContext:
     local l_e: integer = p_e
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil, jr_str("Licensing Exception"), jr_str("AbResponseHandler"), jr_str("sendServletLicensingRedirect()"), l_e)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69630 end
             end
             AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext, jgetf_LICENSEERRORPAGE(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69630 end
         end
+        ::jtr_N69630::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e2: integer = jexc
             jexc = 0
@@ -167,11 +167,11 @@ function AbResponseHandler__s_sendRedirect_2__pOS(p_pageContext: integer, p_page
             jm_sendRedirect_1__hS(l_response, l_page)
             if jexc ~= 0 then do return 0 end end
         else
-            while true do
+            do
                 jm_forward_2__hOO__xHttpServletRequest_HttpServletResponse(l_requestDispatcher, l_request, l_response)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N70253 end
             end
+            ::jtr_N70253::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

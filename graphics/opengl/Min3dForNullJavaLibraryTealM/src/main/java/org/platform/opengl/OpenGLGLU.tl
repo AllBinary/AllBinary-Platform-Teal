@@ -39,7 +39,7 @@ function OpenGLGLU__s_getInstance_0(): integer
         do return OpenGLGLU__sget_instance() end
     return 0
 end
-function OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this: integer, p_gl: integer, p_eyeX: integer, p_eyeY: integer, p_eyeZ: integer, p_centerX: integer, p_centerY: integer, p_centerZ: integer, p_upX: integer, p_upY: integer, p_upZ: integer): integer
+function OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float(this: integer, p_gl: integer, p_eyeX: integer, p_eyeY: integer, p_eyeZ: integer, p_centerX: integer, p_centerY: integer, p_centerZ: integer, p_upX: integer, p_upY: integer, p_upZ: integer): integer
     local l_gl: integer = p_gl
     local l_eyeX: integer = p_eyeX
     local l_eyeY: integer = p_eyeY
@@ -54,7 +54,7 @@ function OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this: integer, p_gl: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this: integer, p_gl: integer, p_objX: integer, p_objY: integer, p_objZ: integer, p_model: integer, p_modelOffset: integer, p_project: integer, p_projectOffset: integer, p_view: integer, p_viewOffset: integer, p_win: integer, p_winOffset: integer): integer
+function OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(this: integer, p_gl: integer, p_objX: integer, p_objY: integer, p_objZ: integer, p_model: integer, p_modelOffset: integer, p_project: integer, p_projectOffset: integer, p_view: integer, p_viewOffset: integer, p_win: integer, p_winOffset: integer): integer
     local l_gl: integer = p_gl
     local l_objX: integer = p_objX
     local l_objY: integer = p_objY
@@ -71,7 +71,7 @@ function OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this: integer, p_gl: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this: integer, p_gl: integer, p_winX: integer, p_winY: integer, p_winZ: integer, p_model: integer, p_modelOffset: integer, p_project: integer, p_projectOffset: integer, p_view: integer, p_viewOffset: integer, p_obj: integer, p_objOffset: integer): integer
+function OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int(this: integer, p_gl: integer, p_winX: integer, p_winY: integer, p_winZ: integer, p_model: integer, p_modelOffset: integer, p_project: integer, p_projectOffset: integer, p_view: integer, p_viewOffset: integer, p_obj: integer, p_objOffset: integer): integer
     local l_gl: integer = p_gl
     local l_winX: integer = p_winX
     local l_winY: integer = p_winY
@@ -88,7 +88,7 @@ function OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this: integer, p_gl: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLGLU__m_glFrustumf_7__pODDDDDD(this: integer, p_gl: integer, p_lt: integer, p_rt: integer, p_btm: integer, p_top: integer, p_zNear: integer, p_zFar: integer): integer
+function OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float(this: integer, p_gl: integer, p_lt: integer, p_rt: integer, p_btm: integer, p_top: integer, p_zNear: integer, p_zFar: integer): integer
     local l_gl: integer = p_gl
     local l_lt: integer = p_lt
     local l_rt: integer = p_rt

@@ -55,16 +55,16 @@ function ValidationTransformTag__m_setLogic_1__pZ(this: integer, p_logic: intege
     return 0
 end
 function ValidationTransformTag__m_isValid_0(this: integer): integer
-        while true do
-            local l_helperClass: integer = jr_classNameOf(jm_getHelper_0(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_helperClass: integer = Object__m_getClass_0(jm_getHelper_0(this))
+            if jexc ~= 0 then goto jtr_N70144 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jgetf_IS_VALID(ValidationTransformTag__uget_commonStrings(this)), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70144 end
             local l_result: integer = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N70144 end
+            do local jreturn: integer = jm_booleanValue_0(l_result) if jexc ~= 0 then goto jtr_N70144 end do return jreturn end end
         end
+        ::jtr_N70144::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -79,16 +79,16 @@ function ValidationTransformTag__m_isValid_0(this: integer): integer
     return 0
 end
 function ValidationTransformTag__m_validationInfo_0(this: integer): integer
-        while true do
-            local l_addressHelperClass: integer = jr_classNameOf(jm_getHelper_0(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_addressHelperClass: integer = Object__m_getClass_0(jm_getHelper_0(this))
+            if jexc ~= 0 then goto jtr_N70575 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("validationInfo"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70575 end
             local l_result: integer = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70575 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70575 end do return jreturn end end
         end
+        ::jtr_N70575::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -103,78 +103,78 @@ function ValidationTransformTag__m_validationInfo_0(this: integer): integer
     return 0
 end
 function ValidationTransformTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                 local l_stringBuffer: integer = StringMaker__new_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
                 local l_request: integer = jm_getRequest_0(ValidationTransformTag__uget_pageContext(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
                 jm_append_1__hS(l_stringBuffer, jr_str("ValidationViewTag Start For: "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
                 jm_append_1__hS(l_stringBuffer, jm_getName_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
                 jm_append_1__hS(l_stringBuffer, jr_str("\nView FIle: "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
                 jm_append_1__hU(l_stringBuffer, jm_getObjectFile_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
                 jm_append_1__hS(l_stringBuffer, jr_str("\nRequest URI: "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
                 jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
                 jm_putF_3__hSOS(ValidationTransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ValidationTransformTag__uget_tagStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
             end
             jm_setHelper_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70975 end
             if jt(jm_isValid_0(this)) then
                 TransformTag__m_doStartTag_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                     local l_stringBuffer: integer = StringMaker__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_append_1__hS(l_stringBuffer, jr_str("View File: "))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_append_1__hU(l_stringBuffer, jm_getObjectFile_0(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_append_1__hS(l_stringBuffer, jr_str("\nLogic includes body if true="))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_appendboolean_1__hZ(l_stringBuffer, ValidationTransformTag__uget_logic(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_putF_3__hSOS(ValidationTransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ValidationTransformTag__uget_tagStrings(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                 end
                 if jt(ValidationTransformTag__uget_logic(this)) then
-                    do return ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this) end
+                    do local jreturn: integer = ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N70975 end do return jreturn end end
                 else
-                    do return ValidationTransformTag__uget_SKIP_BODY(this) end
+                    do local jreturn: integer = ValidationTransformTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N70975 end do return jreturn end end
                 end
             else
-                jm_print_1(jm_getOut_0(ValidationTransformTag__uget_pageContext(this)), jr_strOf(jm_validationInfo_0(this)))
-                if jexc ~= 0 then do break end end
+                jm_print_1__hO(jm_getOut_0(ValidationTransformTag__uget_pageContext(this)), jm_validationInfo_0(this))
+                if jexc ~= 0 then goto jtr_N70975 end
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                     local l_stringBuffer: integer = StringMaker__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_append_1__hS(l_stringBuffer, jr_str("View File: "))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_append_1__hU(l_stringBuffer, jm_getObjectFile_0(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_append_1__hS(l_stringBuffer, jr_str("\nisValid()=false"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_append_1__hS(l_stringBuffer, jr_str("\nLogic skips body if true="))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_appendboolean_1__hZ(l_stringBuffer, ValidationTransformTag__uget_logic(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                     jm_putF_3__hSOS(ValidationTransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ValidationTransformTag__uget_tagStrings(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N70975 end
                 end
                 if jt(ValidationTransformTag__uget_logic(this)) then
-                    do return ValidationTransformTag__uget_SKIP_BODY(this) end
+                    do local jreturn: integer = ValidationTransformTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N70975 end do return jreturn end end
                 else
-                    do return ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this) end
+                    do local jreturn: integer = ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N70975 end do return jreturn end end
                 end
             end
-            break
         end
+        ::jtr_N70975::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

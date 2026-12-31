@@ -63,7 +63,7 @@ function DisplayPointScalar__m_processY_1__pI(this: integer, p_value: integer): 
         do return l_value end
     return 0
 end
-function DisplayPointScalar__m_process_1__pO(this: integer, p_point: integer): integer
+function DisplayPointScalar__m_process_1__pO__xGPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         do return l_point end
     return 0

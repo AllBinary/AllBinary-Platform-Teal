@@ -44,31 +44,31 @@ function BasketView__new_1(p_transformInfoInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasketView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function BasketView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_inventoryEntity: integer = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_basketInterface: integer = jm_getBasket_0(jm_getOrder_0(jm_getWeblisketSession_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_basketNode: integer = jm_createElement_1__hS(l_document, BasketData__sget_BASKET())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_itemsAndNumberInBasket: integer = jm_getItems_0(l_basketInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_numberOfResults: integer = 1
             local l_items: integer = jm_keySet_0(l_itemsAndNumberInBasket)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_productArray: integer = jm_toArray_0(l_items)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_size: integer = jr_alen(l_productArray)
             do
                 local l_index: integer = 0
-                local jfirst_N75319: boolean = true
+                local jfirst_N76462: boolean = true
                 while true do
-                    if not jfirst_N75319 then
+                    if not jfirst_N76462 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N75319 = false
+                    jfirst_N76462 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_product: integer = jr_newString1(jr_aget(l_productArray, l_index))
@@ -82,7 +82,7 @@ function BasketView__m_toXmlNode_1__pO(this: integer, p_document: integer): inte
                     if jexc ~= 0 then do break end end
                     local l_numberInBasket: integer = jm_toString_0(jm_getNumberOf_1__hS(l_basketInterface, l_product))
                     if jexc ~= 0 then do break end end
-                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket))
+                    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTALINBASKET(), l_numberInBasket))
                     if jexc ~= 0 then do break end end
                     local l_itemPrice: integer = jm_getPrice_0(l_itemInterface)
                     if jexc ~= 0 then do break end end
@@ -90,7 +90,7 @@ function BasketView__m_toXmlNode_1__pO(this: integer, p_document: integer): inte
                     if jexc ~= 0 then do break end end
                     jm_multiply_1__hI(l_itemTotal, jm_intValue_0(jm_getNumberOf_1__hS(l_basketInterface, l_product)))
                     if jexc ~= 0 then do break end end
-                    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)))
+                    jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, BasketData__sget_ITEMTOTAL(), jm_toString_0(l_itemTotal)))
                     if jexc ~= 0 then do break end end
                     jm_appendChild_1__hO__xNode(l_basketNode, l_node)
                     if jexc ~= 0 then do break end end
@@ -100,37 +100,37 @@ function BasketView__m_toXmlNode_1__pO(this: integer, p_document: integer): inte
                 end
                 l_numberOfResults = ji(l_numberOfResults + 1)
                     end
-                ::jcl_N75319::
+                ::jcl_N76462::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_totalNumberNode: integer = jm_createElement_1__hS(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_totalNumberTextNode: integer = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getNumberOfItems_0(l_basketInterface)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             jm_appendChild_1__hO__xNode(l_totalNumberNode, l_totalNumberTextNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_totalWeightNode: integer = jm_createElement_1__hS(l_document, BasketData__sget_TOTALWEIGHT())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_totalWeightTextNode: integer = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getTotalWeight_0(l_basketInterface)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             jm_appendChild_1__hO__xNode(l_totalWeightNode, l_totalWeightTextNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_subTotalNode: integer = jm_createElement_1__hS(l_document, BasketData__sget_SUBTOTAL())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             local l_subTotalTextNode: integer = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getSubTotal_0(l_basketInterface)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             jm_appendChild_1__hO__xNode(l_subTotalNode, l_subTotalTextNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             jm_appendChild_1__hO__xNode(l_basketNode, l_totalNumberNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             jm_appendChild_1__hO__xNode(l_basketNode, l_totalWeightNode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76073 end
             jm_appendChild_1__hO__xNode(l_basketNode, l_subTotalNode)
-            if jexc ~= 0 then do break end end
-            do return l_basketNode end
-            break
+            if jexc ~= 0 then goto jtr_N76073 end
+            do local jreturn: integer = l_basketNode if jexc ~= 0 then goto jtr_N76073 end do return jreturn end end
         end
+        ::jtr_N76073::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -150,12 +150,12 @@ function BasketView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function BasketView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N78166 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N78166 end do return jreturn end end
         end
+        ::jtr_N78166::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -59,7 +59,7 @@ function VirtualKeyboardEventHandler__s_getInstance_0(): integer
         do return VirtualKeyboardEventHandler__sget_gameKeyEventHandler() end
     return 0
 end
-function VirtualKeyboardEventHandler__m_process_2__pOO(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
+function VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
     local l_eventObject: integer = p_eventObject
     local l_eventListenerInterface: integer = p_eventListenerInterface
         local l_virtualKeyboardEventListenerInterface: integer = l_eventListenerInterface
@@ -68,13 +68,13 @@ function VirtualKeyboardEventHandler__m_process_2__pOO(this: integer, p_eventObj
     return 0
 end
 function VirtualKeyboardEventHandler__m_open_0(this: integer): integer
-        while true do
+        do
             Thread__s_sleep_1__hI(120)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69201 end
             jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_SHOW_EVENT(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69201 end
         end
+        ::jtr_N69201::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -85,13 +85,13 @@ function VirtualKeyboardEventHandler__m_open_0(this: integer): integer
     return 0
 end
 function VirtualKeyboardEventHandler__m_close_0(this: integer): integer
-        while true do
+        do
             Thread__s_sleep_1__hI(120)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69384 end
             jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_HIDE_EVENT(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69384 end
         end
+        ::jtr_N69384::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

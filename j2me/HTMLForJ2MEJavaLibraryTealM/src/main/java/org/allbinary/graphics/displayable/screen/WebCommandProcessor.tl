@@ -60,15 +60,15 @@ function WebCommandProcessor__s_getInstance_0(): integer
         do return WebCommandProcessor__sget_instance() end
     return 0
 end
-function WebCommandProcessor__m_process_3__pOOO(this: integer, p_midletCommandListener: integer, p_command: integer, p_canvas: integer): integer
+function WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this: integer, p_midletCommandListener: integer, p_command: integer, p_canvas: integer): integer
     local l_midletCommandListener: integer = p_midletCommandListener
     local l_command: integer = p_command
     local l_canvas: integer = p_canvas
-        while true do
+        do
             PlayN__s_openURL_1__hO__xString(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N76507 end
         end
+        ::jtr_N76507::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

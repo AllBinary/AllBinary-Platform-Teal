@@ -42,7 +42,7 @@ function NoCacheWaypoint__new_2(p_ownerLayer: integer, p_sound: integer): intege
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -51,17 +51,17 @@ end
 function NoCacheWaypoint__m_releaseCachedPaths_0(this: integer): integer
     return 0
 end
-function NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         do return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()) end
     return 0
 end
-function NoCacheWaypoint__m_getPathsListRunnable_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         do return jm_createPaths_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition) end
     return 0
 end
-function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this: integer, p_startGeographicMapCellPosition: integer): integer
+function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: integer, p_startGeographicMapCellPosition: integer): integer
     local l_startGeographicMapCellPosition: integer = p_startGeographicMapCellPosition
         local l_endList: integer = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this))
         if jexc ~= 0 then do return 0 end end
@@ -70,12 +70,12 @@ function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this: integer,
         if jt(jb(l_startGeographicMapCellPosition == l_endGeographicMapCellPosition)) then
             do
                 local l_index: integer = ji(jm_size_0(l_endList) - 1)
-                local jfirst_N79718: boolean = true
+                local jfirst_N79761: boolean = true
                 while true do
-                    if not jfirst_N79718 then
+                    if not jfirst_N79761 then
                         l_index = ji(l_index - 1)
                     end
-                    jfirst_N79718 = false
+                    jfirst_N79761 = false
                     if not jt(jb(l_index >= 0)) then break end
                     do
                 l_endGeographicMapCellPosition = jm_get_1__hI(l_endList, l_index)
@@ -84,7 +84,7 @@ function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this: integer,
                     do break end
                 end
                     end
-                ::jcl_N79718::
+                ::jcl_N79761::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -92,7 +92,7 @@ function NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this: integer,
         do return l_endGeographicMapCellPosition end
     return 0
 end
-function NoCacheWaypoint__m_createPaths_1__pO(this: integer, p_startGeographicMapCellPosition: integer): integer
+function NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition(this: integer, p_startGeographicMapCellPosition: integer): integer
     local l_startGeographicMapCellPosition: integer = p_startGeographicMapCellPosition
         local l_endGeographicMapCellPosition: integer = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition)
         if jexc ~= 0 then do return 0 end end
@@ -123,7 +123,7 @@ function NoCacheWaypoint__m_createPaths_1__pO(this: integer, p_startGeographicMa
         if jexc ~= 0 then do return 0 end end
         jr_aset(jr_aget(l_customMapArray, jm_getRow_0(l_endGeographicMapCellPosition)), jm_getColumn_0(l_endGeographicMapCellPosition), jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory))
         if jexc ~= 0 then do return 0 end end
-        local l_pathFindingInfo: integer = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
+        local l_pathFindingInfo: integer = jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
         if jexc ~= 0 then do return 0 end end
         local l_list: integer = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2)
         if jexc ~= 0 then do return 0 end end
@@ -134,13 +134,13 @@ function NoCacheWaypoint__m_createPaths_1__pO(this: integer, p_startGeographicMa
         do return l_list end
     return 0
 end
-function NoCacheWaypoint__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NoCacheWaypoint__m_onBuildingEvent_1__pO(this: integer, p_event: integer): integer
+function NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(this: integer, p_event: integer): integer
     local l_event: integer = p_event
     return 0
 end
@@ -149,7 +149,7 @@ function NoCacheWaypoint__m_reset_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NoCacheWaypoint__m_visit_1__pO(this: integer, p_unitLayer: integer): integer
+function NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface(this: integer, p_unitLayer: integer): integer
     local l_unitLayer: integer = p_unitLayer
         if jt(jb(jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) ~= jr_aget(jm_getGroupInterface_0(NoCacheWaypoint__uget_ownerLayer(this)), 0))) then
             do return 0 end
@@ -174,7 +174,7 @@ function NoCacheWaypoint__m_visit_1__pO(this: integer, p_unitLayer: integer): in
                     do break end
                 end
                 end
-                ::jcl_N81531::
+                ::jcl_N81574::
             end
             if jexc ~= 0 then do return 0 end end
         end

@@ -28,7 +28,7 @@ function OpenGLProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLProcessor__m_process_1__pO(this: integer, p_gl: integer): integer
+function OpenGLProcessor__m_process_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end

@@ -45,19 +45,19 @@ function LayerPlacer__new_2(p_layerInterfaceVisitor: integer, p_dimension: integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function LayerPlacer__m_processList_1__pO(this: integer, p_list: integer): integer
+function LayerPlacer__m_processList_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_size: integer = jm_size_0(l_list)
         if jexc ~= 0 then do return 0 end end
         local l_layerPlacementInterface: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N70008: boolean = true
+            local jfirst_N70072: boolean = true
             while true do
-                if not jfirst_N70008 then
+                if not jfirst_N70072 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70008 = false
+                jfirst_N70072 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_layerPlacementInterface = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -65,13 +65,13 @@ function LayerPlacer__m_processList_1__pO(this: integer, p_list: integer): integ
             jm_process_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70008::
+            ::jcl_N70072::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerPlacer__m_process_1__pO(this: integer, p_layerPlacementInterface: integer): integer
+function LayerPlacer__m_process_1__pO__xLayerPlacementInterface(this: integer, p_layerPlacementInterface: integer): integer
     local l_layerPlacementInterface: integer = p_layerPlacementInterface
         local l_relativePoint: integer = jm_getPoint_1__hO__xLayerPlacementInterface(this, l_layerPlacementInterface)
         if jexc ~= 0 then do return 0 end end
@@ -104,12 +104,12 @@ function LayerPlacer__m_process_1__pO(this: integer, p_layerPlacementInterface: 
             jm_visit_1__hO__xAllBinaryLayer(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface)
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N70626::
+            ::jcl_N70690::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerPlacer__m_getPoint_1__pO(this: integer, p_layerPlacementInterface: integer): integer
+function LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface(this: integer, p_layerPlacementInterface: integer): integer
     local l_layerPlacementInterface: integer = p_layerPlacementInterface
         local l_pointFactory: integer = PointFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end

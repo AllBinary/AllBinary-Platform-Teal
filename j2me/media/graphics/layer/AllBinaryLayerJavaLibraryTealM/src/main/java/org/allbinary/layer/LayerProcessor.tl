@@ -43,7 +43,7 @@ function LayerProcessor__new_1(p_layerManager: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LayerProcessor__m_processAt_3__pOOI(this: integer, p_allBinaryLayerManager: integer, p_layerInterface: integer, p_index: integer): integer
+function LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this: integer, p_allBinaryLayerManager: integer, p_layerInterface: integer, p_index: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     local l_layerInterface: integer = p_layerInterface
     local l_index: integer = p_index
@@ -51,7 +51,7 @@ function LayerProcessor__m_processAt_3__pOOI(this: integer, p_allBinaryLayerMana
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerProcessor__m_isProcessorLayer_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
@@ -61,7 +61,7 @@ function LayerProcessor__m_getLayerManager_0(this: integer): integer
         do return LayerProcessor__uget_layerManager(this) end
     return 0
 end
-function LayerProcessor__m_process_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         local l_layerManager: integer = jm_getLayerManager_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -69,18 +69,18 @@ function LayerProcessor__m_process_1__pO(this: integer, p_allBinaryLayerManager:
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69925: boolean = true
+            local jfirst_N69956: boolean = true
             while true do
-                if not jfirst_N69925 then
+                if not jfirst_N69956 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69925 = false
+                jfirst_N69956 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69925::
+            ::jcl_N69956::
             end
         end
         if jexc ~= 0 then do return 0 end end

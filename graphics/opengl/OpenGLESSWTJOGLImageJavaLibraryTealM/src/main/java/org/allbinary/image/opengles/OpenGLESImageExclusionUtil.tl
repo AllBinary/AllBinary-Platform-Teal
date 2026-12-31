@@ -59,7 +59,7 @@ function OpenGLESImageExclusionUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this: integer, p_image: integer): integer
+function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         local l_imageName: integer = jm_getName_0(l_image)
         if jexc ~= 0 then do return 0 end end
@@ -73,12 +73,12 @@ function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this: integer, p_im
             local l_name: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N70735: boolean = true
+                local jfirst_N70808: boolean = true
                 while true do
-                    if not jfirst_N70735 then
+                    if not jfirst_N70808 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70735 = false
+                    jfirst_N70808 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_name = jm_get_1__hI(OpenGLESImageExclusionUtil__uget_list(this), l_index)
@@ -87,7 +87,7 @@ function OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this: integer, p_im
                     l_isNormalScaling = 1
                 end
                     end
-                ::jcl_N70735::
+                ::jcl_N70808::
                 end
             end
             if jexc ~= 0 then do return 0 end end

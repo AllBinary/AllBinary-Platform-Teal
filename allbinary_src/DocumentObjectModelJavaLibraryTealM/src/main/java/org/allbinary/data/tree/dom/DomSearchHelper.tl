@@ -46,12 +46,12 @@ function DomSearchHelper__s_getNodeNoThrow_2__pSO(p_nodeName: integer, p_nodeLis
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N67134: boolean = true
+            local jfirst_N68262: boolean = true
             while true do
-                if not jfirst_N67134 then
+                if not jfirst_N68262 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67134 = false
+                jfirst_N68262 = false
                 if not jt(jb(l_index < l_numberOfNodes)) then break end
                 do
             local l_node: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -60,7 +60,7 @@ function DomSearchHelper__s_getNodeNoThrow_2__pSO(p_nodeName: integer, p_nodeLis
                 do return l_node end
             end
                 end
-            ::jcl_N67134::
+            ::jcl_N68262::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -114,12 +114,12 @@ function DomSearchHelper__s_getAllNodesNoThrow_2__pSO(p_nodeName: integer, p_nod
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N68120: boolean = true
+            local jfirst_N69248: boolean = true
             while true do
-                if not jfirst_N68120 then
+                if not jfirst_N69248 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68120 = false
+                jfirst_N69248 = false
                 if not jt(jb(l_index < l_numberOfNodes)) then break end
                 do
             local l_node: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -129,7 +129,7 @@ function DomSearchHelper__s_getAllNodesNoThrow_2__pSO(p_nodeName: integer, p_nod
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N68120::
+            ::jcl_N69248::
             end
         end
         if jexc ~= 0 then do return 0 end end

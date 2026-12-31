@@ -47,18 +47,18 @@ function RootContextView__new_1(p_transformInfoInterface: integer): integer
     return this
 end
 function RootContextView__m_view_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(jm_getTransformInfoInterface_0(this))), this, jr_str("view()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70991 end
             end
             local l_viewName: integer = jm_getName_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70991 end
             local l_componentInterface: integer = jm_getInstance_3__hUSU(TransformFactory__s_getInstance_0(), RootContextView__uget_abeClientInformation(this), l_viewName, jm_getTransformInfoInterface_0(this))
-            if jexc ~= 0 then do break end end
-            do return jm_view_0(l_componentInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N70991 end
+            do local jreturn: integer = jm_view_0(l_componentInterface) if jexc ~= 0 then goto jtr_N70991 end do return jreturn end end
         end
+        ::jtr_N70991::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -73,34 +73,34 @@ function RootContextView__m_view_0(this: integer): integer
     return 0
 end
 function RootContextView__m_getName_0(this: integer): integer
-        while true do
+        do
             local l_objectConfig: integer = NoTemplateTransformInfoObjectConfig__new_2(jm_getTransformInfoInterface_0(this), jm_toXmlDoc_0(jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71477 end
             local l_componentsVector: integer = jm_getTransforms_0(l_objectConfig)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71477 end
             if jt(jb(jm_size_0(l_componentsVector) == 0)) then
                 jthrow(Exception__new_1(jr_str("Template View Not Set - No Components")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71477 end
             end
             if jt(jb(jm_size_0(l_componentsVector) > 1)) then
                 jthrow(Exception__new_1(jr_concat(jr_str("To Many Root Template Views: "), jr_strOfLong(jm_size_0(l_componentsVector)))))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71477 end
             end
             local l_transformInfoInterface: integer = jm_get_1__hI(l_componentsVector, 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71477 end
             local l_viewName: integer = jm_getName_0(l_transformInfoInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71477 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_str("Root Template With View Name: "), l_viewName), this, jr_str("getName()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71477 end
             end
             if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_viewName)) then
                 jthrow(Exception__new_1(jr_str("Template View Not Set - No View Name")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71477 end
             end
-            do return l_viewName end
-            break
+            do local jreturn: integer = l_viewName if jexc ~= 0 then goto jtr_N71477 end do return jreturn end end
         end
+        ::jtr_N71477::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

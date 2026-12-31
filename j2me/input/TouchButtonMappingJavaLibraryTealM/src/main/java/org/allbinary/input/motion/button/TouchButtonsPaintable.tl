@@ -56,9 +56,9 @@ function TouchButtonsPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphi
         local l_touchButton: integer = 0
         do
             local l_index: integer = jm_size_0(l_list)
-            local jfirst_N68514: boolean = true
+            local jfirst_N69011: boolean = true
             while true do
-                jfirst_N68514 = false
+                jfirst_N69011 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -66,15 +66,15 @@ function TouchButtonsPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphi
             jm_paint_1__hO__xGraphics(l_touchButton, l_graphics)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68514::
+            ::jcl_N69011::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jm_size_0(l_list)
-            local jfirst_N68673: boolean = true
+            local jfirst_N69170: boolean = true
             while true do
-                jfirst_N68673 = false
+                jfirst_N69170 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -82,7 +82,7 @@ function TouchButtonsPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphi
             jm_paintHint_1__hO__xGraphics(l_touchButton, l_graphics)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68673::
+            ::jcl_N69170::
             end
         end
         if jexc ~= 0 then do return 0 end end

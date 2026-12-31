@@ -54,14 +54,14 @@ function BasicColorSetUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicColorSetUtil__m_setBasicColorP_2__pOO(this: integer, p_graphics: integer, p_basicColor: integer): integer
+function BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor(this: integer, p_graphics: integer, p_basicColor: integer): integer
     local l_graphics: integer = p_graphics
     local l_basicColor: integer = p_basicColor
         jm_setColor_1__hI(l_graphics, jm_intValue_0(l_basicColor))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicColorSetUtil__m_setBasicColorP3_3__pOOI(this: integer, p_graphics: integer, p_basicColor: integer, p_value: integer): integer
+function BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int(this: integer, p_graphics: integer, p_basicColor: integer, p_value: integer): integer
     local l_graphics: integer = p_graphics
     local l_basicColor: integer = p_basicColor
     local l_value: integer = p_value

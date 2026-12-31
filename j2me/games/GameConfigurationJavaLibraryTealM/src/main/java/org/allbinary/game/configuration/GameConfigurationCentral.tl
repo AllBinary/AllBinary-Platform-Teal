@@ -95,36 +95,36 @@ function GameConfigurationCentral__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameConfigurationCentral__m_load_1__pO(this: integer, p_abeClientInformation: integer): integer
+function GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_smallIntegerSingletonFactory: integer = SmallIntegerSingletonFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72351 end
             local l_keyValuePersistance: integer = GameConfigurationPersistanceSingleton__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72351 end
             jm_clear_0(l_keyValuePersistance)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72351 end
             jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72351 end
             local l_list: integer = jm_getIds_0(l_keyValuePersistance)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72351 end
             if jt(jb(jm_size_0(l_list) > 0)) then
                 local l_hashtable: integer = jm_get_1__hI(l_keyValuePersistance, 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72351 end
                 local l_anyType: integer = jm_getName_0(GameConfigurationCentral__uget_SCALE(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72351 end
                 local l_value: integer = jm_get_1__hO__xAny(l_hashtable, l_anyType)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72351 end
                 jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72351 end
             else
                 jm_putF_3__hSOS(GameConfigurationCentral__uget_logUtil(this), jr_str("No Game Configuration To Load"), this, jgetf_LOAD(l_commonStrings))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72351 end
             end
-            break
         end
+        ::jtr_N72351::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -54,7 +54,7 @@ function CategoryComponent__m_getTransformInfoInterface_0(this: integer): intege
         do return 0 end
     return 0
 end
-function CategoryComponent__m_setTransformDocumentInterface_1__pO(this: integer, p_viewDocumentInterface: integer): integer
+function CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this: integer, p_viewDocumentInterface: integer): integer
     local l_viewDocumentInterface: integer = p_viewDocumentInterface
     return 0
 end

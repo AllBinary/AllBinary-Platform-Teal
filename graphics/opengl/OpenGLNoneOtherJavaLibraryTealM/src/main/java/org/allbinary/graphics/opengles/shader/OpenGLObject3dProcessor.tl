@@ -26,12 +26,12 @@ function OpenGLObject3dProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLObject3dProcessor__m_process_2__pOO(this: integer, p_gl: integer, p_object3d: integer): integer
+function OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any(this: integer, p_gl: integer, p_object3d: integer): integer
     local l_gl: integer = p_gl
     local l_object3d: integer = p_object3d
     return 0
 end
-function OpenGLObject3dProcessor__m_process_3__pOOI(this: integer, p_gl: integer, p_object3d: integer, p_index: integer): integer
+function OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int(this: integer, p_gl: integer, p_object3d: integer, p_index: integer): integer
     local l_gl: integer = p_gl
     local l_object3d: integer = p_object3d
     local l_index: integer = p_index

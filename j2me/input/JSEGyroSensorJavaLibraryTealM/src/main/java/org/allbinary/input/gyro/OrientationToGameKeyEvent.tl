@@ -48,7 +48,7 @@ function OrientationToGameKeyEvent__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(this: integer, p_allBinaryGyroSensor: integer): integer
+function OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor(this: integer, p_allBinaryGyroSensor: integer): integer
     local l_allBinaryGyroSensor: integer = p_allBinaryGyroSensor
         OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor)
     return 0
@@ -60,7 +60,7 @@ end
 function OrientationToGameKeyEvent__m_process_0(this: integer): integer
     return 0
 end
-function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII(this: integer, p_orientation: integer, p_yaw: integer, p_pitch: integer, p_roll: integer): integer
+function OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int(this: integer, p_orientation: integer, p_yaw: integer, p_pitch: integer, p_roll: integer): integer
     local l_orientation: integer = p_orientation
     local l_yaw: integer = p_yaw
     local l_pitch: integer = p_pitch

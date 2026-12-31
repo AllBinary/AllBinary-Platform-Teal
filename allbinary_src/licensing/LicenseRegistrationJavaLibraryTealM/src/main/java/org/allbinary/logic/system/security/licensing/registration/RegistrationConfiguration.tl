@@ -49,16 +49,16 @@ function RegistrationConfiguration__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     RegistrationConfiguration__initFields(this)
-        while true do
+        do
             if jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), RegistrationConfiguration__uget_FILE(this))) then
                 jm_read_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70916 end
             else
                 jm_write_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70916 end
             end
-            break
         end
+        ::jtr_N70916::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -97,33 +97,34 @@ function RegistrationConfiguration__m_read_0(this: integer): integer
 end
 function RegistrationConfiguration__m_write_0(this: integer): integer
         local l_dataOutputStream: integer = 0
-        while true do
-            jm_putF_3__hSOS(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Write Configuration: ")), jm_toString_0(this))), this, jr_str("write"))
-            if jexc ~= 0 then do break end end
-            local l_fileInputStreamFactory: integer = FileStreamFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
-            local l_fileOutputStream: integer = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this))
-            if jexc ~= 0 then do break end end
-            l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream)
-            if jexc ~= 0 then do break end end
-            jm_writeUTF_1__hO(l_dataOutputStream, jm_getRegistrationCode_0(this))
-            if jexc ~= 0 then do break end end
-            jm_flush_0(l_dataOutputStream)
-            if jexc ~= 0 then do break end end
-            break
-        end
         do
-            local jsave_N71475: integer = jexc
+            jm_putF_3__hSOS(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Write Configuration: ")), jm_toString_0(this))), this, jr_str("write"))
+            if jexc ~= 0 then goto jtr_N71600 end
+            local l_fileInputStreamFactory: integer = FileStreamFactory__s_getInstance_0()
+            if jexc ~= 0 then goto jtr_N71600 end
+            local l_fileOutputStream: integer = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this))
+            if jexc ~= 0 then goto jtr_N71600 end
+            l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream)
+            if jexc ~= 0 then goto jtr_N71600 end
+            jm_writeUTF_1__hO(l_dataOutputStream, jm_getRegistrationCode_0(this))
+            if jexc ~= 0 then goto jtr_N71600 end
+            jm_flush_0(l_dataOutputStream)
+            if jexc ~= 0 then goto jtr_N71600 end
+        end
+        ::jtr_N71600::
+        ::jfin_N71600::
+        do
+            local jsave_N71600: integer = jexc
             jexc = 0
             jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if jexc ~= 0 then do return 0 end end
-            if jexc == 0 then jexc = jsave_N71475 end
+            if jexc == 0 then jexc = jsave_N71600 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function RegistrationConfiguration__m_toString_0(this: integer): integer
-        do return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jr_strOf(jm_getRegistrationCode_0(this)))) end
+        do return jm_toString_0(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_str("Registration Code: ")), jm_getRegistrationCode_0(this))) end
     return 0
 end
 function RegistrationConfiguration__m_setRegistrationCode_1__pS(this: integer, p_registrationCode: integer): integer

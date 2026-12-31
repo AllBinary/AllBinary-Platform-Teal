@@ -214,7 +214,7 @@ function PCKeyFactory__s_getInstance_0(): integer
         do return PCKeyFactory__sget_SINGLETON() end
     return 0
 end
-function PCKeyFactory__m_isSubmission_1__pO(this: integer, p_input: integer): integer
+function PCKeyFactory__m_isSubmission_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == PCKeyFactory__uget_ENTER(this))) then
             do return 1 end
@@ -222,7 +222,7 @@ function PCKeyFactory__m_isSubmission_1__pO(this: integer, p_input: integer): in
         do return 0 end
     return 0
 end
-function PCKeyFactory__m_isDelete_1__pO(this: integer, p_input: integer): integer
+function PCKeyFactory__m_isDelete_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == PCKeyFactory__uget_DEL(this))) then
             do return 1 end
@@ -230,7 +230,7 @@ function PCKeyFactory__m_isDelete_1__pO(this: integer, p_input: integer): intege
         do return 0 end
     return 0
 end
-function PCKeyFactory__m_isBackSpace_1__pO(this: integer, p_input: integer): integer
+function PCKeyFactory__m_isBackSpace_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == PCKeyFactory__uget_BACK_SPACE(this))) then
             do return 1 end
@@ -238,7 +238,7 @@ function PCKeyFactory__m_isBackSpace_1__pO(this: integer, p_input: integer): int
         do return 0 end
     return 0
 end
-function PCKeyFactory__m_isUp_1__pO(this: integer, p_input: integer): integer
+function PCKeyFactory__m_isUp_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(jt(jb(l_input == PCKeyFactory__uget_DPAD_UP(this))) or jt(jb(l_input == PCKeyFactory__uget_DPAD_UP2(this))))) then
             do return 1 end
@@ -246,7 +246,7 @@ function PCKeyFactory__m_isUp_1__pO(this: integer, p_input: integer): integer
         do return 0 end
     return 0
 end
-function PCKeyFactory__m_isDown_1__pO(this: integer, p_input: integer): integer
+function PCKeyFactory__m_isDown_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(jt(jb(l_input == PCKeyFactory__uget_DPAD_DOWN(this))) or jt(jb(l_input == PCKeyFactory__uget_DPAD_DOWN2(this))))) then
             do return 1 end
@@ -254,7 +254,7 @@ function PCKeyFactory__m_isDown_1__pO(this: integer, p_input: integer): integer
         do return 0 end
     return 0
 end
-function PCKeyFactory__m_isLeft_1__pO(this: integer, p_input: integer): integer
+function PCKeyFactory__m_isLeft_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(jt(jb(l_input == PCKeyFactory__uget_DPAD_LEFT(this))) or jt(jb(l_input == PCKeyFactory__uget_DPAD_LEFT2(this))))) then
             do return 1 end
@@ -262,7 +262,7 @@ function PCKeyFactory__m_isLeft_1__pO(this: integer, p_input: integer): integer
         do return 0 end
     return 0
 end
-function PCKeyFactory__m_isRight_1__pO(this: integer, p_input: integer): integer
+function PCKeyFactory__m_isRight_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(jt(jb(l_input == PCKeyFactory__uget_DPAD_RIGHT(this))) or jt(jb(l_input == PCKeyFactory__uget_DPAD_RIGHT2(this))))) then
             do return 1 end
@@ -270,7 +270,7 @@ function PCKeyFactory__m_isRight_1__pO(this: integer, p_input: integer): integer
         do return 0 end
     return 0
 end
-function PCKeyFactory__m_isEnter_1__pO(this: integer, p_input: integer): integer
+function PCKeyFactory__m_isEnter_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == PCKeyFactory__uget_ENTER(this))) then
             do return 1 end

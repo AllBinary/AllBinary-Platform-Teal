@@ -68,7 +68,7 @@ function NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0(this: integer): 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(this: integer, p_layer: integer, p_currentCellPositionArray: integer, p_cellPositionArray: integer): integer
+function NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(this: integer, p_layer: integer, p_currentCellPositionArray: integer, p_cellPositionArray: integer): integer
     local l_layer: integer = p_layer
     local l_currentCellPositionArray: integer = p_currentCellPositionArray
     local l_cellPositionArray: integer = p_cellPositionArray
@@ -103,7 +103,7 @@ function NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII(this: integer, p_x
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -134,7 +134,7 @@ function NullRaceTrackGeographicMap__m_getRaceTrackInfo_0(this: integer): intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this: integer, p_aRaceTrackInfo: integer): integer
+function NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(this: integer, p_aRaceTrackInfo: integer): integer
     local l_aRaceTrackInfo: integer = p_aRaceTrackInfo
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -145,7 +145,7 @@ function NullRaceTrackGeographicMap__m_getRaceTrackData_0(this: integer): intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this: integer, p_raceTrackData: integer): integer
+function NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(this: integer, p_raceTrackData: integer): integer
     local l_raceTrackData: integer = p_raceTrackData
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

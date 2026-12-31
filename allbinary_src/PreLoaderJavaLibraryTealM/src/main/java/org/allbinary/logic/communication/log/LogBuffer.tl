@@ -43,7 +43,7 @@ function LogBuffer__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LogBuffer__m_add_1__pO(this: integer, p_log: integer): integer
+function LogBuffer__m_add_1__pO__xLog(this: integer, p_log: integer): integer
     local l_log: integer = p_log
         jm_add_1__hO__xLog(LogBuffer__uget_logEntryVector(this), l_log)
         if jexc ~= 0 then do return 0 end end
@@ -54,12 +54,12 @@ function LogBuffer__m_logAll_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N68526: boolean = true
+            local jfirst_N68548: boolean = true
             while true do
-                if not jfirst_N68526 then
+                if not jfirst_N68548 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68526 = false
+                jfirst_N68548 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_log: integer = jm_get_1__hI(LogBuffer__uget_logEntryVector(this), l_index)
@@ -67,7 +67,7 @@ function LogBuffer__m_logAll_0(this: integer): integer
             jm_putL_1__hO__xLog(LogBuffer__uget_logUtil(this), l_log)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68526::
+            ::jcl_N68548::
             end
         end
         if jexc ~= 0 then do return 0 end end

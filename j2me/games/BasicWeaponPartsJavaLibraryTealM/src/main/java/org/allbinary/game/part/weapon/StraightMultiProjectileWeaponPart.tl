@@ -81,12 +81,12 @@ function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinary
         local l_next: integer = ji(0 - l_halfWidth)
         do
             local l_index: integer = 0
-            local jfirst_N75768: boolean = true
+            local jfirst_N74390: boolean = true
             while true do
-                if not jfirst_N75768 then
+                if not jfirst_N74390 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75768 = false
+                jfirst_N74390 = false
                 if not jt(jb(l_index < StraightMultiProjectileWeaponPart__uget_total(this))) then break end
                 do
             l_sine = (jlmul(l_next, jm_sin_1__hI(StraightMultiProjectileWeaponPart__uget_noDecimalTrigTable(this), l_angle)))
@@ -101,7 +101,7 @@ function StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinary
             if jexc ~= 0 then do break end end
             l_next = ji(l_next + l_increment)
                 end
-            ::jcl_N75768::
+            ::jcl_N74390::
             end
         end
         if jexc ~= 0 then do return 0 end end

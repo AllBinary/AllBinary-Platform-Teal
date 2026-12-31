@@ -48,12 +48,12 @@ function StoreCategoryFactory__new_1(p_transformInfoInterface: integer): integer
     return this
 end
 function StoreCategoryFactory__m_getRootInstance_0(this: integer): integer
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = RootStoreCategoryPropertiesFactory__new_1(StoreCategoryFactory__uget_transformInfoInterface(this))
-            if jexc ~= 0 then do break end end
-            do return Category__new_1(l_categoryPropertiesFactoryInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N72102 end
+            do local jreturn: integer = Category__new_1(l_categoryPropertiesFactoryInterface) if jexc ~= 0 then goto jtr_N72102 end do return jreturn end end
         end
+        ::jtr_N72102::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -66,16 +66,16 @@ function StoreCategoryFactory__m_getRootInstance_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StoreCategoryFactory__m_getRootInstance_1__pO(this: integer, p_categoryPath: integer): integer
+function StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath(this: integer, p_categoryPath: integer): integer
     local l_categoryPath: integer = p_categoryPath
-        while true do
+        do
             local l_level: integer = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72411 end
             local l_categoryPropertiesFactoryInterface: integer = RootStoreCategoryPropertiesFactory__new_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_categoryPath)
-            if jexc ~= 0 then do break end end
-            do return Category__new_2(l_categoryPropertiesFactoryInterface, l_level) end
-            break
+            if jexc ~= 0 then goto jtr_N72411 end
+            do local jreturn: integer = Category__new_2(l_categoryPropertiesFactoryInterface, l_level) if jexc ~= 0 then goto jtr_N72411 end do return jreturn end end
         end
+        ::jtr_N72411::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -88,18 +88,18 @@ function StoreCategoryFactory__m_getRootInstance_1__pO(this: integer, p_category
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StoreCategoryFactory__m_getRootInstanceFromNode_1__pO(this: integer, p_node: integer): integer
+function StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode(this: integer, p_node: integer): integer
     local l_node: integer = p_node
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = RootStoreCategoryPropertiesFactory__new_b_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72803 end
             local l_categoryPath: integer = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72803 end
             local l_level: integer = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath)
-            if jexc ~= 0 then do break end end
-            do return Category__new_2(l_categoryPropertiesFactoryInterface, l_level) end
-            break
+            if jexc ~= 0 then goto jtr_N72803 end
+            do local jreturn: integer = Category__new_2(l_categoryPropertiesFactoryInterface, l_level) if jexc ~= 0 then goto jtr_N72803 end do return jreturn end end
         end
+        ::jtr_N72803::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -53,7 +53,7 @@ function ModifierOpenGLESImageProcessor__s_getInstance_0(): integer
         do return ModifierOpenGLESImageProcessor__sget_instanceC() end
     return 0
 end
-function ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD(this: integer, p_gl: integer, p_red: integer, p_green: integer, p_blue: integer, p_alpha: integer): integer
+function ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(this: integer, p_gl: integer, p_red: integer, p_green: integer, p_blue: integer, p_alpha: integer): integer
     local l_gl: integer = p_gl
     local l_red: integer = p_red
     local l_green: integer = p_green

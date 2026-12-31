@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.data.tree.dom.document
 -- jclass XmlDocumentHelper extends Object
--- jfield XmlDocumentHelper logUtil INDENT_NUMBER indent ignoreDeclaration
+-- jfield XmlDocumentHelper lockObject logUtil INDENT_NUMBER indent ignoreDeclaration
 global XmlDocumentHelper__sinit: integer = 0
 global XmlDocumentHelper__sv_instance: integer = 0
 function XmlDocumentHelper__sget_instance(): integer
@@ -35,6 +35,8 @@ function XmlDocumentHelper__clinit(): integer
     return 0
 end
 function XmlDocumentHelper__initFields(this: integer): integer
+    XmlDocumentHelper__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     XmlDocumentHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     XmlDocumentHelper__uset_INDENT_NUMBER(this, jr_str("indent-number"))
@@ -64,8 +66,10 @@ end
 function XmlDocumentHelper__m_init_2__pIZ(this: integer, p_indent: integer, p_ignoreDeclaration: integer): integer
     local l_indent: integer = p_indent
     local l_ignoreDeclaration: integer = p_ignoreDeclaration
-        XmlDocumentHelper__uset_indent(this, l_indent)
-        XmlDocumentHelper__uset_ignoreDeclaration(this, l_ignoreDeclaration)
+        do
+            XmlDocumentHelper__uset_indent(this, l_indent)
+            XmlDocumentHelper__uset_ignoreDeclaration(this, l_ignoreDeclaration)
+        end
     return 0
 end
 function XmlDocumentHelper__m_createTransformer_2__pIZ(this: integer, p_indent: integer, p_ignoreDeclaration: integer): integer
@@ -73,9 +77,17 @@ function XmlDocumentHelper__m_createTransformer_2__pIZ(this: integer, p_indent: 
     local l_ignoreDeclaration: integer = p_ignoreDeclaration
         local l_booleanFactory: integer = BooleanFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        local l_transformerFactory: integer = TransformerFactory__s_newInstance_0()
+        local l_transformerFactory: integer = jm_newTransformerFactory_0(XslHelper__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent)
+        do
+            jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent)
+            if jexc ~= 0 then goto jtr_N70749 end
+        end
+        ::jtr_N70749::
+        if jexc ~= 0 and (jr_catch(jcid_IllegalArgumentException)) then
+            local l_e: integer = jexc
+            jexc = 0
+        end
         if jexc ~= 0 then do return 0 end end
         local l_transformer: integer = jm_newTransformer_0(l_transformerFactory)
         if jexc ~= 0 then do return 0 end end
@@ -103,7 +115,7 @@ function XmlDocumentHelper__m_format_1__pS(this: integer, p_xmlString: integer):
         do return jm_formatWithTransformer_2__hSO(this, l_xmlString, jm_createTransformer_0(this)) end
     return 0
 end
-function XmlDocumentHelper__m_formatWithTransformer_2__pSO(this: integer, p_xmlString: integer, p_transformer: integer): integer
+function XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer(this: integer, p_xmlString: integer, p_transformer: integer): integer
     local l_xmlString: integer = p_xmlString
     local l_transformer: integer = p_transformer
         local l_src: integer = InputSource__new_1(StringReader__new_1(l_xmlString))
@@ -120,22 +132,22 @@ end
 function XmlDocumentHelper__s_toString_1__pO(p_document: integer): integer
     XmlDocumentHelper__clinit()
     local l_document: integer = p_document
-        while true do
+        do
             local l_domSource: integer = DOMSource__new_1(l_document)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71870 end
             local l_byteArrayOutputStream: integer = ByteArrayOutputStream__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71870 end
             local l_streamResult: integer = StreamResult__new_1(l_byteArrayOutputStream)
-            if jexc ~= 0 then do break end end
-            local l_copyTransformerFactory: integer = TransformerFactory__s_newInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71870 end
+            local l_copyTransformerFactory: integer = jm_newTransformerFactory_0(XslHelper__s_getInstance_0())
+            if jexc ~= 0 then goto jtr_N71870 end
             local l_copyTransformer: integer = jm_newTransformer_0(l_copyTransformerFactory)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71870 end
             jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer, l_domSource, l_streamResult)
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_byteArrayOutputStream) end
-            break
+            if jexc ~= 0 then goto jtr_N71870 end
+            do local jreturn: integer = jm_toString_0(l_byteArrayOutputStream) if jexc ~= 0 then goto jtr_N71870 end do return jreturn end end
         end
+        ::jtr_N71870::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

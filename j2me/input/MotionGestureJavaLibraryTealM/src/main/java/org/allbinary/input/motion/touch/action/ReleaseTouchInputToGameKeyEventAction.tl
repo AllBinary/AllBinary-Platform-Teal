@@ -52,13 +52,13 @@ function ReleaseTouchInputToGameKeyEventAction__init_0(this: integer): integer
         GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str("Release Action"), jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
         if jexc ~= 0 then return 0 end
         ReleaseTouchInputToGameKeyEventAction__initFields(this)
-        while true do
+        do
             jm_setGameKey_1__hO(this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68236 end
             jm_setGameKeyEvent_1__hU(this, jm_getInstanceForInput_2__hOO(GameKeyEventFactory__s_getInstance_0(), this, ReleaseTouchInputToGameKeyEventAction__uget_NONE(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68236 end
         end
+        ::jtr_N68236::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

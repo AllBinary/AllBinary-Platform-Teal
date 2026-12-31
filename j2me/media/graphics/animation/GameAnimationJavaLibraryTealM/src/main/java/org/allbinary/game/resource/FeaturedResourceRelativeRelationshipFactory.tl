@@ -57,7 +57,7 @@ function FeaturedResourceRelativeRelationshipFactory__s_getInstance_0(): integer
         do return FeaturedResourceRelativeRelationshipFactory__sget_INSTANCE() end
     return 0
 end
-function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this: integer, p_resource: integer, p_layer: integer): integer
+function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer(this: integer, p_resource: integer, p_layer: integer): integer
     local l_resource: integer = p_resource
     local l_layer: integer = p_layer
         local l_featureReleaseList: integer = jm_getList_0(this)
@@ -66,12 +66,12 @@ function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69844: boolean = true
+            local jfirst_N69865: boolean = true
             while true do
-                if not jfirst_N69844 then
+                if not jfirst_N69865 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69844 = false
+                jfirst_N69865 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_featureInterface: integer = jr_aget(jgetf_objectArray(l_featureReleaseList), l_index)
@@ -84,7 +84,7 @@ function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
                 end
             end
                 end
-            ::jcl_N69844::
+            ::jcl_N69865::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -92,7 +92,7 @@ function FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipL
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: integer, p_list: integer, p_layer: integer): integer
+function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer(this: integer, p_list: integer, p_layer: integer): integer
     local l_list: integer = p_list
     local l_layer: integer = p_layer
         local l_pointFactory: integer = PointFactory__s_getInstance_0()
@@ -103,12 +103,12 @@ function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70436: boolean = true
+            local jfirst_N70457: boolean = true
             while true do
-                if not jfirst_N70436 then
+                if not jfirst_N70457 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70436 = false
+                jfirst_N70457 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_relativeRelationship: integer = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -116,7 +116,7 @@ function FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: i
             jm_add_1__hO__xRelativeLayerRelationship(l_newList, RelativeLayerRelationship__new_3(l_layer, jm_createXY_2__hII(l_pointFactory, jm_getX_0(l_relativeRelationship), jm_getY_0(l_relativeRelationship)), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70436::
+            ::jcl_N70457::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -41,7 +41,7 @@ function PropertiesJPanel__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PropertiesJPanel__m_set_1__pO(this: integer, p_panel: integer): integer
+function PropertiesJPanel__m_set_1__pO__xJPanel(this: integer, p_panel: integer): integer
     local l_panel: integer = p_panel
         jm_add_1__hO__xJPanel(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel)
         if jexc ~= 0 then do return 0 end end

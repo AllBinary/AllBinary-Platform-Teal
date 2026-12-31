@@ -73,7 +73,7 @@ function ViewPosition__m_getZ2_0(this: integer): integer
         do return ji((jladd(jm_getZ_0(this), jm_getDepth_0(ViewPosition__uget_allbinaryLayer(this))))) end
     return 0
 end
-function ViewPosition__m_setAllbinaryLayer_1__pO(this: integer, p_allbinaryLayer: integer): integer
+function ViewPosition__m_setAllbinaryLayer_1__pO__xAny(this: integer, p_allbinaryLayer: integer): integer
     local l_allbinaryLayer: integer = p_allbinaryLayer
         ViewPosition__uset_allbinaryLayer(this, l_allbinaryLayer)
     return 0

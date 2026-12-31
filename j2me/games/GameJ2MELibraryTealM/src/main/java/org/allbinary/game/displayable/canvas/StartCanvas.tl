@@ -159,21 +159,21 @@ function StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_ev
 end
 function StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
-        while true do
+        do
             local l_scrollSelectionForm: integer = jm_getMenuForm_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N99274 end
             if jt(jb(l_scrollSelectionForm ~= 0)) then
                 local l_formType: integer = jm_getFormType_0(FormTypeFactory__s_getInstance_0())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N99274 end
                 local l_rectangle: integer = jm_createFormRectangle_0(StartCanvas__uget_formUtil(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N99274 end
                 jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N99274 end
             end
             jm_init_0(StartCanvas__uget_overlayPaintable(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N99274 end
         end
+        ::jtr_N99274::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -207,22 +207,22 @@ function StartCanvas__m_getCustomCommands_0(this: integer): integer
             end
             jm_add_1__hU(l_commandList, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()))
             if jexc ~= 0 then do return 0 end end
-            while true do
+            do
                 local l_isOverScan: integer = jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N100155 end
                 if jt(SWTUtil__sget_isSWT()) then
                     jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N100155 end
                 elseif jt(jnot(l_isOverScan)) then
                     jm_add_1__hU(l_commandList, jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N100155 end
                     jm_add_1__hU(l_commandList, jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N100155 end
                     jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N100155 end
                 end
-                break
             end
+            ::jtr_N100155::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -245,18 +245,18 @@ function StartCanvas__m_initCommands_1__pO__xCommandListener(this: integer, p_cm
         local l_size: integer = jr_alen(l_commandArray)
         do
             local l_index: integer = 0
-            local jfirst_N102770: boolean = true
+            local jfirst_N100862: boolean = true
             while true do
-                if not jfirst_N102770 then
+                if not jfirst_N100862 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N102770 = false
+                jfirst_N100862 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N102770::
+            ::jcl_N100862::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -349,20 +349,20 @@ end
 function StartCanvas__m_addGameKeyEvent_2__pIZ(this: integer, p_keyCode: integer, p_repeated: integer): integer
     local l_keyCode: integer = p_keyCode
     local l_repeated: integer = p_repeated
-        while true do
+        do
             local l_gameKey: integer = jm_getInstanceForCanvas_2__hOI(StartCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N102467 end
             if jt(jb(l_gameKey ~= StartCanvas__uget_NONE(this))) then
                 local l_gameKeyEvent: integer = jm_getInstanceForInput_2__hOO(StartCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N102467 end
                 jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N102467 end
             else
                 jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(StartCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_ADD_KEY_EVENT(StartCanvas__uget_gameInputStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N102467 end
             end
-            break
         end
+        ::jtr_N102467::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -375,20 +375,20 @@ end
 function StartCanvas__m_removeGameKeyEvent_2__pIZ(this: integer, p_keyCode: integer, p_repeated: integer): integer
     local l_keyCode: integer = p_keyCode
     local l_repeated: integer = p_repeated
-        while true do
+        do
             local l_gameKey: integer = jm_getInstanceForCanvas_2__hOI(StartCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N102953 end
             if jt(jb(l_gameKey ~= StartCanvas__uget_NONE(this))) then
                 local l_gameKeyEvent: integer = jm_getInstanceForInput_2__hOO(StartCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N102953 end
                 jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N102953 end
             else
                 jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(StartCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_REMOVE_KEY_EVENT(StartCanvas__uget_gameInputStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N102953 end
             end
-            break
         end
+        ::jtr_N102953::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -399,17 +399,21 @@ function StartCanvas__m_removeGameKeyEvent_2__pIZ(this: integer, p_keyCode: inte
     return 0
 end
 function StartCanvas__m_pause_0(this: integer): integer
-        jm_close_0(this)
-        if jexc ~= 0 then do return 0 end end
-        jm_setPaused_1__hZ(this, 1)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_close_0(this)
+            if jexc ~= 0 then do return 0 end end
+            jm_setPaused_1__hZ(this, 1)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function StartCanvas__m_unPause_0(this: integer): integer
-        jm_open_0(this)
-        if jexc ~= 0 then do return 0 end end
-        jm_setPaused_1__hZ(this, 0)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_open_0(this)
+            if jexc ~= 0 then do return 0 end end
+            jm_setPaused_1__hZ(this, 0)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function StartCanvas__m_isPausable_0(this: integer): integer
@@ -473,8 +477,10 @@ function StartCanvas__m_paintThreed_1__pO__xGraphics(this: integer, p_graphics: 
     return 0
 end
 function StartCanvas__m_processGameOver_0(this: integer): integer
-        jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jr_str("Not Implemented since not a game"), this, jr_str("setGameOver"))
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jr_str("Not Implemented since not a game"), this, jr_str("setGameOver"))
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function StartCanvas__m_demoStateChange_0(this: integer): integer
@@ -590,33 +596,33 @@ end
 function StartCanvas__m_run_0(this: integer): integer
         jm_putF_3__hSOS(StartCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(StartCanvas__uget_commonStrings(this)), this, jgetf_RUN(StartCanvas__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N106740 end
             jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str("Demo Thread"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N106740 end
             jm_setCurrentThread_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N106740 end
             jm_setRunning_1__hZ(this, 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N106740 end
             if jt(jm_isFeature_1__hU(StartCanvas__uget_features(this), jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))) then
                 jm_end_0(l_progressCanvas)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N106740 end
             else
                 jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str("Demo Thread Running"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N106740 end
             end
             jm_initOnRun_2__hOU(StartCanvas__uget_fullScreenUtil(this), this, jm_getCustomCommandListener_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N106740 end
             jm_initMenu_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N106740 end
             jm_initPostPaint_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N106740 end
             jm_updateDemoState_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N106740 end
             if jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL_AS_GAME_THREAD(StartCanvas__uget_openGLFeatureFactory(this)))) then
                 jm_onResume_0(OpenGLThreadUtil__s_getInstance_0())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N106740 end
             end
             if jt(jb(jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL_AS_GAME_THREAD(StartCanvas__uget_openGLFeatureFactory(this)))) or jt(J2MEUtil__s_isHTML_0()))) then
             else
@@ -629,14 +635,14 @@ function StartCanvas__m_run_0(this: integer): integer
                     jm_processLoopSleep_0(this)
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N109082::
+                    ::jcl_N107228::
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N106740 end
                 jm_end_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N106740 end
             end
-            break
         end
+        ::jtr_N106740::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -652,17 +658,17 @@ function StartCanvas__m_setRunning_1__pZ(this: integer, p_running: integer): int
     local l_running: integer = p_running
         RunnableCanvas__m_setRunning_1__hZ(this, l_running)
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             if jt(jb(jt((jb(jt(jm_isDefault_1__hU(StartCanvas__uget_features(this), jgetf_OPENGL(StartCanvas__uget_openGLFeatureFactory(this)))) or jt(J2MEUtil__s_isHTML_0())))) and jt(jnot(l_running)))) then
                 local l_currentDisplayableFactory: integer = CurrentDisplayableFactory__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N107566 end
                 jm_clearRunnable_0(l_currentDisplayableFactory)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N107566 end
                 jm_end_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N107566 end
             end
-            break
         end
+        ::jtr_N107566::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -64,12 +64,12 @@ function ImageActionScriptOutputJPanel__m_set_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69214: boolean = true
+            local jfirst_N69316: boolean = true
             while true do
-                if not jfirst_N69214 then
+                if not jfirst_N69316 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69214 = false
+                jfirst_N69316 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_imageType: integer = jm_get_1__hI(l_vector, l_index)
@@ -77,11 +77,11 @@ function ImageActionScriptOutputJPanel__m_set_0(this: integer): integer
             jr_aset(l_selectedArray, (function(): integer local jold: integer = l_index l_index = ji(jold + 1) return jold end)(), jm_getIndex_0(l_imageType))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69214::
+            ::jcl_N69316::
             end
         end
         if jexc ~= 0 then do return 0 end end
-        jm_setSelectedIndices_1__hA(ImageActionScriptOutputJPanel__uget_itemTypesJList(this), l_selectedArray)
+        jm_setSelectedIndices_1__hA__xintA(ImageActionScriptOutputJPanel__uget_itemTypesJList(this), l_selectedArray)
         if jexc ~= 0 then do return 0 end end
         if jt(jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this))) then
             jm_setSelected_1__hZ(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), 1)
@@ -98,7 +98,7 @@ end
 function ImageActionScriptOutputJPanel__m_update_0(this: integer): integer
         local l_anyType: integer = jm_getSelectedValues_0(ImageActionScriptOutputJPanel__uget_itemTypesJList(this))
         if jexc ~= 0 then do return 0 end end
-        local l_imageTypes: integer = ImageTypes__s_valueOf_1__hA(l_anyType)
+        local l_imageTypes: integer = ImageTypes__s_valueOf_1__hA__xAnyA(l_anyType)
         if jexc ~= 0 then do return 0 end end
         jm_setImageTypes_1__hO__xImageTypes(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), l_imageTypes)
         if jexc ~= 0 then do return 0 end end
@@ -129,12 +129,12 @@ function ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0(this: integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70115: boolean = true
+            local jfirst_N70217: boolean = true
             while true do
-                if not jfirst_N70115 then
+                if not jfirst_N70217 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70115 = false
+                jfirst_N70217 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_imageType: integer = jm_get_1__hI(l_vector, l_index)
@@ -142,7 +142,7 @@ function ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0(this: integer
             jm_addElement_1__hS(l_defaultListModel, jm_getName_0(l_imageType))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70115::
+            ::jcl_N70217::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -154,7 +154,7 @@ function ImageActionScriptOutputJPanel__m_getCapturedImageActionJDialog_0(this: 
         do return ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this) end
     return 0
 end
-function ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO(this: integer, p_capturedImageActionJDialog: integer): integer
+function ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO__xJDialog(this: integer, p_capturedImageActionJDialog: integer): integer
     local l_capturedImageActionJDialog: integer = p_capturedImageActionJDialog
         ImageActionScriptOutputJPanel__uset_capturedImageActionJDialog(this, l_capturedImageActionJDialog)
     return 0
@@ -230,11 +230,11 @@ function ImageActionScriptOutputJPanel__m_initComponents_0(this: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_update_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -242,7 +242,7 @@ function ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO(this: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setVisible_1__hZ(jm_getCapturedImageActionJDialog_0(this), 1)
         if jexc ~= 0 then do return 0 end end
@@ -266,9 +266,9 @@ function ImageActionScriptOutputJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU(this, l_evt)
+                ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -290,9 +290,9 @@ function ImageActionScriptOutputJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU(this, l_evt)
+                ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -343,9 +343,9 @@ function ImageActionScriptOutputJPanel_4__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU(this, l_evt)
+                ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

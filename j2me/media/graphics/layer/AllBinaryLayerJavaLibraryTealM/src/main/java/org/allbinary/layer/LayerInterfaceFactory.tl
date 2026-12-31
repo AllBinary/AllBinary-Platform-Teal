@@ -65,7 +65,7 @@ function LayerInterfaceFactory__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: integer, p_hashtable: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int(this: integer, p_hashtable: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_hashtable: integer = p_hashtable
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -81,7 +81,7 @@ function LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: integer, p_hasht
         do return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z) end
     return 0
 end
-function LayerInterfaceFactory__m_add_1__pO(this: integer, p_layerInterfaceFactoryInterface: integer): integer
+function LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface(this: integer, p_layerInterfaceFactoryInterface: integer): integer
     local l_layerInterfaceFactoryInterface: integer = p_layerInterfaceFactoryInterface
         jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface)
         if jexc ~= 0 then do return 0 end end

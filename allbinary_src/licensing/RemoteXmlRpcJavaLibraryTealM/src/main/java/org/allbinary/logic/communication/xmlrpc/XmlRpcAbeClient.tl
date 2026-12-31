@@ -109,14 +109,14 @@ function XmlRpcAbeClient__new_2(p_clientInfo: integer, p_remoteMethod: integer):
     if jexc ~= 0 then return 0 end
     return this
 end
-function XmlRpcAbeClient__m_get_1__pO(this: integer, p_anyType: integer): integer
+function XmlRpcAbeClient__m_get_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(XmlRpcAbeClient__uget_commonStrings(this)), this)
         if jexc ~= 0 then do return 0 end end
         do return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) end
     return 0
 end
-function XmlRpcAbeClient__m_tryAnother_1__pO(this: integer, p_anyType: integer): integer
+function XmlRpcAbeClient__m_tryAnother_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         if jt(jb(XmlRpcAbeClient__u_getServer_0(this) < XmlRpcAbeClient__u_getMaxServers_0(this))) then
             jm_setServer_1__hI(this, ji(XmlRpcAbeClient__u_getServer_0(this) + 1))
@@ -143,7 +143,7 @@ function XmlRpcAbeClient__m_getClient_0(this: integer): integer
         do return XmlRpcAbeClient__uget_client(this) end
     return 0
 end
-function XmlRpcAbeClient__m_setClient_1__pO(this: integer, p_client: integer): integer
+function XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient(this: integer, p_client: integer): integer
     local l_client: integer = p_client
         XmlRpcAbeClient__uset_client(this, l_client)
     return 0

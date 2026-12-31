@@ -57,7 +57,7 @@ function ImageRotationUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageRotationUtil__m_rotateImage_3__pOOI(this: integer, p_originalImage: integer, p_image: integer, p_totalAngle: integer): integer
+function ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this: integer, p_originalImage: integer, p_image: integer, p_totalAngle: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_image: integer = p_image
     local l_totalAngle: integer = p_totalAngle
@@ -73,9 +73,9 @@ function ImageRotationUtil__m_rotateImage_3__pOOI(this: integer, p_originalImage
             if jexc ~= 0 then do return 0 end end
             jm_translate_2__hII(l_canvas, jidiv(jm_getWidth_0(l_originalImage), 2), jidiv(jm_getHeight_0(l_originalImage), 2))
             if jexc ~= 0 then do return 0 end end
-            local l_image2: integer = jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this, l_originalImage, l_image, l_canvas, l_totalAngle)
+            local l_image2: integer = jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CoreCanvas_int(this, l_originalImage, l_image, l_canvas, l_totalAngle)
             if jexc ~= 0 then do return 0 end end
-            jm_drawImage_3__hOOO__xImage_Image_Canvas(this, l_originalImage, l_image, l_canvas)
+            jm_drawImage_3__hOOO__xImage_Image_CoreCanvas(this, l_originalImage, l_image, l_canvas)
             if jexc ~= 0 then do return 0 end end
             jm_restore_0(l_canvas)
             if jexc ~= 0 then do return 0 end end
@@ -85,7 +85,7 @@ function ImageRotationUtil__m_rotateImage_3__pOOI(this: integer, p_originalImage
         end
     return 0
 end
-function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI(this: integer, p_originalImage: integer, p_image: integer, p_canvasSurface: integer, p_totalAngle: integer): integer
+function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CoreCanvas_int(this: integer, p_originalImage: integer, p_image: integer, p_canvasSurface: integer, p_totalAngle: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_image: integer = p_image
     local l_canvasSurface: integer = p_canvasSurface
@@ -97,13 +97,13 @@ function ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI(this: integ
             if jexc ~= 0 then do return 0 end end
             jm_translate_2__hII(l_canvasSurface, jidiv(jm_getWidth_0(l_originalImage), 2), jidiv(jm_getHeight_0(l_originalImage), 2))
             if jexc ~= 0 then do return 0 end end
-            do return jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_Canvas_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle) end
+            do return jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CoreCanvas_int(this, l_originalImage, l_image, l_canvasSurface, l_totalAngle) end
         else
             do return 0 end
         end
     return 0
 end
-function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI(this: integer, p_originalImage: integer, p_image: integer, p_canvasSurface: integer, p_totalAngle: integer): integer
+function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CoreCanvas_int(this: integer, p_originalImage: integer, p_image: integer, p_canvasSurface: integer, p_totalAngle: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_image: integer = p_image
     local l_canvasSurface: integer = p_canvasSurface
@@ -117,7 +117,7 @@ function ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI(this: integer, p
         end
     return 0
 end
-function ImageRotationUtil__m_drawImage_3__pOOO(this: integer, p_originalImage: integer, p_image: integer, p_canvasSurface: integer): integer
+function ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CoreCanvas(this: integer, p_originalImage: integer, p_image: integer, p_canvasSurface: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_image: integer = p_image
     local l_canvasSurface: integer = p_canvasSurface
@@ -135,7 +135,7 @@ function ImageRotationUtil__m_drawImage_3__pOOO(this: integer, p_originalImage: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ImageRotationUtil__m_createRotatedImage_2__pOI(this: integer, p_originalImage: integer, p_rotationInDegrees: integer): integer
+function ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this: integer, p_originalImage: integer, p_rotationInDegrees: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_rotationInDegrees: integer = p_rotationInDegrees
         local l_image: integer = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))

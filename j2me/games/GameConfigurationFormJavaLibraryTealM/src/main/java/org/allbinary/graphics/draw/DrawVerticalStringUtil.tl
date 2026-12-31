@@ -60,7 +60,7 @@ function DrawVerticalStringUtil__s_getInstance_0(): integer
         do return DrawVerticalStringUtil__sget_instance() end
     return 0
 end
-function DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: integer, p_graphics: integer, p_string: integer): integer
+function DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(this: integer, p_graphics: integer, p_string: integer): integer
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
         local l_openGLFeatureUtil: integer = OpenGLFeatureUtil__s_getInstance_0()
@@ -70,7 +70,10 @@ function DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: integer, p_gra
         DrawVerticalStringUtil__uset_charHeight(this, jm_getHeight_0(l_font))
         if jexc ~= 0 then do return 0 end end
         DrawVerticalStringUtil__uset_offsetY(this, 0)
-        if jt(J2MEUtil__s_isHTML_0()) then
+        local l_isExact: integer = jnot(TextAnimation__s_isFontTextureOffset_0())
+        if jexc ~= 0 then do return 0 end end
+        if jt(l_isExact) then
+        elseif jt(J2MEUtil__s_isHTML_0()) then
             DrawVerticalStringUtil__uset_charHeight(this, ji(DrawVerticalStringUtil__uget_charHeight(this) + 1))
         elseif jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) then
             DrawVerticalStringUtil__uset_charHeight(this, ji(DrawVerticalStringUtil__uget_charHeight(this) + 2))
@@ -86,29 +89,32 @@ function DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: integer, p_gra
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_size - 1)
-            local jfirst_N69181: boolean = true
+            local jfirst_N70703: boolean = true
             while true do
-                if not jfirst_N69181 then
+                if not jfirst_N70703 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69181 = false
+                jfirst_N70703 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_aChar = jm_charAt_1__hI(l_string, l_index)
             if jexc ~= 0 then do break end end
-            if jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) then
+            if jt(l_isExact) then
+                jr_aset(l_offsetXArray, l_index, ji(0 - (jishr(jm_charWidth_1__hC(l_font, l_aChar), 1))))
+                if jexc ~= 0 then do break end end
+            elseif jt(jm_isAnyThreed_0(l_openGLFeatureUtil)) then
                 jr_aset(l_offsetXArray, l_index, jidiv(jm_charWidth_1__hC(l_font, l_aChar), 2))
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N69181::
+            ::jcl_N70703::
             end
         end
         if jexc ~= 0 then do return 0 end end
         DrawVerticalStringUtil__uset_offsetXArray(this, l_offsetXArray)
     return 0
 end
-function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: integer, p_graphics: integer, p_string: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
+function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int(this: integer, p_graphics: integer, p_string: integer, p_x: integer, p_y: integer, p_anchor: integer): integer
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
     local l_x: integer = p_x
@@ -119,12 +125,12 @@ function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: integer, p_grap
         local l_aChar: integer = 0
         do
             local l_index: integer = ji(l_size - 1)
-            local jfirst_N69573: boolean = true
+            local jfirst_N71192: boolean = true
             while true do
-                if not jfirst_N69573 then
+                if not jfirst_N71192 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69573 = false
+                jfirst_N71192 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_aChar = jm_charAt_1__hI(l_string, l_index)
@@ -132,13 +138,13 @@ function DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: integer, p_grap
             jm_drawChar_4__hCIII(l_graphics, l_aChar, ji(l_x + jr_aget(DrawVerticalStringUtil__uget_offsetXArray(this), l_index)), ji(ji(l_y + (ji(DrawVerticalStringUtil__uget_charHeight(this) * l_index))) + DrawVerticalStringUtil__uget_offsetY(this)), l_anchor)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69573::
+            ::jcl_N71192::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: integer, p_graphics: integer, p_string: integer, p_offset: integer, p_length: integer, p_x: integer, p_y: integer): integer
+function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this: integer, p_graphics: integer, p_string: integer, p_offset: integer, p_length: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
     local l_offset: integer = p_offset
@@ -147,11 +153,11 @@ function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: integer, p_
     local l_y: integer = p_y
         local l_width: integer = (jishr(jm_substringWidth_3__hSII(jm_getFont_0(l_graphics), l_string, l_offset, l_length), 1))
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             jm_drawSubstring_6__hSIIIII(l_graphics, l_string, l_offset, l_length, ji(l_x - l_width), l_y, DrawVerticalStringUtil__uget_anchor(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71681 end
         end
+        ::jtr_N71681::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -161,7 +167,7 @@ function DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: integer, p_graphics: integer, p_stringArray: integer, p_maxWidth: integer, p_x: integer, p_y: integer): integer
+function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int(this: integer, p_graphics: integer, p_stringArray: integer, p_maxWidth: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_stringArray: integer = p_stringArray
     local l_maxWidth: integer = p_maxWidth
@@ -170,12 +176,12 @@ function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: integer, p_
         local l_extraLines: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N70517: boolean = true
+            local jfirst_N72136: boolean = true
             while true do
-                if not jfirst_N70517 then
+                if not jfirst_N72136 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70517 = false
+                jfirst_N72136 = false
                 if not jt(jb(l_index < jr_alen(l_stringArray))) then break end
                 do
             local l_string: integer = jr_aget(l_stringArray, l_index)
@@ -203,7 +209,7 @@ function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: integer, p_
                             do
                             l_currentLength = ji(l_currentLength - 1)
                             end
-                            ::jcl_N71062::
+                            ::jcl_N72681::
                         end
                         if jexc ~= 0 then do break end end
                         if jt(jb(l_currentLength <= 4)) then
@@ -215,13 +221,13 @@ function DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: integer, p_
                     l_offset = ji(l_offset + l_currentLength)
                     l_currentLength = l_linePortion
                     end
-                    ::jcl_N70925::
+                    ::jcl_N72544::
                 end
                 if jexc ~= 0 then do break end end
                 l_extraLines = ji(l_extraLines - 1)
             end
                 end
-            ::jcl_N70517::
+            ::jcl_N72136::
             end
         end
         if jexc ~= 0 then do return 0 end end

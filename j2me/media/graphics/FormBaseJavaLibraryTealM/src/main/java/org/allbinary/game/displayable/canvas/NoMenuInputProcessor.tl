@@ -54,15 +54,19 @@ function NoMenuInputProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
+        do
+        end
     return 0
 end
-function NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
+        do
+        end
     return 0
 end
-function NoMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: integer, p_motionGestureEvent: integer): integer
+function NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_motionGestureEvent: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
     return 0
 end

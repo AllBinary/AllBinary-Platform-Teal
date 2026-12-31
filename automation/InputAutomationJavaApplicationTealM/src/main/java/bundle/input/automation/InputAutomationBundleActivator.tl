@@ -67,20 +67,20 @@ function InputAutomationBundleActivator__s_getBundleContext_0(): integer
         do return InputAutomationBundleActivator__sget_bundleContext() end
     return 0
 end
-function InputAutomationBundleActivator__m_start_1__pO(this: integer, p_bundleContext: integer): integer
+function InputAutomationBundleActivator__m_start_1__pO__xBundleContext(this: integer, p_bundleContext: integer): integer
     local l_bundleContext: integer = p_bundleContext
-        while true do
+        do
             jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70745 end
             InputAutomationBundleActivator__uset_bundleContext(this, l_bundleContext)
             InputAutomationBundleActivator__sset_moduleManagementThread(Thread__new_1(InputAutomationNewBundleRunnable__new_1(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70745 end
             jm_start_0(InputAutomationBundleActivator__sget_moduleManagementThread())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70745 end
             InputAutomationJFrame__s_create_1__hO(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N70745 end
         end
+        ::jtr_N70745::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -93,9 +93,9 @@ function InputAutomationBundleActivator__m_start_1__pO(this: integer, p_bundleCo
     return 0
 end
 function InputAutomationBundleActivator__m_registerAsService_0(this: integer): integer
-        OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_str("InputAutomationConfigurationModuleChangeListener")))
+        OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_classObject(jcid_InputAutomationConfigurationModuleChangeListener)))
         if jexc ~= 0 then do return 0 end end
-        OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_str("InputAutomationRobotChangeListener")))
+        OSGIActivatorUtil__s_registerAsService_3__hOUS(jm_getBundleContext_0(this), InputAutomationServiceFactory__s_getInstance_0(), jm_getName_0(jr_classObject(jcid_InputAutomationRobotChangeListener)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -106,7 +106,7 @@ function InputAutomationBundleActivator__m_useServices_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputAutomationBundleActivator__m_stop_1__pO(this: integer, p_context: integer): integer
+function InputAutomationBundleActivator__m_stop_1__pO__xBundleContext(this: integer, p_context: integer): integer
     local l_context: integer = p_context
         jm_putF_3__hSOS(InputAutomationBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationBundleActivator__uget_commonStrings(this)), this, jr_str("stop"))
         if jexc ~= 0 then do return 0 end end

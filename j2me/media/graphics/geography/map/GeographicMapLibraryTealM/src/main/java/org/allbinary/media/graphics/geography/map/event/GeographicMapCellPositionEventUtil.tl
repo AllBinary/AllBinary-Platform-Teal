@@ -44,7 +44,7 @@ function GeographicMapCellPositionEventUtil__new_1(p_anyType: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeographicMapCellPositionEventUtil__m_update_1__pO(this: integer, p_geographicMapCellPositionTracking: integer): integer
+function GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking(this: integer, p_geographicMapCellPositionTracking: integer): integer
     local l_geographicMapCellPositionTracking: integer = p_geographicMapCellPositionTracking
         jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
         if jexc ~= 0 then do return 0 end end
@@ -52,7 +52,7 @@ function GeographicMapCellPositionEventUtil__m_update_1__pO(this: integer, p_geo
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeographicMapCellPositionEventUtil__m_remove_1__pO(this: integer, p_geographicMapCellPositionTracking: integer): integer
+function GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking(this: integer, p_geographicMapCellPositionTracking: integer): integer
     local l_geographicMapCellPositionTracking: integer = p_geographicMapCellPositionTracking
         jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
         if jexc ~= 0 then do return 0 end end

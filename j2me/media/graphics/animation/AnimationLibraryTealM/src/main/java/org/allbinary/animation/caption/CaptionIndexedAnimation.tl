@@ -102,7 +102,7 @@ function CaptionIndexedAnimation__m_getSize_0(this: integer): integer
         do return jm_getSize_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this)) end
     return 0
 end
-function CaptionIndexedAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function CaptionIndexedAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -110,7 +110,7 @@ function CaptionIndexedAnimation__m_getSequence_0(this: integer): integer
         do return PrimitiveIntUtil__s_getArrayInstance_0() end
     return 0
 end
-function CaptionIndexedAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -120,7 +120,7 @@ function CaptionIndexedAnimation__m_paintXY_3__pOII(this: integer, p_graphics: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

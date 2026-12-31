@@ -56,7 +56,7 @@ function SpriteFactory__s_getInstance_0(): integer
         do return SpriteFactory__sget_instance() end
     return 0
 end
-function SpriteFactory__m_createSprite_3__pOII(this: integer, p_image: integer, p_frameWidth: integer, p_frameHeight: integer): integer
+function SpriteFactory__m_createSprite_3__pOII__xImage_int_int(this: integer, p_image: integer, p_frameWidth: integer, p_frameHeight: integer): integer
     local l_image: integer = p_image
     local l_frameWidth: integer = p_frameWidth
     local l_frameHeight: integer = p_frameHeight

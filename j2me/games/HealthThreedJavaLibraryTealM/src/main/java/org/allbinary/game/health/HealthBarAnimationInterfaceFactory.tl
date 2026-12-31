@@ -38,7 +38,7 @@ function HealthBarAnimationInterfaceFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI(this: integer, p_layerInterface: integer, p_location: integer): integer
+function HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int(this: integer, p_layerInterface: integer, p_location: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_location: integer = p_location
         do return HealthBarThreedAnimation__new_2(l_layerInterface, l_location) end
@@ -49,12 +49,12 @@ function HealthBarAnimationInterfaceFactory__m_getInstance_1__pI(this: integer, 
         do return 0 end
     return 0
 end
-function HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(this: integer, p_animationInterface: integer): integer
+function HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         do return 0 end
     return 0
 end
-function HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

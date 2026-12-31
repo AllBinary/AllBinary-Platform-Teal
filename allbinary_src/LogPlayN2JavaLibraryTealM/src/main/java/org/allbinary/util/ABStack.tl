@@ -37,7 +37,7 @@ function ABStack__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ABStack__m_push_1__pO(this: integer, p_item: integer): integer
+function ABStack__m_push_1__pO__xE(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         do return Stack__m_push_1__hO__xE(this, l_item) end
     return 0
@@ -54,12 +54,12 @@ function ABStack__m_empty_0(this: integer): integer
         do return Stack__m_empty_0(this) end
     return 0
 end
-function ABStack__m_search_1__pO(this: integer, p_obj: integer): integer
+function ABStack__m_search_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return Stack__m_search_1__hO__xAny(this, l_obj) end
     return 0
 end
-function ABStack__m_removeElement_1__pO(this: integer, p_obj: integer): integer
+function ABStack__m_removeElement_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return Stack__m_removeElement_1__hO__xAny(this, l_obj) end
     return 0

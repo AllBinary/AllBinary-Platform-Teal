@@ -71,13 +71,13 @@ function Order__new_6(p_storeName: integer, p_basket: integer, p_id: integer, p_
 end
 function Order__m_isIdValid_0(this: integer): integer
         if jt(jb(jt(jb(jt(jb(jt(jb(jm_getId_0(this) == 0)) or jt(jb(jm_compareTo_1__hS(jm_getId_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) == 0)))) or jt(jb(jm_length_0(jm_getId_0(this)) > OrderHistoryData__sget_MAXIDLEN())))) or jt(jnot(jm_isNumber_1__hO(StringValidationUtil__s_getInstance_0(), jm_getId_0(this)))))) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function Order__m_isValid_0(this: integer): integer
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function Order__m_getIdValidationInfo_0(this: integer): integer
@@ -184,7 +184,7 @@ function Order__m_viewOrder_1__pS(this: integer, p_paymentMethod: integer): inte
         do return jr_str("Create your own Order.viewOrder") end
     return 0
 end
-function Order__m_emailOrder_3__pSSO(this: integer, p_userName: integer, p_paymentMethod: integer, p_storeFrontInterface: integer): integer
+function Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface(this: integer, p_userName: integer, p_paymentMethod: integer, p_storeFrontInterface: integer): integer
     local l_userName: integer = p_userName
     local l_paymentMethod: integer = p_paymentMethod
     local l_storeFrontInterface: integer = p_storeFrontInterface
@@ -215,7 +215,7 @@ function Order__m_toHashMapOrder_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function Order__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function Order__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_hashMap: integer = jm_toHashMapOrder_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -228,12 +228,12 @@ function Order__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N73811: boolean = true
+            local jfirst_N75131: boolean = true
             while true do
-                if not jfirst_N73811 then
+                if not jfirst_N75131 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N73811 = false
+                jfirst_N75131 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_name: integer = jr_aget(l_keyArray, l_i)
@@ -242,10 +242,10 @@ function Order__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
             if jexc ~= 0 then do break end end
             l_value = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value)
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73811::
+            ::jcl_N75131::
             end
         end
         if jexc ~= 0 then do return 0 end end

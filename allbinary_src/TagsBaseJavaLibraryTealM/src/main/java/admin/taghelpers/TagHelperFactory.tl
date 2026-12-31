@@ -40,7 +40,7 @@ function TagHelperFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TagHelperFactory__m_getInstance_2__pOO(this: integer, p_hashMap: integer, p_pageContext: integer): integer
+function TagHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: integer, p_hashMap: integer, p_pageContext: integer): integer
     local l_hashMap: integer = p_hashMap
     local l_pageContext: integer = p_pageContext
         jthrow(RuntimeException__new_0())

@@ -49,12 +49,12 @@ function StoreFrontOrdersHistoryStatistics__init_1(this: integer, p_storeFrontIn
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71042: boolean = true
+            local jfirst_N71069: boolean = true
             while true do
-                if not jfirst_N71042 then
+                if not jfirst_N71069 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71042 = false
+                jfirst_N71069 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_orderHistoryInterface = jm_get_1__hI(l_orderHistoryInterfaceVector, l_index)
@@ -69,7 +69,7 @@ function StoreFrontOrdersHistoryStatistics__init_1(this: integer, p_storeFrontIn
             jm_add_1__hU(StoreFrontOrdersHistoryStatistics__uget_totalMoney(this), jm_getTotal_0(l_orderHistoryInterface))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71042::
+            ::jcl_N71069::
             end
         end
         if jexc ~= 0 then do return 0 end end

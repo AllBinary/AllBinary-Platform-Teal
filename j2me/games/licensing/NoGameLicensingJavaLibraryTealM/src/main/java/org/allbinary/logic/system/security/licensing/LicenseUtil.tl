@@ -15,6 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.system.security.licensing
 -- jclass LicenseUtil extends Object
+-- jfield LicenseUtil lockObject
 global LicenseUtil__sinit: integer = 0
 global LicenseUtil__sv_instance: integer = 0
 function LicenseUtil__sget_instance(): integer
@@ -34,6 +35,8 @@ function LicenseUtil__clinit(): integer
     return 0
 end
 function LicenseUtil__initFields(this: integer): integer
+    LicenseUtil__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     return 0
 end
 function LicenseUtil__init_0(this: integer): integer
@@ -57,14 +60,18 @@ function LicenseUtil__m_init_0(this: integer): integer
     return 0
 end
 function LicenseUtil__m_isRunning_0(this: integer): integer
-        do return 0 end
+        do
+            do return 0 end
+        end
     return 0
 end
 function LicenseUtil__m_setRunning_1__pZ(this: integer, p_running: integer): integer
     local l_running: integer = p_running
+        do
+        end
     return 0
 end
-function LicenseUtil__m_shouldWait_1__pO(this: integer, p_commandListener: integer): integer
+function LicenseUtil__m_shouldWait_1__pO__xCommandListener(this: integer, p_commandListener: integer): integer
     local l_commandListener: integer = p_commandListener
         do return jm_isRunning_0(this) end
     return 0

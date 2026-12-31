@@ -103,7 +103,7 @@ function GLUtil__m_makeFloatBuffer4_4__pDDDD(this: integer, p_p_a: integer, p_p_
         do return l_buffer end
     return 0
 end
-function GLUtil__m_makeFloatBuffer_1__pO(this: integer, p_byteBuffer: integer): integer
+function GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer(this: integer, p_byteBuffer: integer): integer
     local l_byteBuffer: integer = p_byteBuffer
         local l_b: integer = ByteBuffer__s_allocateDirect_1__hU(ji(jm_limit_0(l_byteBuffer) * GLUtil__uget_BYTES_PER_FLOAT(this)))
         if jexc ~= 0 then do return 0 end end
@@ -129,13 +129,13 @@ function GLUtil__m_makeFloatBuffer_1__pO(this: integer, p_byteBuffer: integer): 
         do return l_buffer end
     return 0
 end
-function GLUtil__m_position_2__pOI(this: integer, p_buffer: integer, p_newPosition: integer): integer
+function GLUtil__m_position_2__pOI__xBuffer_int(this: integer, p_buffer: integer, p_newPosition: integer): integer
     local l_buffer: integer = p_buffer
     local l_newPosition: integer = p_newPosition
         do return jm_position_1__hI(l_buffer, l_newPosition) end
     return 0
 end
-function GLUtil__m_rotateUVs_4__pADDD(this: integer, p_uvs: integer, p_angleDegrees: integer, p_pivotU: integer, p_pivotV: integer): integer
+function GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float(this: integer, p_uvs: integer, p_angleDegrees: integer, p_pivotU: integer, p_pivotV: integer): integer
     local l_uvs: integer = p_uvs
     local l_angleDegrees: integer = p_angleDegrees
     local l_pivotU: integer = p_pivotU

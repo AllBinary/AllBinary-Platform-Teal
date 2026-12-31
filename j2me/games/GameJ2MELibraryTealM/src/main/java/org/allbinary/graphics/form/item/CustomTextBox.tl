@@ -92,22 +92,22 @@ end
 function CustomTextBox__m_keyPressedByDevice_2__pII(this: integer, p_keyCode: integer, p_deviceId: integer): integer
     local l_keyCode: integer = p_keyCode
     local l_deviceId: integer = p_deviceId
-        while true do
+        do
             jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84713 end
             local l_platformKeyFactory: integer = PlatformKeyFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84713 end
             local l_input: integer = jm_getInstanceById_1__hI(CustomTextBox__uget_inputFactory(this), l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84713 end
             if jt(jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input)) then
                 jm_submit_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84713 end
             else
                 jm_keyPressed_1__hI(CustomTextBox__uget_textFieldItem(this), l_keyCode)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84713 end
             end
-            break
         end
+        ::jtr_N84713::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

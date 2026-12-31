@@ -37,7 +37,7 @@ function ImageFileFilter__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageFileFilter__m_accept_1__pO(this: integer, p_f: integer): integer
+function ImageFileFilter__m_accept_1__pO__xFile(this: integer, p_f: integer): integer
     local l_f: integer = p_f
         if jt(jm_isDirectory_0(l_f)) then
             do return 1 end

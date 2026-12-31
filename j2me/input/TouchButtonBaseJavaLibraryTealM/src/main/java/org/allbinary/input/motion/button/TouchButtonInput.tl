@@ -53,15 +53,15 @@ function TouchButtonInput__new_2(p_id: integer, p_name: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TouchButtonInput__m_update_1__pO(this: integer, p_inputToGameKeyMapping: integer): integer
+function TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(this: integer, p_inputToGameKeyMapping: integer): integer
     local l_inputToGameKeyMapping: integer = p_inputToGameKeyMapping
-        while true do
+        do
             local l_gameKey: integer = jm_getInstance_1__hI(l_inputToGameKeyMapping, jm_getId_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69206 end
             TouchButtonInput__uset_gameKeyEvent(this, jm_getInstanceForInput_2__hOO(TouchButtonInput__uget_gameKeyEventFactory(this), this, l_gameKey))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69206 end
         end
+        ::jtr_N69206::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

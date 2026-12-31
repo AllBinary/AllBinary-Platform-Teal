@@ -42,9 +42,9 @@ function HighScoresHelper__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoresHelper__m_setHighScoresArray_1__pA(this: integer, p_highScoresArrayP: integer): integer
+function HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA(this: integer, p_highScoresArrayP: integer): integer
     local l_highScoresArrayP: integer = p_highScoresArrayP
-        HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
+        HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP)
         if jexc ~= 0 then do return 0 end end
         jm_setSize_1__hI(HighScoresHelper__uget_circularIndexUtil(this), jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))
         if jexc ~= 0 then do return 0 end end

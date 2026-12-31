@@ -40,36 +40,36 @@ function DynamicRaceTracksPathPrinter__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI(this: integer, p_raceTrackGeographicMapInterfaceFactoryInterface: integer, p_pathFindingInfo: integer, p_size: integer): integer
+function DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int(this: integer, p_raceTrackGeographicMapInterfaceFactoryInterface: integer, p_pathFindingInfo: integer, p_size: integer): integer
     local l_raceTrackGeographicMapInterfaceFactoryInterface: integer = p_raceTrackGeographicMapInterfaceFactoryInterface
     local l_pathFindingInfo: integer = p_pathFindingInfo
     local l_size: integer = p_size
-        while true do
+        do
             do
                 local l_index: integer = 0
-                local jfirst_N70585: boolean = true
+                local jfirst_N70597: boolean = true
                 while true do
-                    if not jfirst_N70585 then
+                    if not jfirst_N70597 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70585 = false
+                    jfirst_N70597 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_geographicMapInterface: integer = jm_getTrackInstance_1__hU(l_raceTrackGeographicMapInterfaceFactoryInterface, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_index))
                 if jexc ~= 0 then do break end end
-                local l_list: integer = jm_createList_4__hOUOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10)
+                local l_list: integer = jm_createList_4__hOUOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_pathFindingInfo, 10)
                 if jexc ~= 0 then do break end end
                 jr_println(jr_concat(jr_str("Track "), jr_strOfLong(l_index)))
                 if jexc ~= 0 then do break end end
                 jm_printPaths_1__hO__xBasicArrayList(this, l_list)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70585::
+                ::jcl_N70597::
                 end
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N70589 end
         end
+        ::jtr_N70589::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

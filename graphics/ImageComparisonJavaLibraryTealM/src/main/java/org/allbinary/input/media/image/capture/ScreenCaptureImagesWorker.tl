@@ -58,26 +58,30 @@ function ScreenCaptureImagesWorker__new_0(): integer
     return this
 end
 function ScreenCaptureImagesWorker__m_isRunning_0(this: integer): integer
-        do return ScreenCaptureImagesWorker__uget_running(this) end
+        do
+            do return ScreenCaptureImagesWorker__uget_running(this) end
+        end
     return 0
 end
 function ScreenCaptureImagesWorker__m_setRunning_1__pZ(this: integer, p_running: integer): integer
     local l_running: integer = p_running
-        ScreenCaptureImagesWorker__uset_running(this, l_running)
+        do
+            ScreenCaptureImagesWorker__uset_running(this, l_running)
+        end
     return 0
 end
-function ScreenCaptureImagesWorker__m_setThread_1__pO(this: integer, p_thread: integer): integer
+function ScreenCaptureImagesWorker__m_setThread_1__pO__xThread(this: integer, p_thread: integer): integer
     local l_thread: integer = p_thread
     return 0
 end
 function ScreenCaptureImagesWorker__m_run_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_START(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70485 end
             jm_setRunning_1__hZ(this, 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70485 end
             local l_timeHelper: integer = TimeDelayHelper__new_1(1000)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70485 end
             while jt(ScreenCaptureImagesWorker__u_isRunning_0(this)) do
                 do
                 jm_setStartTimeTNT_0(l_timeHelper)
@@ -98,13 +102,13 @@ function ScreenCaptureImagesWorker__m_run_0(this: integer): integer
                 jm_setRunning_1__hZ(this, 0)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N70574::
+                ::jcl_N70628::
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70485 end
             jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_END(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N70485 end
         end
+        ::jtr_N70485::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

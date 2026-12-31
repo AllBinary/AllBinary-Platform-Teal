@@ -100,29 +100,29 @@ function QuoteRequest__new_1(p_hashMap: integer): integer
     return this
 end
 function QuoteRequest__m_isValid_0(this: integer): integer
-        while true do
-            local l_valid: integer = 1
+        do
+            local l_valid: integer = Boolean__sget_TRUE()
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_userName(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) < 4)))) or jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) > 250)))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_projectInfo(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_userComments(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_budget(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_timeFrame(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_comments(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
-            do return l_valid end
-            break
+            do local jreturn: integer = l_valid if jexc ~= 0 then goto jtr_N73702 end do return jreturn end end
         end
+        ::jtr_N73702::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -130,42 +130,42 @@ function QuoteRequest__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(QuoteRequest__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(QuoteRequest__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function QuoteRequest__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74805 end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_userName(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) < 4)))) or jt(jb(jm_length_0(QuoteRequest__uget_userName(this)) > 250)))) then
                 jm_append_1__hS(l_stringBuffer, jr_str("Please enter a User Name with more than 4 characters.<br>"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74805 end
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_projectInfo(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_projectInfo(this)) > AbSqlData__sget_MAXBLOB())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter Project Info with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74805 end
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_userComments(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_userComments(this)) > AbSqlData__sget_MAXBLOB())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter User Comments with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74805 end
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_budget(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_budget(this)) > AbSqlData__sget_MAXBLOB())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter Budget with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74805 end
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_timeFrame(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_timeFrame(this)) > AbSqlData__sget_MAXBLOB())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter time frame with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74805 end
             end
             if jt(jb(jt(jb(jt(jb(QuoteRequest__uget_comments(this) == 0)) or jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) < 0)))) or jt(jb(jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())))) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str("Please enter comments with less than "), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(" characters.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74805 end
             end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N74805 end do return jreturn end end
         end
+        ::jtr_N74805::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

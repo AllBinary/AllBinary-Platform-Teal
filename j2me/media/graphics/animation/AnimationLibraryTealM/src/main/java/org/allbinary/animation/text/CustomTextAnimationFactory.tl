@@ -87,7 +87,7 @@ function CustomTextAnimationFactory__m_getInstance_1__pI(this: integer, p_instan
         do return l_customTextAnimation end
     return 0
 end
-function CustomTextAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function CustomTextAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

@@ -46,7 +46,7 @@ function TechRTSFormInput__new_1(p_groupInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -57,7 +57,7 @@ function TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_itemIndex: integer): integer
+function TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_itemIndex: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -84,7 +84,7 @@ function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p_asso
             jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_cost), jr_str("<=")), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings))
             if jexc ~= 0 then do return 0 end end
             if jt(jb(l_cost <= jm_getTotalMoney_0(l_capital))) then
-                jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
+                jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
                 jm_removeMoney_1__hI(l_capital, l_cost)
                 if jexc ~= 0 then do return 0 end end
@@ -95,7 +95,7 @@ function TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p_asso
                 jm_fireEvent_1__hO(TechEventHandler__s_getInstance_0(), TechRTSFormInput__uget_EVENT(this))
                 if jexc ~= 0 then do return 0 end end
             else
-                jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+                jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
                 if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), TechRTSFormInput__uget_noMoneyGameNotificationEvent(this))

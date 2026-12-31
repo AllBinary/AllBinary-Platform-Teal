@@ -56,7 +56,7 @@ function PathFindingNode__m_getParentP_0(this: integer): integer
         do return PathFindingNode__uget_parent(this) end
     return 0
 end
-function PathFindingNode__m_setGeographicMapCellPositionP_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         PathFindingNode__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
     return 0
@@ -64,7 +64,7 @@ end
 function PathFindingNode__m_toString_0(this: integer): integer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(this)))
+        jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(this)))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end

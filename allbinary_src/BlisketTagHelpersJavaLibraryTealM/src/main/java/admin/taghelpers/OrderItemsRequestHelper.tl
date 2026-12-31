@@ -57,21 +57,21 @@ function OrderItemsRequestHelper__m_getFormData_0(this: integer): integer
     return 0
 end
 function OrderItemsRequestHelper__m_setOrderStatus_1__pS(this: integer, p_newStatus: integer): integer
-    local l_newStatus: integer = p_newStatus
-        while true do
+    local l_newStatus: integer = p_newStatus p_newStatus = 0
+        do
             if jt(jb(l_newStatus == 0)) then
                 l_newStatus = OrderItemsRequestHelper__uget_status(this)
             end
             local l_success: integer = jr_concat(jr_str("Status successfully set to: "), l_newStatus)
             jm_setStatus_3__hSSS(OrderItemsEntityFactory__s_getInstance_0(), OrderItemsRequestHelper__uget_id(this), OrderItemsRequestHelper__uget_groupId(this), l_newStatus)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69900 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("setOrderStatus(newStatus)"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69900 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N69900 end do return jreturn end end
         end
+        ::jtr_N69900::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -86,17 +86,17 @@ function OrderItemsRequestHelper__m_setOrderStatus_1__pS(this: integer, p_newSta
     return 0
 end
 function OrderItemsRequestHelper__m_setOrderStatus_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_concat(jr_str("Status successfully set to: "), OrderItemsRequestHelper__uget_status(this))
             jm_setStatus_3__hSSS(OrderItemsEntityFactory__s_getInstance_0(), OrderItemsRequestHelper__uget_id(this), OrderItemsRequestHelper__uget_groupId(this), OrderItemsRequestHelper__uget_status(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70425 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("setOrderStatus(newStatus)"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70425 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N70425 end do return jreturn end end
         end
+        ::jtr_N70425::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

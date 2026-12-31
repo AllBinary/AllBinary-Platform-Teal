@@ -72,7 +72,7 @@ function TerrainEventHandler__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TerrainEventHandler__m_addListener_1__pO(this: integer, p_terrainEventListener: integer): integer
+function TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener(this: integer, p_terrainEventListener: integer): integer
     local l_terrainEventListener: integer = p_terrainEventListener
         if jt(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener))) then
             jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener)
@@ -87,7 +87,7 @@ function TerrainEventHandler__m_removeAllListeners_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TerrainEventHandler__m_removeListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -95,22 +95,22 @@ function TerrainEventHandler__m_removeListener_1__pO(this: integer, p_eventListe
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TerrainEventHandler__m_fireEvent_1__pO(this: integer, p_eventObject: integer): integer
+function TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         do
             local l_index: integer = jm_size_0(TerrainEventHandler__uget_list(this))
-            local jfirst_N69420: boolean = true
+            local jfirst_N69490: boolean = true
             while true do
-                jfirst_N69420 = false
+                jfirst_N69490 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
-            while true do
+            do
                 local l_terrainEventListener: integer = jm_get_1__hI(TerrainEventHandler__uget_list(this), l_index)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69498 end
                 jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N69498 end
             end
+            ::jtr_N69498::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -119,7 +119,7 @@ function TerrainEventHandler__m_fireEvent_1__pO(this: integer, p_eventObject: in
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69420::
+            ::jcl_N69490::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -127,7 +127,7 @@ function TerrainEventHandler__m_fireEvent_1__pO(this: integer, p_eventObject: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TerrainEventHandler__m_process_2__pOO(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
+function TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
     local l_eventObject: integer = p_eventObject
     local l_eventListenerInterface: integer = p_eventListenerInterface
         local l_terrainEventListenerInterface: integer = l_eventListenerInterface

@@ -65,7 +65,7 @@ function InventoryUploadMediaUtil__new_2(p_storeFrontInterface: integer, p_itemI
     if jexc ~= 0 then return 0 end
     return this
 end
-function InventoryUploadMediaUtil__m_saveFiles_3__pASO(this: integer, p_byteArray: integer, p_fileName: integer, p_mediaData: integer): integer
+function InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData(this: integer, p_byteArray: integer, p_fileName: integer, p_mediaData: integer): integer
     local l_byteArray: integer = p_byteArray
     local l_fileName: integer = p_fileName
     local l_mediaData: integer = p_mediaData

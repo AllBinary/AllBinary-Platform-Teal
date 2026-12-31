@@ -38,7 +38,7 @@ function BufferedImageCacheableFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BufferedImageCacheableFactory__m_getInstance_1__pO(this: integer, p_key: integer): integer
+function BufferedImageCacheableFactory__m_getInstance_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         do return BufferedImageCacheable__new_1(l_key) end
     return 0

@@ -62,7 +62,7 @@ function TextNotificationUtil__s_getInstance_0(): integer
 end
 function TextNotificationUtil__m_fireError_1__pS(this: integer, p_message: integer): integer
     local l_message: integer = p_message
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         jm_fire_1__hS(this, l_message)
         if jexc ~= 0 then do return 0 end end
@@ -70,7 +70,7 @@ function TextNotificationUtil__m_fireError_1__pS(this: integer, p_message: integ
 end
 function TextNotificationUtil__m_fireNew_1__pS(this: integer, p_message: integer): integer
     local l_message: integer = p_message
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         jm_fire_1__hS(this, l_message)
         if jexc ~= 0 then do return 0 end end
@@ -78,7 +78,7 @@ function TextNotificationUtil__m_fireNew_1__pS(this: integer, p_message: integer
 end
 function TextNotificationUtil__m_fireSuccess_1__pS(this: integer, p_message: integer): integer
     local l_message: integer = p_message
-        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+        jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         jm_fire_1__hS(this, l_message)
         if jexc ~= 0 then do return 0 end end

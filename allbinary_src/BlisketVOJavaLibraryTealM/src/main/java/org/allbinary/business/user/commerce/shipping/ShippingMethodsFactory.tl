@@ -97,12 +97,12 @@ function ShippingMethodsFactory__init_2(this: integer, p_abeClientInformation: i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N72554: boolean = true
+            local jfirst_N73887: boolean = true
             while true do
-                if not jfirst_N72554 then
+                if not jfirst_N73887 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72554 = false
+                jfirst_N73887 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                 do
             local l_node: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -127,7 +127,7 @@ function ShippingMethodsFactory__init_2(this: integer, p_abeClientInformation: i
                 ShippingMethodsFactory__uset_defaultShippingMethodInterface(this, l_shippingMethodInterface)
             end
                 end
-            ::jcl_N72554::
+            ::jcl_N73887::
             end
         end
         if jexc ~= 0 then do return 0 end end

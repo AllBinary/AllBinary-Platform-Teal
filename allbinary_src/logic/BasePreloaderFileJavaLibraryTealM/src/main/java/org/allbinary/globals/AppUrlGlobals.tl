@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.globals
 -- jclass AppUrlGlobals extends UrlGlobalsInterface
--- jfield AppUrlGlobals path
+-- jfield AppUrlGlobals lockObject path
 global AppUrlGlobals__sinit: integer = 0
 global AppUrlGlobals__sv_NULL_APP_URL_GLOBALS: integer = 0
 function AppUrlGlobals__sget_NULL_APP_URL_GLOBALS(): integer
@@ -35,6 +35,8 @@ function AppUrlGlobals__clinit(): integer
     return 0
 end
 function AppUrlGlobals__initFields(this: integer): integer
+    AppUrlGlobals__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     AppUrlGlobals__uset_path(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     if jexc ~= 0 then return 0 end
     return 0
@@ -61,9 +63,11 @@ function AppUrlGlobals__m_getWebappPath_0(this: integer): integer
 end
 function AppUrlGlobals__m_setWebappPath_1__pS(this: integer, p_path: integer): integer
     local l_path: integer = p_path
-        AppUrlGlobals__uset_path(this, l_path)
-        if jt(jnot((jb(jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str("\\"))) or jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str("/"))))))) then
-            AppUrlGlobals__uset_path(this, jr_concat(AppUrlGlobals__uget_path(this), jr_str("\\")))
+        do
+            AppUrlGlobals__uset_path(this, l_path)
+            if jt(jnot((jb(jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str("\\"))) or jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_str("/"))))))) then
+                AppUrlGlobals__uset_path(this, jr_concat(AppUrlGlobals__uget_path(this), jr_str("\\")))
+            end
         end
     return 0
 end

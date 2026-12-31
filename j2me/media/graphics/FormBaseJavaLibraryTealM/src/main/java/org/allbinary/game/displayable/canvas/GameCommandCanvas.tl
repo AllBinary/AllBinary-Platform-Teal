@@ -84,13 +84,13 @@ function GameCommandCanvas__init_4(this: integer, p_cmdListener: integer, p_name
         jm_initCommands_1__hO__xCommandListener(this, l_cmdListener)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_cmdListener ~= NullCommandListener__sget_NULL_COMMAND_LISTENER())) then
-            while true do
+            do
                 jm_initMenu_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N86864 end
                 jm_process_0(GameCommandCanvas__uget_repaintProcessor(this))
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N86864 end
             end
+            ::jtr_N86864::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -110,21 +110,21 @@ function GameCommandCanvas__new_4(p_cmdListener: integer, p_name: integer, p_bac
 end
 function GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
-        while true do
+        do
             local l_font: integer = jm_getFont_0(l_graphics)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N87084 end
             jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(GameCommandCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(GameCommandCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(GameCommandCanvas__uget_canvasStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N87084 end
             GameCommandCanvas__uset_fontHeight(this, jm_getHeight_0(l_font))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N87084 end
             local l_rectangle: integer = jm_createRectangle_1__hI(this, jm_size_0(GameCommandCanvas__uget_menuForm(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N87084 end
             jm_init_2__hOU(GameCommandCanvas__uget_menuForm(this), l_rectangle, jgetf_VERTICAL_CENTER_FORM(FormTypeFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N87084 end
             jm_update_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N87084 end
         end
+        ::jtr_N87084::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -271,22 +271,22 @@ function GameCommandCanvas__m_addGameKeyEvent_3__pIIZ(this: integer, p_keyCode: 
     local l_keyCode: integer = p_keyCode
     local l_deviceId: integer = p_deviceId
     local l_repeated: integer = p_repeated
-        while true do
+        do
             local l_gameKey: integer = jm_getInstanceForCanvas_2__hOI(GameCommandCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N90551 end
             if jt(jb(l_gameKey ~= jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this)))) then
                 local l_gameKeyEvent: integer = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N90551 end
                 jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N90551 end
                 jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N90551 end
             else
                 jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCommandCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_ADD_KEY_EVENT(GameCommandCanvas__uget_gameInputStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N90551 end
             end
-            break
         end
+        ::jtr_N90551::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -300,22 +300,22 @@ function GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this: integer, p_keyCod
     local l_keyCode: integer = p_keyCode
     local l_deviceId: integer = p_deviceId
     local l_repeated: integer = p_repeated
-        while true do
+        do
             local l_gameKey: integer = jm_getInstanceForCanvas_2__hOI(GameCommandCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N91141 end
             if jt(jb(l_gameKey ~= jgetf_NONE(GameCommandCanvas__uget_gameKeyFactory(this)))) then
                 local l_gameKeyEvent: integer = jm_getInstanceForInput_2__hOO(GameCommandCanvas__uget_gameKeyEventFactory(this), this, l_gameKey)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N91141 end
                 jm_fireEvent_1__hO__xGameKeyEvent(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N91141 end
                 jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(GameCommandCanvas__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N91141 end
             else
                 jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCommandCanvas__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_REMOVE_KEY_EVENT(GameCommandCanvas__uget_gameInputStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N91141 end
             end
-            break
         end
+        ::jtr_N91141::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

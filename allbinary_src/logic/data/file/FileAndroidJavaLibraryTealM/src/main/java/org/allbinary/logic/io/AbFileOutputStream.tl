@@ -76,17 +76,17 @@ function AbFileOutputStream__m_getChannel_0(this: integer): integer
         do return jm_getChannel_0(AbFileOutputStream__uget_fileOutputStream(this)) end
     return 0
 end
-function AbFileOutputStream__m_write_1__pA(this: integer, p_buffer: integer): integer
+function AbFileOutputStream__m_write_1__pA__xbyteA(this: integer, p_buffer: integer): integer
     local l_buffer: integer = p_buffer
-        jm_write_1__hA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer)
+        jm_write_1__hA__xbyteA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbFileOutputStream__m_write_3__pAII(this: integer, p_buffer: integer, p_offset: integer, p_count: integer): integer
+function AbFileOutputStream__m_write_3__pAII__xbyteA_int_int(this: integer, p_buffer: integer, p_offset: integer, p_count: integer): integer
     local l_buffer: integer = p_buffer
     local l_offset: integer = p_offset
     local l_count: integer = p_count
-        jm_write_3__hAII(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count)
+        jm_write_3__hAII__xbyteA_int_int(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count)
         if jexc ~= 0 then do return 0 end end
     return 0
 end

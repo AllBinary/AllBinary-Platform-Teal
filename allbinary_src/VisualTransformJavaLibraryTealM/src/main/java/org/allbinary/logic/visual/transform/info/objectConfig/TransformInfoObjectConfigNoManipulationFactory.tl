@@ -57,17 +57,17 @@ function TransformInfoObjectConfigNoManipulationFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO(this: integer, p_transformInfoInterface: integer, p_objectConfigFileAbPath: integer): integer
+function TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath(this: integer, p_transformInfoInterface: integer, p_objectConfigFileAbPath: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
     local l_objectConfigFileAbPath: integer = p_objectConfigFileAbPath
-        while true do
+        do
             local l_transformInfoObjectConfigData: integer = TransformInfoObjectConfigData__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70061 end
             local l_data: integer = jm_get_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData))), l_objectConfigFileAbPath)
-            if jexc ~= 0 then do break end end
-            do return TransformInfoObjectConfig__new_2(l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data)) end
-            break
+            if jexc ~= 0 then goto jtr_N70061 end
+            do local jreturn: integer = TransformInfoObjectConfig__new_2(l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data)) if jexc ~= 0 then goto jtr_N70061 end do return jreturn end end
         end
+        ::jtr_N70061::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

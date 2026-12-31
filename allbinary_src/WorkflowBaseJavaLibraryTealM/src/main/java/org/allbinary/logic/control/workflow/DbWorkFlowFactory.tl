@@ -57,25 +57,25 @@ function DbWorkFlowFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DbWorkFlowFactory__m_getInstance_2__pOO(this: integer, p_abeClientInformation: integer, p_hashMap: integer): integer
+function DbWorkFlowFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_HashMap(this: integer, p_abeClientInformation: integer, p_hashMap: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_hashMap: integer = p_hashMap
-        while true do
+        do
             local l_className: integer = jm_get_1__hS(l_hashMap, DynamicObjectData__sget_NAME())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69687 end
             local l_params: integer = jr_newArray(1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69687 end
             local l_classes: integer = jr_newArray(1)
-            if jexc ~= 0 then do break end end
-            jr_aset(l_classes, 0, jr_classNameOf(l_hashMap))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69687 end
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap))
+            if jexc ~= 0 then goto jtr_N69687 end
             jr_aset(l_params, 0, l_hashMap)
-            if jexc ~= 0 then do break end end
-            local l_anyType: integer = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params)
-            if jexc ~= 0 then do break end end
-            do return WorkFlowWrapper__new_1(l_anyType) end
-            break
+            if jexc ~= 0 then goto jtr_N69687 end
+            local l_anyType: integer = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params)
+            if jexc ~= 0 then goto jtr_N69687 end
+            do local jreturn: integer = WorkFlowWrapper__new_1(l_anyType) if jexc ~= 0 then goto jtr_N69687 end do return jreturn end end
         end
+        ::jtr_N69687::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

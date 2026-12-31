@@ -47,7 +47,7 @@ function ResolveCompleteMotionGestureListener__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this: integer, p_list: integer): integer
+function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_configuration: integer = MotionGestureConfigurationFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -57,12 +57,12 @@ function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_size - 1)
-            local jfirst_N69522: boolean = true
+            local jfirst_N69527: boolean = true
             while true do
-                if not jfirst_N69522 then
+                if not jfirst_N69527 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69522 = false
+                jfirst_N69527 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_association: integer = jr_aget(jgetf_objectArray(l_commandActionsList), l_index)
@@ -75,7 +75,7 @@ function ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(
                 do break end
             end
                 end
-            ::jcl_N69522::
+            ::jcl_N69527::
             end
         end
         if jexc ~= 0 then do return 0 end end

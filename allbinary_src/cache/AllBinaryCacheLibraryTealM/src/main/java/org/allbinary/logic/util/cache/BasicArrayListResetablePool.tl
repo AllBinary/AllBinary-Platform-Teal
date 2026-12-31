@@ -42,7 +42,7 @@ end
 function BasicArrayListResetablePool__m_clear_0(this: integer): integer
     return 0
 end
-function BasicArrayListResetablePool__m_remove_1__pO(this: integer, p_key: integer): integer
+function BasicArrayListResetablePool__m_remove_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         local l_size: integer = jm_size_0(BasicArrayListResetablePool__uget_buffers(this))
         if jexc ~= 0 then do return 0 end end

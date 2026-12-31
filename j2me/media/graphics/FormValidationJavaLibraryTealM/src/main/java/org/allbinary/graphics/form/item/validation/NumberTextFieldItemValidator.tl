@@ -47,12 +47,12 @@ function NumberTextFieldItemValidator__new_4(p_textFieldItem: integer, p_maxChar
     if jexc ~= 0 then return 0 end
     return this
 end
-function NumberTextFieldItemValidator__m_isNumberValid_1__pO(this: integer, p_value: integer): integer
+function NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         do return jgetf_TRUE(BooleanFactory__s_getInstance_0()) end
     return 0
 end
-function NumberTextFieldItemValidator__m_toNumberVector_1__pO(this: integer, p_value: integer): integer
+function NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         do return BasicArrayListD__new_0() end
     return 0
@@ -65,11 +65,11 @@ function NumberTextFieldItemValidator__m_isValid_0(this: integer): integer
         local l_textLength: integer = jm_length_0(l_string)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jb(l_textLength > 0)) and jt(jb(l_textLength < NumberTextFieldItemValidator__uget_maxChars(this))))) then
-            while true do
+            do
                 Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this)))
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N74049 end
             end
+            ::jtr_N74049::
             if jexc ~= 0 and (jr_catch(jcid_NumberFormatException)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -105,22 +105,22 @@ function NumberTextFieldItemValidator__m_toList_0(this: integer): integer
         local l_stringMaker: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jb(l_textLength > 0)) and jt(jb(l_textLength < NumberTextFieldItemValidator__uget_maxChars(this))))) then
-            while true do
+            do
                 local l_number: integer = jm_createInstance_1__hI(l_smallIntegerSingletonFactory, Integer__s_parseInt_1__hS(jm_getString_0(NumberTextFieldItemValidator__uget_textFieldItem(this))))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74963 end
                 if jt(jb(jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_min(this))) then
                     jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74963 end
                     jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(" is to small"))))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74963 end
                 elseif jt(jb(jm_intValue_0(l_number) > NumberTextFieldItemValidator__uget_max(this))) then
                     jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74963 end
                     jm_add_1__hS(l_list, jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_name), jr_str(" is to large"))))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74963 end
                 end
-                break
             end
+            ::jtr_N74963::
             if jexc ~= 0 and (jr_catch(jcid_NumberFormatException)) then
                 local l_e: integer = jexc
                 jexc = 0

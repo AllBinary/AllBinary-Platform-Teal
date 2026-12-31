@@ -54,12 +54,16 @@ function NoPlayerGameInput__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
+        do
+        end
     return 0
 end
-function NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
+        do
+        end
     return 0
 end
 

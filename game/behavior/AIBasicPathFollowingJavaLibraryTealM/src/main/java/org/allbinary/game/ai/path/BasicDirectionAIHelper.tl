@@ -68,7 +68,7 @@ function BasicDirectionAIHelper__m_turnAI_1__pI(this: integer, p_frame: integer)
         do return l_keyDirection end
     return 0
 end
-function BasicDirectionAIHelper__m_getAIKeyPressed_1__pO(this: integer, p_frame: integer): integer
+function BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         local l_angle: integer = jr_i16(jm_getFrameAngle_1__hI(jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this)), jm_intValue_0(l_frame)))
         if jexc ~= 0 then do return 0 end end
@@ -79,7 +79,7 @@ function BasicDirectionAIHelper__m_getAIKeyPressed_1__pO(this: integer, p_frame:
         end
     return 0
 end
-function BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO(this: integer, p_geographicMapDirectionData: integer): integer
+function BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection(this: integer, p_geographicMapDirectionData: integer): integer
     local l_geographicMapDirectionData: integer = p_geographicMapDirectionData
         local l_keyDirection: integer = (-1)
         local l_angleIncrementInfo: integer = jm_getAngleIncrementInfo_0(BasicDirectionAIHelper__uget_angleInfo(this))

@@ -61,7 +61,7 @@ function GameOptionsForm__new_4(p_commandListener: integer, p_title: integer, p_
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameOptionsForm__m_closeClientInformation_1__pO(this: integer, p_abeClientInformation: integer): integer
+function GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         CommandForm__m_close_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -98,12 +98,12 @@ function GameOptionsForm__m_addTextFields_0(this: integer): integer
         local l_textField: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N82791: boolean = true
+            local jfirst_N83577: boolean = true
             while true do
-                if not jfirst_N82791 then
+                if not jfirst_N83577 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N82791 = false
+                jfirst_N83577 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index))
@@ -113,7 +113,7 @@ function GameOptionsForm__m_addTextFields_0(this: integer): integer
             jm_appendItem_2__hOO(GameOptionsForm__uget_meUtil(this), this, l_textField)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N82791::
+            ::jcl_N83577::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -134,12 +134,12 @@ function GameOptionsForm__m_addConfiguration_0(this: integer): integer
         local l_gauge: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N83429: boolean = true
+            local jfirst_N84215: boolean = true
             while true do
-                if not jfirst_N83429 then
+                if not jfirst_N84215 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N83429 = false
+                jfirst_N84215 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameConfiguration = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -157,13 +157,13 @@ function GameOptionsForm__m_addConfiguration_0(this: integer): integer
             jm_appendItem_2__hOO(GameOptionsForm__uget_meUtil(this), this, l_gauge)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N83429::
+            ::jcl_N84215::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameOptionsForm__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function GameOptionsForm__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         local l_gameCommandsFactory: integer = GameCommandsFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -177,19 +177,19 @@ function GameOptionsForm__m_initCommands_1__pO(this: integer, p_cmdListener: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameOptionsForm__m_save_1__pO(this: integer, p_abeClientInformation: integer): integer
+function GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         local l_size: integer = jm_size_0(this)
         if jexc ~= 0 then do return 0 end end
         local l_item: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N84170: boolean = true
+            local jfirst_N84956: boolean = true
             while true do
-                if not jfirst_N84170 then
+                if not jfirst_N84956 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N84170 = false
+                jfirst_N84956 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_item = jm_get_1__hI(this, l_index)
@@ -202,7 +202,7 @@ function GameOptionsForm__m_save_1__pO(this: integer, p_abeClientInformation: in
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N84170::
+            ::jcl_N84956::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -229,12 +229,12 @@ function GameOptionsForm__m_save_1__pO(this: integer, p_abeClientInformation: in
         local l_integer: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N84947: boolean = true
+            local jfirst_N85733: boolean = true
             while true do
-                if not jfirst_N84947 then
+                if not jfirst_N85733 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N84947 = false
+                jfirst_N85733 = false
                 if not jt(jb(l_index < l_size2)) then break end
                 do
             l_integer = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -242,7 +242,7 @@ function GameOptionsForm__m_save_1__pO(this: integer, p_abeClientInformation: in
             jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N84947::
+            ::jcl_N85733::
             end
         end
         if jexc ~= 0 then do return 0 end end

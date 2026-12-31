@@ -97,20 +97,20 @@ function ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title: integer, p_items:
     local l_border: integer = p_border
     local l_backgroundBasicColor: integer = p_backgroundBasicColor
     local l_foregroundBasicColor: integer = p_foregroundBasicColor
-        while true do
+        do
             if jt(jb(l_formPaintableFactory == ItemPaintableFactory__s_getInstance_0())) then
-                do return ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor) end
+                do local jreturn: integer = ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, (-3), l_backgroundBasicColor, l_foregroundBasicColor) if jexc ~= 0 then goto jtr_N80318 end do return jreturn end end
             else
                 local l_commonStrings: integer = CommonStrings__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80318 end
                 local l_logUtil: integer = LogUtil__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80318 end
                 jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings))
-                if jexc ~= 0 then do break end end
-                do return PaintableForm__s_getNullPaintableForm_0() end
+                if jexc ~= 0 then goto jtr_N80318 end
+                do local jreturn: integer = PaintableForm__s_getNullPaintableForm_0() if jexc ~= 0 then goto jtr_N80318 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N80318::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -169,7 +169,7 @@ function ScrollSelectionForm__new_7(p_title: integer, p_items: integer, p_formPa
     if jexc ~= 0 then return 0 end
     return this
 end
-function ScrollSelectionForm__m_init_2__pOO(this: integer, p_rectangle: integer, p_formType: integer): integer
+function ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType(this: integer, p_rectangle: integer, p_formType: integer): integer
     local l_rectangle: integer = p_rectangle
     local l_formType: integer = p_formType
         PaintableForm__m_init_2__hOO__xRectangle_FormType(this, l_rectangle, l_formType)
@@ -198,7 +198,7 @@ function ScrollSelectionForm__m_init_2__pOO(this: integer, p_rectangle: integer,
         end
     return 0
 end
-function ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
+function ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item
@@ -209,7 +209,7 @@ function ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII(this: integer, p_g
         do return ji(ji(l_x + l_width) + ScrollSelectionForm__uget_border(this)) end
     return 0
 end
-function ScrollSelectionForm__m_paintItemVertical_5__pOIOII(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
+function ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item
@@ -220,7 +220,7 @@ function ScrollSelectionForm__m_paintItemVertical_5__pOIOII(this: integer, p_gra
         do return ji(ji(l_y + l_height) + ScrollSelectionForm__uget_border(this)) end
     return 0
 end
-function ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
+function ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item
@@ -229,7 +229,7 @@ function ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII(this: integer,
         do return 0 end
     return 0
 end
-function ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+function ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
     local l_index: integer = p_index
     local l_item: integer = p_item
     local l_dx: integer = p_dx
@@ -237,7 +237,7 @@ function ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII(th
         do return ji(l_dx - ScrollSelectionForm__uget_halfBorder(this)) end
     return 0
 end
-function ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+function ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
     local l_index: integer = p_index
     local l_item: integer = p_item
     local l_dx: integer = p_dx
@@ -245,7 +245,7 @@ function ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII(this
         do return ji(l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item)) end
     return 0
 end
-function ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+function ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int(this: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
     local l_index: integer = p_index
     local l_item: integer = p_item
     local l_dx: integer = p_dx
@@ -253,12 +253,12 @@ function ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOI
         do return ji(l_dx + jm_getDiffX_1__hO__xABCustomItem(this, l_item)) end
     return 0
 end
-function ScrollSelectionForm__m_append_1__pO(this: integer, p_item: integer): integer
+function ScrollSelectionForm__m_append_1__pO__xABCustomItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         do return PaintableForm__m_append_1__hO__xABCustomItem(this, l_item) end
     return 0
 end
-function ScrollSelectionForm__m_getSelectedItem_1__pO(this: integer, p_point: integer): integer
+function ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         local l_index: integer = jm_getSelectedIndexForPoint_1__hO__xGPoint(this, l_point)
         if jexc ~= 0 then do return 0 end end
@@ -269,19 +269,19 @@ function ScrollSelectionForm__m_getSelectedItem_1__pO(this: integer, p_point: in
         end
     return 0
 end
-function ScrollSelectionForm__m_getItemIndex_1__pO(this: integer, p_item: integer): integer
+function ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         local l_nextItem: integer = 0
         local l_size: integer = jm_size_0(this)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N84409: boolean = true
+            local jfirst_N84523: boolean = true
             while true do
-                if not jfirst_N84409 then
+                if not jfirst_N84523 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N84409 = false
+                jfirst_N84523 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_nextItem = jm_get_1__hI(this, l_index)
@@ -290,7 +290,7 @@ function ScrollSelectionForm__m_getItemIndex_1__pO(this: integer, p_item: intege
                 do return l_index end
             end
                 end
-            ::jcl_N84409::
+            ::jcl_N84523::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -301,7 +301,7 @@ function ScrollSelectionForm__m_getStartIndex_0(this: integer): integer
         do return 0 end
     return 0
 end
-function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: integer, p_point: integer): integer
+function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         local l_start: integer = jm_getStartIndex_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -335,12 +335,12 @@ function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: integer, p_
         local l_diffX: integer = 0
         do
             local l_index: integer = l_start
-            local jfirst_N85371: boolean = true
+            local jfirst_N85485: boolean = true
             while true do
-                if not jfirst_N85371 then
+                if not jfirst_N85485 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N85371 = false
+                jfirst_N85485 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_item = jm_get_1__hI(this, l_index)
@@ -384,7 +384,7 @@ function ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO(this: integer, p_
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N85371::
+            ::jcl_N85485::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -432,7 +432,7 @@ function ScrollSelectionForm__m_processInputKey_1__pI(this: integer, p_gameKeyCo
         do return (-1) end
     return 0
 end
-function ScrollSelectionForm__m_isInForm_1__pO(this: integer, p_point: integer): integer
+function ScrollSelectionForm__m_isInForm_1__pO__xGPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         if jt(jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji(ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this)), ji(jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), ji(jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this)), jm_getX_0(l_point), jm_getY_0(l_point))) then
             jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM())
@@ -442,7 +442,7 @@ function ScrollSelectionForm__m_isInForm_1__pO(this: integer, p_point: integer):
         do return 0 end
     return 0
 end
-function ScrollSelectionForm__m_paintItem_5__pOIOII(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
+function ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item
@@ -462,7 +462,7 @@ function ScrollSelectionForm__m_paintItem_5__pOIOII(this: integer, p_graphics: i
         do return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y) end
     return 0
 end
-function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
+function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item
@@ -475,7 +475,7 @@ function ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII(this: integer, p_g
         do return jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionForm__uget_scrollSelectionFormFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_x, l_y) end
     return 0
 end
-function ScrollSelectionForm__m_getDiffX_1__pO(this: integer, p_item: integer): integer
+function ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         do return 0 end
     return 0
@@ -488,7 +488,7 @@ function ScrollSelectionForm__m_getDy_0(this: integer): integer
         do return ScrollSelectionForm__uget_y(this) end
     return 0
 end
-function ScrollSelectionForm__m_setButtonBasicColor_1__pO(this: integer, p_buttonBasicColor: integer): integer
+function ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor(this: integer, p_buttonBasicColor: integer): integer
     local l_buttonBasicColor: integer = p_buttonBasicColor
         ScrollSelectionForm__uset_buttonBasicColor(this, l_buttonBasicColor)
     return 0

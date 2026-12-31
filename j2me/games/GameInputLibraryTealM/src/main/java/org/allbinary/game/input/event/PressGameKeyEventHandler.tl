@@ -57,7 +57,7 @@ function PressGameKeyEventHandler__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PressGameKeyEventHandler__m_addListener_1__pO(this: integer, p_playerGameInput: integer): integer
+function PressGameKeyEventHandler__m_addListener_1__pO__xPlayerGameInput(this: integer, p_playerGameInput: integer): integer
     local l_playerGameInput: integer = p_playerGameInput
         if jt(jnot(jm_contains_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput))) then
             jm_add_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput)
@@ -72,7 +72,7 @@ function PressGameKeyEventHandler__m_removeAllListeners_0(this: integer): intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PressGameKeyEventHandler__m_removeListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function PressGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         jm_remove_1__hO__xEventListenerInterface(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -80,22 +80,22 @@ function PressGameKeyEventHandler__m_removeListener_1__pO(this: integer, p_event
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PressGameKeyEventHandler__m_fireEvent_1__pO(this: integer, p_eventObject: integer): integer
+function PressGameKeyEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         do
             local l_index: integer = jm_size_0(PressGameKeyEventHandler__uget_list(this))
-            local jfirst_N68945: boolean = true
+            local jfirst_N68963: boolean = true
             while true do
-                jfirst_N68945 = false
+                jfirst_N68963 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
-            while true do
+            do
                 local l_playerGameInput: integer = jr_aget(jgetf_objectArray(PressGameKeyEventHandler__uget_list(this)), l_index)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68971 end
                 jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N68971 end
             end
+            ::jtr_N68971::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -104,7 +104,7 @@ function PressGameKeyEventHandler__m_fireEvent_1__pO(this: integer, p_eventObjec
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68945::
+            ::jcl_N68963::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -112,7 +112,7 @@ function PressGameKeyEventHandler__m_fireEvent_1__pO(this: integer, p_eventObjec
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PressGameKeyEventHandler__m_process_2__pOO(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
+function PressGameKeyEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
     local l_eventObject: integer = p_eventObject
     local l_eventListenerInterface: integer = p_eventListenerInterface
         local l_pressGameKeyEventListenerInterface: integer = (l_eventListenerInterface)

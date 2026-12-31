@@ -138,7 +138,7 @@ function NullGL10__m_glColorMask_4__pZZZZ(this: integer, p_red: integer, p_green
         do return 0 end
     return 0
 end
-function NullGL10__m_glColorPointer_4__pIIIO(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
+function NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
     local l_size: integer = p_size
     local l_type: integer = p_type
     local l_stride: integer = p_stride
@@ -146,7 +146,7 @@ function NullGL10__m_glColorPointer_4__pIIIO(this: integer, p_size: integer, p_t
         do return 0 end
     return 0
 end
-function NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: integer, p_target: integer, p_level: integer, p_internalformat: integer, p_width: integer, p_height: integer, p_border: integer, p_imageSize: integer, p_data: integer): integer
+function NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(this: integer, p_target: integer, p_level: integer, p_internalformat: integer, p_width: integer, p_height: integer, p_border: integer, p_imageSize: integer, p_data: integer): integer
     local l_target: integer = p_target
     local l_level: integer = p_level
     local l_internalformat: integer = p_internalformat
@@ -158,7 +158,7 @@ function NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: integer, p_target
         do return 0 end
     return 0
 end
-function NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(this: integer, p_target: integer, p_level: integer, p_xoffset: integer, p_yoffset: integer, p_width: integer, p_height: integer, p_format: integer, p_imageSize: integer, p_data: integer): integer
+function NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: integer, p_target: integer, p_level: integer, p_xoffset: integer, p_yoffset: integer, p_width: integer, p_height: integer, p_format: integer, p_imageSize: integer, p_data: integer): integer
     local l_target: integer = p_target
     local l_level: integer = p_level
     local l_xoffset: integer = p_xoffset
@@ -200,14 +200,14 @@ function NullGL10__m_glCullFace_1__pI(this: integer, p_mode: integer): integer
         do return 0 end
     return 0
 end
-function NullGL10__m_glDeleteTextures_3__pIAI(this: integer, p_n: integer, p_textures: integer, p_offset: integer): integer
+function NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(this: integer, p_n: integer, p_textures: integer, p_offset: integer): integer
     local l_n: integer = p_n
     local l_textures: integer = p_textures
     local l_offset: integer = p_offset
         do return 0 end
     return 0
 end
-function NullGL10__m_glDeleteTextures_2__pIO(this: integer, p_n: integer, p_textures: integer): integer
+function NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(this: integer, p_n: integer, p_textures: integer): integer
     local l_n: integer = p_n
     local l_textures: integer = p_textures
         do return 0 end
@@ -251,7 +251,7 @@ function NullGL10__m_glDrawArrays_3__pIII(this: integer, p_mode: integer, p_firs
         do return 0 end
     return 0
 end
-function NullGL10__m_glDrawElements_4__pIIIO(this: integer, p_mode: integer, p_count: integer, p_type: integer, p_indices: integer): integer
+function NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(this: integer, p_mode: integer, p_count: integer, p_type: integer, p_indices: integer): integer
     local l_mode: integer = p_mode
     local l_count: integer = p_count
     local l_type: integer = p_type
@@ -283,14 +283,14 @@ function NullGL10__m_glFogf_2__pID(this: integer, p_pname: integer, p_param: int
         do return 0 end
     return 0
 end
-function NullGL10__m_glFogfv_3__pIAI(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glFogfv_3__pIAI__xint_floatA_int(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
         do return 0 end
     return 0
 end
-function NullGL10__m_glFogfv_2__pIO(this: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer(this: integer, p_pname: integer, p_params: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
         do return 0 end
@@ -301,13 +301,13 @@ function NullGL10__m_glFogx_2__pII(this: integer, p_pname: integer, p_param: int
     local l_param: integer = p_param
     return 0
 end
-function NullGL10__m_glFogxv_3__pIAI(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glFogxv_3__pIAI__xint_intA_int(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
     return 0
 end
-function NullGL10__m_glFogxv_2__pIO(this: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glFogxv_2__pIO__xint_IntBuffer(this: integer, p_pname: integer, p_params: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     return 0
@@ -336,14 +336,14 @@ function NullGL10__m_glFrustumx_6__pIIIIII(this: integer, p_left: integer, p_rig
     local l_zFar: integer = p_zFar
     return 0
 end
-function NullGL10__m_glGenTextures_3__pIAI(this: integer, p_n: integer, p_textures: integer, p_offset: integer): integer
+function NullGL10__m_glGenTextures_3__pIAI__xint_intA_int(this: integer, p_n: integer, p_textures: integer, p_offset: integer): integer
     local l_n: integer = p_n
     local l_textures: integer = p_textures
     local l_offset: integer = p_offset
         do return 0 end
     return 0
 end
-function NullGL10__m_glGenTextures_2__pIO(this: integer, p_n: integer, p_textures: integer): integer
+function NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer(this: integer, p_n: integer, p_textures: integer): integer
     local l_n: integer = p_n
     local l_textures: integer = p_textures
         do return 0 end
@@ -353,14 +353,14 @@ function NullGL10__m_glGetError_0(this: integer): integer
         do return 0 end
     return 0
 end
-function NullGL10__m_glGetIntegerv_3__pIAI(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
         do return 0 end
     return 0
 end
-function NullGL10__m_glGetIntegerv_2__pIO(this: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(this: integer, p_pname: integer, p_params: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
         do return 0 end
@@ -383,14 +383,14 @@ function NullGL10__m_glLightModelf_2__pID(this: integer, p_pname: integer, p_par
         do return 0 end
     return 0
 end
-function NullGL10__m_glLightModelfv_3__pIAI(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
         do return 0 end
     return 0
 end
-function NullGL10__m_glLightModelfv_2__pIO(this: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(this: integer, p_pname: integer, p_params: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
         do return 0 end
@@ -401,13 +401,13 @@ function NullGL10__m_glLightModelx_2__pII(this: integer, p_pname: integer, p_par
     local l_param: integer = p_param
     return 0
 end
-function NullGL10__m_glLightModelxv_3__pIAI(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glLightModelxv_3__pIAI__xint_intA_int(this: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
     return 0
 end
-function NullGL10__m_glLightModelxv_2__pIO(this: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glLightModelxv_2__pIO__xint_IntBuffer(this: integer, p_pname: integer, p_params: integer): integer
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     return 0
@@ -419,7 +419,7 @@ function NullGL10__m_glLightf_3__pIID(this: integer, p_light: integer, p_pname: 
         do return 0 end
     return 0
 end
-function NullGL10__m_glLightfv_4__pIIAI(this: integer, p_light: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(this: integer, p_light: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_light: integer = p_light
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -427,7 +427,7 @@ function NullGL10__m_glLightfv_4__pIIAI(this: integer, p_light: integer, p_pname
         do return 0 end
     return 0
 end
-function NullGL10__m_glLightfv_3__pIIO(this: integer, p_light: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(this: integer, p_light: integer, p_pname: integer, p_params: integer): integer
     local l_light: integer = p_light
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -440,14 +440,14 @@ function NullGL10__m_glLightx_3__pIII(this: integer, p_light: integer, p_pname: 
     local l_param: integer = p_param
     return 0
 end
-function NullGL10__m_glLightxv_4__pIIAI(this: integer, p_light: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glLightxv_4__pIIAI__xint_int_intA_int(this: integer, p_light: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_light: integer = p_light
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
     return 0
 end
-function NullGL10__m_glLightxv_3__pIIO(this: integer, p_light: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glLightxv_3__pIIO__xint_int_IntBuffer(this: integer, p_light: integer, p_pname: integer, p_params: integer): integer
     local l_light: integer = p_light
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -466,23 +466,23 @@ function NullGL10__m_glLoadIdentity_0(this: integer): integer
         do return 0 end
     return 0
 end
-function NullGL10__m_glLoadMatrixf_2__pAI(this: integer, p_m: integer, p_offset: integer): integer
+function NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(this: integer, p_m: integer, p_offset: integer): integer
     local l_m: integer = p_m
     local l_offset: integer = p_offset
         do return 0 end
     return 0
 end
-function NullGL10__m_glLoadMatrixf_1__pO(this: integer, p_m: integer): integer
+function NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(this: integer, p_m: integer): integer
     local l_m: integer = p_m
         do return 0 end
     return 0
 end
-function NullGL10__m_glLoadMatrixx_2__pAI(this: integer, p_m: integer, p_offset: integer): integer
+function NullGL10__m_glLoadMatrixx_2__pAI__xintA_int(this: integer, p_m: integer, p_offset: integer): integer
     local l_m: integer = p_m
     local l_offset: integer = p_offset
     return 0
 end
-function NullGL10__m_glLoadMatrixx_1__pO(this: integer, p_m: integer): integer
+function NullGL10__m_glLoadMatrixx_1__pO__xIntBuffer(this: integer, p_m: integer): integer
     local l_m: integer = p_m
     return 0
 end
@@ -498,7 +498,7 @@ function NullGL10__m_glMaterialf_3__pIID(this: integer, p_face: integer, p_pname
         do return 0 end
     return 0
 end
-function NullGL10__m_glMaterialfv_4__pIIAI(this: integer, p_face: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(this: integer, p_face: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_face: integer = p_face
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -506,7 +506,7 @@ function NullGL10__m_glMaterialfv_4__pIIAI(this: integer, p_face: integer, p_pna
         do return 0 end
     return 0
 end
-function NullGL10__m_glMaterialfv_3__pIIO(this: integer, p_face: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(this: integer, p_face: integer, p_pname: integer, p_params: integer): integer
     local l_face: integer = p_face
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -519,14 +519,14 @@ function NullGL10__m_glMaterialx_3__pIII(this: integer, p_face: integer, p_pname
     local l_param: integer = p_param
     return 0
 end
-function NullGL10__m_glMaterialxv_4__pIIAI(this: integer, p_face: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glMaterialxv_4__pIIAI__xint_int_intA_int(this: integer, p_face: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_face: integer = p_face
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
     return 0
 end
-function NullGL10__m_glMaterialxv_3__pIIO(this: integer, p_face: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glMaterialxv_3__pIIO__xint_int_IntBuffer(this: integer, p_face: integer, p_pname: integer, p_params: integer): integer
     local l_face: integer = p_face
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -537,23 +537,23 @@ function NullGL10__m_glMatrixMode_1__pI(this: integer, p_mode: integer): integer
         do return 0 end
     return 0
 end
-function NullGL10__m_glMultMatrixf_2__pAI(this: integer, p_m: integer, p_offset: integer): integer
+function NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int(this: integer, p_m: integer, p_offset: integer): integer
     local l_m: integer = p_m
     local l_offset: integer = p_offset
         do return 0 end
     return 0
 end
-function NullGL10__m_glMultMatrixf_1__pO(this: integer, p_m: integer): integer
+function NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer(this: integer, p_m: integer): integer
     local l_m: integer = p_m
         do return 0 end
     return 0
 end
-function NullGL10__m_glMultMatrixx_2__pAI(this: integer, p_m: integer, p_offset: integer): integer
+function NullGL10__m_glMultMatrixx_2__pAI__xintA_int(this: integer, p_m: integer, p_offset: integer): integer
     local l_m: integer = p_m
     local l_offset: integer = p_offset
     return 0
 end
-function NullGL10__m_glMultMatrixx_1__pO(this: integer, p_m: integer): integer
+function NullGL10__m_glMultMatrixx_1__pO__xIntBuffer(this: integer, p_m: integer): integer
     local l_m: integer = p_m
     return 0
 end
@@ -587,7 +587,7 @@ function NullGL10__m_glNormal3x_3__pIII(this: integer, p_nx: integer, p_ny: inte
     local l_nz: integer = p_nz
     return 0
 end
-function NullGL10__m_glNormalPointer_3__pIIO(this: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
+function NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(this: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
     local l_type: integer = p_type
     local l_stride: integer = p_stride
     local l_pointer: integer = p_pointer
@@ -647,7 +647,7 @@ function NullGL10__m_glPushMatrix_0(this: integer): integer
         do return 0 end
     return 0
 end
-function NullGL10__m_glReadPixels_7__pIIIIIIO(this: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
+function NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(this: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
     local l_x: integer = p_x
     local l_y: integer = p_y
     local l_width: integer = p_width
@@ -731,7 +731,7 @@ function NullGL10__m_glStencilOp_3__pIII(this: integer, p_fail: integer, p_zfail
         do return 0 end
     return 0
 end
-function NullGL10__m_glTexCoordPointer_4__pIIIO(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
+function NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
     local l_size: integer = p_size
     local l_type: integer = p_type
     local l_stride: integer = p_stride
@@ -746,7 +746,7 @@ function NullGL10__m_glTexEnvf_3__pIID(this: integer, p_target: integer, p_pname
         do return 0 end
     return 0
 end
-function NullGL10__m_glTexEnvfv_4__pIIAI(this: integer, p_target: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(this: integer, p_target: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_target: integer = p_target
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -754,7 +754,7 @@ function NullGL10__m_glTexEnvfv_4__pIIAI(this: integer, p_target: integer, p_pna
         do return 0 end
     return 0
 end
-function NullGL10__m_glTexEnvfv_3__pIIO(this: integer, p_target: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(this: integer, p_target: integer, p_pname: integer, p_params: integer): integer
     local l_target: integer = p_target
     local l_pname: integer = p_pname
     local l_params: integer = p_params
@@ -767,20 +767,20 @@ function NullGL10__m_glTexEnvx_3__pIII(this: integer, p_target: integer, p_pname
     local l_param: integer = p_param
     return 0
 end
-function NullGL10__m_glTexEnvxv_4__pIIAI(this: integer, p_target: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
+function NullGL10__m_glTexEnvxv_4__pIIAI__xint_int_intA_int(this: integer, p_target: integer, p_pname: integer, p_params: integer, p_offset: integer): integer
     local l_target: integer = p_target
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     local l_offset: integer = p_offset
     return 0
 end
-function NullGL10__m_glTexEnvxv_3__pIIO(this: integer, p_target: integer, p_pname: integer, p_params: integer): integer
+function NullGL10__m_glTexEnvxv_3__pIIO__xint_int_IntBuffer(this: integer, p_target: integer, p_pname: integer, p_params: integer): integer
     local l_target: integer = p_target
     local l_pname: integer = p_pname
     local l_params: integer = p_params
     return 0
 end
-function NullGL10__m_glTexImage2D_9__pIIIIIIIIO(this: integer, p_target: integer, p_level: integer, p_internalformat: integer, p_width: integer, p_height: integer, p_border: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
+function NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: integer, p_target: integer, p_level: integer, p_internalformat: integer, p_width: integer, p_height: integer, p_border: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
     local l_target: integer = p_target
     local l_level: integer = p_level
     local l_internalformat: integer = p_internalformat
@@ -806,7 +806,7 @@ function NullGL10__m_glTexParameterx_3__pIII(this: integer, p_target: integer, p
     local l_param: integer = p_param
     return 0
 end
-function NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO(this: integer, p_target: integer, p_level: integer, p_xoffset: integer, p_yoffset: integer, p_width: integer, p_height: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
+function NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: integer, p_target: integer, p_level: integer, p_xoffset: integer, p_yoffset: integer, p_width: integer, p_height: integer, p_format: integer, p_type: integer, p_pixels: integer): integer
     local l_target: integer = p_target
     local l_level: integer = p_level
     local l_xoffset: integer = p_xoffset
@@ -832,7 +832,7 @@ function NullGL10__m_glTranslatex_3__pIII(this: integer, p_x: integer, p_y: inte
     local l_z: integer = p_z
     return 0
 end
-function NullGL10__m_glVertexPointer_4__pIIIO(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
+function NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(this: integer, p_size: integer, p_type: integer, p_stride: integer, p_pointer: integer): integer
     local l_size: integer = p_size
     local l_type: integer = p_type
     local l_stride: integer = p_stride

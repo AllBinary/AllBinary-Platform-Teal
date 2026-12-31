@@ -34,18 +34,18 @@ function CapitalEventHandlerFactory__clinit(): integer
     do
         do
             local l_index: integer = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)
-            local jfirst_N67645: boolean = true
+            local jfirst_N68860: boolean = true
             while true do
-                if not jfirst_N67645 then
+                if not jfirst_N68860 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N67645 = false
+                jfirst_N68860 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jr_aset(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index, CapitalEventHandler__new_0())
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67645::
+            ::jcl_N68860::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -79,18 +79,18 @@ function CapitalEventHandlerFactory__s_removeAll_0(): integer
     CapitalEventHandlerFactory__clinit()
         do
             local l_index: integer = ji(jr_alen(CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) - 1)
-            local jfirst_N67944: boolean = true
+            local jfirst_N69159: boolean = true
             while true do
-                if not jfirst_N67944 then
+                if not jfirst_N69159 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N67944 = false
+                jfirst_N69159 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_removeAllListeners_0(jr_aget(CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67944::
+            ::jcl_N69159::
             end
         end
         if jexc ~= 0 then do return 0 end end

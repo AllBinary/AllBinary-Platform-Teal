@@ -41,7 +41,7 @@ function StoreFrontAdvertisementsStatisticsView__new_1(p_storeFrontAdvertisement
     if jexc ~= 0 then return 0 end
     return this
 end
-function StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_hashMap: integer = jm_toHashMap_0(StoreFrontAdvertisementsStatisticsView__uget_storeFrontAdvertisementsStatisticsInterface(this))
         if jexc ~= 0 then do return 0 end end

@@ -102,7 +102,7 @@ function GameKeyEventFactory__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameKeyEventFactory__m_getInstanceForKey_2__pOI(this: integer, p_anyType: integer, p_key: integer): integer
+function GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(this: integer, p_anyType: integer, p_key: integer): integer
     local l_anyType: integer = p_anyType
     local l_key: integer = p_key
         local l_gameKeyEvent: integer = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), l_key)
@@ -110,7 +110,7 @@ function GameKeyEventFactory__m_getInstanceForKey_2__pOI(this: integer, p_anyTyp
         do return l_gameKeyEvent end
     return 0
 end
-function GameKeyEventFactory__m_getInstanceForInput_2__pOO(this: integer, p_anyType: integer, p_input: integer): integer
+function GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(this: integer, p_anyType: integer, p_input: integer): integer
     local l_anyType: integer = p_anyType
     local l_input: integer = p_input
         local l_gameKeyEvent: integer = jr_aget(jr_aget(GameKeyEventFactory__uget_ARRAY(this), jm_getSourceId_0(l_anyType)), jm_getId_0(l_input))

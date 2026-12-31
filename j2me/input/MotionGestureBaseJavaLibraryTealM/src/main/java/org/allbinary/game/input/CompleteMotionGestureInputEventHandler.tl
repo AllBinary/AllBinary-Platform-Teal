@@ -57,7 +57,7 @@ function CompleteMotionGestureInputEventHandler__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CompleteMotionGestureInputEventHandler__m_addListener_1__pO(this: integer, p_completeMotionGestureInputEventListener: integer): integer
+function CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener(this: integer, p_completeMotionGestureInputEventListener: integer): integer
     local l_completeMotionGestureInputEventListener: integer = p_completeMotionGestureInputEventListener
         if jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener))) then
             jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener)
@@ -72,7 +72,7 @@ function CompleteMotionGestureInputEventHandler__m_removeAllListeners_0(this: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -80,22 +80,22 @@ function CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this: integer, p_eventObject: integer): integer
+function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         do
             local l_index: integer = jm_size_0(CompleteMotionGestureInputEventHandler__uget_list(this))
-            local jfirst_N67801: boolean = true
+            local jfirst_N67806: boolean = true
             while true do
-                jfirst_N67801 = false
+                jfirst_N67806 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
-            while true do
+            do
                 local l_completeMotionGestureInputEventListener: integer = jr_aget(jgetf_objectArray(CompleteMotionGestureInputEventHandler__uget_list(this)), l_index)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N67814 end
                 jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListener, l_eventObject)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N67814 end
             end
+            ::jtr_N67814::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -104,7 +104,7 @@ function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this: integer
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67801::
+            ::jcl_N67806::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -112,7 +112,7 @@ function CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CompleteMotionGestureInputEventHandler__m_process_2__pOO(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
+function CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
     local l_eventObject: integer = p_eventObject
     local l_eventListenerInterface: integer = p_eventListenerInterface
         local l_completeMotionGestureInputEventListenerInterface: integer = l_eventListenerInterface

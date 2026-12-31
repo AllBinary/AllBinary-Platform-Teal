@@ -38,20 +38,20 @@ function BaseDropCellPositionGenerator__new_0(): integer
     return this
 end
 function BaseDropCellPositionGenerator__m_getName_0(this: integer): integer
-        do return jr_strOf(jr_classNameOf(this)) end
+        do return jr_strOf(Object__m_getClass_0(this)) end
     return 0
 end
-function BaseDropCellPositionGenerator__m_update_2__pOO(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
+function BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
     local l_geographicMapInterface: integer = p_geographicMapInterface
     return 0
 end
-function BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         do return 1 end
     return 0
 end
-function BaseDropCellPositionGenerator__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     return 0
 end

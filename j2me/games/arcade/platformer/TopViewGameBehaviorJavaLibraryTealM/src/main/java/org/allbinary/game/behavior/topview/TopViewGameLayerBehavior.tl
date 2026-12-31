@@ -56,7 +56,7 @@ function TopViewGameLayerBehavior__m_gravity_0(this: integer): integer
         end
     return 0
 end
-function TopViewGameLayerBehavior__m_land_1__pO(this: integer, p_velocityProperties: integer): integer
+function TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties(this: integer, p_velocityProperties: integer): integer
     local l_velocityProperties: integer = p_velocityProperties
         jm_setint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), 0)
         if jexc ~= 0 then do return 0 end end
@@ -71,7 +71,7 @@ function TopViewGameLayerBehavior__m_landReset_0(this: integer): integer
         TopViewGameLayerBehavior__uset_isJumpOver(this, 0)
     return 0
 end
-function TopViewGameLayerBehavior__m_up_4__pOOOI(this: integer, p_velocityProperties: integer, p_acceleration: integer, p_jumpBehavior: integer, p_accelerationMultiplier: integer): integer
+function TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int(this: integer, p_velocityProperties: integer, p_acceleration: integer, p_jumpBehavior: integer, p_accelerationMultiplier: integer): integer
     local l_velocityProperties: integer = p_velocityProperties
     local l_acceleration: integer = p_acceleration
     local l_jumpBehavior: integer = p_jumpBehavior
@@ -96,7 +96,7 @@ function TopViewGameLayerBehavior__m_up_4__pOOOI(this: integer, p_velocityProper
         end
     return 0
 end
-function TopViewGameLayerBehavior__m_inputFrames_1__pO(this: integer, p_velocityProperties: integer): integer
+function TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties(this: integer, p_velocityProperties: integer): integer
     local l_velocityProperties: integer = p_velocityProperties
         if jt(jb(jt(jb(TopViewGameLayerBehavior__uget_gravityActionIndex(this) > 0)) and jt(jb(jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) > 0)))) then
             TopViewGameLayerBehavior__uset_isJumpOver(this, 1)

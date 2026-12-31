@@ -60,7 +60,7 @@ function MyFormUtil__s_getInstance_0(): integer
         do return MyFormUtil__sget_instance() end
     return 0
 end
-function MyFormUtil__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function MyFormUtil__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -70,7 +70,7 @@ function MyFormUtil__m_updateMeasurement_1__pO(this: integer, p_graphics: intege
         if jexc ~= 0 then do return 0 end end
         local l_isOpenGL: integer = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        local l_TOTAL_CHAR_WIDTH: integer = (jt(jb(jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) and jt(l_isOpenGL))) and 2 or 3)
+        local l_TOTAL_CHAR_WIDTH: integer = (jt(jb(jt((jb(jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) and jt(l_isOpenGL)))) or jt(jm_isFontLoaded_0(MyFontProcessor__s_getInstance_0())))) and 2 or 3)
         if jexc ~= 0 then do return 0 end end
         local l_width: integer = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH)
         if jexc ~= 0 then do return 0 end end

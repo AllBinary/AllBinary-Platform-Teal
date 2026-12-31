@@ -42,20 +42,20 @@ function ThreadObjectUtil__s_getInstance_0(): integer
         do return ThreadObjectUtil__sget_instance() end
     return 0
 end
-function ThreadObjectUtil__m_notifyObject_1__pO(this: integer, p_anyType: integer): integer
+function ThreadObjectUtil__m_notifyObject_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
     return 0
 end
-function ThreadObjectUtil__m_waitObject_1__pO(this: integer, p_anyType: integer): integer
+function ThreadObjectUtil__m_waitObject_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
     return 0
 end
-function ThreadObjectUtil__m_waitObjectFor_2__pOL(this: integer, p_anyType: integer, p_delay: integer): integer
+function ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long(this: integer, p_anyType: integer, p_delay: integer): integer
     local l_anyType: integer = p_anyType
     local l_delay: integer = p_delay
     return 0
 end
-function ThreadObjectUtil__m_processThread_1__pO(this: integer, p_runnable: integer): integer
+function ThreadObjectUtil__m_processThread_1__pO__xRunnable(this: integer, p_runnable: integer): integer
     local l_runnable: integer = p_runnable
         jm_run_0(l_runnable)
         if jexc ~= 0 then do return 0 end end

@@ -46,12 +46,12 @@ function SingletonAnimationInterfaceFactory__m_getInstance_1__pI(this: integer, 
         do return SingletonAnimationInterfaceFactory__uget_animationInterface(this) end
     return 0
 end
-function SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(this: integer, p_animationInterface: integer): integer
+function SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         do return SingletonAnimationInterfaceFactory__uget_animationInterface(this) end
     return 0
 end
-function SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

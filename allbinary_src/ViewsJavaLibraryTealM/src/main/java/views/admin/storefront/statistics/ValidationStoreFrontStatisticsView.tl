@@ -43,11 +43,11 @@ function ValidationStoreFrontStatisticsView__new_1(p_transformInfoInterface: int
     return this
 end
 function ValidationStoreFrontStatisticsView__m_isValid_0(this: integer): integer
-        while true do
-            local l_valid: integer = 1
-            do return l_valid end
-            break
+        do
+            local l_valid: integer = Boolean__sget_TRUE()
+            do local jreturn: integer = l_valid if jexc ~= 0 then goto jtr_N71759 end do return jreturn end end
         end
+        ::jtr_N71759::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -55,20 +55,20 @@ function ValidationStoreFrontStatisticsView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(ValidationStoreFrontStatisticsView__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(ValidationStoreFrontStatisticsView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function ValidationStoreFrontStatisticsView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72028 end
             jm_append_1__hS(l_stringBuffer, jr_str("Never"))
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            if jexc ~= 0 then goto jtr_N72028 end
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N72028 end do return jreturn end end
         end
+        ::jtr_N72028::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -85,7 +85,7 @@ function ValidationStoreFrontStatisticsView__m_toValidationInfoDoc_0(this: integ
         do return 0 end
     return 0
 end
-function ValidationStoreFrontStatisticsView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function ValidationStoreFrontStatisticsView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

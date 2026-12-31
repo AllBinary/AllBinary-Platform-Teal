@@ -50,7 +50,7 @@ function LapWidget__new_3(p_location: integer, p_direction: integer, p_basicColo
     if jexc ~= 0 then return 0 end
     return this
 end
-function LapWidget__m_update_1__pO(this: integer, p_lapInfo: integer): integer
+function LapWidget__m_update_1__pO__xLapInfo(this: integer, p_lapInfo: integer): integer
     local l_lapInfo: integer = p_lapInfo
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -68,7 +68,7 @@ function LapWidget__m_update_1__pO(this: integer, p_lapInfo: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LapWidget__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function LapWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this))
         if jexc ~= 0 then do return 0 end end

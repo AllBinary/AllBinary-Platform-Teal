@@ -41,32 +41,32 @@ function UpgradeDowngradeTouchButtonsBuilder__new_0(): integer
     return this
 end
 function UpgradeDowngradeTouchButtonsBuilder__m_getList_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(UpgradeDowngradeTouchButtonsBuilder__uget_logUtil(this), jgetf_START(UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69395 end
             local l_list: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69395 end
             local l_touchButtonLocationHelper: integer = TouchButtonLocationHelper__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69395 end
             local l_cellPositionFactory: integer = CellPositionFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69395 end
             local l_basicTouchButtonCellPositionFactory: integer = BasicTouchButtonCellPositionFactory__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69395 end
             if jt(jb(jt(jb(jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory) ~= jgetf_NONE(l_cellPositionFactory))) and jt(jb(jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory) ~= jgetf_NONE(l_cellPositionFactory))))) then
                 local l_commonButtons: integer = CommonButtons__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69395 end
                 local l_UP: integer = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_TWO(BasicTouchInputFactory__s_getInstance_0()), TouchButtonUpgradeResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69395 end
                 local l_DOWN: integer = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_ONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonDowngradeResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69395 end
                 jm_add_1__hO__xTouchButton(l_list, l_UP)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69395 end
                 jm_add_1__hO__xTouchButton(l_list, l_DOWN)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69395 end
             end
-            do return l_list end
-            break
+            do local jreturn: integer = l_list if jexc ~= 0 then goto jtr_N69395 end do return jreturn end end
         end
+        ::jtr_N69395::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -67,7 +67,7 @@ function NotificationUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NotificationUtil__m_notify_3__pOSS(this: integer, p_command: integer, p_resource: integer, p_message: integer): integer
+function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this: integer, p_command: integer, p_resource: integer, p_message: integer): integer
     local l_command: integer = p_command
     local l_resource: integer = p_resource
     local l_message: integer = p_message

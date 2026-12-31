@@ -42,18 +42,18 @@ function PaymentProcessTag__new_0(): integer
     return this
 end
 function PaymentProcessTag__m_process_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(PaymentProcessHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), PaymentProcessTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_helperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70195 end
+            local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N70195 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(PaymentProcessTag__uget_commonStrings(this)), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70195 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70195 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70195 end do return jreturn end end
         end
+        ::jtr_N70195::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -77,21 +77,21 @@ function PaymentProcessTag__m_process_0(this: integer): integer
     return 0
 end
 function PaymentProcessTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jb(jt(jb(jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) or jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY()) == 0)))) or jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)))) then
                 jm_print_1__hS(jm_getOut_0(PaymentProcessTag__uget_pageContext(this)), jr_concat(jr_strOf(jm_process_0(this)), jr_str("<br />")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70858 end
                 if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0)) then
-                    do return PaymentProcessTag__uget_SKIP_BODY(this) end
+                    do local jreturn: integer = PaymentProcessTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N70858 end do return jreturn end end
                 else
-                    do return PaymentProcessTag__uget_EVAL_BODY_INCLUDE(this) end
+                    do local jreturn: integer = PaymentProcessTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N70858 end do return jreturn end end
                 end
             else
                 jthrow(Exception__new_1(jr_str("No Such Payment Processing Command")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70858 end
             end
-            break
         end
+        ::jtr_N70858::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

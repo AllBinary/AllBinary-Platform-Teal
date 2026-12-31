@@ -64,7 +64,7 @@ function TimeUtil__s_getInstance_0(): integer
         do return TimeUtil__sget_instance() end
     return 0
 end
-function TimeUtil__m_setCalendar_5__pOSSSS(this: integer, p_calendar: integer, p_yearString: integer, p_monthString: integer, p_dayString: integer, p_hourString: integer): integer
+function TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(this: integer, p_calendar: integer, p_yearString: integer, p_monthString: integer, p_dayString: integer, p_hourString: integer): integer
     local l_calendar: integer = p_calendar
     local l_yearString: integer = p_yearString
     local l_monthString: integer = p_monthString
@@ -82,7 +82,7 @@ function TimeUtil__m_setCalendar_5__pOSSSS(this: integer, p_calendar: integer, p
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this: integer, p_calendar: integer, p_yearString: integer, p_monthString: integer, p_dayString: integer, p_hourString: integer, p_minuteString: integer, p_secondString: integer): integer
+function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this: integer, p_calendar: integer, p_yearString: integer, p_monthString: integer, p_dayString: integer, p_hourString: integer, p_minuteString: integer, p_secondString: integer): integer
     local l_calendar: integer = p_calendar
     local l_yearString: integer = p_yearString
     local l_monthString: integer = p_monthString
@@ -106,7 +106,7 @@ function TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this: integer, p_calendar: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this: integer, p_calendar: integer, p_yearsString: integer, p_monthsString: integer, p_daysString: integer, p_hoursString: integer, p_minutesString: integer, p_secondsString: integer): integer
+function TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this: integer, p_calendar: integer, p_yearsString: integer, p_monthsString: integer, p_daysString: integer, p_hoursString: integer, p_minutesString: integer, p_secondsString: integer): integer
     local l_calendar: integer = p_calendar
     local l_yearsString: integer = p_yearsString
     local l_monthsString: integer = p_monthsString

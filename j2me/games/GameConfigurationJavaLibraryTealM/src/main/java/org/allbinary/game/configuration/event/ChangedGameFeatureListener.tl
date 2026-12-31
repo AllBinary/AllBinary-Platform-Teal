@@ -53,7 +53,7 @@ function ChangedGameFeatureListener__s_getInstance_0(): integer
         do return ChangedGameFeatureListener__sget_gameFeatureListener() end
     return 0
 end
-function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this: integer, p_gameConfiguration: integer): integer
+function ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration(this: integer, p_gameConfiguration: integer): integer
     local l_gameConfiguration: integer = p_gameConfiguration
         do return jm_contains_1__hO__xGameConfiguration(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration) end
     return 0

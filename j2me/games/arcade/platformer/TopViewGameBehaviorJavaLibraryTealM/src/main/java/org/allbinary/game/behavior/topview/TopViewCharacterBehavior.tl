@@ -37,7 +37,7 @@ function TopViewCharacterBehavior__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this: integer, p_layer: integer, p_direction: integer, p_x: integer, p_y: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellPosition: integer): integer
+function TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition(this: integer, p_layer: integer, p_direction: integer, p_x: integer, p_y: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellPosition: integer): integer
     local l_layer: integer = p_layer
     local l_direction: integer = p_direction
     local l_x: integer = p_x
@@ -46,26 +46,26 @@ function TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this: integer, p_la
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
     return 0
 end
-function TopViewCharacterBehavior__m_terrainMove_4__pOAII(this: integer, p_layer: integer, p_geographicMapInterfaceArray: integer, p_x: integer, p_y: integer): integer
+function TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int(this: integer, p_layer: integer, p_geographicMapInterfaceArray: integer, p_x: integer, p_y: integer): integer
     local l_layer: integer = p_layer
     local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
     local l_x: integer = p_x
     local l_y: integer = p_y
     return 0
 end
-function TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer): integer
+function TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA(this: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer): integer
     local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
     local l_geographicMapCellTypeArray: integer = p_geographicMapCellTypeArray
         local l_size: integer = jr_alen(l_geographicMapInterfaceArray)
         local l_basicTopViewGeographicMapCellTypeFactory: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N70375: boolean = true
+            local jfirst_N70408: boolean = true
             while true do
-                if not jfirst_N70375 then
+                if not jfirst_N70408 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70375 = false
+                jfirst_N70408 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
@@ -74,7 +74,7 @@ function TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(this: integer, p_geogr
                 do return 1 end
             end
                 end
-            ::jcl_N70375::
+            ::jcl_N70408::
             end
         end
         if jexc ~= 0 then do return 0 end end

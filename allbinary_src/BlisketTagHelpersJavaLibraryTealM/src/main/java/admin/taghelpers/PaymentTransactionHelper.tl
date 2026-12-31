@@ -46,16 +46,16 @@ function PaymentTransactionHelper__new_2(p_hashMap: integer, p_pageContext: inte
     return this
 end
 function PaymentTransactionHelper__m_drop_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_dropTable_0(TransactionEntity__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71831 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentTransactionHelper__uget_logUtil(this), l_success, this, jgetf_DROP(PaymentTransactionHelper__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71831 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N71831 end do return jreturn end end
         end
+        ::jtr_N71831::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -70,16 +70,16 @@ function PaymentTransactionHelper__m_drop_0(this: integer): integer
     return 0
 end
 function PaymentTransactionHelper__m_create_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_createTable_0(TransactionEntity__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72260 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentTransactionHelper__uget_logUtil(this), l_success, this, jr_str("create()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72260 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N72260 end do return jreturn end end
         end
+        ::jtr_N72260::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -94,17 +94,17 @@ function PaymentTransactionHelper__m_create_0(this: integer): integer
     return 0
 end
 function PaymentTransactionHelper__m_restore_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_result: integer = jm_restoreTable_2__hOO__xTransactionEntity_Portion(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0(), PaymentTransactionHelper__uget_portion(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72659 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentTransactionHelper__uget_logUtil(this), l_success, this, jr_str("restore()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72659 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N72659 end do return jreturn end end
         end
+        ::jtr_N72659::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -119,17 +119,17 @@ function PaymentTransactionHelper__m_restore_0(this: integer): integer
     return 0
 end
 function PaymentTransactionHelper__m_backup_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_result: integer = jm_backupTable_1__hO__xTransactionEntity(AbSqlTableUtil__s_getInstance_0(), TransactionEntity__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73130 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentTransactionHelper__uget_logUtil(this), l_success, this, jr_str("backup()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73130 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N73130 end do return jreturn end end
         end
+        ::jtr_N73130::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

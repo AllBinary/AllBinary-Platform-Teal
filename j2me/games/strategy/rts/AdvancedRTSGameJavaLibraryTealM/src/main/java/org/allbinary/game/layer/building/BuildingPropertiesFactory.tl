@@ -56,12 +56,12 @@ function BuildingPropertiesFactory__s_getInstance_0(): integer
         do return BuildingPropertiesFactory__sget_instance() end
     return 0
 end
-function BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO(this: integer, p_buildingLayer: integer): integer
+function BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer(this: integer, p_buildingLayer: integer): integer
     local l_buildingLayer: integer = p_buildingLayer
         do return ji(jidiv(10000, jm_getMaxLevel_0(l_buildingLayer)) + jirem(10000, jm_getMaxLevel_0(l_buildingLayer))) end
     return 0
 end
-function BuildingPropertiesFactory__m_getDamageFloaters_1__pO(this: integer, p_buildingLayer: integer): integer
+function BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer(this: integer, p_buildingLayer: integer): integer
     local l_buildingLayer: integer = p_buildingLayer
         local l_damageFloaters: integer = DamageFloaters__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -76,7 +76,7 @@ function BuildingPropertiesFactory__m_getDamageFloaters_1__pO(this: integer, p_b
         do return l_damageFloaters end
     return 0
 end
-function BuildingPropertiesFactory__m_getHealthBar_1__pO(this: integer, p_buildingLayer: integer): integer
+function BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer(this: integer, p_buildingLayer: integer): integer
     local l_buildingLayer: integer = p_buildingLayer
         local l_healthBar: integer = NullPaintable__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -91,7 +91,7 @@ function BuildingPropertiesFactory__m_getHashtable_0(this: integer): integer
         do return jm_createHashtable_0(StdUtil__s_getInstance_0()) end
     return 0
 end
-function BuildingPropertiesFactory__m_getTrackingEvent_1__pO(this: integer, p_buildingLayer: integer): integer
+function BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer(this: integer, p_buildingLayer: integer): integer
     local l_buildingLayer: integer = p_buildingLayer
         do return TrackingEvent__new_1(l_buildingLayer) end
     return 0

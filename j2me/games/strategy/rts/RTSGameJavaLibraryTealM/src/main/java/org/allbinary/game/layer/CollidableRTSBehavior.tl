@@ -39,7 +39,7 @@ function CollidableRTSBehavior__new_1(p_collidable: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableRTSBehavior__m_isCollision_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         local l_collisionTypeFactory: integer = CollisionTypeFactory__s_getInstance_0()
@@ -59,7 +59,7 @@ function CollidableRTSBehavior__m_isCollision_2__pOO(this: integer, p_ownerLayer
         do return 0 end
     return 0
 end
-function CollidableRTSBehavior__m_collide_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         local l_collisionTypeFactory: integer = CollisionTypeFactory__s_getInstance_0()
@@ -76,7 +76,7 @@ function CollidableRTSBehavior__m_collide_2__pOO(this: integer, p_ownerLayer: in
         end
     return 0
 end
-function CollidableRTSBehavior__m_collideNone_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterface: integer): integer
+function CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collidableInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterface: integer = p_collidableInterface
     return 0

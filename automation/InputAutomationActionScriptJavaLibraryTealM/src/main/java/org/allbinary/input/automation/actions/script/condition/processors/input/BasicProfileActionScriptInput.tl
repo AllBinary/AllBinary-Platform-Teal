@@ -111,14 +111,14 @@ function BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHashMa
         do return l_hashMap end
     return 0
 end
-function BasicProfileActionScriptInput__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionScriptInputData__sget_NAME(), jm_BasicProfileActionScriptInput_toHashMap_0(this))
         if jexc ~= 0 then do return 0 end end
         do return l_node end
     return 0
 end
-function BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO(this: integer, p_inputRobotInterface: integer): integer
+function BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface(this: integer, p_inputRobotInterface: integer): integer
     local l_inputRobotInterface: integer = p_inputRobotInterface
         BasicProfileActionScriptInput__uset_inputRobotInterface(this, l_inputRobotInterface)
     return 0

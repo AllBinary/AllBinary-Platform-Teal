@@ -39,7 +39,7 @@ function AffiliateSales__new_0(): integer
     return this
 end
 function AffiliateSales__m_isValid_0(this: integer): integer
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 

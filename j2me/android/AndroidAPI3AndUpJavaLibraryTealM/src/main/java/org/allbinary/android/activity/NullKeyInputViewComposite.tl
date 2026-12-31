@@ -48,7 +48,7 @@ function NullKeyInputViewComposite__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullKeyInputViewComposite__m_setKeyInputView_1__pO(this: integer, p_keyInputView: integer): integer
+function NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView(this: integer, p_keyInputView: integer): integer
     local l_keyInputView: integer = p_keyInputView
     return 0
 end
@@ -62,7 +62,7 @@ function NullKeyInputViewComposite__m_getView_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullKeyInputViewComposite__m_runOnUiThread_1__pO(this: integer, p_action: integer): integer
+function NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable(this: integer, p_action: integer): integer
     local l_action: integer = p_action
     return 0
 end

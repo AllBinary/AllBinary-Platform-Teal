@@ -59,22 +59,22 @@ function PathUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathUtil__m_getExtensionWithAbFilePath_1__pO(this: integer, p_abFilePath: integer): integer
+function PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath(this: integer, p_abFilePath: integer): integer
     local l_abFilePath: integer = p_abFilePath
         do return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abFilePath)) end
     return 0
 end
-function PathUtil__m_getExtensionWithAbPath_1__pO(this: integer, p_abPath: integer): integer
+function PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath(this: integer, p_abPath: integer): integer
     local l_abPath: integer = p_abPath
         do return jm_getExtension_1__hS(PathUtil__uget_abPathData(this), jm_toString_0(l_abPath)) end
     return 0
 end
-function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO(this: integer, p_abFilePath: integer): integer
+function PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath(this: integer, p_abFilePath: integer): integer
     local l_abFilePath: integer = p_abFilePath
         do return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath)) end
     return 0
 end
-function PathUtil__m_getWithoutExtensionWithAbPath_1__pO(this: integer, p_abPath: integer): integer
+function PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath(this: integer, p_abPath: integer): integer
     local l_abPath: integer = p_abPath
         do return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath)) end
     return 0
@@ -125,7 +125,7 @@ function PathUtil__m_isValidEnd_1__pS(this: integer, p_path: integer): integer
     return 0
 end
 function PathUtil__m_adjustStart_1__pS(this: integer, p_path: integer): integer
-    local l_path: integer = p_path
+    local l_path: integer = p_path p_path = 0
         if jt(jnot(jm_isValidStart_1__hS(this, l_path))) then
             l_path = jr_concat(jgetf_SEPARATOR(PathUtil__uget_abPathData(this)), l_path)
         end
@@ -133,7 +133,7 @@ function PathUtil__m_adjustStart_1__pS(this: integer, p_path: integer): integer
     return 0
 end
 function PathUtil__m_adjustEnd_1__pS(this: integer, p_path: integer): integer
-    local l_path: integer = p_path
+    local l_path: integer = p_path p_path = 0
         if jt(jnot(jm_isValidEnd_1__hS(this, l_path))) then
             l_path = jr_concat(l_path, jgetf_SEPARATOR(PathUtil__uget_abPathData(this)))
         end
@@ -141,7 +141,7 @@ function PathUtil__m_adjustEnd_1__pS(this: integer, p_path: integer): integer
     return 0
 end
 function PathUtil__m_adjust_1__pS(this: integer, p_path: integer): integer
-    local l_path: integer = p_path
+    local l_path: integer = p_path p_path = 0
         local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
         if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_path)) then

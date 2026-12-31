@@ -81,9 +81,9 @@ function ModDomHelper__s_createNameValueNodes_4__pOSSS(p_document: integer, p_el
     local l_valueText: integer = p_valueText
         local l_newNode: integer = jm_createElement_1__hS(l_document, l_elementName)
         if jexc ~= 0 then do return 0 end end
-        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createNameNode_2__hOS__xDocument_String(l_document, l_nameText))
+        jm_appendChild_1__hU__xNode(l_newNode, ModDomHelper__s_createNameNode_2__hOS__xDocument_String(l_document, l_nameText))
         if jexc ~= 0 then do return 0 end end
-        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createValueNode_2__hOS__xDocument_String(l_document, l_valueText))
+        jm_appendChild_1__hU__xNode(l_newNode, ModDomHelper__s_createValueNode_2__hOS__xDocument_String(l_document, l_valueText))
         if jexc ~= 0 then do return 0 end end
         do return l_newNode end
     return 0
@@ -106,7 +106,7 @@ function ModDomHelper__s_createNameValueIndexNodes_4__pOSIS(p_document: integer,
     local l_valueText: integer = p_valueText
         local l_newNode: integer = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_elementNameAndNameText, l_valueText)
         if jexc ~= 0 then do return 0 end end
-        jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createIndexNode_2__hOI__xDocument_int(l_document, l_index))
+        jm_appendChild_1__hU__xNode(l_newNode, ModDomHelper__s_createIndexNode_2__hOI__xDocument_int(l_document, l_index))
         if jexc ~= 0 then do return 0 end end
         do return l_newNode end
     return 0
@@ -135,12 +135,12 @@ function ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: integer, p_nod
         local l_size: integer = jr_alen(l_keyArray)
         do
             local l_i: integer = 0
-            local jfirst_N69600: boolean = true
+            local jfirst_N70728: boolean = true
             while true do
-                if not jfirst_N69600 then
+                if not jfirst_N70728 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N69600 = false
+                jfirst_N70728 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_objectKey: integer = jr_aget(l_keyArray, l_i)
@@ -150,22 +150,22 @@ function ModDomHelper__s_createNameValueNodes_3__pOOO(p_document: integer, p_nod
             if jexc ~= 0 then do break end end
             if jt(jb(l_anyType == 0)) then
                 local l_value: integer = jgetf_EMPTY_STRING(l_stringUtil)
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+                jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
                 if jexc ~= 0 then do break end end
             elseif jt(jb(jisa(jclass(l_anyType), jcid_String))) then
                 local l_value: integer = jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType)
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+                jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
                 if jexc ~= 0 then do break end end
             elseif jt(jb(jisa(jclass(l_anyType), jcid_HashMap))) then
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, l_name, l_hashMap))
+                jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document, l_name, l_hashMap))
                 if jexc ~= 0 then do break end end
             else
                 jthrow(Exception__new_1(jr_concat(jr_str("HashMap value is the wrong instance and is: "), ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))))
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N69600::
+            ::jcl_N70728::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -186,20 +186,20 @@ function ModDomHelper__s_createNameValueNodes_4__pOSSO(p_document: integer, p_ro
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N70579: boolean = true
+            local jfirst_N71707: boolean = true
             while true do
-                if not jfirst_N70579 then
+                if not jfirst_N71707 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N70579 = false
+                jfirst_N71707 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_value: integer = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_i))
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_duplicateNodeName, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_duplicateNodeName, l_value))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70579::
+            ::jcl_N71707::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -220,20 +220,20 @@ function ModDomHelper__s_createNameValueIndexNodes_4__pOSSO(p_document: integer,
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71072: boolean = true
+            local jfirst_N72200: boolean = true
             while true do
-                if not jfirst_N71072 then
+                if not jfirst_N72200 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71072 = false
+                jfirst_N72200 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_value: integer = jm_getNonNull_1__hO__xString(l_stringUtil, jm_get_1__hI(l_valueVector, l_index))
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String(l_document, l_duplicateNodeName, l_index, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String(l_document, l_duplicateNodeName, l_index, l_value))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71072::
+            ::jcl_N72200::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -264,12 +264,12 @@ function ModDomHelper__s_createNodeWithValueNodes_3__pOOO(p_document: integer, p
         local l_size: integer = jr_alen(l_keyArray)
         do
             local l_i: integer = 0
-            local jfirst_N71810: boolean = true
+            local jfirst_N72938: boolean = true
             while true do
-                if not jfirst_N71810 then
+                if not jfirst_N72938 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N71810 = false
+                jfirst_N72938 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_name: integer = jr_aget(l_keyArray, l_i)
@@ -278,10 +278,10 @@ function ModDomHelper__s_createNodeWithValueNodes_3__pOOO(p_document: integer, p
             if jexc ~= 0 then do break end end
             local l_value: integer = jm_getNonNull_1__hO__xString(l_stringUtil, l_anyType)
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71810::
+            ::jcl_N72938::
             end
         end
         if jexc ~= 0 then do return 0 end end

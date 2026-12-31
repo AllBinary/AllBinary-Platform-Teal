@@ -42,7 +42,7 @@ function PaymentGatewayViewAbstract__new_1(p_transformInfoInterface: integer): i
     if jexc ~= 0 then return 0 end
     return this
 end
-function PaymentGatewayViewAbstract__m_getFormData_1__pO(this: integer, p_request: integer): integer
+function PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest(this: integer, p_request: integer): integer
     local l_request: integer = p_request
         local l_storeName: integer = jm_getStoreName_0(jm_getWeblisketSession_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -56,7 +56,7 @@ function PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0(this: integ
         do return PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey(this) end
     return 0
 end
-function PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO(this: integer, p_paymentGatewayPrimaryKey: integer): integer
+function PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey(this: integer, p_paymentGatewayPrimaryKey: integer): integer
     local l_paymentGatewayPrimaryKey: integer = p_paymentGatewayPrimaryKey
         PaymentGatewayViewAbstract__uset_paymentGatewayPrimaryKey(this, l_paymentGatewayPrimaryKey)
     return 0

@@ -62,12 +62,12 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMana
         local l_weaponLayer: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N75261: boolean = true
+            local jfirst_N73883: boolean = true
             while true do
-                if not jfirst_N75261 then
+                if not jfirst_N73883 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75261 = false
+                jfirst_N73883 = false
                 if not jt(jb(l_index < ArcedMultiBeamWeaponPart__uget_total(this))) then break end
                 do
             l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji(l_minAngle + l_increment)), l_otherAngle, l_weaponProperties, l_scoreableInterface)
@@ -76,7 +76,7 @@ function ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerMana
             if jexc ~= 0 then do break end end
             l_next = ji(l_next + l_increment)
                 end
-            ::jcl_N75261::
+            ::jcl_N73883::
             end
         end
         if jexc ~= 0 then do return 0 end end

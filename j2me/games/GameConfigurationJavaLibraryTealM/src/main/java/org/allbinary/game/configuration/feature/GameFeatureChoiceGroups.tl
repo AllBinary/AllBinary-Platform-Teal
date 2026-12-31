@@ -77,7 +77,7 @@ function GameFeatureChoiceGroups__m_get_0(this: integer): integer
         do return GameFeatureChoiceGroups__uget_hashtable(this) end
     return 0
 end
-function GameFeatureChoiceGroups__m_add_2__pSO(this: integer, p_name: integer, p_list: integer): integer
+function GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(this: integer, p_name: integer, p_list: integer): integer
     local l_name: integer = p_name
     local l_list: integer = p_list
         jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)

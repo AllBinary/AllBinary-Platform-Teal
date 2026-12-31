@@ -153,17 +153,17 @@ end
 function GameInputMappingCanvas__m_addGameKey_2__pIZ(this: integer, p_keyCode: integer, p_repeated: integer): integer
     local l_keyCode: integer = p_keyCode
     local l_repeated: integer = p_repeated
-        while true do
-            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str("Raw Device Key Code: ")), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)))
-            if jexc ~= 0 then do break end end
+        do
+            jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Raw Device Key Code: ")), Integer__s_toHexString_1__hI(l_keyCode))), this, jgetf_ADD_KEY_EVENT(GameInputMappingCanvas__uget_gameInputStrings(this)))
+            if jexc ~= 0 then goto jtr_N85478 end
             local l_gameKey: integer = jm_getInstanceForCanvas_2__hOI(GameInputMappingCanvas__uget_inputToGameKeyMapping(this), this, l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N85478 end
             local l_input: integer = jm_getInstanceById_1__hI(GameInputMappingCanvas__uget_inputFactory(this), l_keyCode)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N85478 end
             jm_processInputMapping_2__hOO__xGameKey_Input(this, l_gameKey, l_input)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N85478 end
         end
+        ::jtr_N85478::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

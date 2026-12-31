@@ -50,12 +50,12 @@ function SearchRequest__new_6(p_storeFront: integer, p_searchParams: integer, p_
     if jexc ~= 0 then return 0 end
     return this
 end
-function SearchRequest__m_setStoreFront_1__pO(this: integer, p_storeFront: integer): integer
+function SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface(this: integer, p_storeFront: integer): integer
     local l_storeFront: integer = p_storeFront
         SearchRequest__uset_storeFront(this, l_storeFront)
     return 0
 end
-function SearchRequest__m_setParams_1__pO(this: integer, p_searchParams: integer): integer
+function SearchRequest__m_setParams_1__pO__xSearchParams(this: integer, p_searchParams: integer): integer
     local l_searchParams: integer = p_searchParams
         SearchRequest__uset_searchParams(this, l_searchParams)
     return 0
@@ -95,7 +95,7 @@ function SearchRequest__m_getContentType_0(this: integer): integer
         do return SearchRequest__uget_contentType(this) end
     return 0
 end
-function SearchRequest__m_getFileBaseNameNode_1__pO(this: integer, p_document: integer): integer
+function SearchRequest__m_getFileBaseNameNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this)) end
     return 0

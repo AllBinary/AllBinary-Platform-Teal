@@ -40,14 +40,14 @@ function StoreThemeCategoryPathValidationView__new_1(p_categoryInterface: intege
     return this
 end
 function StoreThemeCategoryPathValidationView__m_isValid_0(this: integer): integer
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function StoreThemeCategoryPathValidationView__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function StoreThemeCategoryPathValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function StoreThemeCategoryPathValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

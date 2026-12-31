@@ -40,7 +40,7 @@ function TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__n
 end
 function TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: integer, p_level: integer): integer
     local l_level: integer = p_level
-        TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level)
+        TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__xImageCache_int(this, OpenGLImageCacheFactory__s_getInstance_0(), l_level)
         if jexc ~= 0 then do return 0 end end
     return 0
 end

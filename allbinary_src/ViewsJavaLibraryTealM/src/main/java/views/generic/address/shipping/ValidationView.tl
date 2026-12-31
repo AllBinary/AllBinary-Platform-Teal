@@ -45,35 +45,35 @@ function ValidationView__m_isValid_0(this: integer): integer
         ValidationView__uset_streetAddressList(this, jm_get_0(l_billingAddressesEntity))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(ValidationView__uget_streetAddressList(this) == 0)) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         local l_size: integer = jm_size_0(ValidationView__uget_streetAddressList(this))
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N72273: boolean = true
+            local jfirst_N73411: boolean = true
             while true do
-                if not jfirst_N72273 then
+                if not jfirst_N73411 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72273 = false
+                jfirst_N73411 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_streetAddress: integer = jm_get_1__hI(ValidationView__uget_streetAddressList(this), l_index)
             if jexc ~= 0 then do break end end
-            if jt(jb(jm_isValid_0(l_streetAddress) == 0)) then
+            if jt(jb(jm_isValid_0(l_streetAddress) == Boolean__sget_FALSE())) then
                 jm_remove_1__hO__xStreetAddress(ValidationView__uget_streetAddressList(this), l_streetAddress)
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N72273::
+            ::jcl_N73411::
             end
         end
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jm_size_0(ValidationView__uget_streetAddressList(this)) < 1)) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function ValidationView__m_validationInfo_0(this: integer): integer
@@ -84,7 +84,7 @@ function ValidationView__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function ValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function ValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

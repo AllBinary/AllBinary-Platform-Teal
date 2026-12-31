@@ -52,16 +52,16 @@ function BasketTag__m_setStoreName_1__pS(this: integer, p_value: integer): integ
     return 0
 end
 function BasketTag__m_isBasketEmpty_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(BasketHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("isBasketEmpty"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70819 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("isBasketEmpty"), 0)
+            if jexc ~= 0 then goto jtr_N70819 end
             local l_emptyBoolean: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_emptyBoolean) end
-            break
+            if jexc ~= 0 then goto jtr_N70819 end
+            do local jreturn: integer = jm_booleanValue_0(l_emptyBoolean) if jexc ~= 0 then goto jtr_N70819 end do return jreturn end end
         end
+        ::jtr_N70819::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -80,16 +80,16 @@ function BasketTag__m_isBasketEmpty_0(this: integer): integer
     return 0
 end
 function BasketTag__m_addItemToBasket_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(BasketRequestHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("addItemToBasket"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71290 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("addItemToBasket"), 0)
+            if jexc ~= 0 then goto jtr_N71290 end
             local l_emptyBoolean: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_emptyBoolean) end
-            break
+            if jexc ~= 0 then goto jtr_N71290 end
+            do local jreturn: integer = jm_booleanValue_0(l_emptyBoolean) if jexc ~= 0 then goto jtr_N71290 end do return jreturn end end
         end
+        ::jtr_N71290::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -109,16 +109,16 @@ function BasketTag__m_addItemToBasket_0(this: integer): integer
     return 0
 end
 function BasketTag__m_removeItemFromBasket_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(BasketRequestHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("removeItemFromBasket"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71792 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("removeItemFromBasket"), 0)
+            if jexc ~= 0 then goto jtr_N71792 end
             local l_emptyBoolean: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_emptyBoolean) end
-            break
+            if jexc ~= 0 then goto jtr_N71792 end
+            do local jreturn: integer = jm_booleanValue_0(l_emptyBoolean) if jexc ~= 0 then goto jtr_N71792 end do return jreturn end end
         end
+        ::jtr_N71792::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -138,16 +138,16 @@ function BasketTag__m_removeItemFromBasket_0(this: integer): integer
     return 0
 end
 function BasketTag__m_adjustBasket_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(BasketRequestHelperFactory__new_0(), BasketTag__uget_propertiesHashMap(this), BasketTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("adjustBasket"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72294 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("adjustBasket"), 0)
+            if jexc ~= 0 then goto jtr_N72294 end
             local l_emptyBoolean: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_emptyBoolean) end
-            break
+            if jexc ~= 0 then goto jtr_N72294 end
+            do local jreturn: integer = jm_booleanValue_0(l_emptyBoolean) if jexc ~= 0 then goto jtr_N72294 end do return jreturn end end
         end
+        ::jtr_N72294::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -167,34 +167,34 @@ function BasketTag__m_adjustBasket_0(this: integer): integer
     return 0
 end
 function BasketTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jb(BasketTag__uget_command(this) ~= 0)) then
                 BasketTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72796 end
                 jm_put_2__hSS(BasketTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), BasketTag__uget_storeName(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72796 end
                 if jt(jb(jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_INSERT()) == 0)) then
                     if jt(jnot(jm_addItemToBasket_0(this))) then
                         jm_println_1__hS(jm_getOut_0(BasketTag__uget_pageContext(this)), jr_str("Item is not currently being sold.<p/>"))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N72796 end
                     end
                 elseif jt(jb(jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_DELETE()) == 0)) then
                     jm_removeItemFromBasket_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N72796 end
                 elseif jt(jb(jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_ADJUST()) == 0)) then
                     jm_adjustBasket_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N72796 end
                 elseif jt(jb(jm_compareTo_1__hS(BasketTag__uget_command(this), BasketData__sget_ISEMPTY()) == 0)) then
                     if jt(jm_isBasketEmpty_0(this)) then
-                        do return BasketTag__uget_EVAL_BODY_INCLUDE(this) end
+                        do local jreturn: integer = BasketTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N72796 end do return jreturn end end
                     else
-                        do return BasketTag__uget_SKIP_BODY(this) end
+                        do local jreturn: integer = BasketTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N72796 end do return jreturn end end
                     end
                 end
             end
-            do return BasketTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = BasketTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N72796 end do return jreturn end end
         end
+        ::jtr_N72796::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

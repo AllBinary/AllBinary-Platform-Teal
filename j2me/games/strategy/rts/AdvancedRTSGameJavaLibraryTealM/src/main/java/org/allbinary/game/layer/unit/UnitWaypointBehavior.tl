@@ -82,13 +82,13 @@ function UnitWaypointBehavior__m_initRange_1__pI(this: integer, p_weaponRange: i
         UnitWaypointBehavior__uset_longWeaponRange(this, jidiv(l_weaponRange, 2))
     return 0
 end
-function UnitWaypointBehavior__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function UnitWaypointBehavior__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitWaypointBehavior__m_onWaypointEvent_1__pO(this: integer, p_event: integer): integer
+function UnitWaypointBehavior__m_onWaypointEvent_1__pO__xRTSLayerEvent(this: integer, p_event: integer): integer
     local l_event: integer = p_event
         local l_advancedRTSGameLayer: integer = jm_getRtsLayer_0(l_event)
         if jexc ~= 0 then do return 0 end end
@@ -103,11 +103,11 @@ function UnitWaypointBehavior__m_onWaypointEvent_1__pO(this: integer, p_event: i
         end
     return 0
 end
-function UnitWaypointBehavior__m_addWaypointFromUser_1__pO(this: integer, p_advancedRTSGameLayer: integer): integer
+function UnitWaypointBehavior__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer(this: integer, p_advancedRTSGameLayer: integer): integer
     local l_advancedRTSGameLayer: integer = p_advancedRTSGameLayer
     return 0
 end
-function UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO(this: integer, p_advancedRTSGameLayer: integer): integer
+function UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO__xAdvancedRTSGameLayer(this: integer, p_advancedRTSGameLayer: integer): integer
     local l_advancedRTSGameLayer: integer = p_advancedRTSGameLayer
         if jt(jb(jt(jb(l_advancedRTSGameLayer == jm_getWaypointLayer_0(PrimaryWaypointHelper__s_getInstance_0()))) or jt(jb(jm_getParentLayer_0(l_advancedRTSGameLayer) == jm_getParentLayer_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)))))) then
             if jt(jnot(jm_contains_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer))) then
@@ -129,7 +129,7 @@ function UnitWaypointBehavior__m_isWaypointListEmptyOrOnlyTargets_0(this: intege
         do return 0 end
     return 0
 end
-function UnitWaypointBehavior__m_insertWaypoint_2__pIO(this: integer, p_index: integer, p_rtsLayer: integer): integer
+function UnitWaypointBehavior__m_insertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer(this: integer, p_index: integer, p_rtsLayer: integer): integer
     local l_index: integer = p_index
     local l_rtsLayer: integer = p_rtsLayer
         if jt(jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(this, l_index, l_rtsLayer)) then
@@ -160,7 +160,7 @@ function UnitWaypointBehavior__m_move_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO(this: integer, p_pathsList: integer): integer
+function UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO__xBasicArrayList(this: integer, p_pathsList: integer): integer
     local l_pathsList: integer = p_pathsList
         local l_size: integer = jm_size_0(l_pathsList)
         if jexc ~= 0 then do return 0 end end
@@ -174,7 +174,7 @@ function UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO(this: i
         end
     return 0
 end
-function UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO(this: integer, p_geographicMapCellPositionBasicArrayList: integer): integer
+function UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList(this: integer, p_geographicMapCellPositionBasicArrayList: integer): integer
     local l_geographicMapCellPositionBasicArrayList: integer = p_geographicMapCellPositionBasicArrayList
         UnitWaypointBehavior__uset_lastPathGeographicMapCellPosition(this, SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())
         if jt(jgetf_showMoreCaptionStates(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this))) then
@@ -191,7 +191,7 @@ function UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO(this: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitWaypointBehavior__m_canInsertWaypoint_2__pIO(this: integer, p_index: integer, p_rtsLayer: integer): integer
+function UnitWaypointBehavior__m_canInsertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer(this: integer, p_index: integer, p_rtsLayer: integer): integer
     local l_index: integer = p_index
     local l_rtsLayer: integer = p_rtsLayer
         if jt(jb(jm_size_0(UnitWaypointBehavior__uget_targetList(this)) > 4)) then
@@ -202,12 +202,12 @@ function UnitWaypointBehavior__m_canInsertWaypoint_2__pIO(this: integer, p_index
         do return 0 end
     return 0
 end
-function UnitWaypointBehavior__m_addBuildingChase_2__pOO(this: integer, p_allbinaryLayer: integer, p_cellPosition: integer): integer
+function UnitWaypointBehavior__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: integer, p_allbinaryLayer: integer, p_cellPosition: integer): integer
     local l_allbinaryLayer: integer = p_allbinaryLayer
     local l_cellPosition: integer = p_cellPosition
     return 0
 end
-function UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO(this: integer, p_buildingLayer: integer): integer
+function UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO__xBuildingLayer(this: integer, p_buildingLayer: integer): integer
     local l_buildingLayer: integer = p_buildingLayer
         local l_geographicMapCellPosition: integer = jm_getCurrentGeographicMapCellPosition_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this))
         if jexc ~= 0 then do return 0 end end
@@ -281,7 +281,7 @@ function UnitWaypointBehavior__m_setMovingFromStopped_1__pZ(this: integer, p_mov
         UnitWaypointBehavior__uset_movingFromStopped(this, l_movingFromStopped)
     return 0
 end
-function UnitWaypointBehavior__m_setWaypointPathsList_1__pO(this: integer, p_waypointPathsList: integer): integer
+function UnitWaypointBehavior__m_setWaypointPathsList_1__pO__xBasicArrayList(this: integer, p_waypointPathsList: integer): integer
     local l_waypointPathsList: integer = p_waypointPathsList
         UnitWaypointBehavior__uset_waypointPathsListP(this, l_waypointPathsList)
     return 0
@@ -307,7 +307,7 @@ function UnitWaypointBehavior__m_getPossibleTargetList_0(this: integer): integer
         do return UnitWaypointBehavior__uget_possibleTargetList(this) end
     return 0
 end
-function UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO(this: integer, p_lastPathGeographicMapCellPosition: integer): integer
+function UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: integer, p_lastPathGeographicMapCellPosition: integer): integer
     local l_lastPathGeographicMapCellPosition: integer = p_lastPathGeographicMapCellPosition
         UnitWaypointBehavior__uset_lastPathGeographicMapCellPosition(this, l_lastPathGeographicMapCellPosition)
     return 0
@@ -316,7 +316,7 @@ function UnitWaypointBehavior__m_getLastPathGeographicMapCellPosition_0(this: in
         do return UnitWaypointBehavior__uget_lastPathGeographicMapCellPosition(this) end
     return 0
 end
-function UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO(this: integer, p_currentPathGeographicMapCellPosition: integer): integer
+function UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: integer, p_currentPathGeographicMapCellPosition: integer): integer
     local l_currentPathGeographicMapCellPosition: integer = p_currentPathGeographicMapCellPosition
         UnitWaypointBehavior__uset_currentPathGeographicMapCellPosition(this, l_currentPathGeographicMapCellPosition)
     return 0
@@ -325,7 +325,7 @@ function UnitWaypointBehavior__m_getCurrentPathGeographicMapCellPosition_0(this:
         do return UnitWaypointBehavior__uget_currentPathGeographicMapCellPosition(this) end
     return 0
 end
-function UnitWaypointBehavior__m_setSensorAction_1__pO(this: integer, p_sensorAction: integer): integer
+function UnitWaypointBehavior__m_setSensorAction_1__pO__xSensorAction(this: integer, p_sensorAction: integer): integer
     local l_sensorAction: integer = p_sensorAction
         UnitWaypointBehavior__uset_sensorAction(this, l_sensorAction)
     return 0
@@ -334,7 +334,7 @@ function UnitWaypointBehavior__m_getSensorAction_0(this: integer): integer
         do return UnitWaypointBehavior__uget_sensorAction(this) end
     return 0
 end
-function UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO(this: integer, p_currentTargetLayerInterface: integer): integer
+function UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO__xCollidableDestroyableDamageableLayer(this: integer, p_currentTargetLayerInterface: integer): integer
     local l_currentTargetLayerInterface: integer = p_currentTargetLayerInterface
         UnitWaypointBehavior__uset_currentTargetLayerInterfaceP(this, l_currentTargetLayerInterface)
     return 0

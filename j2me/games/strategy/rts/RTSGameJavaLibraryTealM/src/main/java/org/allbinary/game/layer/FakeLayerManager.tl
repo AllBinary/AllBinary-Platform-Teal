@@ -47,7 +47,7 @@ function FakeLayerManager__m_getGeographicMapInterface_0(this: integer): integer
         do return FakeLayerManager__uget_geographicMapInterfaceArray(this) end
     return 0
 end
-function FakeLayerManager__m_setGeographicMapInterface_1__pA(this: integer, p_geographicMapInterfaceArray: integer): integer
+function FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA(this: integer, p_geographicMapInterfaceArray: integer): integer
     local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
         FakeLayerManager__uset_geographicMapInterfaceArray(this, l_geographicMapInterfaceArray)
         FakeLayerManager__uset_cachedGeographicMapCellTypes(this, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this))))

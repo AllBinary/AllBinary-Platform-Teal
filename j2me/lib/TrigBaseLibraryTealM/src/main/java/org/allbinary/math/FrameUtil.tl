@@ -68,7 +68,7 @@ function FrameUtil__m_getFrameAngle_2__pII(this: integer, p_frame: integer, p_an
     return 0
 end
 function FrameUtil__m_adjustAngleToFrameAngle_1__pI(this: integer, p_currentAngle: integer): integer
-    local l_currentAngle: integer = p_currentAngle
+    local l_currentAngle: integer = p_currentAngle p_currentAngle = 0
         local l_angleFactory: integer = AngleFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_currentAngle > 359)) then

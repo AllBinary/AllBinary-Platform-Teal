@@ -47,7 +47,7 @@ function ColorsView__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ColorsView__m_getColorNode_4__pOIII(this: integer, p_document: integer, p_redIndex: integer, p_greenIndex: integer, p_blueIndex: integer): integer
+function ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int(this: integer, p_document: integer, p_redIndex: integer, p_greenIndex: integer, p_blueIndex: integer): integer
     local l_document: integer = p_document
     local l_redIndex: integer = p_redIndex
     local l_greenIndex: integer = p_greenIndex
@@ -77,7 +77,7 @@ function ColorsView__m_getColorNode_4__pOIII(this: integer, p_document: integer,
         do return l_colorNode end
     return 0
 end
-function ColorsView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ColorsView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str("RGB Colors In Hex"))
         if jexc ~= 0 then do return 0 end end
@@ -87,12 +87,12 @@ function ColorsView__m_toXmlNode_1__pO(this: integer, p_document: integer): inte
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N68323: boolean = true
+            local jfirst_N69451: boolean = true
             while true do
-                if not jfirst_N68323 then
+                if not jfirst_N69451 then
                     l_index = ji(l_index + ColorsView__uget_delta(this))
                 end
-                jfirst_N68323 = false
+                jfirst_N69451 = false
                 if not jt(jb(l_index < ColorsView__uget_MAX(this))) then break end
                 do
             local l_hexColorStringBuffer: integer = StringMaker__new_0()
@@ -120,7 +120,7 @@ function ColorsView__m_toXmlNode_1__pO(this: integer, p_document: integer): inte
             jm_appendChild_1__hO__xNode(l_node, l_colorNode)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68323::
+            ::jcl_N69451::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -130,189 +130,189 @@ function ColorsView__m_toXmlNode_1__pO(this: integer, p_document: integer): inte
         if jexc ~= 0 then do return 0 end end
         do
             local l_blueIndex: integer = jidiv(ColorsView__uget_MAX(this), 2)
-            local jfirst_N69097: boolean = true
+            local jfirst_N70225: boolean = true
             while true do
-                if not jfirst_N69097 then
+                if not jfirst_N70225 then
                     l_blueIndex = ji(l_blueIndex + ColorsView__uget_delta(this))
                 end
-                jfirst_N69097 = false
+                jfirst_N70225 = false
                 if not jt(jb(l_blueIndex < ColorsView__uget_MAX(this))) then break end
                 do
             do
                 local l_greenIndex: integer = 0
-                local jfirst_N69105: boolean = true
+                local jfirst_N70233: boolean = true
                 while true do
-                    if not jfirst_N69105 then
+                    if not jfirst_N70233 then
                         l_greenIndex = ji(l_greenIndex + ColorsView__uget_delta(this))
                     end
-                    jfirst_N69105 = false
+                    jfirst_N70233 = false
                     if not jt(jb(l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then break end
                     do
                 do
                     local l_redIndex: integer = 0
-                    local jfirst_N69113: boolean = true
+                    local jfirst_N70241: boolean = true
                     while true do
-                        if not jfirst_N69113 then
+                        if not jfirst_N70241 then
                             l_redIndex = ji(l_redIndex + ColorsView__uget_delta(this))
                         end
-                        jfirst_N69113 = false
+                        jfirst_N70241 = false
                         if not jt(jb(l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then break end
                         do
                     jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
                     if jexc ~= 0 then do break end end
                         end
-                    ::jcl_N69113::
+                    ::jcl_N70241::
                     end
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N69105::
+                ::jcl_N70233::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69097::
+            ::jcl_N70225::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do
             local l_redIndex: integer = jidiv(ColorsView__uget_MAX(this), 2)
-            local jfirst_N69468: boolean = true
+            local jfirst_N70596: boolean = true
             while true do
-                if not jfirst_N69468 then
+                if not jfirst_N70596 then
                     l_redIndex = ji(l_redIndex + ColorsView__uget_delta(this))
                 end
-                jfirst_N69468 = false
+                jfirst_N70596 = false
                 if not jt(jb(l_redIndex < ColorsView__uget_MAX(this))) then break end
                 do
             do
                 local l_greenIndex: integer = 0
-                local jfirst_N69476: boolean = true
+                local jfirst_N70604: boolean = true
                 while true do
-                    if not jfirst_N69476 then
+                    if not jfirst_N70604 then
                         l_greenIndex = ji(l_greenIndex + ColorsView__uget_delta(this))
                     end
-                    jfirst_N69476 = false
+                    jfirst_N70604 = false
                     if not jt(jb(l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then break end
                     do
                 do
                     local l_blueIndex: integer = 0
-                    local jfirst_N69484: boolean = true
+                    local jfirst_N70612: boolean = true
                     while true do
-                        if not jfirst_N69484 then
+                        if not jfirst_N70612 then
                             l_blueIndex = ji(l_blueIndex + ColorsView__uget_delta(this))
                         end
-                        jfirst_N69484 = false
+                        jfirst_N70612 = false
                         if not jt(jb(l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then break end
                         do
                     jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
                     if jexc ~= 0 then do break end end
                         end
-                    ::jcl_N69484::
+                    ::jcl_N70612::
                     end
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N69476::
+                ::jcl_N70604::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69468::
+            ::jcl_N70596::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do
             local l_greenIndex: integer = jidiv(ColorsView__uget_MAX(this), 2)
-            local jfirst_N69839: boolean = true
+            local jfirst_N70967: boolean = true
             while true do
-                if not jfirst_N69839 then
+                if not jfirst_N70967 then
                     l_greenIndex = ji(l_greenIndex + ColorsView__uget_delta(this))
                 end
-                jfirst_N69839 = false
+                jfirst_N70967 = false
                 if not jt(jb(l_greenIndex < ColorsView__uget_MAX(this))) then break end
                 do
             do
                 local l_redIndex: integer = 0
-                local jfirst_N69847: boolean = true
+                local jfirst_N70975: boolean = true
                 while true do
-                    if not jfirst_N69847 then
+                    if not jfirst_N70975 then
                         l_redIndex = ji(l_redIndex + ColorsView__uget_delta(this))
                     end
-                    jfirst_N69847 = false
+                    jfirst_N70975 = false
                     if not jt(jb(l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then break end
                     do
                 do
                     local l_blueIndex: integer = 0
-                    local jfirst_N69855: boolean = true
+                    local jfirst_N70983: boolean = true
                     while true do
-                        if not jfirst_N69855 then
+                        if not jfirst_N70983 then
                             l_blueIndex = ji(l_blueIndex + ColorsView__uget_delta(this))
                         end
-                        jfirst_N69855 = false
+                        jfirst_N70983 = false
                         if not jt(jb(l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then break end
                         do
                     jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
                     if jexc ~= 0 then do break end end
                         end
-                    ::jcl_N69855::
+                    ::jcl_N70983::
                     end
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N69847::
+                ::jcl_N70975::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69839::
+            ::jcl_N70967::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do
             local l_greenIndex: integer = 0
-            local jfirst_N70210: boolean = true
+            local jfirst_N71338: boolean = true
             while true do
-                if not jfirst_N70210 then
+                if not jfirst_N71338 then
                     l_greenIndex = ji(l_greenIndex + ji(2 * ColorsView__uget_delta(this)))
                 end
-                jfirst_N70210 = false
+                jfirst_N71338 = false
                 if not jt(jb(l_greenIndex < ColorsView__uget_MAX(this))) then break end
                 do
             do
                 local l_redIndex: integer = 0
-                local jfirst_N70218: boolean = true
+                local jfirst_N71346: boolean = true
                 while true do
-                    if not jfirst_N70218 then
+                    if not jfirst_N71346 then
                         l_redIndex = ji(l_redIndex + ji(2 * ColorsView__uget_delta(this)))
                     end
-                    jfirst_N70218 = false
+                    jfirst_N71346 = false
                     if not jt(jb(l_redIndex < ColorsView__uget_MAX(this))) then break end
                     do
                 do
                     local l_blueIndex: integer = 0
-                    local jfirst_N70226: boolean = true
+                    local jfirst_N71354: boolean = true
                     while true do
-                        if not jfirst_N70226 then
+                        if not jfirst_N71354 then
                             l_blueIndex = ji(l_blueIndex + ji(2 * ColorsView__uget_delta(this)))
                         end
-                        jfirst_N70226 = false
+                        jfirst_N71354 = false
                         if not jt(jb(l_blueIndex < ColorsView__uget_MAX(this))) then break end
                         do
                     jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
                     if jexc ~= 0 then do break end end
                         end
-                    ::jcl_N70226::
+                    ::jcl_N71354::
                     end
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70218::
+                ::jcl_N71346::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70210::
+            ::jcl_N71338::
             end
         end
         if jexc ~= 0 then do return 0 end end

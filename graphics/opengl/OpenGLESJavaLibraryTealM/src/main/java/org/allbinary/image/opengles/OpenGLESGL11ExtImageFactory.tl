@@ -37,7 +37,7 @@ function OpenGLESGL11ExtImageFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLESGL11ExtImageFactory__m_getInstance_3__pOOO(this: integer, p_image: integer, p_bitmapFactory: integer, p_textureFactory: integer): integer
+function OpenGLESGL11ExtImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory(this: integer, p_image: integer, p_bitmapFactory: integer, p_textureFactory: integer): integer
     local l_image: integer = p_image
     local l_bitmapFactory: integer = p_bitmapFactory
     local l_textureFactory: integer = p_textureFactory

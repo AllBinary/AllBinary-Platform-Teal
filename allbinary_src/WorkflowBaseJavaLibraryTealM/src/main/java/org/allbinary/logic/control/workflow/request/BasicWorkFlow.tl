@@ -146,42 +146,42 @@ function BasicWorkFlow__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function BasicWorkFlow__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function BasicWorkFlow__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_hashMap: integer = jm_toHashMap_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75865 end
             local l_keySet: integer = jm_keySet_0(l_hashMap)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75865 end
             local l_node: integer = jm_createElement_1__hS(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75865 end
             local l_nameArray: integer = jm_toArray_0(l_keySet)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75865 end
             local l_size: integer = jr_alen(l_nameArray)
             do
                 local l_index: integer = 0
-                local jfirst_N74795: boolean = true
+                local jfirst_N76125: boolean = true
                 while true do
-                    if not jfirst_N74795 then
+                    if not jfirst_N76125 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N74795 = false
+                    jfirst_N76125 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_name: integer = jr_aget(l_nameArray, l_index)
                 if jexc ~= 0 then do break end end
                 local l_value: integer = jm_get_1__hS(l_hashMap, l_name)
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+                jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N74795::
+                ::jcl_N76125::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_node end
-            break
+            if jexc ~= 0 then goto jtr_N75865 end
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N75865 end do return jreturn end end
         end
+        ::jtr_N75865::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -195,10 +195,10 @@ function BasicWorkFlow__m_toXmlNode_1__pO(this: integer, p_document: integer): i
     return 0
 end
 function BasicWorkFlow__m_toXmlDoc_0(this: integer): integer
-        while true do
-            do return BasicWorkFlow__uget_workFlowDoc(this) end
-            break
+        do
+            do local jreturn: integer = BasicWorkFlow__uget_workFlowDoc(this) if jexc ~= 0 then goto jtr_N76632 end do return jreturn end end
         end
+        ::jtr_N76632::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -212,14 +212,14 @@ function BasicWorkFlow__m_toXmlDoc_0(this: integer): integer
     return 0
 end
 function BasicWorkFlow__m_isValid_0(this: integer): integer
-        while true do
-            local l_returnBoolean: integer = 1
+        do
+            local l_returnBoolean: integer = Boolean__sget_TRUE()
             if jt(jb(BasicWorkFlow__uget_workFlowName(this) == 0)) then
-                l_returnBoolean = 0
+                l_returnBoolean = Boolean__sget_FALSE()
             end
-            do return l_returnBoolean end
-            break
+            do local jreturn: integer = l_returnBoolean if jexc ~= 0 then goto jtr_N76848 end do return jreturn end end
         end
+        ::jtr_N76848::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -227,22 +227,22 @@ function BasicWorkFlow__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(BasicWorkFlow__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(BasicWorkFlow__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function BasicWorkFlow__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77184 end
             if jt(jb(BasicWorkFlow__uget_workFlowName(this) == 0)) then
                 jm_append_1__hS(l_stringBuffer, jr_str("No WorkFlow name specified."))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77184 end
             end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N77184 end do return jreturn end end
         end
+        ::jtr_N77184::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -259,7 +259,7 @@ function BasicWorkFlow__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function BasicWorkFlow__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

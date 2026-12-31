@@ -65,34 +65,34 @@ function PrintLicenseInitInfo__m_getLicenseInitInfo_0(this: integer): integer
     return 0
 end
 function PrintLicenseInitInfo__m_printInitInfo_0(this: integer): integer
-        while true do
+        do
             local l_licenseInitInfo: integer = jm_getLicenseInitInfo_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68425 end
             jr_println(jr_concat(jr_str("License ID: "), jm_getLicenseId_0(l_licenseInitInfo)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68425 end
             local l_list: integer = jm_getServerList_0(l_licenseInitInfo)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68425 end
             local l_size: integer = jm_size_0(l_list)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68425 end
             do
                 local l_index: integer = 0
-                local jfirst_N68497: boolean = true
+                local jfirst_N68630: boolean = true
                 while true do
-                    if not jfirst_N68497 then
+                    if not jfirst_N68630 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N68497 = false
+                    jfirst_N68630 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 jr_println(jr_concat(jr_str("Lic Serv: "), jr_strOf(jm_get_1__hI(l_list, l_index))))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N68497::
+                ::jcl_N68630::
                 end
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68425 end
         end
+        ::jtr_N68425::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

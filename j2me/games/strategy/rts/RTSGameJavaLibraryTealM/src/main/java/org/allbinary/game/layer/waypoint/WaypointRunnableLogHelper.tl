@@ -53,11 +53,11 @@ function WaypointRunnableLogHelper__s_getInstance_0(): integer
         do return WaypointRunnableLogHelper__sget_instance() end
     return 0
 end
-function WaypointRunnableLogHelper__m_start_1__pO(this: integer, p_pathFindingLayerInterface: integer): integer
+function WaypointRunnableLogHelper__m_start_1__pO__xPathFindingLayerInterface(this: integer, p_pathFindingLayerInterface: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
     return 0
 end
-function WaypointRunnableLogHelper__m_end_1__pO(this: integer, p_pathFindingLayerInterface: integer): integer
+function WaypointRunnableLogHelper__m_end_1__pO__xPathFindingLayerInterface(this: integer, p_pathFindingLayerInterface: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
     return 0
 end

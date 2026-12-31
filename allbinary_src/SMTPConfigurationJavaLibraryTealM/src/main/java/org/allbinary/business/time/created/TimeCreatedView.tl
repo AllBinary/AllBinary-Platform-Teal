@@ -58,7 +58,7 @@ function TimeCreatedView__new_b_1(p_node: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TimeCreatedView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function TimeCreatedView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this))) end
     return 0
@@ -67,7 +67,7 @@ function TimeCreatedView__m_getTimeCreated_0(this: integer): integer
         do return TimeCreatedView__uget_timeCreated(this) end
     return 0
 end
-function TimeCreatedView__m_setTimeCreated_1__pO(this: integer, p_timeCreated: integer): integer
+function TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated(this: integer, p_timeCreated: integer): integer
     local l_timeCreated: integer = p_timeCreated
         TimeCreatedView__uset_timeCreated(this, l_timeCreated)
     return 0

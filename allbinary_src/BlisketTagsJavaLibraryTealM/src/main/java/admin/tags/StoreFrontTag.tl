@@ -52,16 +52,16 @@ function StoreFrontTag__m_setStoreName_1__pS(this: integer, p_value: integer): i
     return 0
 end
 function StoreFrontTag__m_getCurrentLocation_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(StoreFrontHelperFactory__new_0(), StoreFrontTag__uget_propertiesHashMap(this), StoreFrontTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("getCurrentLocation"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70957 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("getCurrentLocation"), 0)
+            if jexc ~= 0 then goto jtr_N70957 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70957 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70957 end do return jreturn end end
         end
+        ::jtr_N70957::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -81,16 +81,16 @@ function StoreFrontTag__m_getCurrentLocation_0(this: integer): integer
     return 0
 end
 function StoreFrontTag__m_getCurrentHomeLocation_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(StoreFrontHelperFactory__new_0(), StoreFrontTag__uget_propertiesHashMap(this), StoreFrontTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("getCurrentHomeLocation"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71459 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("getCurrentHomeLocation"), 0)
+            if jexc ~= 0 then goto jtr_N71459 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N71459 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N71459 end do return jreturn end end
         end
+        ::jtr_N71459::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -110,23 +110,23 @@ function StoreFrontTag__m_getCurrentHomeLocation_0(this: integer): integer
     return 0
 end
 function StoreFrontTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jb(StoreFrontTag__uget_command(this) ~= 0)) then
                 StoreFrontTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71961 end
                 jm_put_2__hSS(StoreFrontTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), StoreFrontTag__uget_storeName(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71961 end
                 if jt(jb(jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTLOCATION()) == 0)) then
-                    jm_print_1(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jr_strOf(jm_getCurrentLocation_0(this)))
-                    if jexc ~= 0 then do break end end
+                    jm_print_1__hO(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jm_getCurrentLocation_0(this))
+                    if jexc ~= 0 then goto jtr_N71961 end
                 elseif jt(jb(jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTHOMELOCATION()) == 0)) then
-                    jm_print_1(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jr_strOf(jm_getCurrentHomeLocation_0(this)))
-                    if jexc ~= 0 then do break end end
+                    jm_print_1__hO(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jm_getCurrentHomeLocation_0(this))
+                    if jexc ~= 0 then goto jtr_N71961 end
                 end
             end
-            do return StoreFrontTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = StoreFrontTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N71961 end do return jreturn end end
         end
+        ::jtr_N71961::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

@@ -40,17 +40,17 @@ function AbCrypt__new_2(p_algorithm: integer, p_key: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AbCrypt__m_encrypt_1__pA(this: integer, p_array: integer): integer
+function AbCrypt__m_encrypt_1__pA__xbyteA(this: integer, p_array: integer): integer
     local l_array: integer = p_array
         do return 0 end
     return 0
 end
-function AbCrypt__m_decrypt_1__pA(this: integer, p_array: integer): integer
+function AbCrypt__m_decrypt_1__pA__xbyteA(this: integer, p_array: integer): integer
     local l_array: integer = p_array
         do return 0 end
     return 0
 end
-function AbCrypt__m_mutilate_1__pA(this: integer, p_array: integer): integer
+function AbCrypt__m_mutilate_1__pA__xbyteA(this: integer, p_array: integer): integer
     local l_array: integer = p_array
         do return 0 end
     return 0

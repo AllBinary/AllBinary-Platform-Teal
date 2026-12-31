@@ -84,18 +84,18 @@ function SpriteSplitterImageJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 1
-            local jfirst_N73253: boolean = true
+            local jfirst_N73331: boolean = true
             while true do
-                if not jfirst_N73253 then
+                if not jfirst_N73331 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73253 = false
+                jfirst_N73331 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(l_animationStringArray2, ji(l_index - 1), jr_strOfLong(l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73253::
+            ::jcl_N73331::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -109,18 +109,18 @@ function SpriteSplitterImageJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 1
-            local jfirst_N73584: boolean = true
+            local jfirst_N73662: boolean = true
             while true do
-                if not jfirst_N73584 then
+                if not jfirst_N73662 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73584 = false
+                jfirst_N73662 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(l_animationStringArray, ji(l_index - 1), jr_strOfLong(l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73584::
+            ::jcl_N73662::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -212,17 +212,17 @@ function SpriteSplitterImageJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SpriteSplitterImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function SpriteSplitterImageJPanel__m_generateJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_process_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         local l_spriteSplitterUtil: integer = SpriteSplitterUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -232,19 +232,19 @@ function SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO(t
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SpriteSplitterImageJPanel__m_totalAnimationsJComboBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel__m_totalAnimationsJComboBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function SpriteSplitterImageJPanel__m_totalFramesJComboBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel__m_totalFramesJComboBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function SpriteSplitterImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function SpriteSplitterImageJPanel__m_increaseWidthTextFieldActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel__m_increaseWidthTextFieldActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
@@ -252,12 +252,12 @@ function SpriteSplitterImageJPanel__m_getImageProcessorInput_0(this: integer): i
         do return SpriteSplitterImageJPanel__uget_imageProcessorInput(this) end
     return 0
 end
-function SpriteSplitterImageJPanel__m_setImageProcessorInput_1__pO(this: integer, p_imageProcessorInput: integer): integer
+function SpriteSplitterImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(this: integer, p_imageProcessorInput: integer): integer
     local l_imageProcessorInput: integer = p_imageProcessorInput
         SpriteSplitterImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
     return 0
 end
-function SpriteSplitterImageJPanel__m_visit_3__pOSI(this: integer, p_generatedBufferedImage: integer, p_name: integer, p_index: integer): integer
+function SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int(this: integer, p_generatedBufferedImage: integer, p_name: integer, p_index: integer): integer
     local l_generatedBufferedImage: integer = p_generatedBufferedImage
     local l_name: integer = p_name
     local l_index: integer = p_index
@@ -305,27 +305,27 @@ end
 function SpriteSplitterImageJPanel_1__m_run_0(this: integer): integer
                 local l_logUtil: integer = LogUtil__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     local l_spriteSplitterUtil: integer = SpriteSplitterUtil__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71884 end
                     local l_spriteType: integer = jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_spriteTypeJComboBox(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71884 end
                     local l_totalFrames: integer = Integer__s_valueOf_1__hO__xString(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71884 end
                     local l_totalAnimations: integer = Integer__s_valueOf_1__hO__xString(jm_getSelectedItem_0(SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71884 end
                     local l_widthReduction: integer = Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_widthReductionTextField(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71884 end
                     local l_heightReduction: integer = Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_heightReductionTextField(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71884 end
                     local l_increaseWidth: integer = Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_increaseWidthTextField(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71884 end
                     local l_increaseHeight: integer = Integer__s_valueOf_1__hU(jm_getText_0(SpriteSplitterImageJPanel_1__uget_increaseHeightTextField(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71884 end
                     jm_process_9__hUOOIIIISO(l_spriteSplitterUtil, jm_getImageProcessorInput_0(SpriteSplitterImageJPanel_1__uget_jouter(this)), l_totalFrames, l_totalAnimations, l_widthReduction, l_heightReduction, l_increaseWidth, l_increaseHeight, l_spriteType, SpriteSplitterImageJPanel_1__uget_jouter(this))
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N71884 end
                 end
+                ::jtr_N71884::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0
@@ -353,7 +353,7 @@ function SpriteSplitterImageJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpriteSplitterImageJPanel_2__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function SpriteSplitterImageJPanel_2__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
                 if jt(jb(SpriteSplitterImageJPanel_2__uget_result(this) ~= 0)) then
                     jm_drawImage_6__hUIIUUN(l_graphics, SpriteSplitterImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(SpriteSplitterImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(SpriteSplitterImageJPanel_2__uget_result(this), 0), 0)
@@ -379,9 +379,9 @@ function SpriteSplitterImageJPanel_3__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpriteSplitterImageJPanel_3__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel_3__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                SpriteSplitterImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU(this, l_evt)
+                SpriteSplitterImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -403,9 +403,9 @@ function SpriteSplitterImageJPanel_4__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpriteSplitterImageJPanel_4__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel_4__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                SpriteSplitterImageJPanel_4__u_widthReductionTextFieldActionPerformed_1__hU(this, l_evt)
+                SpriteSplitterImageJPanel_4__u_widthReductionTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -427,9 +427,9 @@ function SpriteSplitterImageJPanel_5__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpriteSplitterImageJPanel_5__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel_5__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                SpriteSplitterImageJPanel_5__u_generateJButtonActionPerformed_1__hU(this, l_evt)
+                SpriteSplitterImageJPanel_5__u_generateJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -451,9 +451,9 @@ function SpriteSplitterImageJPanel_6__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpriteSplitterImageJPanel_6__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel_6__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                SpriteSplitterImageJPanel_6__u_totalFramesJComboBoxActionPerformed_1__hU(this, l_evt)
+                SpriteSplitterImageJPanel_6__u_totalFramesJComboBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -475,9 +475,9 @@ function SpriteSplitterImageJPanel_7__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpriteSplitterImageJPanel_7__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel_7__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                SpriteSplitterImageJPanel_7__u_totalAnimationsJComboBoxActionPerformed_1__hU(this, l_evt)
+                SpriteSplitterImageJPanel_7__u_totalAnimationsJComboBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -499,9 +499,9 @@ function SpriteSplitterImageJPanel_8__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpriteSplitterImageJPanel_8__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel_8__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                SpriteSplitterImageJPanel_8__u_spriteTypeJComboBoxActionPerformed_1__hU(this, l_evt)
+                SpriteSplitterImageJPanel_8__u_spriteTypeJComboBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -523,9 +523,9 @@ function SpriteSplitterImageJPanel_9__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpriteSplitterImageJPanel_9__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function SpriteSplitterImageJPanel_9__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                SpriteSplitterImageJPanel_9__u_increaseWidthTextFieldActionPerformed_1__hU(this, l_evt)
+                SpriteSplitterImageJPanel_9__u_increaseWidthTextFieldActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

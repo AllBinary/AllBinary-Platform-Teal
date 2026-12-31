@@ -58,7 +58,7 @@ function PositionWidget__m_set_1__pI(this: integer, p_position: integer): intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PositionWidget__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function PositionWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this))
         if jexc ~= 0 then do return 0 end end

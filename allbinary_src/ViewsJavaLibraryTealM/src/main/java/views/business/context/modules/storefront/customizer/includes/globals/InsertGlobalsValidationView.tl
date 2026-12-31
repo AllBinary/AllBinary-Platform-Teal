@@ -47,13 +47,13 @@ function InsertGlobalsValidationView__m_toXmlDoc_0(this: integer): integer
     return 0
 end
 function InsertGlobalsValidationView__m_isValid_0(this: integer): integer
-        while true do
-            local l_isValid: integer = 1
+        do
+            local l_isValid: integer = Boolean__sget_TRUE()
             jm_insert_2(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this), jr_strOf(this))
-            if jexc ~= 0 then do break end end
-            do return l_isValid end
-            break
+            if jexc ~= 0 then goto jtr_N71584 end
+            do local jreturn: integer = l_isValid if jexc ~= 0 then goto jtr_N71584 end do return jreturn end end
         end
+        ::jtr_N71584::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -61,18 +61,18 @@ function InsertGlobalsValidationView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(InsertGlobalsValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(InsertGlobalsValidationView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function InsertGlobalsValidationView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            if jexc ~= 0 then goto jtr_N71914 end
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N71914 end do return jreturn end end
         end
+        ::jtr_N71914::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -89,7 +89,7 @@ function InsertGlobalsValidationView__m_toValidationInfoDoc_0(this: integer): in
         do return 0 end
     return 0
 end
-function InsertGlobalsValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function InsertGlobalsValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

@@ -62,7 +62,7 @@ function WaypointRTSFormInput__new_2(p_groupInterface: integer, p_isPrimaryWaypo
     if jexc ~= 0 then return 0 end
     return this
 end
-function WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -83,7 +83,7 @@ function WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointRTSFormInput__m_processAtPoint_4__pOOOO(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
+function WaypointRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_point: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -119,7 +119,7 @@ function WaypointRTSFormInput__m_processAtPoint_4__pOOOO(this: integer, p_associ
         end
     return 0
 end
-function WaypointRTSFormInput__m_processCellPosition_3__pOOO(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_geographicMapCellPosition: integer): integer
+function WaypointRTSFormInput__m_processCellPosition_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_geographicMapCellPosition: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
@@ -145,7 +145,7 @@ function WaypointRTSFormInput__m_processCellPosition_3__pOOO(this: integer, p_rt
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
+function WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_index: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -164,7 +164,7 @@ function WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer, p_itemIndex: integer): integer
+function WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer, p_itemIndex: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
     local l_layerInterface: integer = p_layerInterface
@@ -180,7 +180,7 @@ function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
         local l_list: integer = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(DropCellPositionHistory__s_getInstance_0(), l_list)) or jt(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(WaypointCellPositionHistory__s_getInstance_0(), l_list)))) then
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), WaypointRTSFormInput__uget_buildingCollisionGameNotificationEvent(this))
@@ -196,15 +196,15 @@ function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
         local l_geographicMapCellType: integer = 0
         do
             local l_index: integer = jm_size_0(l_list)
-            local jfirst_N92894: boolean = true
+            local jfirst_N93701: boolean = true
             while true do
-                jfirst_N92894 = false
+                jfirst_N93701 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, jm_get_1__hI(l_list, l_index))
             if jexc ~= 0 then do break end end
             if jt(jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) then
-                jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+                jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                 if jexc ~= 0 then do break end end
                 if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), WaypointRTSFormInput__uget_roadCollisionGameNotificationEvent(this))
@@ -213,7 +213,7 @@ function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
                 do return 0 end
             end
                 end
-            ::jcl_N92894::
+            ::jcl_N93701::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -258,7 +258,7 @@ function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
             local l_advancedRTSPlayerLayerInterface: integer = l_rtsPlayerLayerInterface
             jm_addWaypoint_1__hO__xRTSLayer(jm_getAdvancedPlayerOwnedRTSLayers_0(l_advancedRTSPlayerLayerInterface), l_layerInterface)
             if jexc ~= 0 then do return 0 end end
-            jm_append_1(l_layerManager, jr_strOf(l_layerInterface))
+            jm_append_1__hO__xRTSLayer(l_layerManager, l_layerInterface)
             if jexc ~= 0 then do return 0 end end
             local l_waypointAvancedRTSGameLayer: integer = l_waypointLayer
             jm_add_1__hU(l_rtsPlayerLayerInterface, jm_getSound_0(jm_getWaypoint_0(jm_getWaypointBehavior_0(l_waypointAvancedRTSGameLayer))))
@@ -269,7 +269,7 @@ function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
             end
             do return 1 end
         else
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), WaypointRTSFormInput__uget_noMoneyGameNotificationEvent(this))
@@ -279,7 +279,7 @@ function WaypointRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
         end
     return 0
 end
-function WaypointRTSFormInput__m_addWayPoint_1__pO(this: integer, p_layerInterface: integer): integer
+function WaypointRTSFormInput__m_addWayPoint_1__pO__xWaypointLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         local l_stickyAssociatedAdvandedRtsLayer: integer = WaypointRTSFormInput__uget_stickyAssociatedRtsLayer(this)
         local l_list: integer = jm_getOwnedWaypointList_0(jm_getWaypointBehavior_0(l_stickyAssociatedAdvandedRtsLayer))

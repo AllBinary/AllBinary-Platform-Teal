@@ -42,9 +42,9 @@ function OverlayPaintable__new_0(): integer
     return this
 end
 function OverlayPaintable__m_update_0(this: integer): integer
-        while true do
-            break
+        do
         end
+        ::jtr_N68692::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

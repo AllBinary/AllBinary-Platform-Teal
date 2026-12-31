@@ -54,7 +54,7 @@ function SWTRunnableProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SWTRunnableProcessor__m_process_1__pO(this: integer, p_display: integer): integer
+function SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(this: integer, p_display: integer): integer
     local l_display: integer = p_display
         jm_run_0(SWTRunnableProcessor__uget_runnable(this))
         if jexc ~= 0 then do return 0 end end

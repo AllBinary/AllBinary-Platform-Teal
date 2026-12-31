@@ -37,7 +37,7 @@ function TimedVectorAnimationFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TimedVectorAnimationFactory__m_getInstance_2__pAO(this: integer, p_points: integer, p_basicColor: integer): integer
+function TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(this: integer, p_points: integer, p_basicColor: integer): integer
     local l_points: integer = p_points
     local l_basicColor: integer = p_basicColor
         do return TimedVectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0()) end

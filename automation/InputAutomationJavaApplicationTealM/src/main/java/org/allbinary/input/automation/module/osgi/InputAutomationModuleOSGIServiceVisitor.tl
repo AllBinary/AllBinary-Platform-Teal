@@ -50,10 +50,10 @@ function InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny(this: inte
 end
 function InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface(this: integer, p_osgiServiceInterface: integer): integer
     local l_osgiServiceInterface: integer = p_osgiServiceInterface
-        while true do
+        do
             local l_inputAutomationModuleService: integer = l_osgiServiceInterface
             local l_inputAutomationModuleInterfaceArray: integer = jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationModuleService)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68711 end
             do
                 local l_index: integer = 0
                 local jfirst_N68828: boolean = true
@@ -64,22 +64,22 @@ function InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInt
                     jfirst_N68828 = false
                     if not jt(jb(l_index < jr_alen(l_inputAutomationModuleInterfaceArray))) then break end
                     do
-                jm_onAdd_1__hU(InputAutomationJFrame__s_getInstance_0(), InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index)))
+                jm_onAdd_1__hU__xInputAutomationConfigurationModuleChangeEvent(InputAutomationJFrame__s_getInstance_0(), InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index)))
                 if jexc ~= 0 then do break end end
                     end
                 ::jcl_N68828::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N68711 end
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N68711 end do return jreturn end end
         end
+        ::jtr_N68711::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jm_put_4__hSOSU(InputAutomationModuleOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str("visit"), l_e)
             if jexc ~= 0 then do return 0 end end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

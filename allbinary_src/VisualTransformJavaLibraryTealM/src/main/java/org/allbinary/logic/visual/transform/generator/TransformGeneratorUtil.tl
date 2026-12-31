@@ -61,30 +61,30 @@ function TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterf
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoInterface: integer = p_transformInfoInterface
     local l_ownerTransformInfoInterface: integer = p_ownerTransformInfoInterface
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(TransformGeneratorUtil__uget_logUtil(this), jr_concat(jr_str("Generating View: "), jm_getName_0(l_transformInfoInterface)), this, jr_str("generate()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
             end
             local l_componentInterface: integer = jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70975 end
             local l_result: integer = jm_view_0(l_componentInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70975 end
             local l_httpTransformInfoInterface: integer = jm_getTransformInfoInterface_0(l_componentInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70975 end
             local l_inputOutputTypeData: integer = InputOutputTypeData__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70975 end
             if jt(jb(jm_indexOf_1__hS(l_result, jr_str("<HTML>")) >= 0)) then
                 jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_NAME(l_inputOutputTypeData), jgetf_DEFAULT(l_inputOutputTypeData))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
             else
                 jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_NAME(l_inputOutputTypeData), jgetf_DEFAULT_FRAGMENT(l_inputOutputTypeData))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70975 end
             end
             jm_process_1__hS(StoreFileGenerator__new_1(jm_getTransformInfoInterface_0(l_componentInterface)), l_result)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N70975 end
         end
+        ::jtr_N70975::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

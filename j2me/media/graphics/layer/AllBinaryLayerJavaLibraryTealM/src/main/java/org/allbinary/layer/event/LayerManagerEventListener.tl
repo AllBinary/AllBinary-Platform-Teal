@@ -37,15 +37,15 @@ function LayerManagerEventListener__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LayerManagerEventListener__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
     return 0
 end
-function LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(this: integer, p_layerManagerEvent: integer): integer
+function LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this: integer, p_layerManagerEvent: integer): integer
     local l_layerManagerEvent: integer = p_layerManagerEvent
     return 0
 end
-function LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(this: integer, p_layerManagerEvent: integer): integer
+function LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this: integer, p_layerManagerEvent: integer): integer
     local l_layerManagerEvent: integer = p_layerManagerEvent
     return 0
 end

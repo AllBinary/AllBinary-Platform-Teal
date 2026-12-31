@@ -50,7 +50,7 @@ function CompositeGroup__m_clear_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CompositeGroup__m_add_1__pO(this: integer, p_groupInterface: integer): integer
+function CompositeGroup__m_add_1__pO__xGroup(this: integer, p_groupInterface: integer): integer
     local l_groupInterface: integer = p_groupInterface
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -72,7 +72,7 @@ function CompositeGroup__m_add_1__pO(this: integer, p_groupInterface: integer): 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CompositeGroup__m_isInGroup_1__pO(this: integer, p_groupInterface: integer): integer
+function CompositeGroup__m_isInGroup_1__pO__xGroup(this: integer, p_groupInterface: integer): integer
     local l_groupInterface: integer = p_groupInterface
         if jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)) then
             do return 1 end

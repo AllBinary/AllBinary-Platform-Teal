@@ -42,7 +42,7 @@ function BufferedImageUtil2__s_getInstance_0(): integer
         do return BufferedImageUtil2__sget_instance() end
     return 0
 end
-function BufferedImageUtil2__m_createSpriteImage_1__pA(this: integer, p_bufferedImageArray: integer): integer
+function BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA(this: integer, p_bufferedImageArray: integer): integer
     local l_bufferedImageArray: integer = p_bufferedImageArray
         local l_columns: integer = jr_alen(l_bufferedImageArray)
         local l_max: integer = l_columns

@@ -52,7 +52,7 @@ function ScoreHudWidget__new_5(p_maxscore: integer, p_location: integer, p_direc
     if jexc ~= 0 then return 0 end
     return this
 end
-function ScoreHudWidget__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end

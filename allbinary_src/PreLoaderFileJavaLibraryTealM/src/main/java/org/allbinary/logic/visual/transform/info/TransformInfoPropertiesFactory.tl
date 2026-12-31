@@ -57,7 +57,7 @@ function TransformInfoPropertiesFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformInfoPropertiesFactory__m_getInstance_1__pO(this: integer, p_node: integer): integer
+function TransformInfoPropertiesFactory__m_getInstance_1__pO__xNode(this: integer, p_node: integer): integer
     local l_node: integer = p_node
         local l_transformInfoChildNodeList: integer = jm_getChildNodes_0(l_node)
         if jexc ~= 0 then do return 0 end end

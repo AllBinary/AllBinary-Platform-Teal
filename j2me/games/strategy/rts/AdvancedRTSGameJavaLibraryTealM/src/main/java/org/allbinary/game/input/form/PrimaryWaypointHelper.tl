@@ -61,7 +61,7 @@ function PrimaryWaypointHelper__m_getWaypointLayer_0(this: integer): integer
         do return PrimaryWaypointHelper__uget_waypointLayer(this) end
     return 0
 end
-function PrimaryWaypointHelper__m_setWaypointLayer_1__pO(this: integer, p_waypointLayer: integer): integer
+function PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer(this: integer, p_waypointLayer: integer): integer
     local l_waypointLayer: integer = p_waypointLayer
         PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer)
     return 0

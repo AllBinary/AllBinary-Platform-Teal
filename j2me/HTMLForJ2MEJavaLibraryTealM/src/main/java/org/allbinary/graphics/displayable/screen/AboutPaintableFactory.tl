@@ -51,7 +51,7 @@ function AboutPaintableFactory__init_0(this: integer): integer
         local l_INFO: integer = jr_arrayOfT({jr_str("Built with the"), jr_str("AllBinary Platform"), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str("Comments or Questions:"), jr_str("support@allbinary.com")})
         if jexc ~= 0 then do return 0 end end
         local l_DEVELOPERS: integer = jr_arrayOfT({jr_str("Developed By:"), jr_str("Travis Berthelot")})
-        AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)))
+        AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA__xStringA_StringA(l_INFO, l_DEVELOPERS)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end

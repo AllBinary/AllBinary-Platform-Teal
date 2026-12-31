@@ -80,25 +80,25 @@ function TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS(this: integer
         if jexc ~= 0 then do return 0 end end
         local l_hashMap: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({jr_concat(l_viewName, l_SPACE)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({jr_concat(l_viewName, l_SPACE)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({jr_concat(l_storeName, l_SPACE)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({jr_concat(l_storeName, l_SPACE)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this)}), l_ONE_EMPTY_STRING_ARRAY)
+        jm_put_2__hAA__xStringA_StringA(l_hashMap, jr_arrayOfT({TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this)}), l_ONE_EMPTY_STRING_ARRAY)
         if jexc ~= 0 then do return 0 end end
         local l_replace: integer = 0
         local l_rootViewName: integer = jm_all_1__hS(l_replace, l_viewName)

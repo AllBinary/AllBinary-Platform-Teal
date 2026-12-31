@@ -49,25 +49,25 @@ function InventoryTag__m_setStoreName_1__pS(this: integer, p_value: integer): in
     return 0
 end
 function InventoryTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_isEnabled_0(this)) then
                 if jt(jb(jm_getCommand_0(this) ~= 0)) then
                     if jt(jb(jt(jb(jt(jb(jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_BACKUP()) ~= 0)) and jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_RESTORE()) ~= 0)))) and jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_CREATE(InventoryTag__uget_commonStrings(this))) ~= 0)))) and jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DROP(InventoryTag__uget_commonStrings(this))) ~= 0)))) then
                         local l_parentTag: integer = jm_getParent_0(this)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N68680 end
                         jm_isValid_2__hOO(ParentInventoryTagHelper__s_getInstance_0(), this, l_parentTag)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N68680 end
                         jm_put_2__hSO__xString_Tag(jm_getPropertiesHashMap_0(this), AbTagData__sget_PARENT(), l_parentTag)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N68680 end
                         jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), InventoryTag__uget_storeName(this))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N68680 end
                     end
-                    do return TableTag__m_doStartTag_0(this) end
+                    do local jreturn: integer = TableTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N68680 end do return jreturn end end
                 end
             end
-            do return InventoryTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = InventoryTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N68680 end do return jreturn end end
         end
+        ::jtr_N68680::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

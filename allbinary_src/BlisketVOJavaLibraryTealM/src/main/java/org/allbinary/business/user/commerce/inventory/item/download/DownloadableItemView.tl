@@ -45,7 +45,7 @@ function DownloadableItemView__new_1(p_downloadableItem: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DownloadableItemView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function DownloadableItemView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
             jm_putF_3__hSOS(DownloadableItemView__uget_logUtil(this), jgetf_START(DownloadableItemView__uget_commonStrings(this)), this, jr_str("toXmlNode"))
@@ -83,17 +83,17 @@ function DownloadableItemView__m_toXmlNode_1__pO(this: integer, p_document: inte
         if jexc ~= 0 then do return 0 end end
         local l_secondDelta: integer = jm_get_1__hI(l_calendar, Calendar__sget_SECOND())
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_YEARS(), Integer__s_valueOf_1__hI(ji(l_yearDelta - l_year)))
+        jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_YEARS(), Integer__s_valueOf_1__hI(ji(l_yearDelta - l_year)))
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_MONTHS(), Integer__s_valueOf_1__hI(ji(l_monthDelta - l_month)))
+        jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_MONTHS(), Integer__s_valueOf_1__hI(ji(l_monthDelta - l_month)))
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_DAYS(), Integer__s_valueOf_1__hI(ji(l_dayDelta - l_day)))
+        jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_DAYS(), Integer__s_valueOf_1__hI(ji(l_dayDelta - l_day)))
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_HOURS(), Integer__s_valueOf_1__hI(ji(l_hourDelta - l_hour)))
+        jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_HOURS(), Integer__s_valueOf_1__hI(ji(l_hourDelta - l_hour)))
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_MINUTES(), Integer__s_valueOf_1__hI(ji(l_minuteDelta - l_minute)))
+        jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_MINUTES(), Integer__s_valueOf_1__hI(ji(l_minuteDelta - l_minute)))
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hSU(l_hashMap, DownloadItemData__sget_VALID_TIME_SECONDS(), Integer__s_valueOf_1__hI(ji(l_secondDelta - l_second)))
+        jm_put_2__hSU__xString_Integer(l_hashMap, DownloadItemData__sget_VALID_TIME_SECONDS(), Integer__s_valueOf_1__hI(ji(l_secondDelta - l_second)))
         if jexc ~= 0 then do return 0 end end
         local l_keySet: integer = jm_keySet_0(l_hashMap)
         if jexc ~= 0 then do return 0 end end
@@ -106,12 +106,12 @@ function DownloadableItemView__m_toXmlNode_1__pO(this: integer, p_document: inte
         local l_size: integer = jr_alen(l_nameArray)
         do
             local l_index: integer = 0
-            local jfirst_N72093: boolean = true
+            local jfirst_N73226: boolean = true
             while true do
-                if not jfirst_N72093 then
+                if not jfirst_N73226 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72093 = false
+                jfirst_N73226 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_name: integer = jr_aget(l_nameArray, l_index)
@@ -120,10 +120,10 @@ function DownloadableItemView__m_toXmlNode_1__pO(this: integer, p_document: inte
             if jexc ~= 0 then do break end end
             l_value = jm_getNonNull_1__hS(l_stringUtil, l_value)
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72093::
+            ::jcl_N73226::
             end
         end
         if jexc ~= 0 then do return 0 end end

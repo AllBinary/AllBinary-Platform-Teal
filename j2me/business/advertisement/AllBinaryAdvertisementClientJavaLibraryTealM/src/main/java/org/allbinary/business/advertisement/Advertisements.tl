@@ -44,7 +44,7 @@ function Advertisements__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Advertisements__m_addPage_1__pO(this: integer, p_advertisementProcessorInterface: integer): integer
+function Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface(this: integer, p_advertisementProcessorInterface: integer): integer
     local l_advertisementProcessorInterface: integer = p_advertisementProcessorInterface
         if jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) then
             jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface)
@@ -99,7 +99,7 @@ function Advertisements__m_stopAllPage_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Advertisements__m_addBanner_1__pO(this: integer, p_advertisementProcessorInterface: integer): integer
+function Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface(this: integer, p_advertisementProcessorInterface: integer): integer
     local l_advertisementProcessorInterface: integer = p_advertisementProcessorInterface
         if jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) then
             jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface)

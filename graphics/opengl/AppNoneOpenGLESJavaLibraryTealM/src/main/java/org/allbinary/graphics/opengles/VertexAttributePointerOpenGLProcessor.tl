@@ -54,7 +54,7 @@ function VertexAttributePointerOpenGLProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function VertexAttributePointerOpenGLProcessor__m_process_2__pOO(this: integer, p_gl: integer, p_anyType: integer): integer
+function VertexAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any(this: integer, p_gl: integer, p_anyType: integer): integer
     local l_gl: integer = p_gl
     local l_anyType: integer = p_anyType
         jthrow(RuntimeException__new_0())

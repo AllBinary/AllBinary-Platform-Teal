@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.canvas
 -- jclass GameStatisticsFactory extends BaseGameStatistics
--- jfield GameStatisticsFactory stringBuffer
+-- jfield GameStatisticsFactory stringBuffer lockObject
 global GameStatisticsFactory__sinit: integer = 0
 global GameStatisticsFactory__sv_instance: integer = 0
 function GameStatisticsFactory__sget_instance(): integer
@@ -36,6 +36,8 @@ function GameStatisticsFactory__clinit(): integer
 end
 function GameStatisticsFactory__initFields(this: integer): integer
     GameStatisticsFactory__uset_stringBuffer(this, StringMaker__new_0())
+    if jexc ~= 0 then return 0 end
+    GameStatisticsFactory__uset_lockObject(this, Object__new_0())
     if jexc ~= 0 then return 0 end
     return 0
 end
@@ -58,18 +60,22 @@ function GameStatisticsFactory__s_getInstance_0(): integer
 end
 function GameStatisticsFactory__m_add_1__pS(this: integer, p_string: integer): integer
     local l_string: integer = p_string
-        if jt(jb(jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)) > 12000)) then
-            jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)))
-            if jexc ~= 0 then do return 0 end end
-            jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), jr_str("Old Stats Cleared"))
+        do
+            if jt(jb(jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)) > 12000)) then
+                jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)))
+                if jexc ~= 0 then do return 0 end end
+                jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), jr_str("Old Stats Cleared"))
+                if jexc ~= 0 then do return 0 end end
+            end
+            jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), l_string)
             if jexc ~= 0 then do return 0 end end
         end
-        jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), l_string)
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function GameStatisticsFactory__m_toString_0(this: integer): integer
-        do return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this)))) end
+        do
+            do return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this)))) end
+        end
     return 0
 end
 

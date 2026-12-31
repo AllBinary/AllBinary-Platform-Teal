@@ -76,12 +76,12 @@ function BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0(this: integer): intege
         do return BaseRaceTrackGeographicMap__uget_raceTrackInfo(this) end
     return 0
 end
-function BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this: integer, p_aRaceTrackInfo: integer): integer
+function BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(this: integer, p_aRaceTrackInfo: integer): integer
     local l_aRaceTrackInfo: integer = p_aRaceTrackInfo
         BaseRaceTrackGeographicMap__uset_raceTrackInfo(this, l_aRaceTrackInfo)
     return 0
 end
-function BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO(this: integer, p_miniBasicGeographicMap: integer): integer
+function BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap(this: integer, p_miniBasicGeographicMap: integer): integer
     local l_miniBasicGeographicMap: integer = p_miniBasicGeographicMap
         BaseRaceTrackGeographicMap__uset_miniGeographicMap(this, l_miniBasicGeographicMap)
     return 0
@@ -94,7 +94,7 @@ function BaseRaceTrackGeographicMap__m_getRaceTrackData_0(this: integer): intege
         do return BaseRaceTrackGeographicMap__uget_raceTrackData(this) end
     return 0
 end
-function BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this: integer, p_raceTrackData: integer): integer
+function BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(this: integer, p_raceTrackData: integer): integer
     local l_raceTrackData: integer = p_raceTrackData
         BaseRaceTrackGeographicMap__uset_raceTrackData(this, l_raceTrackData)
     return 0
@@ -121,7 +121,7 @@ function BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this:
         do return BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId) end
     return 0
 end
-function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this: integer, p_cellPosition: integer): integer
+function BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         do return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition) end
     return 0

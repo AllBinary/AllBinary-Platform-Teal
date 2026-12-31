@@ -15,12 +15,23 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.animation.text
 -- jclass TextAnimation extends IndexedAnimation implements UpdateMyFontInterface
--- jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener
+-- jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener hasTextAlpha
 global TextAnimation__sinit: integer = 0
+global TextAnimation__sv_fontTextureOffset: integer = 0
+function TextAnimation__sget_fontTextureOffset(): integer
+    TextAnimation__clinit()
+    return TextAnimation__sv_fontTextureOffset
+end
+function TextAnimation__sset_fontTextureOffset(v: integer): integer
+    TextAnimation__clinit()
+    TextAnimation__sv_fontTextureOffset = v
+    return v
+end
 function TextAnimation__clinit(): integer
     if TextAnimation__sinit ~= 0 then return 0 end
     TextAnimation__sinit = 1
     IndexedAnimation__clinit()
+    TextAnimation__sv_fontTextureOffset = 1
     return 0
 end
 function TextAnimation__initFields(this: integer): integer
@@ -40,6 +51,17 @@ function TextAnimation__initFields(this: integer): integer
     if jexc ~= 0 then return 0 end
     return 0
 end
+function TextAnimation__s_isFontTextureOffset_0(): integer
+    TextAnimation__clinit()
+        do return TextAnimation__sget_fontTextureOffset() end
+    return 0
+end
+function TextAnimation__s_setFontTextureOffset_1__pZ(p_fontTextureOffset: integer): integer
+    TextAnimation__clinit()
+    local l_fontTextureOffset: integer = p_fontTextureOffset
+        TextAnimation__sset_fontTextureOffset(l_fontTextureOffset)
+    return 0
+end
 function TextAnimation__init_2(this: integer, p_text: integer, p_animationBehavior: integer): integer
     local l_text: integer = p_text
     local l_animationBehavior: integer = p_animationBehavior
@@ -57,14 +79,14 @@ function TextAnimation__new_2(p_text: integer, p_animationBehavior: integer): in
     if jexc ~= 0 then return 0 end
     return this
 end
-function TextAnimation__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function TextAnimation__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
         TextAnimation__uset_fontHeight(this, jm_getHeight_0(l_font))
         if jexc ~= 0 then do return 0 end end
         local l_adjustedFontHeight: integer = jr_d2i(jd(0.0 - jf((jd(jf(jl2d(TextAnimation__uget_fontHeight(this))) * jf(jd(2.00)))))))
-        TextAnimation__uset_offsetY(this, (jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) and l_adjustedFontHeight or 0))
+        TextAnimation__uset_offsetY(this, (jt(jb(jt(TextAnimation__sget_fontTextureOffset()) and jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())))) and l_adjustedFontHeight or 0))
         if jexc ~= 0 then do return 0 end end
         jm_onMeasure_0(TextAnimation__uget_textChangeListener(this))
         if jexc ~= 0 then do return 0 end end
@@ -77,7 +99,7 @@ end
 function TextAnimation__m_nextFrame_0(this: integer): integer
     return 0
 end
-function TextAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -87,33 +109,71 @@ function TextAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TextAnimation__m_paintXYNoUpdate_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function TextAnimation__m_setAlpha_1__pI(this: integer, p_alpha: integer): integer
+    local l_alpha: integer = p_alpha
+        IndexedAnimation__m_setAlpha_1__hI(this, l_alpha)
+        if jexc ~= 0 then do return 0 end end
+        TextAnimation__uset_hasTextAlpha(this, 1)
+    return 0
+end
+function TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
-        jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
-        if jexc ~= 0 then do return 0 end end
+        if jt(jb(jt(jnot(TextAnimation__uget_hasTextAlpha(this))) or jt(jb(TextAnimation__uget_alphaP(this) >= 255)))) then
+            jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+            if jexc ~= 0 then do return 0 end end
+            jm_drawLines_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
+            if jexc ~= 0 then do return 0 end end
+        elseif jt(jb(TextAnimation__uget_alphaP(this) > 0)) then
+            local l_previousColor: integer = jm_getColor_0(l_graphics)
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_color: integer = ((jishl(TextAnimation__uget_alphaP(this), 24)) | ((jm_getColor_0(this) & 0x00ffffff)))
+                if jexc ~= 0 then goto jtr_N77924 end
+                jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), l_color)
+                if jexc ~= 0 then goto jtr_N77924 end
+                jm_drawLines_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
+                if jexc ~= 0 then goto jtr_N77924 end
+            end
+            ::jtr_N77924::
+            ::jfin_N77924::
+            do
+                local jsave_N77924: integer = jexc
+                jexc = 0
+                jm_setColor_1__hI(l_graphics, l_previousColor)
+                if jexc ~= 0 then do return 0 end end
+                if jexc == 0 then jexc = jsave_N77924 end
+            end
+            if jexc ~= 0 then do return 0 end end
+        end
+    return 0
+end
+function TextAnimation__m_drawLines_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+    local l_graphics: integer = p_graphics
+    local l_x: integer = p_x
+    local l_y: integer = p_y
         local l_size: integer = jr_alen(TextAnimation__uget_textArrayP(this))
         do
             local l_index: integer = 0
-            local jfirst_N77363: boolean = true
+            local jfirst_N78401: boolean = true
             while true do
-                if not jfirst_N77363 then
+                if not jfirst_N78401 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77363 = false
+                jfirst_N78401 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_drawString_4__hSIII(l_graphics, jr_aget(TextAnimation__uget_textArrayP(this), l_index), l_x, ji(ji(l_y + TextAnimation__uget_offsetY(this)) + (ji(l_index * TextAnimation__uget_fontHeight(this)))), TextAnimation__uget_anchor(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77363::
+            ::jcl_N78401::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TextAnimation__m_setTextWithOnMeasure_2__pSO(this: integer, p_text: integer, p_textChangeListener: integer): integer
+function TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: integer, p_text: integer, p_textChangeListener: integer): integer
     local l_text: integer = p_text
     local l_textChangeListener: integer = p_textChangeListener
         jm_setText_1__hS(this, l_text)
@@ -146,7 +206,7 @@ function TextAnimation__m_setText_1__pS(this: integer, p_text: integer): integer
                 end
                 l_index = ji(l_index + 1)
                 end
-                ::jcl_N77928::
+                ::jcl_N78987::
             end
             if jexc ~= 0 then do return 0 end end
         end
@@ -157,18 +217,18 @@ function TextAnimation__m_setText_1__pS(this: integer, p_text: integer): integer
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N78436: boolean = true
+                local jfirst_N79495: boolean = true
                 while true do
-                    if not jfirst_N78436 then
+                    if not jfirst_N79495 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N78436 = false
+                    jfirst_N79495 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 jr_aset(l_textArray, l_index, jm_get_1__hI(l_list, l_index))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N78436::
+                ::jcl_N79495::
                 end
             end
             if jexc ~= 0 then do return 0 end end

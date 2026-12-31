@@ -145,10 +145,10 @@ function TransformInfoTag__m_getObjectFile_0(this: integer): integer
     return 0
 end
 function TransformInfoTag__m_doStartTag_0(this: integer): integer
-        while true do
-            do return ModifyTag__m_doStartTag_0(this) end
-            break
+        do
+            do local jreturn: integer = ModifyTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N71295 end do return jreturn end end
         end
+        ::jtr_N71295::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

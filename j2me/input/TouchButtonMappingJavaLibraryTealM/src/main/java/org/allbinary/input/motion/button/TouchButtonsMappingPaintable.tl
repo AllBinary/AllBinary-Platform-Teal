@@ -51,11 +51,11 @@ function TouchButtonsMappingPaintable__new_1(p_basicColor: integer): integer
     return this
 end
 function TouchButtonsMappingPaintable__m_init_0(this: integer): integer
-        while true do
+        do
             TouchButtonsMappingPaintable__uset_paintableTable(this, jm_createPaintableTable_0(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69982 end
         end
+        ::jtr_N69982::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -80,33 +80,33 @@ function TouchButtonsMappingPaintable__m_createPaintableTable_0(this: integer): 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_totalColumns - 1)
-            local jfirst_N69144: boolean = true
+            local jfirst_N70433: boolean = true
             while true do
-                if not jfirst_N69144 then
+                if not jfirst_N70433 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69144 = false
+                jfirst_N70433 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             do
                 local l_rowIndex: integer = ji(l_totalRows - 1)
-                local jfirst_N69152: boolean = true
+                local jfirst_N70441: boolean = true
                 while true do
-                    if not jfirst_N69152 then
+                    if not jfirst_N70441 then
                         l_rowIndex = ji(l_rowIndex - 1)
                     end
-                    jfirst_N69152 = false
+                    jfirst_N70441 = false
                     if not jt(jb(l_rowIndex >= 0)) then break end
                     do
                 jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N69152::
+                ::jcl_N70441::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69144::
+            ::jcl_N70433::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -121,33 +121,33 @@ function TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics(this: integer, p
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_totalColumns - 1)
-            local jfirst_N69649: boolean = true
+            local jfirst_N70938: boolean = true
             while true do
-                if not jfirst_N69649 then
+                if not jfirst_N70938 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N69649 = false
+                jfirst_N70938 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             do
                 local l_rowIndex: integer = ji(l_totalRows - 1)
-                local jfirst_N69657: boolean = true
+                local jfirst_N70946: boolean = true
                 while true do
-                    if not jfirst_N69657 then
+                    if not jfirst_N70946 then
                         l_rowIndex = ji(l_rowIndex - 1)
                     end
-                    jfirst_N69657 = false
+                    jfirst_N70946 = false
                     if not jt(jb(l_rowIndex >= 0)) then break end
                     do
                 jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N69657::
+                ::jcl_N70946::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69649::
+            ::jcl_N70938::
             end
         end
         if jexc ~= 0 then do return 0 end end

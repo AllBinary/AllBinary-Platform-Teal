@@ -57,14 +57,17 @@ function PooledThread__m_run_0(this: integer): integer
         while jt(1) do
             do
             local l_task2: integer = jgetf_NULL_PRIORITY_RUNNABLE(PooledThread__uget_threadObjectUtil(this))
-            while true do
+            do
                 l_task2 = jm_getTask_0(PooledThread__uget_threadPool(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70081 end
+                if jt(jb(l_task2 == jgetf_NULL_RUNNABLE(PooledThread__uget_threadPool(this)))) then
+                    do return 0 end
+                end
                 jsetf_runningTask(PooledThread__uget_threadPool(this), 1)
                 jm_startTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N70081 end
             end
+            ::jtr_N70081::
             if jexc ~= 0 and (jr_catch(jcid_InterruptedException)) then
                 local l_ex: integer = jexc
                 jexc = 0
@@ -78,14 +81,14 @@ function PooledThread__m_run_0(this: integer): integer
             if jt(jb(l_task2 == jgetf_NULL_PRIORITY_RUNNABLE(PooledThread__uget_threadObjectUtil(this)))) then
                 do break end
             end
-            while true do
+            do
                 jm_run_0(l_task2)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70435 end
                 jm_completedTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70435 end
                 jsetf_runningTask(PooledThread__uget_threadPool(this), 0)
-                break
             end
+            ::jtr_N70435::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -96,7 +99,7 @@ function PooledThread__m_run_0(this: integer): integer
             end
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N69960::
+            ::jcl_N70027::
         end
         if jexc ~= 0 then do return 0 end end
         jm_threadStopped_0(PooledThread__uget_threadPool(this))

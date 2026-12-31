@@ -60,23 +60,23 @@ function BuildingInfoHudPaintable__init_0(this: integer): integer
         local l_efficiencyHud: integer = jgetf_NULL_NUMBER_STRING_HUD(l_numberStringHudFactory)
         local l_healthHud: integer = jgetf_NULL_NUMBER_STRING_HUD(l_numberStringHudFactory)
         local l_maxHealthHud: integer = jgetf_NULL_NUMBER_STRING_HUD(l_numberStringHudFactory)
-        while true do
+        do
             local l_basicHudFactory: integer = BasicHudFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79928 end
             local l_basicColor: integer = jm_getBasicColorP_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79928 end
             local l_textX: integer = BuildingInfoHudPaintable__uget_textX(this)
             local l_y: integer = BuildingInfoHudPaintable__uget_y(this)
             l_productivityHud = BuildingNumberHud__new_9(jr_str("Productivity:"), 999, l_basicHudFactory, l_basicColor, l_textX, l_y, 1, 0, 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79928 end
             l_efficiencyHud = BuildingNumberHud__new_9(jr_str("Efficiency:"), 999, l_basicHudFactory, l_basicColor, l_textX, l_y, 2, 0, 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79928 end
             l_healthHud = BuildingNumberHud__new_9(BuildingInfoHudPaintable__uget_HEALTH(this), 99999, l_basicHudFactory, l_basicColor, l_textX, l_y, 3, 0, 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79928 end
             l_maxHealthHud = BuildingNumberHud__new_9(jr_str("/ "), 99999, l_basicHudFactory, l_basicColor, l_textX, l_y, 3, ji(jm_length_0(BuildingInfoHudPaintable__uget_HEALTH(this)) + 1), 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N79928 end
         end
+        ::jtr_N79928::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -99,7 +99,7 @@ function BuildingInfoHudPaintable__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BuildingInfoHudPaintable__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -111,7 +111,7 @@ function BuildingInfoHudPaintable__m_updateMeasurement_1__pO(this: integer, p_gr
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BuildingInfoHudPaintable__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if jexc ~= 0 then do return 0 end end
@@ -125,7 +125,7 @@ function BuildingInfoHudPaintable__m_setBasicColorP_1__pO(this: integer, p_basic
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BuildingInfoHudPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function BuildingInfoHudPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -162,7 +162,7 @@ function BuildingInfoHudPaintable__m_updateSelectionInfo_0(this: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BuildingInfoHudPaintable__m_setRtsLayer_1__pO(this: integer, p_rtsLayer: integer): integer
+function BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         BuildingInfoHudPaintable__uset_rtsLayer(this, l_rtsLayer)
     return 0
@@ -207,7 +207,7 @@ function BuildingNumberHud__new_9(p_label: integer, p_maximum: integer, p_basicH
     if jexc ~= 0 then return 0 end
     return this
 end
-function BuildingNumberHud__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
             if jt(jnot(BuildingNumberHud__uget_positionBeforeMeasurement(this))) then
                 NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)

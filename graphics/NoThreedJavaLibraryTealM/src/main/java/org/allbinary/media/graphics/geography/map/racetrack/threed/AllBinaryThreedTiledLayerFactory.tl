@@ -53,7 +53,7 @@ function AllBinaryThreedTiledLayerFactory__s_getInstance_0(): integer
         do return AllBinaryThreedTiledLayerFactory__sget_instance() end
     return 0
 end
-function AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO(this: integer, p_raceTrackInfo: integer, p_raceTrackData: integer): integer
+function AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(this: integer, p_raceTrackInfo: integer, p_raceTrackData: integer): integer
     local l_raceTrackInfo: integer = p_raceTrackInfo
     local l_raceTrackData: integer = p_raceTrackData
         jthrow(Exception__new_1(jr_str("No Threed")))

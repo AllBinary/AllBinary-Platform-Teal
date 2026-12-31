@@ -171,12 +171,12 @@ function TransformInfoObjectConfig__m_toXmlDoc_0(this: integer): integer
         do return TransformInfoObjectConfig__uget_document(this) end
     return 0
 end
-function TransformInfoObjectConfig__m_setDocument_1__pO(this: integer, p_document: integer): integer
+function TransformInfoObjectConfig__m_setDocument_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         TransformInfoObjectConfig__uset_document(this, l_document)
     return 0
 end
-function TransformInfoObjectConfig__m_containsView_1__pO(this: integer, p_transformInfoInterface: integer): integer
+function TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface(this: integer, p_transformInfoInterface: integer): integer
     local l_transformInfoInterface: integer = p_transformInfoInterface
         local l_objectConfigNode: integer = jm_item_1__hI(jm_getElementsByTagName_1__hS(TransformInfoObjectConfig__uget_document(this), jgetf_NAME(TransformInfoObjectConfigData__s_getInstance_0())), 0)
         if jexc ~= 0 then do return 0 end end
@@ -186,12 +186,12 @@ function TransformInfoObjectConfig__m_containsView_1__pO(this: integer, p_transf
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N73165: boolean = true
+            local jfirst_N74303: boolean = true
             while true do
-                if not jfirst_N73165 then
+                if not jfirst_N74303 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73165 = false
+                jfirst_N74303 = false
                 if not jt(jb(l_index < l_numberOfViews)) then break end
                 do
             local l_viewNode: integer = jm_item_1__hI(l_viewNodeList, l_index)
@@ -204,7 +204,7 @@ function TransformInfoObjectConfig__m_containsView_1__pO(this: integer, p_transf
                 do return 1 end
             end
                 end
-            ::jcl_N73165::
+            ::jcl_N74303::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -269,12 +269,12 @@ function TransformInfoObjectConfig__m_getTransformDomNodes_1__pS(this: integer, 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N74757: boolean = true
+            local jfirst_N75895: boolean = true
             while true do
-                if not jfirst_N74757 then
+                if not jfirst_N75895 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74757 = false
+                jfirst_N75895 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_viewNode: integer = jm_get_1__hI(l_viewNodeVector, l_index)
@@ -282,7 +282,7 @@ function TransformInfoObjectConfig__m_getTransformDomNodes_1__pS(this: integer, 
             jm_add_1__hO__xTransformInfoDomNode(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74757::
+            ::jcl_N75895::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -299,12 +299,12 @@ function TransformInfoObjectConfig__m_getTransforms_1__pS(this: integer, p_nodeN
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N75154: boolean = true
+            local jfirst_N76292: boolean = true
             while true do
-                if not jfirst_N75154 then
+                if not jfirst_N76292 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75154 = false
+                jfirst_N76292 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_viewNode: integer = jm_get_1__hI(l_viewNodeVector, l_index)
@@ -312,7 +312,7 @@ function TransformInfoObjectConfig__m_getTransforms_1__pS(this: integer, p_nodeN
             jm_add_1__hU(l_viewVector, jm_getTransformInfoInterface_0(TransformInfoDomNode__new_1(l_viewNode)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75154::
+            ::jcl_N76292::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -338,12 +338,12 @@ function TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this: integer, p_
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N76007: boolean = true
+                local jfirst_N77145: boolean = true
                 while true do
-                    if not jfirst_N76007 then
+                    if not jfirst_N77145 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N76007 = false
+                    jfirst_N77145 = false
                     if not jt(jb(l_index < l_length)) then break end
                     do
                 local l_node: integer = jm_item_1__hI(l_componentsNodeList, l_index)
@@ -359,7 +359,7 @@ function TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this: integer, p_
                     do break end
                 end
                     end
-                ::jcl_N76007::
+                ::jcl_N77145::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -375,12 +375,12 @@ function TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this: integer, p_
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N76645: boolean = true
+                local jfirst_N77783: boolean = true
                 while true do
-                    if not jfirst_N76645 then
+                    if not jfirst_N77783 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N76645 = false
+                    jfirst_N77783 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_viewNode: integer = jm_get_1__hI(l_viewNodeVector, l_index)
@@ -388,7 +388,7 @@ function TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this: integer, p_
                 jm_add_1__hO__xTransformInfoDomNode(l_viewVector, TransformInfoDomNode__new_1(l_viewNode))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N76645::
+                ::jcl_N77783::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -454,14 +454,14 @@ function TransformInfoObjectConfig__m_getImportUriPath_0(this: integer): integer
     return 0
 end
 function TransformInfoObjectConfig__m_toString_0(this: integer): integer
-        while true do
+        do
             if jt(jb(TransformInfoObjectConfig__uget_document(this) ~= 0)) then
-                do return XmlDocumentHelper__s_toString_1__hO(TransformInfoObjectConfig__uget_document(this)) end
+                do local jreturn: integer = XmlDocumentHelper__s_toString_1__hO(TransformInfoObjectConfig__uget_document(this)) if jexc ~= 0 then goto jtr_N79084 end do return jreturn end end
             else
-                do return 0 end
+                do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N79084 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N79084::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

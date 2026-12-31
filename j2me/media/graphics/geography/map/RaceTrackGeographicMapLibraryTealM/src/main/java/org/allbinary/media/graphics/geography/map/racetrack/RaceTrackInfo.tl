@@ -59,7 +59,7 @@ function RaceTrackInfo__m_getId_0(this: integer): integer
         do return RaceTrackInfo__uget_id(this) end
     return 0
 end
-function RaceTrackInfo__m_setId_1__pO(this: integer, p_id: integer): integer
+function RaceTrackInfo__m_setId_1__pO__xInteger(this: integer, p_id: integer): integer
     local l_id: integer = p_id
         RaceTrackInfo__uset_id(this, l_id)
     return 0
@@ -104,7 +104,7 @@ function RaceTrackInfo__m_getForegroundBasicColor_0(this: integer): integer
         do return RaceTrackInfo__uget_foregroundBasicColor(this) end
     return 0
 end
-function RaceTrackInfo__m_setForegroundBasicColor_1__pO(this: integer, p_foregroundBasicColor: integer): integer
+function RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor(this: integer, p_foregroundBasicColor: integer): integer
     local l_foregroundBasicColor: integer = p_foregroundBasicColor
         RaceTrackInfo__uset_foregroundBasicColor(this, l_foregroundBasicColor)
     return 0
@@ -113,7 +113,7 @@ function RaceTrackInfo__m_getBackgroundBasicColor_0(this: integer): integer
         do return RaceTrackInfo__uget_backgroundBasicColor(this) end
     return 0
 end
-function RaceTrackInfo__m_setBackgroundBasicColor_1__pO(this: integer, p_backgroundBasicColor: integer): integer
+function RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor(this: integer, p_backgroundBasicColor: integer): integer
     local l_backgroundBasicColor: integer = p_backgroundBasicColor
         RaceTrackInfo__uset_backgroundBasicColor(this, l_backgroundBasicColor)
     return 0
@@ -122,7 +122,7 @@ function RaceTrackInfo__m_getRaceTrackFrictionProperties_0(this: integer): integ
         do return RaceTrackInfo__uget_raceTrackFrictionProperties(this) end
     return 0
 end
-function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO(this: integer, p_raceTrackFrictionProperties: integer): integer
+function RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties(this: integer, p_raceTrackFrictionProperties: integer): integer
     local l_raceTrackFrictionProperties: integer = p_raceTrackFrictionProperties
         RaceTrackInfo__uset_raceTrackFrictionProperties(this, l_raceTrackFrictionProperties)
     return 0

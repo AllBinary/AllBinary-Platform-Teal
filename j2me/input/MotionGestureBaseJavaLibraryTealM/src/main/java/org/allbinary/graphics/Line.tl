@@ -75,14 +75,14 @@ function Line__m_getP2_0(this: integer): integer
         do return Line__uget_p2(this) end
     return 0
 end
-function Line__m_setP1_1__pO(this: integer, p_p1: integer): integer
+function Line__m_setP1_1__pO__xGPoint(this: integer, p_p1: integer): integer
     local l_p1: integer = p_p1
         Line__uset_p1(this, l_p1)
         jm_update_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Line__m_setP2_1__pO(this: integer, p_p2: integer): integer
+function Line__m_setP2_1__pO__xGPoint(this: integer, p_p2: integer): integer
     local l_p2: integer = p_p2
         Line__uset_p2(this, l_p2)
         jm_update_0(this)

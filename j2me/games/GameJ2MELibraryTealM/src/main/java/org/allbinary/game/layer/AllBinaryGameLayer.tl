@@ -60,7 +60,7 @@ function AllBinaryGameLayer__new_3(p_name: integer, p_layerInfo: integer, p_view
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryGameLayer__m_set_1__pO(this: integer, p_gl: integer): integer
+function AllBinaryGameLayer__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
@@ -73,19 +73,19 @@ function AllBinaryGameLayer__m_getGameKeyEventList_0(this: integer): integer
         do return AllBinaryGameLayer__uget_gameKeyEventList(this) end
     return 0
 end
-function AllBinaryGameLayer__m_processInput_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameLayer__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryGameLayer__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameLayer__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
@@ -96,7 +96,7 @@ function AllBinaryGameLayer__m_onViewPositionChangeEvent_0(this: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameLayer__m_onChangeEvent_1__pO(this: integer, p_layerManagerEvent: integer): integer
+function AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this: integer, p_layerManagerEvent: integer): integer
     local l_layerManagerEvent: integer = p_layerManagerEvent
         if jt(GameLayerUtil__s_isOnScreen_1__hO(this)) then
             jm_setVisible_1__hZ(this, 1)
@@ -107,13 +107,13 @@ function AllBinaryGameLayer__m_onChangeEvent_1__pO(this: integer, p_layerManager
         end
     return 0
 end
-function AllBinaryGameLayer__m_paintFirst_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryGameLayer__m_paintDebug_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_viewPosition: integer = jm_getViewPosition_0(this)
         if jexc ~= 0 then do return 0 end end

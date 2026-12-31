@@ -57,7 +57,7 @@ function StoreCustomizerComponentUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function StoreCustomizerComponentUtil__m_generate_2__pOO(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer): integer
+function StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoInterface: integer = p_transformInfoInterface
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
@@ -72,12 +72,12 @@ function StoreCustomizerComponentUtil__m_generate_2__pOO(this: integer, p_abeCli
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70557: boolean = true
+            local jfirst_N70664: boolean = true
             while true do
-                if not jfirst_N70557 then
+                if not jfirst_N70664 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70557 = false
+                jfirst_N70664 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_nextTransformInfoInterface: integer = jm_get_1__hI(l_allCustomizedViews, l_index)
@@ -91,14 +91,14 @@ function StoreCustomizerComponentUtil__m_generate_2__pOO(this: integer, p_abeCli
             jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this, l_abeClientInformation, l_transformInfoInterface, l_allViewsToBeModified)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70557::
+            ::jcl_N70664::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) end
     return 0
 end
-function StoreCustomizerComponentUtil__m_generate_3__pOOO(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer, p_allViewsToBeModifiedVector: integer): integer
+function StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer, p_allViewsToBeModifiedVector: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoInterface: integer = p_transformInfoInterface
     local l_allViewsToBeModifiedVector: integer = p_allViewsToBeModifiedVector
@@ -108,12 +108,12 @@ function StoreCustomizerComponentUtil__m_generate_3__pOOO(this: integer, p_abeCl
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71134: boolean = true
+            local jfirst_N71241: boolean = true
             while true do
-                if not jfirst_N71134 then
+                if not jfirst_N71241 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71134 = false
+                jfirst_N71241 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_nextTransformInfoInterface: integer = jm_get_1__hI(l_allViewsToBeModifiedVector, l_index)
@@ -127,7 +127,7 @@ function StoreCustomizerComponentUtil__m_generate_3__pOOO(this: integer, p_abeCl
             jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface(TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation, l_nextTransformInfoInterface, l_specifiedTransformInfoInterface)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71134::
+            ::jcl_N71241::
             end
         end
         if jexc ~= 0 then do return 0 end end

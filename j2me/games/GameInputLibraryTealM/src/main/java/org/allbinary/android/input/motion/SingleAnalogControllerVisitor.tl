@@ -41,7 +41,7 @@ function SingleAnalogControllerVisitor__new_1(p_playerInputId: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SingleAnalogControllerVisitor__m_process_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_analogLocationInputProcessor: integer): integer
+function SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this: integer, p_allbinaryLayerManager: integer, p_analogLocationInputProcessor: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_analogLocationInputProcessor: integer = p_analogLocationInputProcessor
         local l_analogLocationInput: integer = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this))

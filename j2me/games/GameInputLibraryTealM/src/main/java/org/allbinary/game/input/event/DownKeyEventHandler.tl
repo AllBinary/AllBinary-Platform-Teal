@@ -85,67 +85,69 @@ function DownKeyEventHandler__m_removeAllListeners_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)
-            local jfirst_N67451: boolean = true
+            local jfirst_N67518: boolean = true
             while true do
-                if not jfirst_N67451 then
+                if not jfirst_N67518 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N67451 = false
+                jfirst_N67518 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_removeAllListeners_0(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67451::
+            ::jcl_N67518::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)
-            local jfirst_N67652: boolean = true
+            local jfirst_N67719: boolean = true
             while true do
-                if not jfirst_N67652 then
+                if not jfirst_N67719 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N67652 = false
+                jfirst_N67719 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67652::
+            ::jcl_N67719::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DownKeyEventHandler__m_removeListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
-        DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
-        if jexc ~= 0 then do return 0 end end
         do
-            local l_index: integer = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)
-            local jfirst_N67884: boolean = true
-            while true do
-                if not jfirst_N67884 then
-                    l_index = ji(l_index - 1)
+            DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_index: integer = ji(jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1)
+                local jfirst_N67959: boolean = true
+                while true do
+                    if not jfirst_N67959 then
+                        l_index = ji(l_index - 1)
+                    end
+                    jfirst_N67959 = false
+                    if not jt(jb(l_index >= 0)) then break end
+                    do
+                jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+                if jexc ~= 0 then do break end end
+                    end
+                ::jcl_N67959::
                 end
-                jfirst_N67884 = false
-                if not jt(jb(l_index >= 0)) then break end
-                do
-            jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
-            if jexc ~= 0 then do break end end
-                end
-            ::jcl_N67884::
             end
+            if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 

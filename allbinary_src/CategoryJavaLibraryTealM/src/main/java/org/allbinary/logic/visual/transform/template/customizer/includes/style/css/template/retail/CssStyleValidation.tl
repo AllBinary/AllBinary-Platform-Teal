@@ -76,41 +76,41 @@ function CssStyleValidation__new_b_1(p_hashMap: integer): integer
     return this
 end
 function CssStyleValidation__m_isValid_0(this: integer): integer
-        while true do
-            local l_isValid: integer = 1
+        do
+            local l_isValid: integer = Boolean__sget_TRUE()
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CssStyleValidation__uget_logUtil(this), jgetf_START(CssStyleValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72002 end
             end
             local l_size: integer = jm_size_0(CssStyleValidation__uget_cssStyleElementVector(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72002 end
             do
                 local l_i: integer = 0
-                local jfirst_N70899: boolean = true
+                local jfirst_N72224: boolean = true
                 while true do
-                    if not jfirst_N70899 then
+                    if not jfirst_N72224 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N70899 = false
+                    jfirst_N72224 = false
                     if not jt(jb(l_i < l_size)) then break end
                     do
                 local l_styleValidationInterface: integer = jm_get_1__hI(CssStyleValidation__uget_cssStyleElementVector(this), l_i)
                 if jexc ~= 0 then do break end end
                 if jt(jnot(jm_booleanValue_0(jm_isValid_0(l_styleValidationInterface)))) then
-                    l_isValid = 0
+                    l_isValid = Boolean__sget_FALSE()
                 end
                     end
-                ::jcl_N70899::
+                ::jcl_N72224::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72002 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CssStyleValidation__uget_logUtil(this), jr_concat(jr_str("End: "), jr_strOf(l_isValid)), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72002 end
             end
-            do return l_isValid end
-            break
+            do local jreturn: integer = l_isValid if jexc ~= 0 then goto jtr_N72002 end do return jreturn end end
         end
+        ::jtr_N72002::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -118,18 +118,18 @@ function CssStyleValidation__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(CssStyleValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(CssStyleValidation__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function CssStyleValidation__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            if jexc ~= 0 then goto jtr_N72785 end
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N72785 end do return jreturn end end
         end
+        ::jtr_N72785::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -146,12 +146,12 @@ function CssStyleValidation__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function CssStyleValidation__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
 end
-function CssStyleValidation__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function CssStyleValidation__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, jgetf_NAME(StylesData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
@@ -163,12 +163,12 @@ function CssStyleValidation__m_toXmlNode_1__pO(this: integer, p_document: intege
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N72013: boolean = true
+            local jfirst_N73338: boolean = true
             while true do
-                if not jfirst_N72013 then
+                if not jfirst_N73338 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N72013 = false
+                jfirst_N73338 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_styleDomNodeInterface: integer = jm_get_1__hI(CssStyleValidation__uget_cssStyleElementVector(this), l_i)
@@ -176,7 +176,7 @@ function CssStyleValidation__m_toXmlNode_1__pO(this: integer, p_document: intege
             jm_appendChild_1__hU(l_styleNode, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface, l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72013::
+            ::jcl_N73338::
             end
         end
         if jexc ~= 0 then do return 0 end end

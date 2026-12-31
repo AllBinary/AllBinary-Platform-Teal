@@ -41,7 +41,7 @@ function TransactionType__new_1(p_name: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransactionType__m_isEqual_1__pO(this: integer, p_transactionType: integer): integer
+function TransactionType__m_isEqual_1__pO__xTransactionType(this: integer, p_transactionType: integer): integer
     local l_transactionType: integer = p_transactionType
         if jt(jb(jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_transactionType)) == 0)) then
             do return 1 end

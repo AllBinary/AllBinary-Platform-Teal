@@ -53,61 +53,61 @@ function ReleaseControlledMotionGestureListener__new_1(p_signed: integer): integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function ReleaseControlledMotionGestureListener__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(ReleaseControlledMotionGestureListener__uget_commonStrings(this)), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this, 1)
         ReleaseControlledMotionGestureListener__uset_currentMotionGesture(this, jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
@@ -116,23 +116,23 @@ function ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this: integer, p_motionGestureEvent: integer): integer
+function ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_motionGestureEvent: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_released_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
-        while true do
+        do
             if jt(jb(ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this) == 0)) then
                 do return 0 end
             end
             ReleaseControlledMotionGestureListener__uset_isMouseGestureOccurring(this, 0)
             jm_onMotionGestureCompleted_1__hO(ReleaseControlledMotionGestureListener__uget_signed(this), ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69989 end
             jm_clear_0(ReleaseControlledMotionGestureListener__uget_motionGestureCollection(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69989 end
         end
+        ::jtr_N69989::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -142,7 +142,7 @@ function ReleaseControlledMotionGestureListener__m_released_1__pO(this: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO(this: integer, p_ev: integer): integer
+function ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_ev: integer): integer
     local l_ev: integer = p_ev
         if jt(jb(ReleaseControlledMotionGestureListener__uget_isMouseGestureOccurring(this) == 0)) then
             do return 0 end

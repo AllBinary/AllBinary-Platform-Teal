@@ -154,7 +154,7 @@ function WeaponProperties__m_getSpeed_0(this: integer): integer
         do return WeaponProperties__uget_speed(this) end
     return 0
 end
-function WeaponProperties__m_setSpeed_1__pO(this: integer, p_speed: integer): integer
+function WeaponProperties__m_setSpeed_1__pO__xBasicDecimal(this: integer, p_speed: integer): integer
     local l_speed: integer = p_speed
         WeaponProperties__uset_speed(this, l_speed)
     return 0

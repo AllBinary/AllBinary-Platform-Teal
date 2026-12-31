@@ -27,7 +27,7 @@ function InputAutomationModuleServiceConsumer__initFields(this: integer): intege
 end
 function InputAutomationModuleServiceConsumer__init_1(this: integer, p_bundleContext: integer): integer
     local l_bundleContext: integer = p_bundleContext
-        InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str("InputAutomationModuleServiceInterface")), l_bundleContext, InputAutomationModuleOSGIServiceVisitor__new_0())
+        InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_classObject(jcid_InputAutomationModuleServiceInterface)), l_bundleContext, InputAutomationModuleOSGIServiceVisitor__new_0())
         if jexc ~= 0 then return 0 end
         InputAutomationModuleServiceConsumer__initFields(this)
     return 0

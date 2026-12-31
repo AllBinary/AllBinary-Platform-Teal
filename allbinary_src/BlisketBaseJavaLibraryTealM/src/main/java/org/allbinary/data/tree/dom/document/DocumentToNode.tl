@@ -106,7 +106,7 @@ function DocumentToNode__new_0(): integer
 end
 function DocumentToNode__s_convertDocumentToNodeString_1__pS(p_documentString: integer): integer
     DocumentToNode__clinit()
-    local l_documentString: integer = p_documentString
+    local l_documentString: integer = p_documentString p_documentString = 0
         l_documentString = DocumentToNode__s_remove_3__hSSS(l_documentString, DocumentToNode__sget_XMLJSPROOTSTART(), DocumentToNode__sget_XMLEND())
         if jexc ~= 0 then do return 0 end end
         l_documentString = DocumentToNode__s_remove_3__hSSS(l_documentString, DocumentToNode__sget_XMLJSPROOTENDSTART(), DocumentToNode__sget_XMLEND())

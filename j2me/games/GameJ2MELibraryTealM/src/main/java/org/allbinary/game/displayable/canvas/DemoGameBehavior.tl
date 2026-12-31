@@ -59,41 +59,41 @@ end
 function DemoGameBehavior__m_init_0(this: integer): integer
     return 0
 end
-function DemoGameBehavior__m_pause_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DemoGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
     return 0
 end
-function DemoGameBehavior__m_unPause_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DemoGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
     return 0
 end
-function DemoGameBehavior__m_updateTouch_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DemoGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
     return 0
 end
-function DemoGameBehavior__m_updateScreenButtonPaintable_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DemoGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
-        jm_setTouchPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
+        jm_setTouchPaintableP_1__hU__xPaintable(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DemoGameBehavior__m_setGameState_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DemoGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
     return 0
 end
-function DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
     return 0
 end
-function DemoGameBehavior__m_updateEndGameProcessor_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DemoGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
     return 0
 end
-function DemoGameBehavior__m_buildGame_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DemoGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
     return 0
 end
-function DemoGameBehavior__m_run_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DemoGameBehavior__m_run_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -101,7 +101,7 @@ function DemoGameBehavior__m_run_1__pO(this: integer, p_allBinaryGameCanvas: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DemoGameBehavior__m_setHighScore_6__pOOSLZZ(this: integer, p_abeClientInformation: integer, p_allBinaryGameCanvas: integer, p_name: integer, p_score: integer, p_autoSubmit: integer, p_isLast: integer): integer
+function DemoGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean(this: integer, p_abeClientInformation: integer, p_allBinaryGameCanvas: integer, p_name: integer, p_score: integer, p_autoSubmit: integer, p_isLast: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
     local l_name: integer = p_name

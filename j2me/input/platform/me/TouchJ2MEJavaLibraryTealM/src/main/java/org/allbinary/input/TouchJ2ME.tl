@@ -52,11 +52,11 @@ end
 function TouchJ2ME__m_pointerDragged_2__pII(this: integer, p_x: integer, p_y: integer): integer
     local l_x: integer = p_x
     local l_y: integer = p_y
-        while true do
+        do
             jm_processDraggedMotionEvent_4__hIIII(TouchJ2ME__uget_motionRecognizer(this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this), 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68683 end
         end
+        ::jtr_N68683::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -71,11 +71,11 @@ end
 function TouchJ2ME__m_pointerPressed_2__pII(this: integer, p_x: integer, p_y: integer): integer
     local l_x: integer = p_x
     local l_y: integer = p_y
-        while true do
+        do
             jm_processStartMotionEvent_4__hIIII(TouchJ2ME__uget_motionRecognizer(this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this), 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68940 end
         end
+        ::jtr_N68940::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -90,11 +90,11 @@ end
 function TouchJ2ME__m_pointerReleased_2__pII(this: integer, p_x: integer, p_y: integer): integer
     local l_x: integer = p_x
     local l_y: integer = p_y
-        while true do
+        do
             jm_processEndMotionEvent_4__hIIII(TouchJ2ME__uget_motionRecognizer(this), l_x, l_y, TouchJ2ME__uget_DEVICE_ID(this), 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69197 end
         end
+        ::jtr_N69197::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

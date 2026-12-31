@@ -44,16 +44,16 @@ end
 function InterfaceCastProxy__s_newInstance_1__pO(p_anyType: integer): integer
     InterfaceCastProxy__clinit()
     local l_anyType: integer = p_anyType
-        do return Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0(jr_classNameOf(l_anyType)), jm_getInterfaces_0(jr_classNameOf(l_anyType)), InterfaceCastProxy__new_1(l_anyType)) end
+        do return Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0(Object__m_getClass_0(l_anyType)), jm_getInterfaces_0(Object__m_getClass_0(l_anyType)), InterfaceCastProxy__new_1(l_anyType)) end
     return 0
 end
-function InterfaceCastProxy__m_invoke_3__pOOA(this: integer, p_proxyObject: integer, p_proxyMethod: integer, p_proxyArgs: integer): integer
+function InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA(this: integer, p_proxyObject: integer, p_proxyMethod: integer, p_proxyArgs: integer): integer
     local l_proxyObject: integer = p_proxyObject
     local l_proxyMethod: integer = p_proxyMethod
     local l_proxyArgs: integer = p_proxyArgs
         local l_methodName: integer = jm_getName_0(l_proxyMethod)
         if jexc ~= 0 then do return 0 end end
-        local l_realMethod: integer = jm_getMethod_2__hSU(jr_classNameOf(InterfaceCastProxy__uget_anyType(this)), l_methodName, jm_getParameterTypes_0(l_proxyMethod))
+        local l_realMethod: integer = jm_getMethod_2__hSU(Object__m_getClass_0(InterfaceCastProxy__uget_anyType(this)), l_methodName, jm_getParameterTypes_0(l_proxyMethod))
         if jexc ~= 0 then do return 0 end end
         if jt(jnot(jm_isAccessible_0(l_realMethod))) then
             jm_setAccessible_1__hZ(l_realMethod, 1)

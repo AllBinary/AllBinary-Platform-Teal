@@ -60,7 +60,7 @@ function ImageArrayAnimationFactory__m_getInstance_1__pI(this: integer, p_instan
         end
     return 0
 end
-function ImageArrayAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function ImageArrayAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

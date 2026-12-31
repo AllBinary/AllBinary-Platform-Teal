@@ -59,12 +59,12 @@ function GeographicMapCellHistoryProgress__m_isAnyProgress_0(this: integer): int
         local l_totalVisited: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N67496: boolean = true
+            local jfirst_N67513: boolean = true
             while true do
-                if not jfirst_N67496 then
+                if not jfirst_N67513 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67496 = false
+                jfirst_N67513 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_totalVisited = jm_getTotalVisited_0(jr_aget(GeographicMapCellHistoryProgress__uget_geographicMapCellHistoryArray(this), l_index))
@@ -77,7 +77,7 @@ function GeographicMapCellHistoryProgress__m_isAnyProgress_0(this: integer): int
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N67496::
+            ::jcl_N67513::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -47,15 +47,15 @@ function AdvertisementCampaignInternalEntity__new_0(): integer
 end
 function AdvertisementCampaignInternalEntity__m_delete_1__pS(this: integer, p_value: integer): integer
     local l_value: integer = p_value
-        while true do
+        do
             AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73674 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AdvertisementCampaignInternalEntity__uget_logUtil(this), jgetf_SUCCESS(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementCampaignInternalEntity__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73674 end
             end
-            break
         end
+        ::jtr_N73674::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -81,12 +81,12 @@ function AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(this: 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N74279: boolean = true
+            local jfirst_N74321: boolean = true
             while true do
-                if not jfirst_N74279 then
+                if not jfirst_N74321 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74279 = false
+                jfirst_N74321 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_hashMap: integer = jm_get_1__hI(l_hashMapVector, l_index)
@@ -96,7 +96,7 @@ function AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(this: 
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N74279::
+            ::jcl_N74321::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -121,7 +121,7 @@ function AdvertisementCampaignInternalEntity__m_get_2__pSS(this: integer, p_stor
         end
     return 0
 end
-function AdvertisementCampaignInternalEntity__m_update_1__pO(this: integer, p_updatedValues: integer): integer
+function AdvertisementCampaignInternalEntity__m_update_1__pO__xHashMap(this: integer, p_updatedValues: integer): integer
     local l_updatedValues: integer = p_updatedValues
         AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0())), jm_get_1__hS(l_updatedValues, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0()))), l_updatedValues)
         if jexc ~= 0 then do return 0 end end
@@ -155,7 +155,7 @@ function AdvertisementCampaignInternalEntity__m_dropTable_0(this: integer): inte
         do return AbSqlBean__m_dropTable_0(this) end
     return 0
 end
-function AdvertisementCampaignInternalEntity__m_insert_1__pO(this: integer, p_values: integer): integer
+function AdvertisementCampaignInternalEntity__m_insert_1__pO__xBasicArrayList(this: integer, p_values: integer): integer
     local l_values: integer = p_values
         AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
         if jexc ~= 0 then do return 0 end end

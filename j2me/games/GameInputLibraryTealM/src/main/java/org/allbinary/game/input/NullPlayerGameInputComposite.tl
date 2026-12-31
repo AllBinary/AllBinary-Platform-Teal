@@ -52,7 +52,7 @@ function NullPlayerGameInputComposite__m_getName_0(this: integer): integer
         do return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) end
     return 0
 end
-function NullPlayerGameInputComposite__m_processInput_1__pO(this: integer, p_layerManager: integer): integer
+function NullPlayerGameInputComposite__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
     return 0
 end

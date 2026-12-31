@@ -31,7 +31,7 @@ function InputAutomationModuleService__init_1(this: integer, p_inputAutomationMo
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     InputAutomationModuleService__initFields(this)
-        jm_setInputAutomationModuleInterfaceArray_1__hA(this, l_inputAutomationModuleInterfaceArray)
+        jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this, l_inputAutomationModuleInterfaceArray)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -46,7 +46,7 @@ function InputAutomationModuleService__m_getInputAutomationModuleInterfaceArray_
         do return InputAutomationModuleService__uget_inputAutomationModuleInterfaceArray(this) end
     return 0
 end
-function InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA(this: integer, p_inputAutomationModuleInterfaceArray: integer): integer
+function InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA(this: integer, p_inputAutomationModuleInterfaceArray: integer): integer
     local l_inputAutomationModuleInterfaceArray: integer = p_inputAutomationModuleInterfaceArray
         InputAutomationModuleService__uset_inputAutomationModuleInterfaceArray(this, l_inputAutomationModuleInterfaceArray)
     return 0

@@ -55,12 +55,12 @@ function MouseActionScriptInput__init_1(this: integer, p_node: integer): integer
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N70923: boolean = true
+                local jfirst_N72243: boolean = true
                 while true do
-                    if not jfirst_N70923 then
+                    if not jfirst_N72243 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70923 = false
+                    jfirst_N72243 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                     do
                 local l_childNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -92,7 +92,7 @@ function MouseActionScriptInput__init_1(this: integer, p_node: integer): integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70923::
+                ::jcl_N72243::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -132,7 +132,7 @@ function MouseActionScriptInput__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MouseActionScriptInput__m_setPoint_1__pO(this: integer, p_point: integer): integer
+function MouseActionScriptInput__m_setPoint_1__pO__xPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         MouseActionScriptInput__uset_point(this, l_point)
     return 0
@@ -165,7 +165,7 @@ function MouseActionScriptInput__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function MouseActionScriptInput__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function MouseActionScriptInput__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this, l_document)
         if jexc ~= 0 then do return 0 end end
@@ -179,12 +179,12 @@ function MouseActionScriptInput__m_toXmlNode_1__pO(this: integer, p_document: in
         if jexc ~= 0 then do return 0 end end
         jm_put_2__hSS(l_hashMap, MouseActionScriptInputData__sget_MOVE_Y(), jr_strOfLong(jgetf_y(jm_getPoint_0(this))))
         if jexc ~= 0 then do return 0 end end
-        jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap))
+        jm_appendChild_1__hU__xNode(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap))
         if jexc ~= 0 then do return 0 end end
         do return l_node end
     return 0
 end
-function MouseActionScriptInput__m_process_1__pO(this: integer, p_frame: integer): integer
+function MouseActionScriptInput__m_process_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         MouseInputAutomationProcessor__s_process_1__hO(this)
         if jexc ~= 0 then do return 0 end end

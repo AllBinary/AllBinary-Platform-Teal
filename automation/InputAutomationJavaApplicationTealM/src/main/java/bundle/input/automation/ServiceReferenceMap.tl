@@ -49,33 +49,33 @@ function ServiceReferenceMap__m_isEmpty_0(this: integer): integer
         do return 0 end
     return 0
 end
-function ServiceReferenceMap__m_containsKey_1__pO(this: integer, p_key: integer): integer
+function ServiceReferenceMap__m_containsKey_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         do return 0 end
     return 0
 end
-function ServiceReferenceMap__m_containsValue_1__pO(this: integer, p_value: integer): integer
+function ServiceReferenceMap__m_containsValue_1__pO__xAny(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         do return 0 end
     return 0
 end
-function ServiceReferenceMap__m_get_1__pO(this: integer, p_key: integer): integer
+function ServiceReferenceMap__m_get_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         do return jm_getProperty_1__hO__xString(ServiceReferenceMap__uget_serviceReference(this), l_key) end
     return 0
 end
-function ServiceReferenceMap__m_put_2__pOO(this: integer, p_key: integer, p_value: integer): integer
+function ServiceReferenceMap__m_put_2__pOO__xAny_Any(this: integer, p_key: integer, p_value: integer): integer
     local l_key: integer = p_key
     local l_value: integer = p_value
         do return 0 end
     return 0
 end
-function ServiceReferenceMap__m_remove_1__pO(this: integer, p_key: integer): integer
+function ServiceReferenceMap__m_remove_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         do return 0 end
     return 0
 end
-function ServiceReferenceMap__m_putAll_1__pO(this: integer, p_m: integer): integer
+function ServiceReferenceMap__m_putAll_1__pO__xMap(this: integer, p_m: integer): integer
     local l_m: integer = p_m
     return 0
 end

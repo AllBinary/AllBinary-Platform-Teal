@@ -54,7 +54,7 @@ function ImageToRotationImageArrayUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageToRotationImageArrayUtil__m_generate_3__pOII(this: integer, p_image: integer, p_angleIncrement: integer, p_totalAngle: integer): integer
+function ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int(this: integer, p_image: integer, p_angleIncrement: integer, p_totalAngle: integer): integer
     local l_image: integer = p_image
     local l_angleIncrement: integer = p_angleIncrement
     local l_totalAngle: integer = p_totalAngle
@@ -67,18 +67,18 @@ function ImageToRotationImageArrayUtil__m_generate_3__pOII(this: integer, p_imag
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 1
-            local jfirst_N70815: boolean = true
+            local jfirst_N70888: boolean = true
             while true do
-                if not jfirst_N70815 then
+                if not jfirst_N70888 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70815 = false
+                jfirst_N70888 = false
                 if not jt(jb(l_index < l_totalFrames)) then break end
                 do
             jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil, l_image, ji(l_index * l_angleIncrement)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70815::
+            ::jcl_N70888::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -125,93 +125,93 @@ function UpdateOrderHelper__m_getFormData_0(this: integer): integer
     return 0
 end
 function UpdateOrderHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successful update")
             local l_orderHashMap: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             local l_whereHashMap: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, jgetf_ID(EntryData__s_getInstance_0()), UpdateOrderHelper__uget_entryId(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderData__sget_ID(), UpdateOrderHelper__uget_orderId(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, UserData__sget_USERNAME(), UpdateOrderHelper__uget_userName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()), UpdateOrderHelper__uget_storeName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_SHIPPEDDATE(), UpdateOrderHelper__uget_shipDate(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_ORDERDATE(), UpdateOrderHelper__uget_orderDate(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_TRANSDATE(), UpdateOrderHelper__uget_transDate(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_CANCELDATE(), UpdateOrderHelper__uget_cancelDate(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_STATUS(), UpdateOrderHelper__uget_status(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, PaymentData__sget_METHOD(), UpdateOrderHelper__uget_paymentMethod(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, PaymentData__sget_NAME(), UpdateOrderHelper__uget_name(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, PaymentData__sget_TYPE(), UpdateOrderHelper__uget_type(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, PaymentData__sget_EXPIRATION(), UpdateOrderHelper__uget_expiration(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, BillingAddressData__sget_NAME(), UpdateOrderHelper__uget_billingName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, BillingAddressData__sget_STREET(), UpdateOrderHelper__uget_billingStreet(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, BillingAddressData__sget_CITY(), UpdateOrderHelper__uget_billingCity(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, BillingAddressData__sget_STATE(), UpdateOrderHelper__uget_billingState(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, BillingAddressData__sget_CODE(), UpdateOrderHelper__uget_billingCode(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, BillingAddressData__sget_COUNTRY(), UpdateOrderHelper__uget_billingCountry(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, ShippingAddressData__sget_NAME(), UpdateOrderHelper__uget_shippingName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, ShippingAddressData__sget_STREET(), UpdateOrderHelper__uget_shippingStreet(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, ShippingAddressData__sget_CITY(), UpdateOrderHelper__uget_shippingCity(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, ShippingAddressData__sget_STATE(), UpdateOrderHelper__uget_shippingState(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, ShippingAddressData__sget_CODE(), UpdateOrderHelper__uget_shippingCode(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, ShippingAddressData__sget_COUNTRY(), UpdateOrderHelper__uget_shippingCountry(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, ShippingMethodData__sget_NAME(), UpdateOrderHelper__uget_shippingMethodName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_SUBTOTAL(), UpdateOrderHelper__uget_subTotal(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_SHIPPINGCOST(), UpdateOrderHelper__uget_shippingCost(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hUS(l_orderHashMap, OrderHistoryData__sget_TAX(), UpdateOrderHelper__uget_tax(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderHistoryData__sget_TOTAL(), UpdateOrderHelper__uget_total(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, jgetf_SPECIAL(EntryData__s_getInstance_0()), UpdateOrderHelper__uget_special(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderData__sget_CUSTOMERCOMMENT(), UpdateOrderHelper__uget_userComment(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderData__sget_CUSTOMERCANCELCOMMENT(), UpdateOrderHelper__uget_userCancelComment(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderData__sget_STORECOMMENT(), UpdateOrderHelper__uget_storeComment(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_orderHashMap, OrderData__sget_STORECANCELCOMMENT(), UpdateOrderHelper__uget_storeCancelComment(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_put_2__hSS(l_whereHashMap, OrderData__sget_ID(), UpdateOrderHelper__uget_orderId(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             jm_update_2__hOO__xHashMap_HashMap(OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap, l_orderHashMap)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74961 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(UpdateOrderHelper__uget_logUtil(this), l_success, this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74961 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N74961 end do return jreturn end end
         end
+        ::jtr_N74961::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

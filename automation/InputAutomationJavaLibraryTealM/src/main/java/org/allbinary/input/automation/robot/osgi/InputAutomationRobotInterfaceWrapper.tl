@@ -46,7 +46,7 @@ function InputAutomationRobotInterfaceWrapper__m_getInputRobotInterface_0(this: 
         do return InputAutomationRobotInterfaceWrapper__uget_inputRobotInterface(this) end
     return 0
 end
-function InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO(this: integer, p_inputRobotInterface: integer): integer
+function InputAutomationRobotInterfaceWrapper__m_setInputRobotInterface_1__pO__xInputRobotInterface(this: integer, p_inputRobotInterface: integer): integer
     local l_inputRobotInterface: integer = p_inputRobotInterface
         InputAutomationRobotInterfaceWrapper__uset_inputRobotInterface(this, l_inputRobotInterface)
     return 0

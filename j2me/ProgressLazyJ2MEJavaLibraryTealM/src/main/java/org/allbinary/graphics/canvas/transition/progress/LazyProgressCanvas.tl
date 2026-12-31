@@ -48,18 +48,18 @@ function LazyProgressCanvas__m_start_0(this: integer): integer
     return 0
 end
 function LazyProgressCanvas__m_end_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(LazyProgressCanvas__uget_logUtil(this), jgetf_START(LazyProgressCanvas__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(LazyProgressCanvas__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79088 end
             jm_endActual_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79088 end
             LazyProgressCanvas__uset_paintable(this, LazyProgressCanvas__uget_GAUGE_PAINTABLE(this))
             jm_runTask_0(ImageCacheFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79088 end
             jm_progressEnded_0(ImageCacheFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N79088 end
         end
+        ::jtr_N79088::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

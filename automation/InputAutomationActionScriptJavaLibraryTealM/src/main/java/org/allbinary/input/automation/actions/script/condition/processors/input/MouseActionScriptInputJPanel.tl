@@ -104,7 +104,7 @@ end
 function MouseActionScriptInputJPanel__m_update_0(this: integer): integer
         jm_updateInputType_0(this)
         if jexc ~= 0 then do return 0 end end
-        jm_setTime_1__hU(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this), Integer__s_valueOfString_1(jm_getText_0(MouseActionScriptInputJPanel__uget_mouseDelayJTextField(this))))
+        jm_setTime_1__hU__xInteger(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this), Integer__s_valueOfString_1(jm_getText_0(MouseActionScriptInputJPanel__uget_mouseDelayJTextField(this))))
         if jexc ~= 0 then do return 0 end end
         jm_putF_3__hSOS(MouseActionScriptInputJPanel__uget_logUtil(this), jr_concat(jr_str("Button State: "), jr_strOfLong(jm_getButtonClicks_0(MouseActionScriptInputJPanel__uget_mouseActionScriptInputInterface(this)))), this, jr_str("update"))
         if jexc ~= 0 then do return 0 end end
@@ -158,7 +158,7 @@ function MouseActionScriptInputJPanel__m_getMouseActionJDialog_0(this: integer):
         do return MouseActionScriptInputJPanel__uget_mouseActionJDialog(this) end
     return 0
 end
-function MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO(this: integer, p_mouseActionJDialog: integer): integer
+function MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO__xJDialog(this: integer, p_mouseActionJDialog: integer): integer
     local l_mouseActionJDialog: integer = p_mouseActionJDialog
         MouseActionScriptInputJPanel__uset_mouseActionJDialog(this, l_mouseActionJDialog)
     return 0
@@ -264,19 +264,19 @@ function MouseActionScriptInputJPanel__m_initComponents_0(this: integer): intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
     return 0
 end
-function MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_update_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77797 end
             jm_setVisible_1__hZ(jm_getMouseActionJDialog_0(this), 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N77797 end
         end
+        ::jtr_N77797::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -286,7 +286,7 @@ function MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO(this: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setVisible_1__hZ(jm_getMouseActionJDialog_0(this), 1)
         if jexc ~= 0 then do return 0 end end
@@ -310,9 +310,9 @@ function MouseActionScriptInputJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU(this, l_evt)
+                MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -334,9 +334,9 @@ function MouseActionScriptInputJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU(this, l_evt)
+                MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -358,9 +358,9 @@ function MouseActionScriptInputJPanel_3__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU(this, l_evt)
+                MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

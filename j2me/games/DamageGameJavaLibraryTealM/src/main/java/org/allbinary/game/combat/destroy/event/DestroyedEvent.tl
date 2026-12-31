@@ -54,12 +54,12 @@ function DestroyedEvent__m_getLayerInterface_0(this: integer): integer
         do return DestroyedEvent__uget_allBinaryLayerInterface(this) end
     return 0
 end
-function DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this: integer, p_allBinaryGameCanvas: integer): integer
+function DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(this: integer, p_allBinaryGameCanvas: integer): integer
     local l_allBinaryGameCanvas: integer = p_allBinaryGameCanvas
         DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas)
     return 0
 end
-function DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this: integer, p_allBinaryLayerInterface: integer): integer
+function DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this: integer, p_allBinaryLayerInterface: integer): integer
     local l_allBinaryLayerInterface: integer = p_allBinaryLayerInterface
         DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface)
     return 0

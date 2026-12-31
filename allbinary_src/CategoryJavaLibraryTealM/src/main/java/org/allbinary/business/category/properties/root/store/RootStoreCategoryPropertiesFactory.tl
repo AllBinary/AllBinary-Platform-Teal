@@ -96,10 +96,10 @@ function RootStoreCategoryPropertiesFactory__new_c_2(p_transformInfoInterface: i
     return this
 end
 function RootStoreCategoryPropertiesFactory__m_getInstance_0(this: integer): integer
-        while true do
-            do return RootStoreCategoryPropertiesFactory__uget_categoryPropertiesInterface(this) end
-            break
+        do
+            do local jreturn: integer = RootStoreCategoryPropertiesFactory__uget_categoryPropertiesInterface(this) if jexc ~= 0 then goto jtr_N71597 end do return jreturn end end
         end
+        ::jtr_N71597::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

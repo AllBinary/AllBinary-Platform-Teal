@@ -117,7 +117,7 @@ function OpenGLConfiguration__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLConfiguration__m_update_2__pOZ(this: integer, p_gameFeature: integer, p_colorLocked: integer): integer
+function OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this: integer, p_gameFeature: integer, p_colorLocked: integer): integer
     local l_gameFeature: integer = p_gameFeature
     local l_colorLocked: integer = p_colorLocked
         local l_features: integer = Features__s_getInstance_0()
@@ -197,7 +197,7 @@ function OpenGLConfiguration__m_isOpenGL_0(this: integer): integer
         do return OpenGLConfiguration__uget_opengl(this) end
     return 0
 end
-function OpenGLConfiguration__m_setImageColor_1__pO(this: integer, p_imageColor: integer): integer
+function OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(this: integer, p_imageColor: integer): integer
     local l_imageColor: integer = p_imageColor
         OpenGLConfiguration__uset_imageColor(this, l_imageColor)
     return 0
@@ -206,7 +206,7 @@ function OpenGLConfiguration__m_getImageColor_0(this: integer): integer
         do return OpenGLConfiguration__uget_imageColor(this) end
     return 0
 end
-function OpenGLConfiguration__m_setColor_1__pO(this: integer, p_color: integer): integer
+function OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(this: integer, p_color: integer): integer
     local l_color: integer = p_color
         OpenGLConfiguration__uset_color(this, l_color)
     return 0
@@ -215,7 +215,7 @@ function OpenGLConfiguration__m_getColor_0(this: integer): integer
         do return OpenGLConfiguration__uget_color(this) end
     return 0
 end
-function OpenGLConfiguration__m_setVersionSelector_1__pO(this: integer, p_versionSelector: integer): integer
+function OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(this: integer, p_versionSelector: integer): integer
     local l_versionSelector: integer = p_versionSelector
         OpenGLConfiguration__uset_versionSelector(this, l_versionSelector)
     return 0
@@ -224,7 +224,7 @@ function OpenGLConfiguration__m_getVersionSelector_0(this: integer): integer
         do return OpenGLConfiguration__uget_versionSelector(this) end
     return 0
 end
-function OpenGLConfiguration__m_setType_1__pO(this: integer, p_type: integer): integer
+function OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(this: integer, p_type: integer): integer
     local l_type: integer = p_type
         OpenGLConfiguration__uset_type(this, l_type)
     return 0

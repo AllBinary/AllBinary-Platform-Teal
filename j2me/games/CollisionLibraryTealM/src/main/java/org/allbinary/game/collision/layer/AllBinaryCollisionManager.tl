@@ -62,12 +62,12 @@ function AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableI
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_startIndex + 1)
-            local jfirst_N71866: boolean = true
+            local jfirst_N69984: boolean = true
             while true do
-                if not jfirst_N71866 then
+                if not jfirst_N69984 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71866 = false
+                jfirst_N69984 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_collidableInterfaceCompositeInterface2: integer = jm_getLayerAt_1__hI(l_layerManager, l_index)
@@ -75,7 +75,7 @@ function AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableI
             jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71866::
+            ::jcl_N69984::
             end
         end
         if jexc ~= 0 then do return 0 end end

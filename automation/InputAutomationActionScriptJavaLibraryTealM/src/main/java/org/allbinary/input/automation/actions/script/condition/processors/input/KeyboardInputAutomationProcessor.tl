@@ -54,12 +54,12 @@ function KeyboardInputAutomationProcessor__s_process_1__pO(p_keyActionScriptInpu
         if jt(jb(jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface) == 0)) then
             do
                 local l_index: integer = 0
-                local jfirst_N70549: boolean = true
+                local jfirst_N70651: boolean = true
                 while true do
-                    if not jfirst_N70549 then
+                    if not jfirst_N70651 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70549 = false
+                    jfirst_N70651 = false
                     if not jt(jb(l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))) then break end
                     do
                 if jt(jm_isPress_0(l_keyActionScriptInputInterface)) then
@@ -67,7 +67,7 @@ function KeyboardInputAutomationProcessor__s_process_1__pO(p_keyActionScriptInpu
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70549::
+                ::jcl_N70651::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -75,12 +75,12 @@ function KeyboardInputAutomationProcessor__s_process_1__pO(p_keyActionScriptInpu
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = ji(jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)) - 1)
-                local jfirst_N70748: boolean = true
+                local jfirst_N70850: boolean = true
                 while true do
-                    if not jfirst_N70748 then
+                    if not jfirst_N70850 then
                         l_index = ji(l_index - 1)
                     end
-                    jfirst_N70748 = false
+                    jfirst_N70850 = false
                     if not jt(jb(l_index >= 0)) then break end
                     do
                 if jt(jm_isRelease_0(l_keyActionScriptInputInterface)) then
@@ -88,19 +88,19 @@ function KeyboardInputAutomationProcessor__s_process_1__pO(p_keyActionScriptInpu
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70748::
+                ::jcl_N70850::
                 end
             end
             if jexc ~= 0 then do return 0 end end
         else
             do
                 local l_index: integer = 0
-                local jfirst_N70090: boolean = true
+                local jfirst_N70192: boolean = true
                 while true do
-                    if not jfirst_N70090 then
+                    if not jfirst_N70192 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70090 = false
+                    jfirst_N70192 = false
                     if not jt(jb(l_index < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface)))) then break end
                     do
                 if jt(jm_isPress_0(l_keyActionScriptInputInterface)) then
@@ -122,11 +122,11 @@ function KeyboardInputAutomationProcessor__s_process_1__pO(p_keyActionScriptInpu
                     Thread__s_sleep_1__hI(50)
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N70362::
+                    ::jcl_N70464::
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70090::
+                ::jcl_N70192::
                 end
             end
             if jexc ~= 0 then do return 0 end end

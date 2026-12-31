@@ -61,16 +61,16 @@ function FileUtil2__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function FileUtil2__m_loadFileAsList_3__pOIA(this: integer, p_file: integer, p_max: integer, p_byteArray1: integer): integer
+function FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA(this: integer, p_file: integer, p_max: integer, p_byteArray1: integer): integer
     local l_file: integer = p_file
     local l_max: integer = p_max
     local l_byteArray1: integer = p_byteArray1
         local l_inputStream: integer = 0
-        while true do
+        do
             l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71600 end
         end
+        ::jtr_N71600::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -78,7 +78,7 @@ function FileUtil2__m_loadFileAsList_3__pOIA(this: integer, p_file: integer, p_m
             if jexc ~= 0 then do return 0 end end
         end
         if jexc ~= 0 then do return 0 end end
-        do return jm_loadFileAsList_3__hOIA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1) end
+        do return jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1) end
     return 0
 end
 

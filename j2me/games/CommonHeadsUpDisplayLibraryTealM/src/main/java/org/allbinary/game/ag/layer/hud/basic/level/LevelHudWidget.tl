@@ -66,9 +66,9 @@ function LevelHudWidget__m_updateMeasurement_1__pO__xGraphics(this: integer, p_g
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
-        LevelHudWidget__uset_updateMaxWidth(this, ji(jm_getSize_0(l_font) * 4))
-        if jexc ~= 0 then do return 0 end end
         LevelHudWidget__uset_offset(this, ji(jm_charsWidth_3__hAII(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font)))
+        if jexc ~= 0 then do return 0 end end
+        LevelHudWidget__uset_updateMaxWidth(this, jr_lmax(ji(jm_getSize_0(l_font) * 4), ji(LevelHudWidget__uget_offset(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2))))
         if jexc ~= 0 then do return 0 end end
         BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end

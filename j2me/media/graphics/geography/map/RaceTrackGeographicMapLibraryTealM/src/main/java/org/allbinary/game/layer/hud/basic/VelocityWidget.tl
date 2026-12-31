@@ -61,7 +61,7 @@ function VelocityWidget__new_4(p_powerOfTenVelocity: integer, p_location: intege
     if jexc ~= 0 then return 0 end
     return this
 end
-function VelocityWidget__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function VelocityWidget__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -112,7 +112,7 @@ function VelocityWidget__m_reduce_1__pI(this: integer, p_value: integer): intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VelocityWidget__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function VelocityWidget__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         BasicHud__m_paintDXY_9__hOAIIAIIII(this, l_graphics, VelocityWidget__uget_string(this), 0, VelocityWidget__uget_totalDigits(this), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this), 0, VelocityWidget__uget_totalChars(this), VelocityWidget__uget_offset2(this), VelocityWidget__uget_offset(this))
         if jexc ~= 0 then do return 0 end end

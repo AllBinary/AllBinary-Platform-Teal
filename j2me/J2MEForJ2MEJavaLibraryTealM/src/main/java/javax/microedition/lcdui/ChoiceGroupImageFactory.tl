@@ -86,7 +86,7 @@ function ChoiceGroupImageFactory__m_getImageArray_0(this: integer): integer
         do return ChoiceGroupImageFactory__uget_imageArray(this) end
     return 0
 end
-function ChoiceGroupImageFactory__m_init_1__pA(this: integer, p_imageArray: integer): integer
+function ChoiceGroupImageFactory__m_init_1__pA__xImageA(this: integer, p_imageArray: integer): integer
     local l_imageArray: integer = p_imageArray
         ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0))
         if jexc ~= 0 then do return 0 end end

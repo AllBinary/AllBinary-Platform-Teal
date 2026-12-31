@@ -51,12 +51,12 @@ function AlwaysActionScriptCondition__init_1(this: integer, p_node: integer): in
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N70228: boolean = true
+                local jfirst_N71548: boolean = true
                 while true do
-                    if not jfirst_N70228 then
+                    if not jfirst_N71548 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70228 = false
+                    jfirst_N71548 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                     do
                 local l_childNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -71,7 +71,7 @@ function AlwaysActionScriptCondition__init_1(this: integer, p_node: integer): in
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70228::
+                ::jcl_N71548::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -134,16 +134,16 @@ function AlwaysActionScriptCondition__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function AlwaysActionScriptCondition__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this, l_document)
         if jexc ~= 0 then do return 0 end end
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
+        jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
         if jexc ~= 0 then do return 0 end end
         do return l_node end
     return 0
 end
-function AlwaysActionScriptCondition__m_shouldProcess_1__pO(this: integer, p_frame: integer): integer
+function AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         if jt(jm_isIsOn_0(this)) then
             do return BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this, l_frame) end

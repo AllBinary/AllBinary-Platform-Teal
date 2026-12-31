@@ -49,7 +49,7 @@ function ImageComparatorConstraints__m_getAvoidVector_0(this: integer): integer
         do return ImageComparatorConstraints__uget_avoidVector(this) end
     return 0
 end
-function ImageComparatorConstraints__m_isColorAllowed_3__pIOO(this: integer, p_frame: integer, p_point: integer, p_color: integer): integer
+function ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(this: integer, p_frame: integer, p_point: integer, p_color: integer): integer
     local l_frame: integer = p_frame
     local l_point: integer = p_point
     local l_color: integer = p_color
@@ -66,12 +66,12 @@ function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRe
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69179: boolean = true
+            local jfirst_N69206: boolean = true
             while true do
-                if not jfirst_N69179 then
+                if not jfirst_N69206 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69179 = false
+                jfirst_N69206 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_avoidRectangle: integer = jm_get_1__hI(l_avoidVector, l_index)
@@ -80,7 +80,7 @@ function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRe
                 l_isCollsionWithAvoidRectangles = 1
             end
                 end
-            ::jcl_N69179::
+            ::jcl_N69206::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -96,12 +96,12 @@ function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGP
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69566: boolean = true
+            local jfirst_N69593: boolean = true
             while true do
-                if not jfirst_N69566 then
+                if not jfirst_N69593 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69566 = false
+                jfirst_N69593 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_avoidRectangle: integer = jm_get_1__hI(l_avoidVector, l_index)
@@ -111,14 +111,14 @@ function ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGP
                 do break end
             end
                 end
-            ::jcl_N69566::
+            ::jcl_N69593::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_isCollsionWithAvoidRectangles end
     return 0
 end
-function ImageComparatorConstraints__m_setAvoidVector_1__pO(this: integer, p_avoidVector: integer): integer
+function ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList(this: integer, p_avoidVector: integer): integer
     local l_avoidVector: integer = p_avoidVector
         ImageComparatorConstraints__uset_avoidVector(this, l_avoidVector)
     return 0
@@ -144,7 +144,7 @@ function ImageComparatorConstraints__m_isFrameAllowed_1__pI(this: integer, p_fra
         end
     return 0
 end
-function ImageComparatorConstraints__m_isImageValid_1__pO(this: integer, p_bufferedImage: integer): integer
+function ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(this: integer, p_bufferedImage: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -157,12 +157,12 @@ function ImageComparatorConstraints__m_log_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70439: boolean = true
+            local jfirst_N70466: boolean = true
             while true do
-                if not jfirst_N70439 then
+                if not jfirst_N70466 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70439 = false
+                jfirst_N70466 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_avoidRectangle: integer = jm_get_1__hI(l_avoidVector, l_index)
@@ -170,7 +170,7 @@ function ImageComparatorConstraints__m_log_0(this: integer): integer
             jm_putF_3__hSOS(ImageComparatorConstraints__uget_logUtil(this), jr_concat(jr_str("Avoid Rectangle: "), jr_strOf(l_avoidRectangle)), this, jr_str("log"))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70439::
+            ::jcl_N70466::
             end
         end
         if jexc ~= 0 then do return 0 end end

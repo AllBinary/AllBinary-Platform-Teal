@@ -167,7 +167,7 @@ function RTSLayer__new_16(p_remoteInfo: integer, p_groupInterface: integer, p_ro
     if jexc ~= 0 then return 0 end
     return this
 end
-function RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -184,13 +184,13 @@ function RTSLayer__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBina
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayer__m_updateWaypointBehavior_1__pO(this: integer, p_geographicMapInterface: integer): integer
+function RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this: integer, p_geographicMapInterface: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
         jm_update_1__hO__xBasicGeographicMap(RTSLayer__uget_geographicMapCellPositionAreaBase(this), l_geographicMapInterface)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayer__m_construct_1__pO(this: integer, p_rtsPlayerLayerInterface: integer): integer
+function RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: integer, p_rtsPlayerLayerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
         jm_addListener_1__hO__xAllBinaryLayer(ViewPositionEventHandler__s_getInstance_0(), this)
         if jexc ~= 0 then do return 0 end end
@@ -236,23 +236,23 @@ function RTSLayer__m_initInputProcessors_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayer__m_processBuiltTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         RTSLayer__uset_animationInterface(this, RTSLayer__uget_indexedButShouldBeRotationAnimationInterface(this))
     return 0
 end
-function RTSLayer__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
-        while true do
+        do
             if jt(jm_isCompleted_0(this)) then
                 jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N90669 end
             else
                 jm_build_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N90669 end
             end
-            break
         end
+        ::jtr_N90669::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -262,22 +262,22 @@ function RTSLayer__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayer__m_processInput_1__pO(this: integer, p_layerManager: integer): integer
+function RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
     return 0
 end
 function RTSLayer__m_reload_0(this: integer): integer
     return 0
 end
-function RTSLayer__m_onMovement_1__pO(this: integer, p_trackingEvent: integer): integer
+function RTSLayer__m_onMovement_1__pO__xTrackingEvent(this: integer, p_trackingEvent: integer): integer
     local l_trackingEvent: integer = p_trackingEvent
     return 0
 end
-function RTSLayer__m_onMovementFound_1__pO(this: integer, p_trackingEvent: integer): integer
+function RTSLayer__m_onMovementFound_1__pO__xTrackingEvent(this: integer, p_trackingEvent: integer): integer
     local l_trackingEvent: integer = p_trackingEvent
     return 0
 end
-function RTSLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function RTSLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -379,12 +379,12 @@ function RTSLayer__m_getAnimationInterface_0(this: integer): integer
         do return RTSLayer__uget_animationInterface(this) end
     return 0
 end
-function RTSLayer__m_setAnimationInterface_1__pO(this: integer, p_animationInterface: integer): integer
+function RTSLayer__m_setAnimationInterface_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         RTSLayer__uset_animationInterface(this, l_animationInterface)
     return 0
 end
-function RTSLayer__m_setTarget_1__pO(this: integer, p_targetGameLayer: integer): integer
+function RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface(this: integer, p_targetGameLayer: integer): integer
     local l_targetGameLayer: integer = p_targetGameLayer
         local l_anotherTargetDistance: integer = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(RTSLayer__uget_layerDistanceUtil(this), this, l_targetGameLayer)
         if jexc ~= 0 then do return 0 end end
@@ -417,7 +417,7 @@ function RTSLayer__m_getHealthInterface_0(this: integer): integer
         do return RTSLayer__uget_healthInterface(this) end
     return 0
 end
-function RTSLayer__m_setHealthInterface_1__pO(this: integer, p_healthInterface: integer): integer
+function RTSLayer__m_setHealthInterface_1__pO__xHealth(this: integer, p_healthInterface: integer): integer
     local l_healthInterface: integer = p_healthInterface
         RTSLayer__uset_healthInterface(this, l_healthInterface)
     return 0
@@ -453,7 +453,7 @@ function RTSLayer__m_shouldHandleStartSameAsEnd_0(this: integer): integer
         do return 1 end
     return 0
 end
-function RTSLayer__m_handleCost_1__pO(this: integer, p_ownerLayer: integer): integer
+function RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this: integer, p_ownerLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     return 0
 end
@@ -496,7 +496,7 @@ function RTSLayer__m_isShowMoreCaptionStates_0(this: integer): integer
         do return RTSLayer__uget_showMoreCaptionStates(this) end
     return 0
 end
-function RTSLayer__m_init_2__pOO(this: integer, p_geographicMapCellHistory: integer, p_geographicMapCellPositionBasicArrayList: integer): integer
+function RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this: integer, p_geographicMapCellHistory: integer, p_geographicMapCellPositionBasicArrayList: integer): integer
     local l_geographicMapCellHistory: integer = p_geographicMapCellHistory
     local l_geographicMapCellPositionBasicArrayList: integer = p_geographicMapCellPositionBasicArrayList
     return 0
@@ -511,17 +511,17 @@ function RTSLayer__m_getTopLeftGeographicMapCellPosition_0(this: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayer__m_setClosestGeographicMapCellHistory_1__pO(this: integer, p_pathsList: integer): integer
+function RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this: integer, p_pathsList: integer): integer
     local l_pathsList: integer = p_pathsList
     return 0
 end
-function RTSLayer__m_teleportTo_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
     return 0
 end
@@ -552,7 +552,7 @@ function RTSLayer__m_getTrackingEvent_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayer__m_buildingChase_2__pOO(this: integer, p_allbinaryLayer: integer, p_cellPosition: integer): integer
+function RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: integer, p_allbinaryLayer: integer, p_cellPosition: integer): integer
     local l_allbinaryLayer: integer = p_allbinaryLayer
     local l_cellPosition: integer = p_cellPosition
         do return 0 end
@@ -602,7 +602,7 @@ function RTSLayer__m_setFrame_1__pI(this: integer, p_index: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayer__m_setRotationAnimationInterface_1__pO(this: integer, p_rotationAnimationInterface: integer): integer
+function RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation(this: integer, p_rotationAnimationInterface: integer): integer
     local l_rotationAnimationInterface: integer = p_rotationAnimationInterface
         RTSLayer__uset_indexedButShouldBeRotationAnimationInterface(this, l_rotationAnimationInterface)
     return 0

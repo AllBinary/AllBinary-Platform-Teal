@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.media.audio
 -- jclass PlayerComposite extends Object implements Controllable Player
--- jfield PlayerComposite logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
+-- jfield PlayerComposite lockObject logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
 global PlayerComposite__sinit: integer = 0
 function PlayerComposite__clinit(): integer
     if PlayerComposite__sinit ~= 0 then return 0 end
@@ -24,6 +24,8 @@ function PlayerComposite__clinit(): integer
     return 0
 end
 function PlayerComposite__initFields(this: integer): integer
+    PlayerComposite__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     PlayerComposite__uset_logUtil(this, LogUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     PlayerComposite__uset_commonStrings(this, CommonStrings__s_getInstance_0())
@@ -51,13 +53,15 @@ function PlayerComposite__new_2(p_player: integer, p_repeatTime: integer): integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function PlayerComposite__m_addPlayerListener_1__pO(this: integer, p_playerListener: integer): integer
+function PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener(this: integer, p_playerListener: integer): integer
     local l_playerListener: integer = p_playerListener
-        jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
-function PlayerComposite__m_removePlayerListener_1__pO(this: integer, p_playerListener: integer): integer
+function PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener(this: integer, p_playerListener: integer): integer
     local l_playerListener: integer = p_playerListener
         jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener)
         if jexc ~= 0 then do return 0 end end
@@ -86,11 +90,11 @@ function PlayerComposite__m_getMediaTime_0(this: integer): integer
     return 0
 end
 function PlayerComposite__m_prefetch_0(this: integer): integer
-        while true do
+        do
             jm_prefetch_0(PlayerComposite__uget_player(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N80761 end
         end
+        ::jtr_N80761::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -101,11 +105,11 @@ function PlayerComposite__m_prefetch_0(this: integer): integer
     return 0
 end
 function PlayerComposite__m_realize_0(this: integer): integer
-        while true do
+        do
             jm_realize_0(PlayerComposite__uget_player(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N80926 end
         end
+        ::jtr_N80926::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -127,10 +131,10 @@ function PlayerComposite__m_setLoopCount_1__pI(this: integer, p_count: integer):
 end
 function PlayerComposite__m_setMediaTime_1__pL(this: integer, p_now: integer): integer
     local l_now: integer = p_now
-        while true do
-            do return jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now) end
-            break
+        do
+            do local jreturn: integer = jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now) if jexc ~= 0 then goto jtr_N81233 end do return jreturn end end
         end
+        ::jtr_N81233::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -142,13 +146,13 @@ function PlayerComposite__m_setMediaTime_1__pL(this: integer, p_now: integer): i
     return 0
 end
 function PlayerComposite__m_start_0(this: integer): integer
-        while true do
+        do
             if jt(jm_isTime_1__hL(PlayerComposite__uget_timeElapsedHelper(this), jgetf_startTime(PlayerComposite__uget_gameTickTimeDelayHelper(this)))) then
                 jm_start_0(PlayerComposite__uget_player(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81489 end
             end
-            break
         end
+        ::jtr_N81489::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -159,11 +163,11 @@ function PlayerComposite__m_start_0(this: integer): integer
     return 0
 end
 function PlayerComposite__m_stop_0(this: integer): integer
-        while true do
+        do
             jm_stop_0(PlayerComposite__uget_player(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N81721 end
         end
+        ::jtr_N81721::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

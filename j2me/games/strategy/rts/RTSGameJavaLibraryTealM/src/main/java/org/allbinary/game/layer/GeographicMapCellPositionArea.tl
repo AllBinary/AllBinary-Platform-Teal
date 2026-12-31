@@ -57,7 +57,7 @@ function GeographicMapCellPositionArea__new_1(p_layerInterface: integer): intege
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeographicMapCellPositionArea__m_update_1__pO(this: integer, p_geographicMapInterface: integer): integer
+function GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap(this: integer, p_geographicMapInterface: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
         GeographicMapCellPositionArea__uset_occupyingGeographicMapCellPositionList(this, jm_getAllXY_5__hOOIIO(GeographicMapCellPositionArea__uget_layerCoveringCellPositionsUtil(this), l_geographicMapInterface, GeographicMapCellPositionArea__uget_layerInterface(this), jm_getXP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), jm_getYP_0(GeographicMapCellPositionArea__uget_layerInterface(this)), GeographicMapCellPositionArea__uget_reusableOccupyingGeographicMapCellPositionList(this)))
         if jexc ~= 0 then do return 0 end end

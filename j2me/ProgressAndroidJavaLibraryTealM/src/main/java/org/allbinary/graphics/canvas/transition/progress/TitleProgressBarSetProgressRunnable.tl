@@ -44,11 +44,11 @@ function TitleProgressBarSetProgressRunnable__new_2(p_midletActivity: integer, p
     return this
 end
 function TitleProgressBarSetProgressRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_onSetProgress_2__hIS(TitleProgressBarSetProgressRunnable__uget_midletActivity(this), jr_d2i(jm_getValue_0(TitleProgressBarSetProgressRunnable__uget_progressCanvas(this))), jm_getText_0(TitleProgressBarSetProgressRunnable__uget_progressCanvas(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N79490 end
         end
+        ::jtr_N79490::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

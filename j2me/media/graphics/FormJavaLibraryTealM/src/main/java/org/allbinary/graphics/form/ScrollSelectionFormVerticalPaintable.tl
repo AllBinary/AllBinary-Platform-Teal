@@ -41,7 +41,7 @@ function ScrollSelectionFormVerticalPaintable__new_1(p_scrollSelectionForm: inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
+function ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this: integer, p_graphics: integer, p_index: integer, p_item: integer, p_dx: integer, p_dy: integer): integer
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item

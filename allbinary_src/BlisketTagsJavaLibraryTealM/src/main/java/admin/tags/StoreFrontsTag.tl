@@ -46,16 +46,16 @@ function StoreFrontsTag__new_0(): integer
     return this
 end
 function StoreFrontsTag__m_generateSelect_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(jm_getTagHelperFactoryInterface_0(this), jm_getPropertiesHashMap_0(this), StoreFrontsTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("generateSelect"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69826 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("generateSelect"), 0)
+            if jexc ~= 0 then goto jtr_N69826 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N69826 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N69826 end do return jreturn end end
         end
+        ::jtr_N69826::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -75,16 +75,16 @@ function StoreFrontsTag__m_generateSelect_0(this: integer): integer
     return 0
 end
 function StoreFrontsTag__m_install_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(jm_getTagRequestHelperFactoryInterface_0(this), jm_getPropertiesHashMap_0(this), StoreFrontsTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("install"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70324 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("install"), 0)
+            if jexc ~= 0 then goto jtr_N70324 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70324 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70324 end do return jreturn end end
         end
+        ::jtr_N70324::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -104,16 +104,16 @@ function StoreFrontsTag__m_install_0(this: integer): integer
     return 0
 end
 function StoreFrontsTag__m_sendStoreCreatedEmails_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(jm_getTagRequestHelperFactoryInterface_0(this), jm_getPropertiesHashMap_0(this), StoreFrontsTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_method: integer = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str("sendStoreCreatedEmails"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70822 end
+            local l_method: integer = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str("sendStoreCreatedEmails"), 0)
+            if jexc ~= 0 then goto jtr_N70822 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70822 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70822 end do return jreturn end end
         end
+        ::jtr_N70822::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -133,35 +133,35 @@ function StoreFrontsTag__m_sendStoreCreatedEmails_0(this: integer): integer
     return 0
 end
 function StoreFrontsTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_isEnabled_0(this)) then
                 if jt(jb(jm_getCommand_0(this) ~= 0)) then
                     local l_storeFrontData: integer = StoreFrontData__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71320 end
                     if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_SELECT(l_storeFrontData)) == 0)) then
-                        jm_print_1(jm_getOut_0(StoreFrontsTag__uget_pageContext(this)), jr_strOf(jm_generateSelect_0(this)))
-                        if jexc ~= 0 then do break end end
+                        jm_print_1__hO(jm_getOut_0(StoreFrontsTag__uget_pageContext(this)), jm_generateSelect_0(this))
+                        if jexc ~= 0 then goto jtr_N71320 end
                     elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSTALL(l_storeFrontData)) == 0)) then
                         jm_put_2__hSU(jm_getPropertiesHashMap_0(this), jr_str("current"), jm_getCurrent_0(this))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71320 end
                         jm_put_2__hSU(jm_getPropertiesHashMap_0(this), jr_str("total"), jm_getTotal_0(this))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71320 end
                         if jt(jb(jm_intValue_0(jm_getCurrent_0(this)) == jm_intValue_0(jm_getTotal_0(this)))) then
-                            do return TagSupport__sget_EVAL_BODY_INCLUDE() end
+                            do local jreturn: integer = TagSupport__sget_EVAL_BODY_INCLUDE() if jexc ~= 0 then goto jtr_N71320 end do return jreturn end end
                         end
                         jm_install_0(this)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71320 end
                     elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSTALL_COMPLETE(l_storeFrontData)) == 0)) then
                         jm_sendStoreCreatedEmails_0(this)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71320 end
                     else
-                        do return TableTag__m_doStartTag_0(this) end
+                        do local jreturn: integer = TableTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N71320 end do return jreturn end end
                     end
                 end
             end
-            do return StoreFrontsTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = StoreFrontsTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N71320 end do return jreturn end end
         end
+        ::jtr_N71320::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

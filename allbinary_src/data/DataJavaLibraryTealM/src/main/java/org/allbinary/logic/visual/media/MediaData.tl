@@ -69,7 +69,7 @@ function MediaData__m_getExtension_0(this: integer): integer
         do return MediaData__uget_extension(this) end
     return 0
 end
-function MediaData__m_isConvertableTo_1__pO(this: integer, p_mediaData: integer): integer
+function MediaData__m_isConvertableTo_1__pO__xMediaData(this: integer, p_mediaData: integer): integer
     local l_mediaData: integer = p_mediaData
         if jt(jb(jt(jb(this == jgetf_GIF(MediaDataFactory__s_getInstance_0()))) and jt(jb(l_mediaData == jgetf_JPG(MediaDataFactory__s_getInstance_0()))))) then
             do return 1 end

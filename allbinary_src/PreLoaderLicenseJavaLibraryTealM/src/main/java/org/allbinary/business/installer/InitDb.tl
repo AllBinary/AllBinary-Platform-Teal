@@ -65,7 +65,7 @@ function InitDb__new_1(p_dbConnectionInfo: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InitDb__m_setHelper_1__pO(this: integer, p_anyType: integer): integer
+function InitDb__m_setHelper_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         InitDb__uset_anyType(this, l_anyType)
     return 0
@@ -75,16 +75,16 @@ function InitDb__m_getHelper_0(this: integer): integer
     return 0
 end
 function InitDb__m_getHostName_0(this: integer): integer
-        while true do
-            local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_dynamicClass: integer = Object__m_getClass_0(InitDb__uget_anyType(this))
+            if jexc ~= 0 then goto jtr_N67868 end
             local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_GET_HOST_NAME(this), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67868 end
             local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N67868 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N67868 end do return jreturn end end
         end
+        ::jtr_N67868::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -94,16 +94,16 @@ function InitDb__m_getHostName_0(this: integer): integer
     return 0
 end
 function InitDb__m_addUsers_0(this: integer): integer
-        while true do
-            local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_dynamicClass: integer = Object__m_getClass_0(InitDb__uget_anyType(this))
+            if jexc ~= 0 then goto jtr_N68137 end
             local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_ADD_USERS(this), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68137 end
             local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N68137 end
+            do local jreturn: integer = jm_booleanValue_0(l_result) if jexc ~= 0 then goto jtr_N68137 end do return jreturn end end
         end
+        ::jtr_N68137::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -113,16 +113,16 @@ function InitDb__m_addUsers_0(this: integer): integer
     return 0
 end
 function InitDb__m_addDatabases_0(this: integer): integer
-        while true do
-            local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_dynamicClass: integer = Object__m_getClass_0(InitDb__uget_anyType(this))
+            if jexc ~= 0 then goto jtr_N68411 end
             local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_ADD_DATABASES(this), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68411 end
             local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N68411 end
+            do local jreturn: integer = jm_booleanValue_0(l_result) if jexc ~= 0 then goto jtr_N68411 end do return jreturn end end
         end
+        ::jtr_N68411::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -132,16 +132,16 @@ function InitDb__m_addDatabases_0(this: integer): integer
     return 0
 end
 function InitDb__m_addTables_0(this: integer): integer
-        while true do
-            local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_dynamicClass: integer = Object__m_getClass_0(InitDb__uget_anyType(this))
+            if jexc ~= 0 then goto jtr_N68685 end
             local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_ADD_TABLES(this), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68685 end
             local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N68685 end
+            do local jreturn: integer = jm_booleanValue_0(l_result) if jexc ~= 0 then goto jtr_N68685 end do return jreturn end end
         end
+        ::jtr_N68685::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -151,16 +151,16 @@ function InitDb__m_addTables_0(this: integer): integer
     return 0
 end
 function InitDb__m_useTemporaryMainPath_0(this: integer): integer
-        while true do
-            local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_dynamicClass: integer = Object__m_getClass_0(InitDb__uget_anyType(this))
+            if jexc ~= 0 then goto jtr_N68959 end
             local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_TEMP_MAIN_PATH(this), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68959 end
             local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N68959 end
+            do local jreturn: integer = jm_booleanValue_0(l_result) if jexc ~= 0 then goto jtr_N68959 end do return jreturn end end
         end
+        ::jtr_N68959::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -170,16 +170,16 @@ function InitDb__m_useTemporaryMainPath_0(this: integer): integer
     return 0
 end
 function InitDb__m_useNormalMainPath_0(this: integer): integer
-        while true do
-            local l_dynamicClass: integer = jr_classNameOf(InitDb__uget_anyType(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_dynamicClass: integer = Object__m_getClass_0(InitDb__uget_anyType(this))
+            if jexc ~= 0 then goto jtr_N69233 end
             local l_method: integer = jm_getMethod_2__hSN(l_dynamicClass, InitDb__uget_METHOD_CALL_MAIN_PATH(this), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69233 end
             local l_result: integer = jm_invoke_2__hON(l_method, InitDb__uget_anyType(this), 0)
-            if jexc ~= 0 then do break end end
-            do return jm_booleanValue_0(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N69233 end
+            do local jreturn: integer = jm_booleanValue_0(l_result) if jexc ~= 0 then goto jtr_N69233 end do return jreturn end end
         end
+        ::jtr_N69233::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

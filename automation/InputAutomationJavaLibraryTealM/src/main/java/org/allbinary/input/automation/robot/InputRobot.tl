@@ -69,7 +69,7 @@ function InputRobot__m_getMousePoint_0(this: integer): integer
         do return l_point end
     return 0
 end
-function InputRobot__m_mouseMoveToTarget_3__pOOO(this: integer, p_rectangle: integer, p_x: integer, p_y: integer): integer
+function InputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(this: integer, p_rectangle: integer, p_x: integer, p_y: integer): integer
     local l_rectangle: integer = p_rectangle
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -83,7 +83,7 @@ function InputRobot__m_mouseMoveToTarget_3__pOOO(this: integer, p_rectangle: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputRobot__m_mouseMove_1__pO(this: integer, p_point: integer): integer
+function InputRobot__m_mouseMove_1__pO__xPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point))
         if jexc ~= 0 then do return 0 end end
@@ -100,18 +100,18 @@ function InputRobot__m_mouseMove_2__pII(this: integer, p_x: integer, p_y: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputRobot__m_mouseMoveToTarget_1__pO(this: integer, p_rectangle: integer): integer
+function InputRobot__m_mouseMoveToTarget_1__pO__xRectangle(this: integer, p_rectangle: integer): integer
     local l_rectangle: integer = p_rectangle
         jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this, l_rectangle, 0, 0)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputRobot__m_createScreenCapture_1__pO(this: integer, p_screenRect: integer): integer
+function InputRobot__m_createScreenCapture_1__pO__xRectangle(this: integer, p_screenRect: integer): integer
     local l_screenRect: integer = p_screenRect
         do return jm_createScreenCapture_1__hO__xRectangle(InputRobot__uget_robot(this), l_screenRect) end
     return 0
 end
-function InputRobot__m_delay_1__pO(this: integer, p_ms: integer): integer
+function InputRobot__m_delay_1__pO__xInteger(this: integer, p_ms: integer): integer
     local l_ms: integer = p_ms
         jm_delay_1__hO__xInteger(InputRobot__uget_robot(this), l_ms)
         if jexc ~= 0 then do return 0 end end
@@ -121,7 +121,7 @@ function InputRobot__m_getAutoDelay_0(this: integer): integer
         do return jm_getAutoDelay_0(InputRobot__uget_robot(this)) end
     return 0
 end
-function InputRobot__m_getPixelColor_2__pOO(this: integer, p_x: integer, p_y: integer): integer
+function InputRobot__m_getPixelColor_2__pOO__xInteger_Integer(this: integer, p_x: integer, p_y: integer): integer
     local l_x: integer = p_x
     local l_y: integer = p_y
         do return jm_getPixelColor_2__hOO__xInteger_Integer(InputRobot__uget_robot(this), l_x, l_y) end
@@ -131,44 +131,44 @@ function InputRobot__m_isAutoWaitForIdle_0(this: integer): integer
         do return jm_isAutoWaitForIdle_0(InputRobot__uget_robot(this)) end
     return 0
 end
-function InputRobot__m_keyPress_1__pO(this: integer, p_keycode: integer): integer
+function InputRobot__m_keyPress_1__pO__xInteger(this: integer, p_keycode: integer): integer
     local l_keycode: integer = p_keycode
         jm_keyPress_1__hO__xInteger(InputRobot__uget_robot(this), l_keycode)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputRobot__m_keyRelease_1__pO(this: integer, p_keycode: integer): integer
+function InputRobot__m_keyRelease_1__pO__xInteger(this: integer, p_keycode: integer): integer
     local l_keycode: integer = p_keycode
         jm_keyRelease_1__hO__xInteger(InputRobot__uget_robot(this), l_keycode)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputRobot__m_mouseMove_2__pOO(this: integer, p_x: integer, p_y: integer): integer
+function InputRobot__m_mouseMove_2__pOO__xInteger_Integer(this: integer, p_x: integer, p_y: integer): integer
     local l_x: integer = p_x
     local l_y: integer = p_y
         jm_mouseMove_2__hOO__xInteger_Integer(InputRobot__uget_robot(this), l_x, l_y)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputRobot__m_mousePress_1__pO(this: integer, p_buttons: integer): integer
+function InputRobot__m_mousePress_1__pO__xInteger(this: integer, p_buttons: integer): integer
     local l_buttons: integer = p_buttons
         jm_mousePress_1__hO__xInteger(InputRobot__uget_robot(this), l_buttons)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputRobot__m_mouseRelease_1__pO(this: integer, p_buttons: integer): integer
+function InputRobot__m_mouseRelease_1__pO__xInteger(this: integer, p_buttons: integer): integer
     local l_buttons: integer = p_buttons
         jm_mouseRelease_1__hO__xInteger(InputRobot__uget_robot(this), l_buttons)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputRobot__m_mouseWheel_1__pO(this: integer, p_wheelAmt: integer): integer
+function InputRobot__m_mouseWheel_1__pO__xInteger(this: integer, p_wheelAmt: integer): integer
     local l_wheelAmt: integer = p_wheelAmt
         jm_mouseWheel_1__hO__xInteger(InputRobot__uget_robot(this), l_wheelAmt)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputRobot__m_setAutoDelay_1__pO(this: integer, p_ms: integer): integer
+function InputRobot__m_setAutoDelay_1__pO__xInteger(this: integer, p_ms: integer): integer
     local l_ms: integer = p_ms
         jm_setAutoDelay_1__hO__xInteger(InputRobot__uget_robot(this), l_ms)
         if jexc ~= 0 then do return 0 end end

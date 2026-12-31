@@ -83,7 +83,7 @@ function LicenseInitInfo__m_getServerList_0(this: integer): integer
         do return LicenseInitInfo__uget_serverList(this) end
     return 0
 end
-function LicenseInitInfo__m_setServerList_1__pO(this: integer, p_servers: integer): integer
+function LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList(this: integer, p_servers: integer): integer
     local l_servers: integer = p_servers
         if jt(jb(DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0())) then
             LicenseInitInfo__uset_serverList(this, l_servers)

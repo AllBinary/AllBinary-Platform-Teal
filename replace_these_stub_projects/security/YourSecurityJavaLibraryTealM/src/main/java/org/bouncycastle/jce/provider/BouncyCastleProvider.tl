@@ -46,7 +46,7 @@ function BouncyCastleProvider__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BouncyCastleProvider__m_setParameter_2__pSO(this: integer, p_parameterName: integer, p_parameter: integer): integer
+function BouncyCastleProvider__m_setParameter_2__pSO__xString_Any(this: integer, p_parameterName: integer, p_parameter: integer): integer
     local l_parameterName: integer = p_parameterName
     local l_parameter: integer = p_parameter
     return 0

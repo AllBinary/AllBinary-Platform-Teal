@@ -43,7 +43,7 @@ function BasicGraphicsPipeline__new_1(p_points: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicGraphicsPipeline__m_setInitMatrix_1__pO(this: integer, p_points: integer): integer
+function BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(this: integer, p_points: integer): integer
     local l_points: integer = p_points
         BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points)
     return 0
@@ -88,7 +88,7 @@ function BasicGraphicsPipeline__m_translate_2__pII(this: integer, p_x: integer, 
         BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_newBasicArrayList)
     return 0
 end
-function BasicGraphicsPipeline__m_rotateToAngle_1__pO(this: integer, p_angle: integer): integer
+function BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(this: integer, p_angle: integer): integer
     local l_angle: integer = p_angle
         jm_rotate_1__hI(this, jm_getValue_0(l_angle))
         if jexc ~= 0 then do return 0 end end

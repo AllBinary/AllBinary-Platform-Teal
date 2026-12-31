@@ -53,13 +53,13 @@ function VectorUtil__s_getInstance_0(): integer
         do return VectorUtil__sget_instance() end
     return 0
 end
-function VectorUtil__m_getSize_1__pO(this: integer, p_anyType: integer): integer
+function VectorUtil__m_getSize_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         local l_vector: integer = l_anyType
         do return jm_size_0(l_vector) end
     return 0
 end
-function VectorUtil__m_elementAt_2__pOI(this: integer, p_anyType: integer, p_index: integer): integer
+function VectorUtil__m_elementAt_2__pOI__xAny_int(this: integer, p_anyType: integer, p_index: integer): integer
     local l_anyType: integer = p_anyType
     local l_index: integer = p_index
         local l_vector: integer = l_anyType

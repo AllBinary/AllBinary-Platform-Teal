@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.game.input.event
 -- jclass GameKeyEventHandler extends Object
--- jfield GameKeyEventHandler logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
+-- jfield GameKeyEventHandler lockObject logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
 global GameKeyEventHandler__sinit: integer = 0
 global GameKeyEventHandler__sv_instance: integer = 0
 function GameKeyEventHandler__sget_instance(): integer
@@ -35,6 +35,8 @@ function GameKeyEventHandler__clinit(): integer
     return 0
 end
 function GameKeyEventHandler__initFields(this: integer): integer
+    GameKeyEventHandler__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     GameKeyEventHandler__uset_logUtil(this, LogUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     GameKeyEventHandler__uset_commonStrings(this, CommonStrings__s_getInstance_0())
@@ -65,15 +67,17 @@ function GameKeyEventHandler__s_getInstance_0(): integer
     return 0
 end
 function GameKeyEventHandler__m_removeAllListeners_0(this: integer): integer
-        jm_removeAllListeners_0(GameKeyEventHandler__uget_pressGameKeyEventHandler(this))
-        if jexc ~= 0 then do return 0 end end
-        jm_removeAllListeners_0(GameKeyEventHandler__uget_upGameKeyEventHandler(this))
-        if jexc ~= 0 then do return 0 end end
-        jm_removeAllListeners_0(GameKeyEventHandler__uget_downGameKeyEventHandler(this))
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_removeAllListeners_0(GameKeyEventHandler__uget_pressGameKeyEventHandler(this))
+            if jexc ~= 0 then do return 0 end end
+            jm_removeAllListeners_0(GameKeyEventHandler__uget_upGameKeyEventHandler(this))
+            if jexc ~= 0 then do return 0 end end
+            jm_removeAllListeners_0(GameKeyEventHandler__uget_downGameKeyEventHandler(this))
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
-function GameKeyEventHandler__m_addListenerForPlayer_2__pOI(this: integer, p_eventListenerInterface: integer, p_playerInputId: integer): integer
+function GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int(this: integer, p_eventListenerInterface: integer, p_playerInputId: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
     local l_playerInputId: integer = p_playerInputId
         jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_ADD_LISTENER(GameKeyEventHandler__uget_commonStrings(this)))
@@ -86,7 +90,7 @@ function GameKeyEventHandler__m_addListenerForPlayer_2__pOI(this: integer, p_eve
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameKeyEventHandler__m_addListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_ADD_LISTENER(GameKeyEventHandler__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
@@ -98,7 +102,7 @@ function GameKeyEventHandler__m_addListener_1__pO(this: integer, p_eventListener
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameKeyEventHandler__m_removeListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_REMOVE_LISTENER(GameKeyEventHandler__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end

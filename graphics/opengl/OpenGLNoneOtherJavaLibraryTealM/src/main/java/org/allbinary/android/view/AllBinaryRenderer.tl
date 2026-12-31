@@ -53,7 +53,7 @@ function AllBinaryRenderer__s_getInstance_0(): integer
         do return AllBinaryRenderer__sget_instance() end
     return 0
 end
-function AllBinaryRenderer__m_setRunnable_1__pO(this: integer, p_runnable: integer): integer
+function AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(this: integer, p_runnable: integer): integer
     local l_runnable: integer = p_runnable
     return 0
 end

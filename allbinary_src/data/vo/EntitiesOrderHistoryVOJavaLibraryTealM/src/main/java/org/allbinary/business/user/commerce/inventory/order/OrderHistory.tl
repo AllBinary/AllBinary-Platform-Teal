@@ -143,17 +143,17 @@ function OrderHistory__m_setUserName_1__pS(this: integer, p_value: integer): int
         OrderHistory__uset_userName(this, l_value)
     return 0
 end
-function OrderHistory__m_setDefaultShippingAddress_1__pO(this: integer, p_shippingAddress: integer): integer
+function OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress(this: integer, p_shippingAddress: integer): integer
     local l_shippingAddress: integer = p_shippingAddress
         OrderHistory__uset_shippingAddress(this, l_shippingAddress)
     return 0
 end
-function OrderHistory__m_setBillingAddress_1__pO(this: integer, p_billingAddress: integer): integer
+function OrderHistory__m_setBillingAddress_1__pO__xStreetAddress(this: integer, p_billingAddress: integer): integer
     local l_billingAddress: integer = p_billingAddress
         OrderHistory__uset_billingAddress(this, l_billingAddress)
     return 0
 end
-function OrderHistory__m_setPaymentInfo_1__pO(this: integer, p_payment: integer): integer
+function OrderHistory__m_setPaymentInfo_1__pO__xPayment(this: integer, p_payment: integer): integer
     local l_payment: integer = p_payment
         OrderHistory__uset_payment(this, l_payment)
     return 0
@@ -183,22 +183,22 @@ function OrderHistory__m_setStatus_1__pS(this: integer, p_value: integer): integ
         OrderHistory__uset_status(this, l_value)
     return 0
 end
-function OrderHistory__m_setSubTotal_1__pO(this: integer, p_value: integer): integer
+function OrderHistory__m_setSubTotal_1__pO__xMoney(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         OrderHistory__uset_subTotal(this, l_value)
     return 0
 end
-function OrderHistory__m_setShippingCost_1__pO(this: integer, p_value: integer): integer
+function OrderHistory__m_setShippingCost_1__pO__xMoney(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         OrderHistory__uset_shippingCost(this, l_value)
     return 0
 end
-function OrderHistory__m_setTaxes_1__pO(this: integer, p_value: integer): integer
+function OrderHistory__m_setTaxes_1__pO__xMoney(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         OrderHistory__uset_taxes(this, l_value)
     return 0
 end
-function OrderHistory__m_setTotal_1__pO(this: integer, p_value: integer): integer
+function OrderHistory__m_setTotal_1__pO__xMoney(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         OrderHistory__uset_total(this, l_value)
     return 0
@@ -289,7 +289,7 @@ function OrderHistory__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function OrderHistory__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function OrderHistory__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_hashMap: integer = jm_toHashMap_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -318,12 +318,12 @@ function OrderHistory__m_toXmlNode_1__pO(this: integer, p_document: integer): in
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N77759: boolean = true
+            local jfirst_N79079: boolean = true
             while true do
-                if not jfirst_N77759 then
+                if not jfirst_N79079 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N77759 = false
+                jfirst_N79079 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_name: integer = jr_aget(l_keyArray, l_i)
@@ -332,10 +332,10 @@ function OrderHistory__m_toXmlNode_1__pO(this: integer, p_document: integer): in
             if jexc ~= 0 then do break end end
             l_value = jm_getNonNull_1__hS(StringUtil__s_getInstance_0(), l_value)
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77759::
+            ::jcl_N79079::
             end
         end
         if jexc ~= 0 then do return 0 end end

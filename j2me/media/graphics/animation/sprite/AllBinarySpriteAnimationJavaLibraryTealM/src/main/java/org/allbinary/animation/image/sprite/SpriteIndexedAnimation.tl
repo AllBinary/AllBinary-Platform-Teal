@@ -58,12 +58,12 @@ function SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integ
     local l_basicColor: integer = p_basicColor
         do
             local l_index: integer = 0
-            local jfirst_N71474: boolean = true
+            local jfirst_N73851: boolean = true
             while true do
-                if not jfirst_N71474 then
+                if not jfirst_N73851 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71474 = false
+                jfirst_N73851 = false
                 if not jt(jb(l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this)))) then break end
                 do
             if jt(jb(l_basicColor == jr_aget(SpriteIndexedAnimation__uget_basicColorArray(this), l_index))) then
@@ -72,7 +72,7 @@ function SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integ
                 do break end
             end
                 end
-            ::jcl_N71474::
+            ::jcl_N73851::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -42,7 +42,7 @@ function PathFindingNodeCostInfoFactory__new_1(p_max: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this: integer, p_geographicMapInterface: integer, p_goingToGeographicMapCellPosition: integer, p_geographicMapCellPosition: integer, p_costFromStart: integer, p_costToEnd: integer): integer
+function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long(this: integer, p_geographicMapInterface: integer, p_goingToGeographicMapCellPosition: integer, p_geographicMapCellPosition: integer, p_costFromStart: integer, p_costToEnd: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_goingToGeographicMapCellPosition: integer = p_goingToGeographicMapCellPosition
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
@@ -52,7 +52,7 @@ function PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this: integer, p_geo
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(this: integer, p_goingToGeographicMapCellPosition: integer, p_geographicMapCellPosition: integer, p_costFromStart: integer, p_costToEnd: integer): integer
+function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(this: integer, p_goingToGeographicMapCellPosition: integer, p_geographicMapCellPosition: integer, p_costFromStart: integer, p_costToEnd: integer): integer
     local l_goingToGeographicMapCellPosition: integer = p_goingToGeographicMapCellPosition
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
     local l_costFromStart: integer = p_costFromStart
@@ -77,13 +77,13 @@ function PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(this: integer, p
         do return l_pathFindingNodeCostInfo end
     return 0
 end
-function PathFindingNodeCostInfoFactory__m_getInstance_2__pOO(this: integer, p_goingToFromGeographicMapCellPosition: integer, p_geographicMapCellPosition: integer): integer
+function PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_goingToFromGeographicMapCellPosition: integer, p_geographicMapCellPosition: integer): integer
     local l_goingToFromGeographicMapCellPosition: integer = p_goingToFromGeographicMapCellPosition
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         do return jr_aget(jr_aget(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToFromGeographicMapCellPosition)) end
     return 0
 end
-function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this: integer, p_geographicMapInterface: integer, p_comingFromGeographicMapCellPosition: integer, p_geographicMapCellPosition: integer): integer
+function PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_geographicMapInterface: integer, p_comingFromGeographicMapCellPosition: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_comingFromGeographicMapCellPosition: integer = p_comingFromGeographicMapCellPosition
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition

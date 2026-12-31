@@ -37,7 +37,7 @@ function HighScoresCanvasNoInputProcessorFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO(this: integer, p_highScoresCanvas: integer): integer
+function HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas(this: integer, p_highScoresCanvas: integer): integer
     local l_highScoresCanvas: integer = p_highScoresCanvas
         do return HighScoresCanvasInputProcessor__new_1(l_highScoresCanvas) end
     return 0

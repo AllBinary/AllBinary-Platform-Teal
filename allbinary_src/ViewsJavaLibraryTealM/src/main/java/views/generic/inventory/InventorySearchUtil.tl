@@ -62,7 +62,7 @@ function InventorySearchUtil__s_getInstance_0(): integer
         do return InventorySearchUtil__sget_instance() end
     return 0
 end
-function InventorySearchUtil__m_getBasicItemIdColumn_1__pO(this: integer, p_searchRequest: integer): integer
+function InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest(this: integer, p_searchRequest: integer): integer
     local l_searchRequest: integer = p_searchRequest
         local l_inventoryEntityInterface: integer = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
@@ -82,12 +82,12 @@ function InventorySearchUtil__m_getBasicItemIdColumn_1__pO(this: integer, p_sear
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N78050: boolean = true
+            local jfirst_N79198: boolean = true
             while true do
-                if not jfirst_N78050 then
+                if not jfirst_N79198 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78050 = false
+                jfirst_N79198 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_subStore: integer = jm_get_1__hI(l_subStoreVector, l_index)
@@ -97,7 +97,7 @@ function InventorySearchUtil__m_getBasicItemIdColumn_1__pO(this: integer, p_sear
             jm_addAllList_1__hO__xBasicArrayList(l_column, l_substoreIdColumn)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78050::
+            ::jcl_N79198::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -108,12 +108,12 @@ function InventorySearchUtil__m_getBasicItemIdColumn_1__pO(this: integer, p_sear
         do return l_column end
     return 0
 end
-function InventorySearchUtil__m_getNoResults_2__pOO(this: integer, p_viewDocumentInterface: integer, p_inventoryNode: integer): integer
+function InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node(this: integer, p_viewDocumentInterface: integer, p_inventoryNode: integer): integer
     local l_viewDocumentInterface: integer = p_viewDocumentInterface
     local l_inventoryNode: integer = p_inventoryNode
-        jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_PAGES(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this))))
+        jm_appendChild_1__hU__xNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_PAGES(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this))))
         if jexc ~= 0 then do return 0 end end
-        jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this))))
+        jm_appendChild_1__hU__xNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS(), jgetf_ZERO(InventorySearchUtil__uget_commonPhoneStrings(this))))
         if jexc ~= 0 then do return 0 end end
         local l_success: integer = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(l_viewDocumentInterface))
         if jexc ~= 0 then do return 0 end end
@@ -124,70 +124,70 @@ function InventorySearchUtil__m_getNoResults_2__pOO(this: integer, p_viewDocumen
         do return l_success end
     return 0
 end
-function InventorySearchUtil__m_search_3__pOOO(this: integer, p_abeClientInformation: integer, p_searchRequest: integer, p_column: integer): integer
+function InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList(this: integer, p_abeClientInformation: integer, p_searchRequest: integer, p_column: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_searchRequest: integer = p_searchRequest
     local l_column: integer = p_column
-        while true do
+        do
             local l_inventoryEntityInterface: integer = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80094 end
             local l_searchParams: integer = jm_getParams_0(l_searchRequest)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80094 end
             local l_startPage: integer = jm_intValue_0(jm_getStartPageInt_0(l_searchParams))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80094 end
             local l_endPage: integer = jm_intValue_0(jm_getEndPageInt_0(l_searchParams))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80094 end
             local l_pageLength: integer = jm_intValue_0(jm_getLengthInt_0(l_searchParams))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80094 end
             local l_savedPagesInRange: integer = 0
             local l_columnValueHashMap: integer = jm_get_0(l_searchParams)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80094 end
             local l_keyword: integer = jm_all_1__hO__xString(Replace__new_2(jr_str("-"), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap, jgetf_KEYWORDS(InventorySearchUtil__uget_basicItemData(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80094 end
             if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_keyword)) then
-                do return 0 end
+                do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N80094 end do return jreturn end end
             end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80094 end
             if jt(jb(l_startPage >= 0)) then
                 if jt(jb(l_pageLength == 0)) then
                     l_pageLength = SearchData__sget_DEFAULT_PAGE_LENGTH()
                 end
                 local l_MAXPAGES: integer = 100
                 local l_productListingPages: integer = jr_newArray(l_MAXPAGES)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
                 local l_documents: integer = jr_newArray(l_MAXPAGES)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
                 local l_inventoryNodes: integer = jr_newArray(l_MAXPAGES)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
                 l_keyword = jm_toUpperCase_0(l_keyword)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
                 local l_lastPage: integer = (-1)
                 local l_numberOfResultsOnCurrentPage: integer = 0
                 local l_numberOfResults: integer = 0
                 local l_viewDocumentInterface: integer = TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
                 local l_inventoryNode: integer = jm_createElement_1__hS(jm_getDoc_0(l_viewDocumentInterface), InventoryData__sget_INVENTORY())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
                 jm_appendChild_1__hO__xNode(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
-                if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0(Integer__new_1(l_startPage))))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
+                jm_appendChild_1__hU__xNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0(Integer__new_1(l_startPage))))
+                if jexc ~= 0 then goto jtr_N80094 end
                 if jt(jb(jm_getFileBaseName_0(l_searchRequest) ~= 0)) then
                     jm_appendChild_1__hU(l_inventoryNode, jm_getFileBaseNameNode_1__hU(l_searchRequest, jm_getDoc_0(l_viewDocumentInterface)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80094 end
                 end
                 local l_currentPage: integer = (-1)
                 local l_size: integer = jm_size_0(l_column)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
                 do
                     local l_index: integer = 0
-                    local jfirst_N80381: boolean = true
+                    local jfirst_N81529: boolean = true
                     while true do
-                        if not jfirst_N80381 then
+                        if not jfirst_N81529 then
                             l_index = ji(l_index + 1)
                         end
-                        jfirst_N80381 = false
+                        jfirst_N81529 = false
                         if not jt(jb(l_index < l_size)) then break end
                         do
                     local l_product: integer = jr_newString1(jm_get_1__hI(l_column, l_index))
@@ -202,7 +202,7 @@ function InventorySearchUtil__m_search_3__pOOO(this: integer, p_abeClientInforma
                         if jt(jb(jt(jb(ji(l_currentPage + 1) >= l_startPage)) and jt(jb(ji(l_currentPage + 1) <= l_endPage)))) then
                             local l_itemNode: integer = jm_toXmlNode_1__hU(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), jm_getDoc_0(l_viewDocumentInterface))
                             if jexc ~= 0 then do break end end
-                            jm_appendChild_1__hU(l_itemNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), BasketData__sget_ITEMTOTALINBASKET(), jgetf_ONE(InventorySearchUtil__uget_commonPhoneStrings(this))))
+                            jm_appendChild_1__hU__xNode(l_itemNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), BasketData__sget_ITEMTOTALINBASKET(), jgetf_ONE(InventorySearchUtil__uget_commonPhoneStrings(this))))
                             if jexc ~= 0 then do break end end
                             jm_appendChild_1__hU(l_inventoryNode, jm_cloneNode_1__hZ(l_itemNode, 1))
                             if jexc ~= 0 then do break end end
@@ -211,7 +211,7 @@ function InventorySearchUtil__m_search_3__pOOO(this: integer, p_abeClientInforma
                         l_numberOfResultsOnCurrentPage = ji(l_numberOfResultsOnCurrentPage + 1)
                         if jt(jb(l_lastPage < l_currentPage)) then
                             if jt(jb(jt(jb(l_currentPage >= l_startPage)) and jt(jb(l_currentPage <= l_endPage)))) then
-                                jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(l_numberOfResultsOnCurrentPage))))
+                                jm_appendChild_1__hU__xNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(l_numberOfResultsOnCurrentPage))))
                                 if jexc ~= 0 then do break end end
                                 jr_aset(l_documents, l_currentPage, jm_getDoc_0(l_viewDocumentInterface))
                                 if jexc ~= 0 then do break end end
@@ -224,7 +224,7 @@ function InventorySearchUtil__m_search_3__pOOO(this: integer, p_abeClientInforma
                                 if jexc ~= 0 then do break end end
                                 jm_appendChild_1__hO__xNode(jm_getBaseNode_0(l_viewDocumentInterface), l_inventoryNode)
                                 if jexc ~= 0 then do break end end
-                                jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0(Integer__new_1(ji(l_currentPage + 1)))))
+                                jm_appendChild_1__hU__xNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_PAGE(), jm_toString_0(Integer__new_1(ji(l_currentPage + 1)))))
                                 if jexc ~= 0 then do break end end
                                 if jt(jb(jm_getFileBaseName_0(l_searchRequest) ~= 0)) then
                                     jm_appendChild_1__hU(l_inventoryNode, jm_getFileBaseNameNode_1__hU(l_searchRequest, jm_getDoc_0(l_viewDocumentInterface)))
@@ -240,17 +240,17 @@ function InventorySearchUtil__m_search_3__pOOO(this: integer, p_abeClientInforma
                         end
                     end
                         end
-                    ::jcl_N80381::
+                    ::jcl_N81529::
                     end
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
                 if jt(jb(jt(jb(l_numberOfResultsOnCurrentPage > 0)) and jt((jb(jt(jb(ji(l_currentPage + 1) >= l_startPage)) and jt(jb(ji(l_currentPage + 1) <= l_endPage))))))) then
-                    jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(ji(l_numberOfResultsOnCurrentPage - 1)))))
-                    if jexc ~= 0 then do break end end
+                    jm_appendChild_1__hU__xNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hUSS(jm_getDoc_0(l_viewDocumentInterface), SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(ji(l_numberOfResultsOnCurrentPage - 1)))))
+                    if jexc ~= 0 then goto jtr_N80094 end
                     jr_aset(l_documents, ji(l_lastPage + 1), jm_getDoc_0(l_viewDocumentInterface))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80094 end
                     jr_aset(l_inventoryNodes, ji(l_lastPage + 1), l_inventoryNode)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80094 end
                     l_savedPagesInRange = ji(l_savedPagesInRange + 1)
                 end
                 if jt(jb(l_numberOfResultsOnCurrentPage > 0)) then
@@ -261,29 +261,29 @@ function InventorySearchUtil__m_search_3__pOOO(this: integer, p_abeClientInforma
                 end
                 do
                     local l_index: integer = l_startPage
-                    local jfirst_N82343: boolean = true
+                    local jfirst_N83491: boolean = true
                     while true do
-                        if not jfirst_N82343 then
+                        if not jfirst_N83491 then
                             l_index = ji(l_index + 1)
                         end
-                        jfirst_N82343 = false
+                        jfirst_N83491 = false
                         if not jt(jb(l_index <= l_endPage)) then break end
                         do
                     if jt(jb(l_index <= l_lastPage)) then
                         local l_tempDocument: integer = jr_aget(l_documents, l_index)
                         if jexc ~= 0 then do break end end
-                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument, SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(Integer__new_1(ji(l_lastPage + 1)))))
+                        jm_appendChild_1__hU__xNode(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument, SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(Integer__new_1(ji(l_lastPage + 1)))))
                         if jexc ~= 0 then do break end end
-                        jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument, SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(Integer__new_1(l_numberOfResults))))
+                        jm_appendChild_1__hU__xNode(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument, SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(Integer__new_1(l_numberOfResults))))
                         if jexc ~= 0 then do break end end
                         do
                             local l_pageIndex: integer = 0
-                            local jfirst_N82658: boolean = true
+                            local jfirst_N83806: boolean = true
                             while true do
-                                if not jfirst_N82658 then
+                                if not jfirst_N83806 then
                                     l_pageIndex = ji(l_pageIndex + 1)
                                 end
-                                jfirst_N82658 = false
+                                jfirst_N83806 = false
                                 if not jt(jb(l_pageIndex <= l_lastPage)) then break end
                                 do
                             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
@@ -295,14 +295,14 @@ function InventorySearchUtil__m_search_3__pOOO(this: integer, p_abeClientInforma
                                     jm_append_1__hS(l_stringBuffer, jr_strOfLong(l_pageIndex))
                                     if jexc ~= 0 then do break end end
                                 end
-                                jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)))
+                                jm_appendChild_1__hU__xNode(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), jm_toString_0(l_stringBuffer)))
                                 if jexc ~= 0 then do break end end
                             else
-                                jm_appendChild_1__hU(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), SearchData__sget_SEARCH()))
+                                jm_appendChild_1__hU__xNode(jr_aget(l_inventoryNodes, l_index), ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument, SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex), SearchData__sget_SEARCH()))
                                 if jexc ~= 0 then do break end end
                             end
                                 end
-                            ::jcl_N82658::
+                            ::jcl_N83806::
                             end
                         end
                         if jexc ~= 0 then do break end end
@@ -312,22 +312,22 @@ function InventorySearchUtil__m_search_3__pOOO(this: integer, p_abeClientInforma
                         if jexc ~= 0 then do break end end
                     end
                         end
-                    ::jcl_N82343::
+                    ::jcl_N83491::
                     end
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80094 end
                 if jt(jb(l_savedPagesInRange == 0)) then
                     local l_result: integer = jm_getNoResults_2__hOO__xTransformDocumentInterface_Node(this, l_viewDocumentInterface, l_inventoryNode)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80094 end
                     jr_aset(l_productListingPages, 0, jm_translate_1__hS(StoreTransformer__new_2(l_abeClientInformation, TransformInfoHttpSearch__new_1(l_searchRequest)), l_result))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80094 end
                 end
-                do return l_productListingPages end
+                do local jreturn: integer = l_productListingPages if jexc ~= 0 then goto jtr_N80094 end do return jreturn end end
             else
-                do return 0 end
+                do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N80094 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N80094::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

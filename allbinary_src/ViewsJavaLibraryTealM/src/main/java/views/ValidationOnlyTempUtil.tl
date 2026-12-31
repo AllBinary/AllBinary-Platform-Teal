@@ -57,18 +57,18 @@ function ValidationOnlyTempUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ValidationOnlyTempUtil__m_view_1__pO(this: integer, p_validationComponentInterface: integer): integer
+function ValidationOnlyTempUtil__m_view_1__pO__xValidationComponentInterface(this: integer, p_validationComponentInterface: integer): integer
     local l_validationComponentInterface: integer = p_validationComponentInterface
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ValidationOnlyTempUtil__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(jm_getTransformInfoInterface_0(l_validationComponentInterface))), this, jr_str("view()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69170 end
             end
-            do return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) end
-            break
+            do local jreturn: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) if jexc ~= 0 then goto jtr_N69170 end do return jreturn end end
         end
+        ::jtr_N69170::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

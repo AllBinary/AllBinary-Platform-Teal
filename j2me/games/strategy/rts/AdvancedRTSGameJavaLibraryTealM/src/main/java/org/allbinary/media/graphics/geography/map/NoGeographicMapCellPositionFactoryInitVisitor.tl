@@ -37,7 +37,7 @@ function NoGeographicMapCellPositionFactoryInitVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this: integer, p_tiledLayer: integer, p_cellPosition: integer): integer
+function NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(this: integer, p_tiledLayer: integer, p_cellPosition: integer): integer
     local l_tiledLayer: integer = p_tiledLayer
     local l_cellPosition: integer = p_cellPosition
     return 0

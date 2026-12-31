@@ -65,7 +65,7 @@ function ShaderManager__new_2(p_GL_VERTEX_SHADER: integer, p_GL_FRAGMENT_SHADER:
     if jexc ~= 0 then return 0 end
     return this
 end
-function ShaderManager__m_load_4__pOSAI(this: integer, p_gl: integer, p_resource: integer, p_shaderAsStringArray: integer, p_shaderType: integer): integer
+function ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(this: integer, p_gl: integer, p_resource: integer, p_shaderAsStringArray: integer, p_shaderType: integer): integer
     local l_gl: integer = p_gl
     local l_resource: integer = p_resource
     local l_shaderAsStringArray: integer = p_shaderAsStringArray
@@ -73,7 +73,7 @@ function ShaderManager__m_load_4__pOSAI(this: integer, p_gl: integer, p_resource
         do return (-1) end
     return 0
 end
-function ShaderManager__m_loadShader_4__pOSOI(this: integer, p_gl: integer, p_resource: integer, p_stringList: integer, p_shaderType: integer): integer
+function ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(this: integer, p_gl: integer, p_resource: integer, p_stringList: integer, p_shaderType: integer): integer
     local l_gl: integer = p_gl
     local l_resource: integer = p_resource
     local l_stringList: integer = p_stringList

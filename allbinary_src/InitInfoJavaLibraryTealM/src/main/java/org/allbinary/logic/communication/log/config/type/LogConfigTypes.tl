@@ -16,6 +16,16 @@
 -- jpackage org.allbinary.logic.communication.log.config.type
 -- jclass LogConfigTypes extends Object
 global LogConfigTypes__sinit: integer = 0
+global LogConfigTypes__sv_CLASS_LOCK_OBJECT: integer = 0
+function LogConfigTypes__sget_CLASS_LOCK_OBJECT(): integer
+    LogConfigTypes__clinit()
+    return LogConfigTypes__sv_CLASS_LOCK_OBJECT
+end
+function LogConfigTypes__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    LogConfigTypes__clinit()
+    LogConfigTypes__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION: integer = 0
 function LogConfigTypes__sget_JSP_ERROR_NO_FUNCTION(): integer
     LogConfigTypes__clinit()
@@ -40,6 +50,7 @@ function LogConfigTypes__clinit(): integer
     if LogConfigTypes__sinit ~= 0 then return 0 end
     LogConfigTypes__sinit = 1
     Object__clinit()
+    LogConfigTypes__sv_CLASS_LOCK_OBJECT = Object__new_0()
     LogConfigTypes__sv_JSP_ERROR_NO_FUNCTION = jr_str("in JSP Not In Function")
     LogConfigTypes__sv_LOGGING = BasicArrayListD__new_0()
     do
@@ -66,32 +77,34 @@ function LogConfigTypes__new_0(): integer
 end
 function LogConfigTypes__s_init_0(): integer
     LogConfigTypes__clinit()
-        while true do
-            PreLogUtil__s_put_3__hSSS(jr_str("Initialize LogconfigTypes"), jr_str("LogConfigTypes"), jr_str("init()"))
-            if jexc ~= 0 then do break end end
-            LogConfigTypeFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
-            local l_loggingInitInfo: integer = LoggingInitInfo__new_0()
-            if jexc ~= 0 then do break end end
-            local l_logConfigTypeVector: integer = jm_getTypeList_0(l_loggingInitInfo)
-            if jexc ~= 0 then do break end end
-            PreLogUtil__s_put_3__hSSS(jr_concat(jr_str("Number Of Log Configs: "), jr_strOfLong(jm_getNumberOfLogConfigs_0(l_loggingInitInfo))), jr_str("LogConfigTypes"), jr_str("init()"))
-            if jexc ~= 0 then do break end end
-            PreLogUtil__s_put_3__hSSS(jr_concat(jr_str("Number Of Log Config Type Names: "), jr_strOfLong(jm_size_0(l_logConfigTypeVector))), jr_str("LogConfigTypes"), jr_str("init()"))
-            if jexc ~= 0 then do break end end
-            jm_addAllList_1__hO__xBasicArrayList(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector)
-            if jexc ~= 0 then do break end end
-            jm_add_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_NETBEANS_MODULE(LogConfigTypeFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
-            break
-        end
-        if jexc ~= 0 and (jr_catch(jcid_Exception)) then
-            local l_e: integer = jexc
-            jexc = 0
-            PreLogUtil__s_putSE_4__hSSSU(jr_str("Unable to initialize LogConfigTypes"), jr_str("LogConfigTypes"), jr_str("init()"), l_e)
+        do
+            do
+                PreLogUtil__s_put_3__hSSS(jr_str("Initialize LogconfigTypes"), jr_str("LogConfigTypes"), jr_str("init()"))
+                if jexc ~= 0 then goto jtr_N69595 end
+                LogConfigTypeFactory__s_getInstance_0()
+                if jexc ~= 0 then goto jtr_N69595 end
+                local l_loggingInitInfo: integer = LoggingInitInfo__new_0()
+                if jexc ~= 0 then goto jtr_N69595 end
+                local l_logConfigTypeVector: integer = jm_getTypeList_0(l_loggingInitInfo)
+                if jexc ~= 0 then goto jtr_N69595 end
+                PreLogUtil__s_put_3__hSSS(jr_concat(jr_str("Number Of Log Configs: "), jr_strOfLong(jm_getNumberOfLogConfigs_0(l_loggingInitInfo))), jr_str("LogConfigTypes"), jr_str("init()"))
+                if jexc ~= 0 then goto jtr_N69595 end
+                PreLogUtil__s_put_3__hSSS(jr_concat(jr_str("Number Of Log Config Type Names: "), jr_strOfLong(jm_size_0(l_logConfigTypeVector))), jr_str("LogConfigTypes"), jr_str("init()"))
+                if jexc ~= 0 then goto jtr_N69595 end
+                jm_addAllList_1__hO__xBasicArrayList(LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector)
+                if jexc ~= 0 then goto jtr_N69595 end
+                jm_add_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_NETBEANS_MODULE(LogConfigTypeFactory__s_getInstance_0()))
+                if jexc ~= 0 then goto jtr_N69595 end
+            end
+            ::jtr_N69595::
+            if jexc ~= 0 and (jr_catch(jcid_Exception)) then
+                local l_e: integer = jexc
+                jexc = 0
+                PreLogUtil__s_putSE_4__hSSSU(jr_str("Unable to initialize LogConfigTypes"), jr_str("LogConfigTypes"), jr_str("init()"), l_e)
+                if jexc ~= 0 then do return 0 end end
+            end
             if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function LogConfigTypes__s_getInstance_1__pO(p_node: integer): integer
@@ -113,12 +126,12 @@ function LogConfigTypes__s_getInstance_1__pO(p_node: integer): integer
         local l_logConfigType: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N69269: boolean = true
+            local jfirst_N70551: boolean = true
             while true do
-                if not jfirst_N69269 then
+                if not jfirst_N70551 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69269 = false
+                jfirst_N70551 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_logConfigType = jm_get_1__hI(l_availableLogConfigTypes, l_index)
@@ -127,7 +140,7 @@ function LogConfigTypes__s_getInstance_1__pO(p_node: integer): integer
                 do return l_logConfigType end
             end
                 end
-            ::jcl_N69269::
+            ::jcl_N70551::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -75,7 +75,7 @@ function PathFindingNodeCostInfo__m_addCostFromStart_1__pL(this: integer, p_cost
         PathFindingNodeCostInfo__uset_costFromStartP(this, jladd(PathFindingNodeCostInfo__uget_costFromStartP(this), l_cost))
     return 0
 end
-function PathFindingNodeCostInfo__m_compareTo_1__pO(this: integer, p_pathFindingNodeCostInfo: integer): integer
+function PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo(this: integer, p_pathFindingNodeCostInfo: integer): integer
     local l_pathFindingNodeCostInfo: integer = p_pathFindingNodeCostInfo
         if jt(jb(PathFindingNodeCostInfo__uget_totalCostP(this) < jgetf_totalCostP(l_pathFindingNodeCostInfo))) then
             do return (-1) end
@@ -88,7 +88,7 @@ end
 function PathFindingNodeCostInfo__m_toString_0(this: integer): integer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(this)))
+        jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(this)))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end

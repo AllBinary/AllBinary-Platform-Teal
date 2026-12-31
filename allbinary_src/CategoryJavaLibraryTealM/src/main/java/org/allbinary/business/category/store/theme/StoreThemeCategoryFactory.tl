@@ -50,12 +50,12 @@ function StoreThemeCategoryFactory__new_1(p_transformInfoInterface: integer): in
     return this
 end
 function StoreThemeCategoryFactory__m_getRootInstance_0(this: integer): integer
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = RootStoreThemeCategoryPropertiesFactory__new_1(StoreThemeCategoryFactory__uget_transformInfoInterface(this))
-            if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, 0) end
-            break
+            if jexc ~= 0 then goto jtr_N72315 end
+            do local jreturn: integer = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, 0) if jexc ~= 0 then goto jtr_N72315 end do return jreturn end end
         end
+        ::jtr_N72315::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -68,16 +68,16 @@ function StoreThemeCategoryFactory__m_getRootInstance_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StoreThemeCategoryFactory__m_getRootInstance_1__pO(this: integer, p_categoryAbPath: integer): integer
+function StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath(this: integer, p_categoryAbPath: integer): integer
     local l_categoryAbPath: integer = p_categoryAbPath
-        while true do
+        do
             local l_level: integer = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryAbPath)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72639 end
             local l_categoryPropertiesFactoryInterface: integer = RootStoreThemeCategoryPropertiesFactory__new_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryAbPath)
-            if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) end
-            break
+            if jexc ~= 0 then goto jtr_N72639 end
+            do local jreturn: integer = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) if jexc ~= 0 then goto jtr_N72639 end do return jreturn end end
         end
+        ::jtr_N72639::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -90,18 +90,18 @@ function StoreThemeCategoryFactory__m_getRootInstance_1__pO(this: integer, p_cat
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO(this: integer, p_node: integer): integer
+function StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode(this: integer, p_node: integer): integer
     local l_node: integer = p_node
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = RootStoreThemeCategoryPropertiesFactory__new_b_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73045 end
             local l_categoryPath: integer = AbPath__new_2(CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73045 end
             local l_level: integer = CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath)
-            if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_b_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level) end
-            break
+            if jexc ~= 0 then goto jtr_N73045 end
+            do local jreturn: integer = StoreThemeCategory__new_b_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level) if jexc ~= 0 then goto jtr_N73045 end do return jreturn end end
         end
+        ::jtr_N73045::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -117,12 +117,12 @@ end
 function StoreThemeCategoryFactory__m_getInstance_2__pSI(this: integer, p_categoryPath: integer, p_level: integer): integer
     local l_categoryPath: integer = p_categoryPath
     local l_level: integer = p_level
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_categoryPath)
-            if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) end
-            break
+            if jexc ~= 0 then goto jtr_N73548 end
+            do local jreturn: integer = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) if jexc ~= 0 then goto jtr_N73548 end do return jreturn end end
         end
+        ::jtr_N73548::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -135,16 +135,16 @@ function StoreThemeCategoryFactory__m_getInstance_2__pSI(this: integer, p_catego
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StoreThemeCategoryFactory__m_getInstance_3__pOOS(this: integer, p_rootCategoryInterface: integer, p_parentCategoryInterface: integer, p_categoryPath: integer): integer
+function StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String(this: integer, p_rootCategoryInterface: integer, p_parentCategoryInterface: integer, p_categoryPath: integer): integer
     local l_rootCategoryInterface: integer = p_rootCategoryInterface
     local l_parentCategoryInterface: integer = p_parentCategoryInterface
     local l_categoryPath: integer = p_categoryPath
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_1(l_categoryPath)
-            if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N73906 end
+            do local jreturn: integer = StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) if jexc ~= 0 then goto jtr_N73906 end do return jreturn end end
         end
+        ::jtr_N73906::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -160,12 +160,12 @@ end
 function StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int(this: integer, p_node: integer, p_level: integer): integer
     local l_node: integer = p_node
     local l_level: integer = p_level
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_b_1(l_node)
-            if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) end
-            break
+            if jexc ~= 0 then goto jtr_N74290 end
+            do local jreturn: integer = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) if jexc ~= 0 then goto jtr_N74290 end do return jreturn end end
         end
+        ::jtr_N74290::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -182,12 +182,12 @@ function StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_Ca
     local l_rootCategoryInterface: integer = p_rootCategoryInterface
     local l_parentCategoryInterface: integer = p_parentCategoryInterface
     local l_node: integer = p_node
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_b_1(l_node)
-            if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N74644 end
+            do local jreturn: integer = StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) if jexc ~= 0 then goto jtr_N74644 end do return jreturn end end
         end
+        ::jtr_N74644::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -203,12 +203,12 @@ end
 function StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int(this: integer, p_categoryPropertiesHashMap: integer, p_level: integer): integer
     local l_categoryPropertiesHashMap: integer = p_categoryPropertiesHashMap
     local l_level: integer = p_level
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap)
-            if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) end
-            break
+            if jexc ~= 0 then goto jtr_N75024 end
+            do local jreturn: integer = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level) if jexc ~= 0 then goto jtr_N75024 end do return jreturn end end
         end
+        ::jtr_N75024::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -225,12 +225,12 @@ function StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_Ca
     local l_rootCategoryInterface: integer = p_rootCategoryInterface
     local l_parentCategoryInterface: integer = p_parentCategoryInterface
     local l_categoryPropertiesHashMap: integer = p_categoryPropertiesHashMap
-        while true do
+        do
             local l_categoryPropertiesFactoryInterface: integer = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap)
-            if jexc ~= 0 then do break end end
-            do return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N75382 end
+            do local jreturn: integer = StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface) if jexc ~= 0 then goto jtr_N75382 end do return jreturn end end
         end
+        ::jtr_N75382::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

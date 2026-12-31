@@ -15,6 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics.font
 -- jclass MyFontProcessor extends Object
+-- jfield MyFontProcessor fontLoaded
 global MyFontProcessor__sinit: integer = 0
 global MyFontProcessor__sv_instance: integer = 0
 function MyFontProcessor__sget_instance(): integer
@@ -34,6 +35,8 @@ function MyFontProcessor__clinit(): integer
     return 0
 end
 function MyFontProcessor__initFields(this: integer): integer
+    MyFontProcessor__uset_fontLoaded(this, 0)
+    if jexc ~= 0 then return 0 end
     return 0
 end
 function MyFontProcessor__init_0(this: integer): integer
@@ -66,7 +69,16 @@ function MyFontProcessor__s_getInstance_0(): integer
         do return MyFontProcessor__sget_instance() end
     return 0
 end
-function MyFontProcessor__m_process_1__pO(this: integer, p_graphics: integer): integer
+function MyFontProcessor__m_isFontLoaded_0(this: integer): integer
+        do return MyFontProcessor__uget_fontLoaded(this) end
+    return 0
+end
+function MyFontProcessor__m_setFontLoaded_1__pZ(this: integer, p_fontLoaded: integer): integer
+    local l_fontLoaded: integer = p_fontLoaded
+        MyFontProcessor__uset_fontLoaded(this, l_fontLoaded)
+    return 0
+end
+function MyFontProcessor__m_process_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

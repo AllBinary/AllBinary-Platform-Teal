@@ -42,14 +42,14 @@ function NewValidationView__new_1(p_transformInfoInterface: integer): integer
     return this
 end
 function NewValidationView__m_isValid_0(this: integer): integer
-        while true do
-            do return 1 end
-            break
+        do
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N71678 end do return jreturn end end
         end
+        ::jtr_N71678::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
     return 0
 end
@@ -57,7 +57,7 @@ function NewValidationView__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function NewValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function NewValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

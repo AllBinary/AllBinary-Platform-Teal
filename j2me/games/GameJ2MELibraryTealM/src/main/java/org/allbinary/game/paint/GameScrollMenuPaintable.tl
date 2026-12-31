@@ -52,11 +52,11 @@ function GameScrollMenuPaintable__m_setState_1__pI(this: integer, p_state: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameScrollMenuPaintable__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
     return 0
 end
-function GameScrollMenuPaintable__m_setColor_1__pO(this: integer, p_basicColor: integer): integer
+function GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         local l_mainGameDemoStatePaintable: integer = jm_getMainDemoStatePaintable_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -72,12 +72,12 @@ function GameScrollMenuPaintable__m_setColor_1__pO(this: integer, p_basicColor: 
         local l_stringComponent: integer = 0
         do
             local l_index: integer = ji(jm_size_0(l_scrollSelectionForm) - 1)
-            local jfirst_N74560: boolean = true
+            local jfirst_N74633: boolean = true
             while true do
-                if not jfirst_N74560 then
+                if not jfirst_N74633 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N74560 = false
+                jfirst_N74633 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_item = jm_get_1__hI(l_scrollSelectionForm, l_index)
@@ -89,7 +89,7 @@ function GameScrollMenuPaintable__m_setColor_1__pO(this: integer, p_basicColor: 
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N74560::
+            ::jcl_N74633::
             end
         end
         if jexc ~= 0 then do return 0 end end

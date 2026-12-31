@@ -61,13 +61,13 @@ function VirtualKeyboardAPI1__new_1(p_activity: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(this: integer, p_virtualKeyboardEvent: integer): integer
+function VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this: integer, p_virtualKeyboardEvent: integer): integer
     local l_virtualKeyboardEvent: integer = p_virtualKeyboardEvent
         VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(this, l_virtualKeyboardEvent)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VirtualKeyboardAPI1__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function VirtualKeyboardAPI1__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         VirtualKeyboard__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
         if jexc ~= 0 then do return 0 end end

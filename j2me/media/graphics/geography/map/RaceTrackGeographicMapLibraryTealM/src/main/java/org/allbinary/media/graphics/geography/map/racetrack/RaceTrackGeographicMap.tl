@@ -52,7 +52,7 @@ function RaceTrackGeographicMap__m_getCustomMapGenerator_0(this: integer): integ
         do return RaceTrackGeographicMap__uget_customMapGenerator(this) end
     return 0
 end
-function RaceTrackGeographicMap__m_isValid_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_customMapArray: integer = jm_getCustomMapArray_0(RaceTrackGeographicMap__uget_customMapGenerator(this))
         if jexc ~= 0 then do return 0 end end

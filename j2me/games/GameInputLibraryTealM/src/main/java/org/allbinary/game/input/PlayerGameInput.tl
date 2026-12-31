@@ -45,45 +45,57 @@ function PlayerGameInput__new_3(p_gameKeyEventList: integer, p_removalGameKeyEve
     if jexc ~= 0 then return 0 end
     return this
 end
-function PlayerGameInput__m_onPressGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
-        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
-        if jexc ~= 0 then do return 0 end end
-        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if jexc ~= 0 then do return 0 end end
+            jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
-function PlayerGameInput__m_onDownGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
-        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
-function PlayerGameInput__m_onDownKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
-        jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
-        if jexc ~= 0 then do return 0 end end
-        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if jexc ~= 0 then do return 0 end end
+            jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
-function PlayerGameInput__m_onDownKey_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function PlayerGameInput__m_onDownKey_1__pO__xInteger(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this)))
-        if jexc ~= 0 then do return 0 end end
+        do
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameKeyEvent))), this, jgetf_ON_DOWN_GAME_KEY(PlayerGameInput__uget_gameInputStrings(this)))
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
-function PlayerGameInput__m_onUpGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
-        jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
-function PlayerGameInput__m_onUpKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
+        do
+        end
     return 0
 end
-function PlayerGameInput__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end

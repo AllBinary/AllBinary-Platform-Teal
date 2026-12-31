@@ -42,7 +42,7 @@ function GenericInputAutomationWorker__init_4(this: integer, p_inputAutomationAc
         GenericInputAutomationWorker__initFields(this)
         jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GenericInputAutomationWorker__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
-        jm_setCaptureWorker_1__hU(this, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile(l_genericProfile))
+        jm_setCaptureWorker_1__hU__xCaptureWorkerInterface(this, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile(l_genericProfile))
         if jexc ~= 0 then do return 0 end end
         jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface(this, l_inputAutomationActionInterface)
         if jexc ~= 0 then do return 0 end end
@@ -58,12 +58,12 @@ function GenericInputAutomationWorker__init_4(this: integer, p_inputAutomationAc
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70828: boolean = true
+            local jfirst_N70948: boolean = true
             while true do
-                if not jfirst_N70828 then
+                if not jfirst_N70948 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70828 = false
+                jfirst_N70948 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_genericProfileDataWorkerType: integer = jm_get_1__hI(l_vector, l_index)
@@ -78,7 +78,7 @@ function GenericInputAutomationWorker__init_4(this: integer, p_inputAutomationAc
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N70828::
+            ::jcl_N70948::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -119,12 +119,12 @@ function GenericInputAutomationWorker__m_processDataWorkerResults_0(this: intege
                 local l_size: integer = jr_alen(l_actionNameArray)
                 do
                     local l_index: integer = 0
-                    local jfirst_N72095: boolean = true
+                    local jfirst_N72215: boolean = true
                     while true do
-                        if not jfirst_N72095 then
+                        if not jfirst_N72215 then
                             l_index = ji(l_index + 1)
                         end
-                        jfirst_N72095 = false
+                        jfirst_N72215 = false
                         if not jt(jb(l_index < l_size)) then break end
                         do
                     local l_actionNameString: integer = jr_aget(l_actionNameArray, l_index)
@@ -137,10 +137,10 @@ function GenericInputAutomationWorker__m_processDataWorkerResults_0(this: intege
                     if jexc ~= 0 then do break end end
                     local l_vector: integer = jm_getProfileActionConditionInterfaceVector_0(l_genericProfileActionScript)
                     if jexc ~= 0 then do break end end
-                    CaptureWorkerUtil__s_processProfileActionConditions_2__hOO(l_vector, GenericInputAutomationWorker__u_getFrame_0(this))
+                    CaptureWorkerUtil__s_processProfileActionConditions_2__hOO__xBasicArrayList_Long(l_vector, GenericInputAutomationWorker__u_getFrame_0(this))
                     if jexc ~= 0 then do break end end
                         end
-                    ::jcl_N72095::
+                    ::jcl_N72215::
                     end
                 end
                 if jexc ~= 0 then do return 0 end end
@@ -166,7 +166,7 @@ function GenericInputAutomationWorker__m_getGenericProfile_0(this: integer): int
         do return GenericInputAutomationWorker__uget_genericProfile(this) end
     return 0
 end
-function GenericInputAutomationWorker__m_setGenericProfile_1__pO(this: integer, p_genericProfile: integer): integer
+function GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile(this: integer, p_genericProfile: integer): integer
     local l_genericProfile: integer = p_genericProfile
         GenericInputAutomationWorker__uset_genericProfile(this, l_genericProfile)
     return 0
@@ -175,7 +175,7 @@ function GenericInputAutomationWorker__m_getFrame_0(this: integer): integer
         do return GenericInputAutomationWorker__uget_frame(this) end
     return 0
 end
-function GenericInputAutomationWorker__m_setFrame_1__pO(this: integer, p_frame: integer): integer
+function GenericInputAutomationWorker__m_setFrame_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         GenericInputAutomationWorker__uset_frame(this, l_frame)
     return 0

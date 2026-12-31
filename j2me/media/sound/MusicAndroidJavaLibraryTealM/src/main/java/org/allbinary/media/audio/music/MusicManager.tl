@@ -63,8 +63,8 @@ function MusicManager__new_2(p_musicServiceClass: integer, p_songList: integer):
     if jexc ~= 0 then return 0 end
     return this
 end
-function MusicManager__m_nextSong_3__pOII(this: integer, p_nextSongSound: integer, p_leftVolume: integer, p_rightVolume: integer): integer
-    local l_nextSongSound: integer = p_nextSongSound
+function MusicManager__m_nextSong_3__pOII__xSound_int_int(this: integer, p_nextSongSound: integer, p_leftVolume: integer, p_rightVolume: integer): integer
+    local l_nextSongSound: integer = p_nextSongSound p_nextSongSound = 0
     local l_leftVolume: integer = p_leftVolume
     local l_rightVolume: integer = p_rightVolume
         if jt(jb(l_nextSongSound == 0)) then
@@ -103,9 +103,9 @@ end
 function MusicManager__m_show_0(this: integer): integer
         do
             local l_index: integer = jm_size_0(MusicManager__uget_songList(this))
-            local jfirst_N71307: boolean = true
+            local jfirst_N72810: boolean = true
             while true do
-                jfirst_N71307 = false
+                jfirst_N72810 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             local l_sound: integer = jm_get_1__hI(MusicManager__uget_songList(this), l_index)
@@ -115,39 +115,39 @@ function MusicManager__m_show_0(this: integer): integer
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(l_sound)), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71307::
+            ::jcl_N72810::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function MusicManager__m_startNewSong_0(this: integer): integer
-        while true do
+        do
             jm_stopService_1__hO(jm_getContext_0(MusicManager__uget_resourceUtil(this)), MusicManager__uget_currentIntent(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73194 end
             if jt(jb(MusicManager__uget_nextSongSound(this) == NoSound__s_getInstance_0())) then
                 MusicManager__uset_currentSongSound(this, jm_getRandom_1__hO(MusicManager__uget_basicArrayListUtil(this), MusicManager__uget_songList(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73194 end
             else
                 MusicManager__uset_currentSongSound(this, MusicManager__uget_nextSongSound(this))
                 MusicManager__uset_nextSongSound(this, NoSound__s_getInstance_0())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73194 end
             end
             local l_duration: integer = jm_getDuration_0(MusicManager__uget_currentSongSound(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73194 end
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), MusicManager__uget_PLAY(this)), jm_getResource_0(MusicManager__uget_currentSongSound(this))), MusicManager__uget_FOR(this)), l_duration)), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73194 end
             jsetf_delay(MusicManager__uget_timeDelayHelper(this), ji(l_duration))
             jm_putExtra_2__hSI(MusicManager__uget_currentIntent(this), jgetf_SONG_EXTRA(MusicManager__uget_musicStrings(this)), jm_intValue_0(jm_getResourceId_1__hS(MusicManager__uget_resourceUtil(this), jm_getResource_0(MusicManager__uget_currentSongSound(this)))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73194 end
             jm_putExtra_2__hSI(MusicManager__uget_currentIntent(this), jgetf_LEFT_VOLUME(MusicManager__uget_musicStrings(this)), MusicManager__uget_leftVolume(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73194 end
             jm_putExtra_2__hSI(MusicManager__uget_currentIntent(this), jgetf_RIGHT_VOLUME(MusicManager__uget_musicStrings(this)), MusicManager__uget_rightVolume(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73194 end
             jm_startService_1__hO(jm_getContext_0(MusicManager__uget_resourceUtil(this)), MusicManager__uget_currentIntent(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N73194 end
         end
+        ::jtr_N73194::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

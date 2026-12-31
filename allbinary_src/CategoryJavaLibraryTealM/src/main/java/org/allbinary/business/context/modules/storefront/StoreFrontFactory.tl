@@ -43,12 +43,12 @@ function StoreFrontFactory__s_getInstance_1__pS(p_storeName: integer): integer
     local l_storeName: integer = p_storeName
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_storeFronts: integer = jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            do return jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName) end
-            break
+            if jexc ~= 0 then goto jtr_N72630 end
+            do local jreturn: integer = jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName) if jexc ~= 0 then goto jtr_N72630 end do return jreturn end end
         end
+        ::jtr_N72630::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -66,7 +66,7 @@ function GameConfigurationUtil__s_getInstance_0(): integer
         do return GameConfigurationUtil__sget_instance() end
     return 0
 end
-function GameConfigurationUtil__m_change_2__pOO(this: integer, p_gameOptionsForm: integer, p_gauge: integer): integer
+function GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge(this: integer, p_gameOptionsForm: integer, p_gauge: integer): integer
     local l_gameOptionsForm: integer = p_gameOptionsForm
     local l_gauge: integer = p_gauge
         jm_update_1__hO__xGameConfigurationGauge(this, l_gauge)
@@ -79,7 +79,7 @@ function GameConfigurationUtil__m_change_2__pOO(this: integer, p_gameOptionsForm
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameConfigurationUtil__m_update_1__pO(this: integer, p_gauge: integer): integer
+function GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge(this: integer, p_gauge: integer): integer
     local l_gauge: integer = p_gauge
         local l_gameConfigurationSingleton: integer = GameConfigurationSingleton__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -109,7 +109,7 @@ function GameConfigurationUtil__m_update_1__pO(this: integer, p_gauge: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameConfigurationUtil__m_setDefault_1__pO(this: integer, p_gauge: integer): integer
+function GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge(this: integer, p_gauge: integer): integer
     local l_gauge: integer = p_gauge
         local l_gameConfigurationSingleton: integer = GameConfigurationSingleton__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -133,7 +133,7 @@ function GameConfigurationUtil__m_setDefault_1__pO(this: integer, p_gauge: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameConfigurationUtil__m_updateChallange_2__pOO(this: integer, p_gameOptionsForm: integer, p_gameConfiguration: integer): integer
+function GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration(this: integer, p_gameOptionsForm: integer, p_gameConfiguration: integer): integer
     local l_gameOptionsForm: integer = p_gameOptionsForm
     local l_gameConfiguration: integer = p_gameConfiguration
         local l_gameConfigurationSingleton: integer = GameConfigurationSingleton__s_getInstance_0()
@@ -155,12 +155,12 @@ function GameConfigurationUtil__m_updateChallange_2__pOO(this: integer, p_gameOp
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N80197: boolean = true
+                local jfirst_N81074: boolean = true
                 while true do
-                    if not jfirst_N80197 then
+                    if not jfirst_N81074 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N80197 = false
+                    jfirst_N81074 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_item: integer = jm_get_1__hI(l_gameOptionsForm, l_index)
@@ -186,7 +186,7 @@ function GameConfigurationUtil__m_updateChallange_2__pOO(this: integer, p_gameOp
                     end
                 end
                     end
-                ::jcl_N80197::
+                ::jcl_N81074::
                 end
             end
             if jexc ~= 0 then do return 0 end end

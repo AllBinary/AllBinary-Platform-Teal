@@ -229,31 +229,31 @@ function AllBinaryGameCanvas__new_5(p_commandListener: integer, p_gameLayerManag
 end
 function AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
-        while true do
+        do
             local l_font: integer = jm_getFont_0(l_graphics)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N108726 end
             jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jgetf_FD_WIDTH(AllBinaryGameCanvas__uget_canvasStrings(this))), MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)), jgetf_FD_HEIGHT(AllBinaryGameCanvas__uget_canvasStrings(this))), jm_getHeight_0(l_font))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N108726 end
             AllBinaryGameCanvas__uset_fontHeightP(this, jm_getHeight_0(l_font))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N108726 end
             jm_updateMeasurement_1__hO__xGraphics(AllBinaryGameCanvas__uget_myFormUtil(this), l_graphics)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N108726 end
             local l_popupMenuRectangle: integer = jm_getPopupMenuRectangle_0(AllBinaryGameCanvas__uget_myFormUtil(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N108726 end
             local l_basicPopupMenuPaintable: integer = (jm_getOpenMenuPaintable_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N108726 end
             jm_init_1__hO__xRectangle(l_basicPopupMenuPaintable, l_popupMenuRectangle)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N108726 end
             if jt(jb(jm_getPopupMenuInputProcessor_0(this) ~= NoMenuInputProcessor__s_getInstance_0())) then
                 local l_popupMenuInputProcessor: integer = (jm_getPopupMenuInputProcessor_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N108726 end
                 jm_init_1__hO__xRectangle(l_popupMenuInputProcessor, l_popupMenuRectangle)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N108726 end
             end
             AllBinaryGameCanvas__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N108726 end
         end
+        ::jtr_N108726::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -285,14 +285,14 @@ function AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this: integ
 end
 function AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
-        while true do
+        do
             jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this, jgetf_UPDATE_MEASUREMENT(AllBinaryGameCanvas__uget_canvasStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N109832 end
             AllBinaryGameCanvas__uset_myFontProcessor(this, AllBinaryGameCanvas__uget_updateMyFontProcessor(this))
             jm_onDisplayChangeEvent_2__hOO(AllBinaryGameCanvas__uget_menuBehavior(this), this, l_displayChangeEvent)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N109832 end
         end
+        ::jtr_N109832::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -349,11 +349,11 @@ function AllBinaryGameCanvas__m_initPopupMenu_0(this: integer): integer
     return 0
 end
 function AllBinaryGameCanvas__m_initMenu_0(this: integer): integer
-        while true do
+        do
             jm_initMenu_1__hO(AllBinaryGameCanvas__uget_menuBehavior(this), this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N111187 end
         end
+        ::jtr_N111187::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -399,11 +399,11 @@ function AllBinaryGameCanvas__m_initMenu2_0(this: integer): integer
     return 0
 end
 function AllBinaryGameCanvas__m_updateMenu_0(this: integer): integer
-        while true do
+        do
             jm_updateMenu_1__hO(AllBinaryGameCanvas__uget_menuBehavior(this), this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N112228 end
         end
+        ::jtr_N112228::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -427,18 +427,18 @@ function AllBinaryGameCanvas__m_updateMenu2_0(this: integer): integer
         local l_size: integer = jr_alen(l_items)
         do
             local l_index: integer = 0
-            local jfirst_N113055: boolean = true
+            local jfirst_N112702: boolean = true
             while true do
-                if not jfirst_N113055 then
+                if not jfirst_N112702 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N113055 = false
+                jfirst_N112702 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_append_1__hO(l_scrollSelectionForm, jr_aget(l_items, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N113055::
+            ::jcl_N112702::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -451,31 +451,35 @@ function AllBinaryGameCanvas__m_updateMenu2_0(this: integer): integer
     return 0
 end
 function AllBinaryGameCanvas__m_pause_0(this: integer): integer
-        jm_pause_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this)
-        if jexc ~= 0 then do return 0 end end
-        jm_closeMenu_0(this)
-        if jexc ~= 0 then do return 0 end end
-        RunnableCanvas__m_pause_0(this)
-        if jexc ~= 0 then do return 0 end end
-        jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
-        if jexc ~= 0 then do return 0 end end
-        jm_gc_0(AllBinaryGameCanvas__uget_tsUtil(this))
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_pause_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this)
+            if jexc ~= 0 then do return 0 end end
+            jm_closeMenu_0(this)
+            if jexc ~= 0 then do return 0 end end
+            RunnableCanvas__m_pause_0(this)
+            if jexc ~= 0 then do return 0 end end
+            jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
+            if jexc ~= 0 then do return 0 end end
+            jm_gc_0(AllBinaryGameCanvas__uget_tsUtil(this))
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function AllBinaryGameCanvas__m_unPause_0(this: integer): integer
-        jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_UNPAUSE(AllBinaryGameCanvas__uget_gameStrings(this)))
-        if jexc ~= 0 then do return 0 end end
-        jm_closeMenu_0(this)
-        if jexc ~= 0 then do return 0 end end
-        jm_gc_0(AllBinaryGameCanvas__uget_tsUtil(this))
-        if jexc ~= 0 then do return 0 end end
-        RunnableCanvas__m_unPause_0(this)
-        if jexc ~= 0 then do return 0 end end
-        jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
-        if jexc ~= 0 then do return 0 end end
-        jm_unPause_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_UNPAUSE(AllBinaryGameCanvas__uget_gameStrings(this)))
+            if jexc ~= 0 then do return 0 end end
+            jm_closeMenu_0(this)
+            if jexc ~= 0 then do return 0 end end
+            jm_gc_0(AllBinaryGameCanvas__uget_tsUtil(this))
+            if jexc ~= 0 then do return 0 end end
+            RunnableCanvas__m_unPause_0(this)
+            if jexc ~= 0 then do return 0 end end
+            jm_toggle_2__hZU(AllBinaryGameCanvas__uget_touchButtonFactory(this), jm_isPaused_0(this), jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
+            if jexc ~= 0 then do return 0 end end
+            jm_unPause_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function AllBinaryGameCanvas__m_isPausable_0(this: integer): integer
@@ -550,6 +554,14 @@ function AllBinaryGameCanvas__m_close_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_removeListener_1__hO(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), AllBinaryGameCanvas__uget_menuInputProcessor(this))
         if jexc ~= 0 then do return 0 end end
+        local l_popupMenuInputProcessor: integer = jm_getPopupMenuInputProcessor_0(this)
+        if jexc ~= 0 then do return 0 end end
+        if jt(jb(l_popupMenuInputProcessor ~= AllBinaryGameCanvas__uget_menuInputProcessor(this))) then
+            jm_removeListener_1__hO__xBasicMenuInputProcessor(AllBinaryGameCanvas__uget_basicMotionGesturesHandler(this), l_popupMenuInputProcessor)
+            if jexc ~= 0 then do return 0 end end
+            jm_removeListener_1__hO__xBasicMenuInputProcessor(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_popupMenuInputProcessor)
+            if jexc ~= 0 then do return 0 end end
+        end
         jm_clear_0(AllBinaryGameCanvas__uget_primaryPlayerQueue(this))
         if jexc ~= 0 then do return 0 end end
         jm_clear_0(AllBinaryGameCanvas__uget_secondaryPlayerQueue(this))
@@ -647,40 +659,42 @@ function AllBinaryGameCanvas__m_mediaInit_0(this: integer): integer
 end
 function AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
-        local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
-        if jexc ~= 0 then do return 0 end end
-        jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str("Setting Configurables"))
-        if jexc ~= 0 then do return 0 end end
-        jm_initGame_3__hOOO(GameInitializationUtil__s_getInstance_0(), l_abeClientInformation, this, AllBinaryGameCanvas__uget_gameInitializationInterfaceFactoryInterface(this))
-        if jexc ~= 0 then do return 0 end end
-        local l_gameFeatureFactory: integer = GameFeatureFactory__s_getInstance_0()
-        if jexc ~= 0 then do return 0 end end
-        local l_changedGameFeatureListener: integer = ChangedGameFeatureListener__s_getInstance_0()
-        if jexc ~= 0 then do return 0 end end
-        if jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_SOUND(l_gameFeatureFactory))) then
-            local l_features: integer = Features__s_getInstance_0()
+        do
+            local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
             if jexc ~= 0 then do return 0 end end
-            jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str("Sound Changing To: ")), jm_isFeature_1__hU(l_features, jgetf_SOUND(l_gameFeatureFactory)))), this, jr_str("initConfigurable"))
+            jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str("Setting Configurables"))
             if jexc ~= 0 then do return 0 end end
-            jm_mediaInit_0(this)
+            jm_initGame_3__hOOO(GameInitializationUtil__s_getInstance_0(), l_abeClientInformation, this, AllBinaryGameCanvas__uget_gameInitializationInterfaceFactoryInterface(this))
             if jexc ~= 0 then do return 0 end end
-            jm_remove_1__hU(l_changedGameFeatureListener, jgetf_SOUND(l_gameFeatureFactory))
+            local l_gameFeatureFactory: integer = GameFeatureFactory__s_getInstance_0()
+            if jexc ~= 0 then do return 0 end end
+            local l_changedGameFeatureListener: integer = ChangedGameFeatureListener__s_getInstance_0()
+            if jexc ~= 0 then do return 0 end end
+            if jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_SOUND(l_gameFeatureFactory))) then
+                local l_features: integer = Features__s_getInstance_0()
+                if jexc ~= 0 then do return 0 end end
+                jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str("Sound Changing To: ")), jm_isFeature_1__hU(l_features, jgetf_SOUND(l_gameFeatureFactory)))), this, jr_str("initConfigurable"))
+                if jexc ~= 0 then do return 0 end end
+                jm_mediaInit_0(this)
+                if jexc ~= 0 then do return 0 end end
+                jm_remove_1__hU(l_changedGameFeatureListener, jgetf_SOUND(l_gameFeatureFactory))
+                if jexc ~= 0 then do return 0 end end
+            end
+            local l_sensorFeatureFactory: integer = SensorFeatureFactory__s_getInstance_0()
+            if jexc ~= 0 then do return 0 end end
+            if jt(jb(jt(jb(jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) or jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))))) or jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))))) then
+                jm_remove_1__hU(l_changedGameFeatureListener, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))
+                if jexc ~= 0 then do return 0 end end
+                jm_remove_1__hU(l_changedGameFeatureListener, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))
+                if jexc ~= 0 then do return 0 end end
+                jm_remove_1__hU(l_changedGameFeatureListener, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))
+                if jexc ~= 0 then do return 0 end end
+            end
+            local l_resourceLoadingLevelFactory: integer = ResourceLoadingLevelFactory__s_getInstance_0()
+            if jexc ~= 0 then do return 0 end end
+            jm_loadResourceLoadingLevel_1__hU(this, jgetf_LOAD_GAME(l_resourceLoadingLevelFactory))
             if jexc ~= 0 then do return 0 end end
         end
-        local l_sensorFeatureFactory: integer = SensorFeatureFactory__s_getInstance_0()
-        if jexc ~= 0 then do return 0 end end
-        if jt(jb(jt(jb(jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))) or jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))))) or jt(jm_isChangedFeature_1__hU(l_changedGameFeatureListener, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))))) then
-            jm_remove_1__hU(l_changedGameFeatureListener, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))
-            if jexc ~= 0 then do return 0 end end
-            jm_remove_1__hU(l_changedGameFeatureListener, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))
-            if jexc ~= 0 then do return 0 end end
-            jm_remove_1__hU(l_changedGameFeatureListener, jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory))
-            if jexc ~= 0 then do return 0 end end
-        end
-        local l_resourceLoadingLevelFactory: integer = ResourceLoadingLevelFactory__s_getInstance_0()
-        if jexc ~= 0 then do return 0 end end
-        jm_loadResourceLoadingLevel_1__hU(this, jgetf_LOAD_GAME(l_resourceLoadingLevelFactory))
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
@@ -791,32 +805,32 @@ function AllBinaryGameCanvas__m_addCommands_0(this: integer): integer
 end
 function AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
-        while true do
+        do
             local l_itemLabel: integer = jm_getLabel_0(l_item)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N119047 end
             jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(AllBinaryGameCanvas__uget_commonLabels(this))), l_itemLabel)), this, jr_str("itemStateChanged"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N119047 end
             if jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup))) then
                 local l_gameFeatureUtil: integer = GameFeatureUtil__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N119047 end
                 if jt(jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) then
                     jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N119047 end
                 else
                     jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N119047 end
                 end
             end
             jm_process_1__hO(AllBinaryGameCanvas__uget_sensorGameUpdateProcessor(this), AllBinaryGameCanvas__uget_gameLayerManager(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N119047 end
             jm_updateTouch_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N119047 end
             jm_updateScreenButtonPaintable_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N119047 end
             jm_sendNotifications_1__hO(AllBinaryGameCanvas__uget_sensorGameUpdateProcessor(this), AllBinaryGameCanvas__uget_gameLayerManager(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N119047 end
         end
+        ::jtr_N119047::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -861,12 +875,16 @@ function AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManage
     return 0
 end
 function AllBinaryGameCanvas__m_isGameOver_0(this: integer): integer
-        do return AllBinaryGameCanvas__uget_gameOver(this) end
+        do
+            do return AllBinaryGameCanvas__uget_gameOver(this) end
+        end
     return 0
 end
 function AllBinaryGameCanvas__m_setGameOver_1__pZ(this: integer, p_gameOver: integer): integer
     local l_gameOver: integer = p_gameOver
-        AllBinaryGameCanvas__uset_gameOver(this, l_gameOver)
+        do
+            AllBinaryGameCanvas__uset_gameOver(this, l_gameOver)
+        end
     return 0
 end
 function AllBinaryGameCanvas__m_processGameOver_0(this: integer): integer
@@ -948,12 +966,12 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this: integer)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
-            local jfirst_N121896: boolean = true
+            local jfirst_N121785: boolean = true
             while true do
-                if not jfirst_N121896 then
+                if not jfirst_N121785 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N121896 = false
+                jfirst_N121785 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_playerGameInput: integer = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -963,7 +981,7 @@ function AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this: integer)
             jm_removeNonAIInputGameKeyEvents_0(l_playerGameInput)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N121896::
+            ::jcl_N121785::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -1107,12 +1125,12 @@ function AllBinaryGameCanvas__m_buildGame2_0(this: integer): integer
         local l_playerGameInput: integer = 0
         do
             local l_index: integer = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
-            local jfirst_N124492: boolean = true
+            local jfirst_N124381: boolean = true
             while true do
-                if not jfirst_N124492 then
+                if not jfirst_N124381 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N124492 = false
+                jfirst_N124381 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -1124,7 +1142,7 @@ function AllBinaryGameCanvas__m_buildGame2_0(this: integer): integer
             jm_addKeyInputListener_1__hO__xPlayerGameInput(this, l_playerGameInput)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N124492::
+            ::jcl_N124381::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -1343,7 +1361,7 @@ function AllBinaryGameCanvas__m_processGame_0(this: integer): integer
 end
 function AllBinaryGameCanvas__m_notifyDonePainting_0(this: integer): integer
         do
-            jm_notifyObject_1__hO(AllBinaryGameCanvas__uget_threadObjectUtil(this), this)
+            jm_notifyObject_1__hU(AllBinaryGameCanvas__uget_threadObjectUtil(this), AllBinaryGameCanvas__uget_lockObject(this))
             if jexc ~= 0 then do return 0 end end
         end
     return 0
@@ -1362,7 +1380,7 @@ function AllBinaryGameCanvas__m_shouldWait_0(this: integer): integer
                     Thread__s_sleep_1__hL(AllBinaryGameCanvas__uget_YIELD_SLEEP(this))
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N129163::
+                    ::jcl_N129068::
                 end
                 if jexc ~= 0 then do return 0 end end
             end
@@ -1370,43 +1388,43 @@ function AllBinaryGameCanvas__m_shouldWait_0(this: integer): integer
     return 0
 end
 function AllBinaryGameCanvas__m_run_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             local l_progressCanvas: integer = ProgressCanvasFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             jm_addNormalPortion_2__hIS(l_progressCanvas, 50, jr_str("Game Thread"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             jm_setCurrentThread_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             jm_setRunning_1__hZ(this, 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             if jt(jb(jm_getCustomCommandListener_0(this) == NullCommandListener__sget_NULL_COMMAND_LISTENER())) then
                 Thread__s_sleep_1__hL(AllBinaryGameCanvas__uget_YIELD_SLEEP(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N129182 end
             end
             jm_shouldWait_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             jm_threadInit_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             if jt(jb(jm_getCustomCommandListener_0(this) == NullCommandListener__sget_NULL_COMMAND_LISTENER())) then
                 Thread__s_sleep_1__hL(AllBinaryGameCanvas__uget_YIELD_SLEEP(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N129182 end
             end
             jm_open_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             local l_gameAdState: integer = jm_getCurrentInstance_0(AllBinaryGameCanvas__uget_gameAdStateFactory(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             jm_init_0(l_gameAdState)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             jm_setGameIsReady_1__hZ(l_gameAdState, 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             jm_run_1__hO(AllBinaryGameCanvas__uget_gameBehavior(this), this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N129182 end
             jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(AllBinaryGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(AllBinaryGameCanvas__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N129182 end
         end
+        ::jtr_N129182::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -1446,7 +1464,7 @@ function AllBinaryGameCanvas__m_run2_0(this: integer): integer
                 jm_run3_0(this)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N130382::
+                ::jcl_N130287::
             end
             if jexc ~= 0 then do return 0 end end
             jm_end_0(this)
@@ -1459,7 +1477,7 @@ function AllBinaryGameCanvas__m_run2_0(this: integer): integer
                 jm_run3_0(this)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N130220::
+                ::jcl_N130125::
             end
             if jexc ~= 0 then do return 0 end end
             jm_end_0(this)
@@ -1482,24 +1500,24 @@ function AllBinaryGameCanvas__m_setRunning_1__pZ(this: integer, p_running: integ
     local l_running: integer = p_running
         RunnableCanvas__m_setRunning_1__hZ(this, l_running)
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_features: integer = Features__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N130911 end
             if jt(l_running) then
             else
                 if jt(jb(jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL(AllBinaryGameCanvas__uget_openGLFeatureFactory(this)))) or jt(SWTUtil__sget_isSWT()))) then
                     if jt(jb(jm_getGameType_0(jm_getGameInfo_0(AllBinaryGameCanvas__uget_gameLayerManager(this))) ~= jgetf_BOT(AllBinaryGameCanvas__uget_gameTypeFactory(this)))) then
                         local l_currentDisplayableFactory: integer = CurrentDisplayableFactory__s_getInstance_0()
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N130911 end
                         jm_clearRunnable_0(l_currentDisplayableFactory)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N130911 end
                     end
                     jm_end_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N130911 end
                 end
             end
-            break
         end
+        ::jtr_N130911::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -1652,12 +1670,12 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this: integer): integ
         local l_playerGameInput: integer = 0
         do
             local l_index: integer = ji(jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1)
-            local jfirst_N133891: boolean = true
+            local jfirst_N133796: boolean = true
             while true do
-                if not jfirst_N133891 then
+                if not jfirst_N133796 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N133891 = false
+                jfirst_N133796 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             l_playerGameInput = jm_get_1__hI(AllBinaryGameCanvas__uget_localPlayerGameInputList(this), l_index)
@@ -1665,7 +1683,7 @@ function AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this: integer): integ
             jm_removeListener_1__hO__xPlayerGameInput(AllBinaryGameCanvas__uget_gameKeyEventHandler(this), l_playerGameInput)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N133891::
+            ::jcl_N133796::
             end
         end
         if jexc ~= 0 then do return 0 end end

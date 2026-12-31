@@ -37,20 +37,20 @@ function LayerManagerLoggingBase__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LayerManagerLoggingBase__m_append_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
     return 0
 end
-function LayerManagerLoggingBase__m_appendAt_2__pOI(this: integer, p_layerInterface: integer, p_index: integer): integer
+function LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int(this: integer, p_layerInterface: integer, p_index: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_index: integer = p_index
     return 0
 end
-function LayerManagerLoggingBase__m_remove_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
     return 0
 end
-function LayerManagerLoggingBase__m_removeResult_3__pOOZ(this: integer, p_layerManager: integer, p_layerInterface: integer, p_result: integer): integer
+function LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(this: integer, p_layerManager: integer, p_layerInterface: integer, p_result: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_layerInterface: integer = p_layerInterface
     local l_result: integer = p_result

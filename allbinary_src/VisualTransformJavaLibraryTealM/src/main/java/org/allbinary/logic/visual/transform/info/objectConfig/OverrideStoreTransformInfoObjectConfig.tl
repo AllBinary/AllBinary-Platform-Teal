@@ -77,7 +77,7 @@ function OverrideStoreTransformInfoObjectConfig__new_4(p_abeClientInformation: i
     if jexc ~= 0 then return 0 end
     return this
 end
-function OverrideStoreTransformInfoObjectConfig__m_generate_1__pO(this: integer, p_objectConfigDocument: integer): integer
+function OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(this: integer, p_objectConfigDocument: integer): integer
     local l_objectConfigDocument: integer = p_objectConfigDocument
         local l_newObjectConfigDocument: integer = GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument(this, l_objectConfigDocument)
         if jexc ~= 0 then do return 0 end end

@@ -48,15 +48,15 @@ function GameCanvasRunnable__new_1(p_allBinaryGameCanvas: integer): integer
     return this
 end
 function GameCanvasRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this)), jm_setStartTime_0(GameCanvasRunnable__uget_gameTickTimeDelayHelper(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81824 end
             jm_update_0(GameCanvasRunnable__uget_gameTickDisplayInfoSingleton(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81824 end
             jm_processGame_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N81824 end
         end
+        ::jtr_N81824::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

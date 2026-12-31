@@ -47,7 +47,7 @@ function MotionRectangleConstraints__m_getMaxDimension_0(this: integer): integer
         do return MotionRectangleConstraints__uget_maxDimension(this) end
     return 0
 end
-function MotionRectangleConstraints__m_isTooSmall_1__pO(this: integer, p_rectangle: integer): integer
+function MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle(this: integer, p_rectangle: integer): integer
     local l_rectangle: integer = p_rectangle
         if jt(jb(jt(jb(jgetf_width(l_rectangle) < jgetf_width(jm_getMinDimension_0(this)))) or jt(jb(jgetf_height(l_rectangle) < jgetf_height(jm_getMinDimension_0(this)))))) then
             do return 1 end
@@ -56,7 +56,7 @@ function MotionRectangleConstraints__m_isTooSmall_1__pO(this: integer, p_rectang
         end
     return 0
 end
-function MotionRectangleConstraints__m_isAreaTooSmall_1__pO(this: integer, p_rectangle: integer): integer
+function MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle(this: integer, p_rectangle: integer): integer
     local l_rectangle: integer = p_rectangle
         if jt(jb(ji(jgetf_width(l_rectangle) * jgetf_height(l_rectangle)) < jm_getMinArea_0(this))) then
             do return 1 end
@@ -65,7 +65,7 @@ function MotionRectangleConstraints__m_isAreaTooSmall_1__pO(this: integer, p_rec
         end
     return 0
 end
-function MotionRectangleConstraints__m_isTooBig_1__pO(this: integer, p_rectangle: integer): integer
+function MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle(this: integer, p_rectangle: integer): integer
     local l_rectangle: integer = p_rectangle
         if jt(jb(jt(jb(jgetf_width(l_rectangle) > jgetf_width(jm_getMaxDimension_0(this)))) or jt(jb(jgetf_height(l_rectangle) > jgetf_height(jm_getMaxDimension_0(this)))))) then
             do return 1 end
@@ -74,7 +74,7 @@ function MotionRectangleConstraints__m_isTooBig_1__pO(this: integer, p_rectangle
         end
     return 0
 end
-function MotionRectangleConstraints__m_isValid_3__pOOO(this: integer, p_frame: integer, p_bufferedImage: integer, p_rectangle: integer): integer
+function MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle(this: integer, p_frame: integer, p_bufferedImage: integer, p_rectangle: integer): integer
     local l_frame: integer = p_frame
     local l_bufferedImage: integer = p_bufferedImage
     local l_rectangle: integer = p_rectangle
@@ -82,12 +82,12 @@ function MotionRectangleConstraints__m_isValid_3__pOOO(this: integer, p_frame: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function MotionRectangleConstraints__m_setMinDimension_1__pO(this: integer, p_minDimension: integer): integer
+function MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension(this: integer, p_minDimension: integer): integer
     local l_minDimension: integer = p_minDimension
         MotionRectangleConstraints__uset_minDimension(this, l_minDimension)
     return 0
 end
-function MotionRectangleConstraints__m_setMaxDimension_1__pO(this: integer, p_maxDimension: integer): integer
+function MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension(this: integer, p_maxDimension: integer): integer
     local l_maxDimension: integer = p_maxDimension
         MotionRectangleConstraints__uset_maxDimension(this, l_maxDimension)
     return 0

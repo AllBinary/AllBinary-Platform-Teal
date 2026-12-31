@@ -47,16 +47,16 @@ function ModifyTag__new_1(p_tagHelperFactoryInterface: integer): integer
     return this
 end
 function ModifyTag__m_insert_0(this: integer): integer
-        while true do
-            local l_helperClass: integer = jr_classNameOf(jm_getHelper_0(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_helperClass: integer = Object__m_getClass_0(jm_getHelper_0(this))
+            if jexc ~= 0 then goto jtr_N69721 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("insert"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69721 end
             local l_result: integer = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N69721 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N69721 end do return jreturn end end
         end
+        ::jtr_N69721::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -71,16 +71,16 @@ function ModifyTag__m_insert_0(this: integer): integer
     return 0
 end
 function ModifyTag__m_delete_0(this: integer): integer
-        while true do
-            local l_helperClass: integer = jr_classNameOf(jm_getHelper_0(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_helperClass: integer = Object__m_getClass_0(jm_getHelper_0(this))
+            if jexc ~= 0 then goto jtr_N70152 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jgetf_delete(ModifyTag__uget_commonStrings(this)), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70152 end
             local l_result: integer = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70152 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70152 end do return jreturn end end
         end
+        ::jtr_N70152::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -95,16 +95,16 @@ function ModifyTag__m_delete_0(this: integer): integer
     return 0
 end
 function ModifyTag__m_update_0(this: integer): integer
-        while true do
-            local l_helperClass: integer = jr_classNameOf(jm_getHelper_0(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_helperClass: integer = Object__m_getClass_0(jm_getHelper_0(this))
+            if jexc ~= 0 then goto jtr_N70595 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("update"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70595 end
             local l_result: integer = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70595 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70595 end do return jreturn end end
         end
+        ::jtr_N70595::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -119,56 +119,56 @@ function ModifyTag__m_update_0(this: integer): integer
     return 0
 end
 function ModifyTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                 local l_request: integer = jm_getRequest_0(ModifyTag__uget_pageContext(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71026 end
                 local l_stringBuffer: integer = StringMaker__new_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71026 end
                 jm_append_1__hS(l_stringBuffer, jr_str("Command: "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71026 end
                 jm_append_1__hU(l_stringBuffer, jm_getCommand_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71026 end
                 jm_append_1__hS(l_stringBuffer, jr_str(" Request URI: "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71026 end
                 jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71026 end
                 jm_putF_3__hSOS(ModifyTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ModifyTag__uget_tagStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71026 end
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
             end
             if jt(jb(jm_getCommand_0(this) ~= 0)) then
                 jm_setHelper_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71026 end
                 local l_commonStrings: integer = CommonStrings__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71026 end
                 if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(l_commonStrings)) == 0)) then
                     local l_output: integer = jm_insert_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71026 end
                     if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) then
                         jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71026 end
                     end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(l_commonStrings)) == 0)) then
                     local l_output: integer = jm_delete_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71026 end
                     if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) then
                         jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71026 end
                     end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(l_commonStrings)) == 0)) then
                     local l_output: integer = jm_update_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71026 end
                     if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) then
                         jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str("<br />")))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71026 end
                     end
                 end
             end
-            do return ModifyTag__uget_EVAL_BODY_INCLUDE(this) end
-            break
+            do local jreturn: integer = ModifyTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N71026 end do return jreturn end end
         end
+        ::jtr_N71026::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

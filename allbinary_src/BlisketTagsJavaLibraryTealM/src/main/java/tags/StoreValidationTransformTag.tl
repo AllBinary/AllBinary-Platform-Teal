@@ -49,14 +49,14 @@ function StoreValidationTransformTag__m_setStoreName_1__pS(this: integer, p_valu
     return 0
 end
 function StoreValidationTransformTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreValidationTransformTag__uget_logUtil(this), jr_str("Tag Start"), this, jgetf_DO_START_TAG(StoreValidationTransformTag__uget_tagStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69162 end
             end
-            do return ValidationTransformTag__m_doStartTag_0(this) end
-            break
+            do local jreturn: integer = ValidationTransformTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N69162 end do return jreturn end end
         end
+        ::jtr_N69162::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

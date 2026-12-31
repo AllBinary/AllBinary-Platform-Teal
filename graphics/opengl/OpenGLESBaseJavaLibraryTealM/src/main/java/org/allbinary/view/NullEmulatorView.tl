@@ -48,15 +48,15 @@ function NullEmulatorView__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullEmulatorView__m_setMidlet_1__pO(this: integer, p_midlet: integer): integer
+function NullEmulatorView__m_setMidlet_1__pO__xMIDlet(this: integer, p_midlet: integer): integer
     local l_midlet: integer = p_midlet
     return 0
 end
-function NullEmulatorView__m_onEmulatorInitComplete_1__pO(this: integer, p_midletActivity: integer): integer
+function NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(this: integer, p_midletActivity: integer): integer
     local l_midletActivity: integer = p_midletActivity
     return 0
 end
-function NullEmulatorView__m_onSetDisplayable_1__pO(this: integer, p_displayable: integer): integer
+function NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(this: integer, p_displayable: integer): integer
     local l_displayable: integer = p_displayable
     return 0
 end

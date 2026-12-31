@@ -38,7 +38,7 @@ function NoCacheableFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoCacheableFactory__m_getInstance_1__pO(this: integer, p_key: integer): integer
+function NoCacheableFactory__m_getInstance_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         jthrow(Exception__new_1(jr_str("This Factory Does Not")))
         if jexc ~= 0 then do return 0 end end

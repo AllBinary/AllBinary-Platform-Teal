@@ -48,18 +48,18 @@ function ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_all
         local l_size: integer = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N72106: boolean = true
+            local jfirst_N70230: boolean = true
             while true do
-                if not jfirst_N72106 then
+                if not jfirst_N70230 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72106 = false
+                jfirst_N70230 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(ArrayAI__uget_artificialIntelligenceInterfaceArray(this), l_index), l_allBinaryLayerManager)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72106::
+            ::jcl_N70230::
             end
         end
         if jexc ~= 0 then do return 0 end end

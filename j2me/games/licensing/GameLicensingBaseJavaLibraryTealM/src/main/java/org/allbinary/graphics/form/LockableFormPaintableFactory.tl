@@ -41,7 +41,7 @@ function LockableFormPaintableFactory__new_1(p_lockedIndex: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this: integer, p_paintableForm: integer): integer
+function LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this: integer, p_paintableForm: integer): integer
     local l_paintableForm: integer = p_paintableForm
         do return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this)) end
     return 0

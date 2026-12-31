@@ -45,7 +45,7 @@ function Validation__m_isValid_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Validation__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function Validation__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

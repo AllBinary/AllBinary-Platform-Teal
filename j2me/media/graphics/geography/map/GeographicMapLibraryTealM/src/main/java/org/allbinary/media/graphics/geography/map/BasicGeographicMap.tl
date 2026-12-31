@@ -65,19 +65,18 @@ function BasicGeographicMap__new_9(p_id: integer, p_name: integer, p_cellTypeIdT
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicGeographicMap__m_getCellPosition_2__pIO(this: integer, p_direction: integer, p_oldGeographicMapCellPosition: integer): integer
+function BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition(this: integer, p_direction: integer, p_oldGeographicMapCellPosition: integer): integer
     local l_direction: integer = p_direction
     local l_oldGeographicMapCellPosition: integer = p_oldGeographicMapCellPosition
-        local jcont_N69613: boolean = false
         while true do
-            local jswitch_N69613: integer = l_direction
-            if jswitch_N69613 == 0 then
+            local jswitch_N69625: integer = l_direction
+            if jswitch_N69625 == 0 then
                 do return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji(jm_getColumn_0(l_oldGeographicMapCellPosition) - 1), jm_getRow_0(l_oldGeographicMapCellPosition)) end
-            elseif jswitch_N69613 == 1 then
+            elseif jswitch_N69625 == 1 then
                 do return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji(jm_getColumn_0(l_oldGeographicMapCellPosition) + 1), jm_getRow_0(l_oldGeographicMapCellPosition)) end
-            elseif jswitch_N69613 == 2 then
+            elseif jswitch_N69625 == 2 then
                 do return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji(jm_getRow_0(l_oldGeographicMapCellPosition) - 1)) end
-            elseif jswitch_N69613 == 3 then
+            elseif jswitch_N69625 == 3 then
                 do return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji(jm_getRow_0(l_oldGeographicMapCellPosition) + 1)) end
             else
                 jthrow(Exception__new_1(jr_str("Only Four Directions")))
@@ -88,31 +87,30 @@ function BasicGeographicMap__m_getCellPosition_2__pIO(this: integer, p_direction
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicGeographicMap__m_getCellPositionNoThrow_2__pIO(this: integer, p_direction: integer, p_oldGeographicMapCellPosition: integer): integer
+function BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition(this: integer, p_direction: integer, p_oldGeographicMapCellPosition: integer): integer
     local l_direction: integer = p_direction
     local l_oldGeographicMapCellPosition: integer = p_oldGeographicMapCellPosition
-        local jcont_N70084: boolean = false
         while true do
-            local jswitch_N70084: integer = l_direction
-            if jswitch_N70084 == 0 then
+            local jswitch_N70096: integer = l_direction
+            if jswitch_N70096 == 0 then
                 if jt(jb(ji(jm_getColumn_0(l_oldGeographicMapCellPosition) - 1) >= 0)) then
                     do return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji(jm_getColumn_0(l_oldGeographicMapCellPosition) - 1), jm_getRow_0(l_oldGeographicMapCellPosition)) end
                 else
                     do return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() end
                 end
-            elseif jswitch_N70084 == 1 then
+            elseif jswitch_N70096 == 1 then
                 if jt(jb(ji(jm_getColumn_0(l_oldGeographicMapCellPosition) + 1) < jm_getColumns_0(jm_getAllBinaryTiledLayer_0(this)))) then
                     do return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), ji(jm_getColumn_0(l_oldGeographicMapCellPosition) + 1), jm_getRow_0(l_oldGeographicMapCellPosition)) end
                 else
                     do return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() end
                 end
-            elseif jswitch_N70084 == 2 then
+            elseif jswitch_N70096 == 2 then
                 if jt(jb(ji(jm_getRow_0(l_oldGeographicMapCellPosition) - 1) >= 0)) then
                     do return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji(jm_getRow_0(l_oldGeographicMapCellPosition) - 1)) end
                 else
                     do return SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() end
                 end
-            elseif jswitch_N70084 == 3 then
+            elseif jswitch_N70096 == 3 then
                 if jt(jb(ji(jm_getRow_0(l_oldGeographicMapCellPosition) + 1) < jm_getRows_0(jm_getAllBinaryTiledLayer_0(this)))) then
                     do return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), jm_getColumn_0(l_oldGeographicMapCellPosition), ji(jm_getRow_0(l_oldGeographicMapCellPosition) + 1)) end
                 else
@@ -126,24 +124,24 @@ function BasicGeographicMap__m_getCellPositionNoThrow_2__pIO(this: integer, p_di
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicGeographicMap__m_isOfFourDirections_2__pOO(this: integer, p_oldGeographicMapCellPosition: integer, p_newGeographicMapCellPosition: integer): integer
+function BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_oldGeographicMapCellPosition: integer, p_newGeographicMapCellPosition: integer): integer
     local l_oldGeographicMapCellPosition: integer = p_oldGeographicMapCellPosition
     local l_newGeographicMapCellPosition: integer = p_newGeographicMapCellPosition
         do
             local l_index: integer = 0
-            local jfirst_N70866: boolean = true
+            local jfirst_N70878: boolean = true
             while true do
-                if not jfirst_N70866 then
+                if not jfirst_N70878 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70866 = false
+                jfirst_N70878 = false
                 if not jt(jb(l_index < 4)) then break end
                 do
             if jt(jb(l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition))) then
                 do return 1 end
             end
                 end
-            ::jcl_N70866::
+            ::jcl_N70878::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -172,10 +170,10 @@ function BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII(this: integer, 
         local l_i_row: integer = jm_abs_1__hI(BasicGeographicMap__uget_mathUtil(this), jidiv(l_y, jm_getCellWidth_0(l_allBinaryTiledLayer)))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jb(jm_getColumns_0(l_allBinaryTiledLayer) > l_i_column)) and jt(jb(jm_getRows_0(l_allBinaryTiledLayer) > l_i_row)))) then
-            while true do
-                do return jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_i_column, l_i_row) end
-                break
+            do
+                do local jreturn: integer = jm_getAt_2__hII(BasicGeographicMap__uget_geographicMapCellPositionFactory(this), l_i_column, l_i_row) if jexc ~= 0 then goto jtr_N71755 end do return jreturn end end
             end
+            ::jtr_N71755::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -187,7 +185,7 @@ function BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII(this: integer, 
         end
     return 0
 end
-function BasicGeographicMap__m_isOnMap_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_allBinaryTiledLayer: integer = jm_getAllBinaryTiledLayer_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -202,7 +200,7 @@ function BasicGeographicMap__m_isOnMap_1__pO(this: integer, p_geographicMapCellP
         end
     return 0
 end
-function BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO(this: integer, p_x: integer, p_y: integer, p_x2: integer, p_y2: integer, p_geographicMapCellPositionList: integer): integer
+function BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList(this: integer, p_x: integer, p_y: integer, p_x2: integer, p_y2: integer, p_geographicMapCellPositionList: integer): integer
     local l_x: integer = p_x
     local l_y: integer = p_y
     local l_x2: integer = p_x2
@@ -222,22 +220,22 @@ function BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO(this: integer,
         if jexc ~= 0 then do return 0 end end
         do
             local l_columnIndex: integer = l_i_columnMin
-            local jfirst_N72639: boolean = true
+            local jfirst_N72651: boolean = true
             while true do
-                if not jfirst_N72639 then
+                if not jfirst_N72651 then
                     l_columnIndex = ji(l_columnIndex + 1)
                 end
-                jfirst_N72639 = false
+                jfirst_N72651 = false
                 if not jt(jb(l_columnIndex < l_i_columnMax)) then break end
                 do
             do
                 local l_rowIndex: integer = l_i_rowMin
-                local jfirst_N72647: boolean = true
+                local jfirst_N72659: boolean = true
                 while true do
-                    if not jfirst_N72647 then
+                    if not jfirst_N72659 then
                         l_rowIndex = ji(l_rowIndex + 1)
                     end
-                    jfirst_N72647 = false
+                    jfirst_N72659 = false
                     if not jt(jb(l_rowIndex < l_i_rowMax)) then break end
                     do
                 if jt(jb(jt(jb(jm_getColumns_0(l_allBinaryTiledLayer) > l_columnIndex)) and jt(jb(jm_getRows_0(l_allBinaryTiledLayer) > l_rowIndex)))) then
@@ -245,19 +243,19 @@ function BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO(this: integer,
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N72647::
+                ::jcl_N72659::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72639::
+            ::jcl_N72651::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_geographicMapCellPositionList end
     return 0
 end
-function BasicGeographicMap__m_getCellPositionsAt_3__pOAA(this: integer, p_layer: integer, p_currentCellPositionArray: integer, p_cellPositionArray: integer): integer
+function BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(this: integer, p_layer: integer, p_currentCellPositionArray: integer, p_cellPositionArray: integer): integer
     local l_layer: integer = p_layer
     local l_currentCellPositionArray: integer = p_currentCellPositionArray
     local l_cellPositionArray: integer = p_cellPositionArray
@@ -271,22 +269,22 @@ function BasicGeographicMap__m_getCellPositionsAt_3__pOAA(this: integer, p_layer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N73361: boolean = true
+            local jfirst_N73373: boolean = true
             while true do
-                if not jfirst_N73361 then
+                if not jfirst_N73373 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73361 = false
+                jfirst_N73373 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             do
                 local l_index2: integer = 0
-                local jfirst_N73369: boolean = true
+                local jfirst_N73381: boolean = true
                 while true do
-                    if not jfirst_N73369 then
+                    if not jfirst_N73381 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N73369 = false
+                    jfirst_N73381 = false
                     if not jt(jb(l_index2 < l_size2)) then break end
                     do
                 local l_x: integer = ji(l_xPortion * l_index)
@@ -297,12 +295,12 @@ function BasicGeographicMap__m_getCellPositionsAt_3__pOAA(this: integer, p_layer
                     l_hasChanged = 1
                 end
                     end
-                ::jcl_N73369::
+                ::jcl_N73381::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73361::
+            ::jcl_N73373::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -351,7 +349,7 @@ function BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this: integer
         do return SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this, l_cellTypeId) end
     return 0
 end
-function BasicGeographicMap__m_getCellTypeAt_1__pO(this: integer, p_cellPosition: integer): integer
+function BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         do return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition) end
     return 0

@@ -45,7 +45,7 @@ function BasicWeightShippingModule__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicWeightShippingModule__m_getCost_1__pO(this: integer, p_order: integer): integer
+function BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface(this: integer, p_order: integer): integer
     local l_order: integer = p_order
         local l_basket: integer = jm_getBasket_0(l_order)
         if jexc ~= 0 then do return 0 end end

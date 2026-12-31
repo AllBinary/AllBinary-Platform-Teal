@@ -53,17 +53,17 @@ function EnumerationUtil__s_getInstance_0(): integer
         do return EnumerationUtil__sget_instance() end
     return 0
 end
-function EnumerationUtil__m_hasMoreElements_1__pO(this: integer, p_enumeration: integer): integer
+function EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(this: integer, p_enumeration: integer): integer
     local l_enumeration: integer = p_enumeration
         do return jm_hasMoreElements_0(l_enumeration) end
     return 0
 end
-function EnumerationUtil__m_nextElement_1__pO(this: integer, p_enumeration: integer): integer
+function EnumerationUtil__m_nextElement_1__pO__xEnumeration(this: integer, p_enumeration: integer): integer
     local l_enumeration: integer = p_enumeration
         do return jm_nextElement_0(l_enumeration) end
     return 0
 end
-function EnumerationUtil__m_getAsArray_1__pO(this: integer, p_enumeration: integer): integer
+function EnumerationUtil__m_getAsArray_1__pO__xEnumeration(this: integer, p_enumeration: integer): integer
     local l_enumeration: integer = p_enumeration
         local l_basicArrayList: integer = BasicArrayListD__new_0()
         if jexc ~= 0 then do return 0 end end

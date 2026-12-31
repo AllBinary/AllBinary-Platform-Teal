@@ -65,7 +65,7 @@ function EndGameProcessor__m_process_0(this: integer): integer
                 elseif jt(jb(jm_getGameState_0(EndGameProcessor__uget_gameCanvas(this)) == jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))) then
                     jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))
                     if jexc ~= 0 then do return 0 end end
-                    jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0())
+                    jm_setHighScoresPaintable_1__hU__xPaintable(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0())
                     if jexc ~= 0 then do return 0 end end
                 end
             end

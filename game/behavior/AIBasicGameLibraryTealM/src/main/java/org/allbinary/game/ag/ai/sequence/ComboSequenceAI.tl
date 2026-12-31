@@ -48,12 +48,12 @@ function ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this: intege
         local l_size: integer = jr_alen(l_artificialIntelligenceInterfaceArray)
         do
             local l_index: integer = 0
-            local jfirst_N72156: boolean = true
+            local jfirst_N70280: boolean = true
             while true do
-                if not jfirst_N72156 then
+                if not jfirst_N70280 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72156 = false
+                jfirst_N70280 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_setIndex_1__hI(this, l_index)
@@ -61,7 +61,7 @@ function ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this: intege
             SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72156::
+            ::jcl_N70280::
             end
         end
         if jexc ~= 0 then do return 0 end end

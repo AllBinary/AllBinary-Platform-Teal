@@ -60,19 +60,19 @@ function BasicArrayListUtil__s_getInstance_0(): integer
         do return BasicArrayListUtil__sget_instance() end
     return 0
 end
-function BasicArrayListUtil__m_getRandom_1__pO(this: integer, p_list: integer): integer
+function BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_i_random: integer = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list)
         if jexc ~= 0 then do return 0 end end
         do return jr_aget(jgetf_objectArray(l_list), l_i_random) end
     return 0
 end
-function BasicArrayListUtil__m_getRandomIndex_1__pO(this: integer, p_list: integer): integer
+function BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         do return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list)) end
     return 0
 end
-function BasicArrayListUtil__m_reverse_1__pO(this: integer, p_list: integer): integer
+function BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_lastMinusOneIndex: integer = ji(jm_size_0(l_list) - 2)
         if jexc ~= 0 then do return 0 end end
@@ -103,7 +103,7 @@ function BasicArrayListUtil__m_reverse_1__pO(this: integer, p_list: integer): in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicArrayListUtil__m_log_1__pO(this: integer, p_list: integer): integer
+function BasicArrayListUtil__m_log_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_S_LABEL: integer = jr_str(" s: ")
         local l_size: integer = jm_size_0(l_list)

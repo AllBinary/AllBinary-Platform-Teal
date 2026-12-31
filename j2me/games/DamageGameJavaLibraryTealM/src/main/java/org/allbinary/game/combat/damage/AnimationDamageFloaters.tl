@@ -39,18 +39,18 @@ function AnimationDamageFloaters__init_4(this: integer, p_layerInterface: intege
         AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray)
         do
             local l_index: integer = ji(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1)
-            local jfirst_N72755: boolean = true
+            local jfirst_N71519: boolean = true
             while true do
-                if not jfirst_N72755 then
+                if not jfirst_N71519 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N72755 = false
+                jfirst_N71519 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
-            jm_setFrame_1__hU(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1))
+            jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji(jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72755::
+            ::jcl_N71519::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -80,21 +80,21 @@ function AnimationDamageFloaters__m_add_1__pI(this: integer, p_damage: integer):
 end
 function AnimationDamageFloaters__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
-        while true do
+        do
             local l_viewPosition: integer = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72094 end
             local l_x: integer = jm_getX_0(l_viewPosition)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72094 end
             local l_y: integer = jm_getY_0(l_viewPosition)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72094 end
             do
                 local l_index: integer = 0
-                local jfirst_N73483: boolean = true
+                local jfirst_N72247: boolean = true
                 while true do
-                    if not jfirst_N73483 then
+                    if not jfirst_N72247 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73483 = false
+                    jfirst_N72247 = false
                     if not jt(jb(l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))) then break end
                     do
                 local l_animationInterface: integer = jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)
@@ -108,12 +108,12 @@ function AnimationDamageFloaters__m_paint_1__pO__xGraphics(this: integer, p_grap
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N73483::
+                ::jcl_N72247::
                 end
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72094 end
         end
+        ::jtr_N72094::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

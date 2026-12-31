@@ -39,15 +39,15 @@ function IncludeFileExtensionsBooleanFileVisitor__new_1(p_filterStringBasicArray
     if jexc ~= 0 then return 0 end
     return this
 end
-function IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO(this: integer, p_file: integer): integer
+function IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         if jt(jb(jm_size_0(jm_getFilterStringBasicArrayList_0(this)) == 0)) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         do return BooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file) end
     return 0
 end
-function IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS(this: integer, p_file: integer, p_fileNameString: integer): integer
+function IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String(this: integer, p_file: integer, p_fileNameString: integer): integer
     local l_file: integer = p_file
     local l_fileNameString: integer = p_fileNameString
         local l_fileNameAndExtension: integer = jm_getPath_0(l_file)
@@ -58,10 +58,10 @@ function IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS(this: integer, 
             local l_fileName: integer = jm_substring_1__hI(l_fileNameAndExtension, l_startIndex)
             if jexc ~= 0 then do return 0 end end
             if jt(jb(jm_compareTo_1__hS(l_fileName, l_fileNameString) == 0)) then
-                do return 1 end
+                do return Boolean__sget_TRUE() end
             end
         end
-        do return 0 end
+        do return Boolean__sget_FALSE() end
     return 0
 end
 

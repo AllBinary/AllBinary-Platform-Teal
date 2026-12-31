@@ -53,7 +53,7 @@ function SWTRunnableProcessor__s_getInstance_0(): integer
         do return SWTRunnableProcessor__sget_instanceR() end
     return 0
 end
-function SWTRunnableProcessor__m_process_1__pO(this: integer, p_display: integer): integer
+function SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay(this: integer, p_display: integer): integer
     local l_display: integer = p_display
     return 0
 end

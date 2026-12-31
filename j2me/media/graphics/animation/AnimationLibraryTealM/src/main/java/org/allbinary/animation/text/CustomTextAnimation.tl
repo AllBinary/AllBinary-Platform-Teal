@@ -51,7 +51,7 @@ function CustomTextAnimation__new_3(p_text: integer, p_fontSize: integer, p_anim
     if jexc ~= 0 then return 0 end
     return this
 end
-function CustomTextAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -79,7 +79,7 @@ function CustomTextAnimation__m_setScale_2__pDD(this: integer, p_scaleX: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this: integer, p_text: integer, p_textChangeListener: integer): integer
+function CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: integer, p_text: integer, p_textChangeListener: integer): integer
     local l_text: integer = p_text
     local l_textChangeListener: integer = p_textChangeListener
         TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener)

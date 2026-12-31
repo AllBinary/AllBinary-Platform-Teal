@@ -54,7 +54,7 @@ function ByteUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ByteUtil__m_xor_2__pAI(this: integer, p_array: integer, p_mask: integer): integer
+function ByteUtil__m_xor_2__pAI__xbyteA_byte(this: integer, p_array: integer, p_mask: integer): integer
     local l_array: integer = p_array
     local l_mask: integer = p_mask
         local l_bytes: integer = jr_newArray(jr_alen(l_array))
@@ -76,7 +76,7 @@ function ByteUtil__m_xor_2__pAI(this: integer, p_array: integer, p_mask: integer
         do return l_bytes end
     return 0
 end
-function ByteUtil__m_not_1__pA(this: integer, p_array: integer): integer
+function ByteUtil__m_not_1__pA__xbyteA(this: integer, p_array: integer): integer
     local l_array: integer = p_array
         local l_bytes: integer = jr_newArray(jr_alen(l_array))
         if jexc ~= 0 then do return 0 end end
@@ -94,7 +94,7 @@ function ByteUtil__m_not_1__pA(this: integer, p_array: integer): integer
         do return l_bytes end
     return 0
 end
-function ByteUtil__m_xorByte_2__pAI(this: integer, p_array: integer, p_index: integer): integer
+function ByteUtil__m_xorByte_2__pAI__xbyteA_int(this: integer, p_array: integer, p_index: integer): integer
     local l_array: integer = p_array
     local l_index: integer = p_index
         local l_mask: integer = 0
@@ -122,10 +122,10 @@ function ByteUtil__m_xorByte_2__pAI(this: integer, p_array: integer, p_index: in
         if jt(jb(l_index == 7)) then
             l_mask = jr_i8((-127))
         end
-        do return jm_xor_2__hAI(this, l_array, l_mask) end
+        do return jm_xor_2__hAI__xbyteA_byte(this, l_array, l_mask) end
     return 0
 end
-function ByteUtil__m_compare_2__pAA(this: integer, p_newByteArray: integer, p_oldByteArray: integer): integer
+function ByteUtil__m_compare_2__pAA__xbyteA_byteA(this: integer, p_newByteArray: integer, p_oldByteArray: integer): integer
     local l_newByteArray: integer = p_newByteArray
     local l_oldByteArray: integer = p_oldByteArray
         if jt(jb(jr_alen(l_newByteArray) ~= jr_alen(l_oldByteArray))) then
@@ -154,7 +154,7 @@ function ByteUtil__m_compare_2__pAA(this: integer, p_newByteArray: integer, p_ol
         do return 1 end
     return 0
 end
-function ByteUtil__m_compareWithStats_4__pAIAA(this: integer, p_newByteArray: integer, p_newSize: integer, p_oldByteArray: integer, p_stats: integer): integer
+function ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(this: integer, p_newByteArray: integer, p_newSize: integer, p_oldByteArray: integer, p_stats: integer): integer
     local l_newByteArray: integer = p_newByteArray
     local l_newSize: integer = p_newSize
     local l_oldByteArray: integer = p_oldByteArray

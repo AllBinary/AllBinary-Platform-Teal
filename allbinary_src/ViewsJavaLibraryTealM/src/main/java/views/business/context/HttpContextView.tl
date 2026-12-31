@@ -39,7 +39,7 @@ function HttpContextView__init_1(this: integer, p_transformInfoInterface: intege
             jm_putF_3__hSOS(HttpContextView__uget_logUtil(this), jr_concat(jr_str("View Name: "), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(HttpContextView__uget_commonStrings(this)))
             if jexc ~= 0 then do return 0 end end
         end
-        jm_setTransformDocumentInterface_1__hU(this, TransformHttpRequestDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)))
+        jm_setTransformDocumentInterface_1__hU__xTransformDocumentInterface(this, TransformHttpRequestDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -51,16 +51,16 @@ function HttpContextView__new_1(p_transformInfoInterface: integer): integer
     return this
 end
 function HttpContextView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_toXmlDoc_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70568 end
             local l_success: integer = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70568 end
             local l_result: integer = jm_translate_1__hS(ContextTransformer__new_2(HttpContextView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70568 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70568 end do return jreturn end end
         end
+        ::jtr_N70568::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

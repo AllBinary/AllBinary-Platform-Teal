@@ -46,7 +46,7 @@ function FlockingAI__new_3(p_hashtable: integer, p_ownerLayerInterface: integer,
     if jexc ~= 0 then return 0 end
     return this
 end
-function FlockingAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         local l_maxDistance: integer = 0
         local l_farAllbinaryLayer: integer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
@@ -60,12 +60,12 @@ function FlockingAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: i
         local l_ownerLayerInterface: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N80771: boolean = true
+            local jfirst_N80933: boolean = true
             while true do
-                if not jfirst_N80771 then
+                if not jfirst_N80933 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N80771 = false
+                jfirst_N80933 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_allBinaryLayer = jm_get_1__hI(l_list, l_index)
@@ -82,7 +82,7 @@ function FlockingAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: i
                 end
             end
                 end
-            ::jcl_N80771::
+            ::jcl_N80933::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -107,7 +107,7 @@ function FlockingAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: i
         end
     return 0
 end
-function FlockingAI__m_getXYDistance_1__pO(this: integer, p_allBinaryLayer: integer): integer
+function FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer(this: integer, p_allBinaryLayer: integer): integer
     local l_allBinaryLayer: integer = p_allBinaryLayer
         local l_ownerLayerInterface: integer = jm_getOwnerLayerInterface_0(this)
         if jexc ~= 0 then do return 0 end end

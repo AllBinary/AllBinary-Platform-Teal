@@ -29,7 +29,7 @@ function ObjectPermutationVisitor__new_1(p_data: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ObjectPermutationVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function ObjectPermutationVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         jm_delete_2__hII(ObjectPermutationVisitor__uget_stringBuilder(this), 0, jm_length_0(ObjectPermutationVisitor__uget_stringBuilder(this)))
         if jexc ~= 0 then do return 0 end end
@@ -38,15 +38,15 @@ function ObjectPermutationVisitor__m_visit_1__pO(this: integer, p_anyType: integ
         do return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) end
     return 0
 end
-function ObjectPermutationVisitor__m_print_1__pA(this: integer, p_data: integer): integer
+function ObjectPermutationVisitor__m_print_1__pA__xAnyA(this: integer, p_data: integer): integer
     local l_data: integer = p_data
         local l_stringBuilder: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_print_2__hAO(this, l_data, l_stringBuilder)
+        jm_print_2__hAO__xAnyA_StringMaker(this, l_data, l_stringBuilder)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ObjectPermutationVisitor__m_print_2__pAO(this: integer, p_data: integer, p_stringBuilder: integer): integer
+function ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker(this: integer, p_data: integer, p_stringBuilder: integer): integer
     local l_data: integer = p_data
     local l_stringBuilder: integer = p_stringBuilder
         local l_tsUtil: integer = TsUtil__s_getInstance_0()

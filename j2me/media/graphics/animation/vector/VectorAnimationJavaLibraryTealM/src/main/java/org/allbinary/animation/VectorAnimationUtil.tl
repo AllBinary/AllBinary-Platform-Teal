@@ -54,7 +54,7 @@ function VectorAnimationUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(this: integer, p_vector: integer, p_pointsPerFrame: integer): integer
+function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(this: integer, p_vector: integer, p_pointsPerFrame: integer): integer
     local l_vector: integer = p_vector
     local l_pointsPerFrame: integer = p_pointsPerFrame
         local l_size: integer = jm_size_0(l_vector)
@@ -104,7 +104,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPer
         do return l_points end
     return 0
 end
-function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: integer, p_vector: integer): integer
+function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(this: integer, p_vector: integer): integer
     local l_vector: integer = p_vector
         local l_size: integer = jm_size_0(l_vector)
         if jexc ~= 0 then do return 0 end end
@@ -155,7 +155,7 @@ function VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this: 
         do return l_points end
     return 0
 end
-function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this: integer, p_list: integer): integer
+function VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_points: integer = jr_newArray2(jm_size_0(l_list), 2)
         if jexc ~= 0 then do return 0 end end

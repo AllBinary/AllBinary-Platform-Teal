@@ -46,12 +46,12 @@ function AdvertisementAreaConstraints__new_1(p_document: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO(this: integer, p_displayInBrowserContraintsInterface: integer): integer
+function AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface(this: integer, p_displayInBrowserContraintsInterface: integer): integer
     local l_displayInBrowserContraintsInterface: integer = p_displayInBrowserContraintsInterface
         AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, l_displayInBrowserContraintsInterface)
     return 0
 end
-function AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO(this: integer, p_twoDimensionConstraintsInterface: integer): integer
+function AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface(this: integer, p_twoDimensionConstraintsInterface: integer): integer
     local l_twoDimensionConstraintsInterface: integer = p_twoDimensionConstraintsInterface
         AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, l_twoDimensionConstraintsInterface)
     return 0

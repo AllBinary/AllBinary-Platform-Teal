@@ -43,14 +43,14 @@ function CustomizersValidationView__new_1(p_transformInfoInterface: integer): in
     return this
 end
 function CustomizersValidationView__m_isValid_0(this: integer): integer
-        while true do
+        do
             if jt(jb(jm_size_0(CustomizersValidationView__uget_customizersVector(this)) > 0)) then
-                do return 1 end
+                do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N71227 end do return jreturn end end
             else
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N71227 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N71227::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -58,16 +58,16 @@ function CustomizersValidationView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(CustomizersValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(CustomizersValidationView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function CustomizersValidationView__m_validationInfo_0(this: integer): integer
-        while true do
-            do return jr_str("No Customizers") end
-            break
+        do
+            do local jreturn: integer = jr_str("No Customizers") if jexc ~= 0 then goto jtr_N71520 end do return jreturn end end
         end
+        ::jtr_N71520::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -84,7 +84,7 @@ function CustomizersValidationView__m_toValidationInfoDoc_0(this: integer): inte
         do return 0 end
     return 0
 end
-function CustomizersValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function CustomizersValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

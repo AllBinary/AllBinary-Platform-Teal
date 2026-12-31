@@ -50,16 +50,16 @@ function WorkFlowWrapper__m_getWorkFlowObject_0(this: integer): integer
     return 0
 end
 function WorkFlowWrapper__m_getName_0(this: integer): integer
-        while true do
-            local l_helperClass: integer = jr_classNameOf(WorkFlowWrapper__uget_anyType(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_helperClass: integer = Object__m_getClass_0(WorkFlowWrapper__uget_anyType(this))
+            if jexc ~= 0 then goto jtr_N69497 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("getName"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69497 end
             local l_result: integer = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N69497 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N69497 end do return jreturn end end
         end
+        ::jtr_N69497::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -75,16 +75,16 @@ function WorkFlowWrapper__m_getName_0(this: integer): integer
     return 0
 end
 function WorkFlowWrapper__m_getStoreName_0(this: integer): integer
-        while true do
-            local l_helperClass: integer = jr_classNameOf(WorkFlowWrapper__uget_anyType(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_helperClass: integer = Object__m_getClass_0(WorkFlowWrapper__uget_anyType(this))
+            if jexc ~= 0 then goto jtr_N69943 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("getStoreName"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69943 end
             local l_result: integer = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N69943 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N69943 end do return jreturn end end
         end
+        ::jtr_N69943::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -100,16 +100,16 @@ function WorkFlowWrapper__m_getStoreName_0(this: integer): integer
     return 0
 end
 function WorkFlowWrapper__m_process_0(this: integer): integer
-        while true do
-            local l_helperClass: integer = jr_classNameOf(WorkFlowWrapper__uget_anyType(this))
-            if jexc ~= 0 then do break end end
+        do
+            local l_helperClass: integer = Object__m_getClass_0(WorkFlowWrapper__uget_anyType(this))
+            if jexc ~= 0 then goto jtr_N70389 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(WorkFlowWrapper__uget_commonStrings(this)), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70389 end
             local l_result: integer = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70389 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70389 end do return jreturn end end
         end
+        ::jtr_N70389::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

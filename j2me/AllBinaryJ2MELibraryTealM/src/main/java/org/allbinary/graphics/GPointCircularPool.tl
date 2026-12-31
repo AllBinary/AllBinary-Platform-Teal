@@ -36,18 +36,18 @@ function GPointCircularPool__init_1(this: integer, p_size: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_size - 1)
-            local jfirst_N66444: boolean = true
+            local jfirst_N66449: boolean = true
             while true do
-                if not jfirst_N66444 then
+                if not jfirst_N66449 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N66444 = false
+                jfirst_N66449 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jr_aset(GPointCircularPool__uget_OBJECT_ARRAY(this), l_index, CustomGPoint__s_getInstance3_2__hII(0, 0))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N66444::
+            ::jcl_N66449::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -36,13 +36,13 @@ function AdvancedRTSLayerFormFactory__init_2(this: integer, p_label: integer, p_
     AdvancedRTSLayerFormFactory__initFields(this)
         local l_scrollSelectionForm: integer = ScrollSelectionForm__s_getNullScrollSelectionForm_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_items: integer = jm_getItems_0(l_itemArrayFactoryInterface)
-            if jexc ~= 0 then do break end end
-            l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N80307 end
+            l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label, l_items)
+            if jexc ~= 0 then goto jtr_N80307 end
         end
+        ::jtr_N80307::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -62,7 +62,7 @@ function AdvancedRTSLayerFormFactory__new_2(p_label: integer, p_itemArrayFactory
     if jexc ~= 0 then return 0 end
     return this
 end
-function AdvancedRTSLayerFormFactory__m_getInstance_1__pO(this: integer, p_rtsLayer: integer): integer
+function AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         do return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this) end
     return 0

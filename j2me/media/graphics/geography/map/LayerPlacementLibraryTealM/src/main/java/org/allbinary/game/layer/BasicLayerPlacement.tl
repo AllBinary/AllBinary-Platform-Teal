@@ -57,7 +57,7 @@ function BasicLayerPlacement__m_getLayerType_0(this: integer): integer
         do return BasicLayerPlacement__uget_layerType(this) end
     return 0
 end
-function BasicLayerPlacement__m_setLayerType_1__pO(this: integer, p_layerType: integer): integer
+function BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType(this: integer, p_layerType: integer): integer
     local l_layerType: integer = p_layerType
         BasicLayerPlacement__uset_layerType(this, l_layerType)
     return 0

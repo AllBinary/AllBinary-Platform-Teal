@@ -84,7 +84,7 @@ function FrameLog__m_addInfo_1__pS(this: integer, p_infoString: integer): intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function FrameLog__m_addActions_1__pO(this: integer, p_vectorOfStrings: integer): integer
+function FrameLog__m_addActions_1__pO__xBasicArrayList(this: integer, p_vectorOfStrings: integer): integer
     local l_vectorOfStrings: integer = p_vectorOfStrings
         local l_size: integer = jm_size_0(l_vectorOfStrings)
         if jexc ~= 0 then do return 0 end end

@@ -51,7 +51,7 @@ function RandomPatrolAI__m_updateRandomDistance_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RandomPatrolAI__m_processAI_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function RandomPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         BasePatrolAI__m_update_0(this)
         if jexc ~= 0 then do return 0 end end

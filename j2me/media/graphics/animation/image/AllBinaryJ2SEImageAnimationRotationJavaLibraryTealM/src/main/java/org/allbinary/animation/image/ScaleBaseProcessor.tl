@@ -53,7 +53,7 @@ function ScaleBaseProcessor__s_getInstance_0(): integer
         do return ScaleBaseProcessor__sget_instance() end
     return 0
 end
-function ScaleBaseProcessor__m_update_8__pOAAIDDDD(this: integer, p_originalImage: integer, p_originalImageArray: integer, p_imageToShowArray: integer, p_index: integer, p_scaleX: integer, p_scaleY: integer, p_maxScaleX: integer, p_maxScaleY: integer): integer
+function ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this: integer, p_originalImage: integer, p_originalImageArray: integer, p_imageToShowArray: integer, p_index: integer, p_scaleX: integer, p_scaleY: integer, p_maxScaleX: integer, p_maxScaleY: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_originalImageArray: integer = p_originalImageArray
     local l_imageToShowArray: integer = p_imageToShowArray

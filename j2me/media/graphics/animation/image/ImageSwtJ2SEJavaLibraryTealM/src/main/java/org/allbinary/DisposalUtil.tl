@@ -56,7 +56,7 @@ function DisposalUtil__s_getInstance_0(): integer
         do return DisposalUtil__sget_instance() end
     return 0
 end
-function DisposalUtil__m_disposeImage_1__pO(this: integer, p_image: integer): integer
+function DisposalUtil__m_disposeImage_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         if jt(jb(l_image == 0)) then
             do return 0 end
@@ -69,7 +69,7 @@ function DisposalUtil__m_disposeImage_1__pO(this: integer, p_image: integer): in
         end
     return 0
 end
-function DisposalUtil__m_disposeResource_1__pO(this: integer, p_resource: integer): integer
+function DisposalUtil__m_disposeResource_1__pO__xResource(this: integer, p_resource: integer): integer
     local l_resource: integer = p_resource
         if jt(jnot(jm_isDisposed_0(l_resource))) then
             jr_println(jgetf_CLOSE(DisposalUtil__uget_commonStrings(this)))

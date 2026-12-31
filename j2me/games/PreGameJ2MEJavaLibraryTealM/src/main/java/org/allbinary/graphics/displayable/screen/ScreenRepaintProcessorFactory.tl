@@ -54,7 +54,7 @@ function ScreenRepaintProcessorFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ScreenRepaintProcessorFactory__m_create_1__pO(this: integer, p_displayable: integer): integer
+function ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(this: integer, p_displayable: integer): integer
     local l_displayable: integer = p_displayable
         if jt(jnot(J2MEUtil__s_isJ2ME_0())) then
             do return ScreenRepaintProcessor__new_1(l_displayable) end

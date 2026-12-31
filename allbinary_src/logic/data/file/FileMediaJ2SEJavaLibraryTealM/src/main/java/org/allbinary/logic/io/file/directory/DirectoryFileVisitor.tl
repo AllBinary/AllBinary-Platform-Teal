@@ -38,12 +38,12 @@ function DirectoryFileVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DirectoryFileVisitor__m_accept_1__pO(this: integer, p_arg0: integer): integer
+function DirectoryFileVisitor__m_accept_1__pO__xFile(this: integer, p_arg0: integer): integer
     local l_arg0: integer = p_arg0
         do return jm_booleanValue_0((jm_visit_1__hO__xAny(this, l_arg0))) end
     return 0
 end
-function DirectoryFileVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function DirectoryFileVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         local l_file: integer = l_anyType
         local l_index: integer = 1
@@ -57,9 +57,9 @@ function DirectoryFileVisitor__m_visit_1__pO(this: integer, p_anyType: integer):
         end
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jm_isDirectory_0(l_file)) and jt(jb(l_index < 5)))) then
-            do return 1 end
+            do return Boolean__sget_TRUE() end
         end
-        do return 0 end
+        do return Boolean__sget_FALSE() end
     return 0
 end
 

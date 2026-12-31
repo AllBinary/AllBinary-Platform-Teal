@@ -54,25 +54,25 @@ function OrderHistoryView__new_1(p_transformInfoInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OrderHistoryView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function OrderHistoryView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_node: integer = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77320 end
             local l_orderHistoryEntity: integer = OrderHistoryEntity__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77320 end
             local l_orderReviewVector: integer = jm_getOrders_1__hS(l_orderHistoryEntity, jm_getUserName_0(jm_getWeblisketSession_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77320 end
             local l_size: integer = jm_size_0(l_orderReviewVector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77320 end
             do
                 local l_index: integer = 0
-                local jfirst_N76422: boolean = true
+                local jfirst_N77565: boolean = true
                 while true do
-                    if not jfirst_N76422 then
+                    if not jfirst_N77565 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N76422 = false
+                    jfirst_N77565 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_orderHistory: integer = jm_get_1__hI(l_orderReviewVector, l_index)
@@ -84,29 +84,29 @@ function OrderHistoryView__m_toXmlNode_1__pO(this: integer, p_document: integer)
                 jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N76422::
+                ::jcl_N77565::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77320 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderHistoryView__uget_logUtil(this), jr_str("Attempt to View a users order history"), this, jr_str("view"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77320 end
             end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()))
-            if jexc ~= 0 then do break end end
-            do return l_node end
-            break
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
+            if jexc ~= 0 then goto jtr_N77320 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
+            if jexc ~= 0 then goto jtr_N77320 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
+            if jexc ~= 0 then goto jtr_N77320 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
+            if jexc ~= 0 then goto jtr_N77320 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
+            if jexc ~= 0 then goto jtr_N77320 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()))
+            if jexc ~= 0 then goto jtr_N77320 end
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N77320 end do return jreturn end end
         end
+        ::jtr_N77320::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -126,12 +126,12 @@ function OrderHistoryView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function OrderHistoryView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N78768 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N78768 end do return jreturn end end
         end
+        ::jtr_N78768::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

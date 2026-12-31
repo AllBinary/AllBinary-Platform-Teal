@@ -59,20 +59,20 @@ function HardwareFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HardwareFactory__m_getInstance_1__pO(this: integer, p_os: integer): integer
+function HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(this: integer, p_os: integer): integer
     local l_os: integer = p_os
-        while true do
+        do
             local l_operatingSystems: integer = OperatingSystems__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68698 end
             if jt(jb(jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_ANDROID(l_operatingSystems)) == 0)) then
-                do return AndroidHardware__new_0() end
+                do local jreturn: integer = AndroidHardware__new_0() if jexc ~= 0 then goto jtr_N68698 end do return jreturn end end
             elseif jt(jb(jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_HARMONY(l_operatingSystems)) == 0)) then
-                do return AndroidHardware__new_0() end
+                do local jreturn: integer = AndroidHardware__new_0() if jexc ~= 0 then goto jtr_N68698 end do return jreturn end end
             end
             jthrow(Exception__new_1(jr_concat(jr_str("No Hardware Imp for: "), jm_getName_0(l_os))))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68698 end
         end
+        ::jtr_N68698::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

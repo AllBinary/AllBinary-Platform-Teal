@@ -41,7 +41,7 @@ function GeologicalGeographicMapCellPositionFactory__new_1(p_resourcePerMapCellT
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(this: integer, p_geographicMapInterface: integer, p_i_column: integer, p_i_row: integer, p_columns: integer, p_rows: integer, p_width: integer, p_height: integer): integer
+function GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int(this: integer, p_geographicMapInterface: integer, p_i_column: integer, p_i_row: integer, p_columns: integer, p_rows: integer, p_width: integer, p_height: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_i_column: integer = p_i_column
     local l_i_row: integer = p_i_row

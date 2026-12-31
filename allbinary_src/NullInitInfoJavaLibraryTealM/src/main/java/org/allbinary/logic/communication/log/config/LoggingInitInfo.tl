@@ -16,6 +16,16 @@
 -- jpackage org.allbinary.logic.communication.log.config
 -- jclass LoggingInitInfo extends Object
 global LoggingInitInfo__sinit: integer = 0
+global LoggingInitInfo__sv_CLASS_LOCK_OBJECT: integer = 0
+function LoggingInitInfo__sget_CLASS_LOCK_OBJECT(): integer
+    LoggingInitInfo__clinit()
+    return LoggingInitInfo__sv_CLASS_LOCK_OBJECT
+end
+function LoggingInitInfo__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    LoggingInitInfo__clinit()
+    LoggingInitInfo__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global LoggingInitInfo__sv_logConfigInfoList: integer = 0
 function LoggingInitInfo__sget_logConfigInfoList(): integer
     LoggingInitInfo__clinit()
@@ -40,6 +50,7 @@ function LoggingInitInfo__clinit(): integer
     if LoggingInitInfo__sinit ~= 0 then return 0 end
     LoggingInitInfo__sinit = 1
     Object__clinit()
+    LoggingInitInfo__sv_CLASS_LOCK_OBJECT = Object__new_0()
     LoggingInitInfo__sv_logConfigInfoList = 0
     LoggingInitInfo__sv_hasRead = 0
     return 0
@@ -62,57 +73,65 @@ function LoggingInitInfo__new_0(): integer
 end
 function LoggingInitInfo__s_write_0(): integer
     LoggingInitInfo__clinit()
-        while true do
-            LoggingInitInfo__sset_hasRead(0)
-            break
-        end
-        if jexc ~= 0 and (jr_catch(jcid_Exception)) then
-            local l_e: integer = jexc
-            jexc = 0
-            jthrow(l_e)
+        do
+            do
+                LoggingInitInfo__sset_hasRead(0)
+            end
+            ::jtr_N67068::
+            if jexc ~= 0 and (jr_catch(jcid_Exception)) then
+                local l_e: integer = jexc
+                jexc = 0
+                jthrow(l_e)
+                if jexc ~= 0 then do return 0 end end
+            end
             if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function LoggingInitInfo__s_read_0(): integer
     LoggingInitInfo__clinit()
-        while true do
-            break
-        end
-        if jexc ~= 0 and (jr_catch(jcid_Exception)) then
-            local l_e: integer = jexc
-            jexc = 0
-            jthrow(l_e)
+        do
+            do
+            end
+            ::jtr_N67226::
+            if jexc ~= 0 and (jr_catch(jcid_Exception)) then
+                local l_e: integer = jexc
+                jexc = 0
+                jthrow(l_e)
+                if jexc ~= 0 then do return 0 end end
+            end
             if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function LoggingInitInfo__s_setHasRead_1__pZ(p_value: integer): integer
     LoggingInitInfo__clinit()
     local l_value: integer = p_value
-        LoggingInitInfo__sset_hasRead(l_value)
+        do
+            LoggingInitInfo__sset_hasRead(l_value)
+        end
     return 0
 end
 function LoggingInitInfo__s_updateIfNeeded_0(): integer
     LoggingInitInfo__clinit()
-        if jt(jnot(LoggingInitInfo__sget_hasRead())) then
-            LoggingInitInfo__s_read_0()
-            if jexc ~= 0 then do return 0 end end
-            LoggingInitInfo__sset_hasRead(1)
-            if jt(jb(LoggingInitInfo__sget_logConfigInfoList() == 0)) then
-                jthrow(Exception__new_1(jr_str("Read Failed")))
+        do
+            if jt(jnot(LoggingInitInfo__sget_hasRead())) then
+                LoggingInitInfo__s_read_0()
                 if jexc ~= 0 then do return 0 end end
+                LoggingInitInfo__sset_hasRead(1)
+                if jt(jb(LoggingInitInfo__sget_logConfigInfoList() == 0)) then
+                    jthrow(Exception__new_1(jr_str("Read Failed")))
+                    if jexc ~= 0 then do return 0 end end
+                end
             end
         end
     return 0
 end
 function LoggingInitInfo__m_isValid_0(this: integer): integer
-        while true do
-            do return 1 end
-            break
+        do
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N67646 end do return jreturn end end
         end
+        ::jtr_N67646::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -123,7 +142,9 @@ end
 function LoggingInitInfo__s_set_1__pO(p_logConfigInfoList: integer): integer
     LoggingInitInfo__clinit()
     local l_logConfigInfoList: integer = p_logConfigInfoList
-        LoggingInitInfo__sset_logConfigInfoList(l_logConfigInfoList)
+        do
+            LoggingInitInfo__sset_logConfigInfoList(l_logConfigInfoList)
+        end
     return 0
 end
 function LoggingInitInfo__s_get_0(): integer
@@ -143,12 +164,12 @@ function LoggingInitInfo__s_getTypeList_0(): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N67701: boolean = true
+            local jfirst_N68044: boolean = true
             while true do
-                if not jfirst_N67701 then
+                if not jfirst_N68044 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67701 = false
+                jfirst_N68044 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_logConfigInfo: integer = jr_aget(jgetf_objectArray(LoggingInitInfo__sget_logConfigInfoList()), l_index)
@@ -160,7 +181,7 @@ function LoggingInitInfo__s_getTypeList_0(): integer
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N67701::
+            ::jcl_N68044::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -172,10 +193,10 @@ function LoggingInitInfo__m_getNumberOfLogConfigs_0(this: integer): integer
     return 0
 end
 function LoggingInitInfo__m_toString_0(this: integer): integer
-        while true do
-            do return 0 end
-            break
+        do
+            do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N68434 end do return jreturn end end
         end
+        ::jtr_N68434::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

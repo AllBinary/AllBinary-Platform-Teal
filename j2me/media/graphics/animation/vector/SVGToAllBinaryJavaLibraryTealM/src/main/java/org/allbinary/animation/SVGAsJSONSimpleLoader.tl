@@ -97,26 +97,26 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(this: integer, p_svgAsJson: integer
         if jt(jb(l_svgAsJson == 0)) then
             do return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this) end
         end
-        while true do
+        do
             local l_root: integer = JSONObject__new_c_1(l_svgAsJson)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70775 end
             local l_svgValue: integer = jm_opt_1__hS(l_root, SVGAsJSONSimpleLoader__uget_KEY_SVG(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70775 end
             local l_svg: integer = (jt(jb(l_svgValue == 0)) and l_root or jm_asObject_2__hOS__xAny_String(this, l_svgValue, SVGAsJSONSimpleLoader__uget_KEY_SVG(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70775 end
             local l_pointVector: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70775 end
             local l_objectArray: integer = jm_keysAsArray_0(l_svg)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70775 end
             local l_size: integer = jr_alen(l_objectArray)
             do
                 local l_index: integer = 0
-                local jfirst_N70519: boolean = true
+                local jfirst_N71140: boolean = true
                 while true do
-                    if not jfirst_N70519 then
+                    if not jfirst_N71140 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70519 = false
+                    jfirst_N71140 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_key: integer = jr_aget(l_objectArray, l_index)
@@ -134,13 +134,13 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(this: integer, p_svgAsJson: integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70519::
+                ::jcl_N71140::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return jm_toPoints_1__hO__xBasicArrayList(this, l_pointVector) end
-            break
+            if jexc ~= 0 then goto jtr_N70775 end
+            do local jreturn: integer = jm_toPoints_1__hO__xBasicArrayList(this, l_pointVector) if jexc ~= 0 then goto jtr_N70775 end do return jreturn end end
         end
+        ::jtr_N70775::
         if jexc ~= 0 and (jr_catch(jcid_JSONException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -150,7 +150,7 @@ function SVGAsJSONSimpleLoader__m_load_1__pS(this: integer, p_svgAsJson: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this: integer, p_pointVector: integer, p_value: integer, p_shapeType: integer): integer
+function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType(this: integer, p_pointVector: integer, p_value: integer, p_shapeType: integer): integer
     local l_pointVector: integer = p_pointVector
     local l_value: integer = p_value
     local l_shapeType: integer = p_shapeType
@@ -160,18 +160,18 @@ function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this: integer, p_pointVector
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N71414: boolean = true
+                local jfirst_N72035: boolean = true
                 while true do
-                    if not jfirst_N71414 then
+                    if not jfirst_N72035 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71414 = false
+                    jfirst_N72035 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 jm_addShape_3__hOUO(this, l_pointVector, jm_opt_1__hI(l_array, l_index), l_shapeType)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71414::
+                ::jcl_N72035::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -181,7 +181,7 @@ function SVGAsJSONSimpleLoader__m_addShapes_3__pOOO(this: integer, p_pointVector
         end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_addShape_3__pOOO(this: integer, p_pointVector: integer, p_value: integer, p_shapeType: integer): integer
+function SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType(this: integer, p_pointVector: integer, p_value: integer, p_shapeType: integer): integer
     local l_pointVector: integer = p_pointVector
     local l_value: integer = p_value
     local l_shapeType: integer = p_shapeType
@@ -199,7 +199,7 @@ function SVGAsJSONSimpleLoader__m_addShape_3__pOOO(this: integer, p_pointVector:
         end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_addLine_2__pOO(this: integer, p_pointVector: integer, p_line: integer): integer
+function SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject(this: integer, p_pointVector: integer, p_line: integer): integer
     local l_pointVector: integer = p_pointVector
     local l_line: integer = p_line
         jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_X1(this)), jm_readInt_2__hOS__xJSONObject_String(this, l_line, SVGAsJSONSimpleLoader__uget_KEY_Y1(this)))
@@ -210,7 +210,7 @@ function SVGAsJSONSimpleLoader__m_addLine_2__pOO(this: integer, p_pointVector: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this: integer, p_pointVector: integer, p_circle: integer): integer
+function SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject(this: integer, p_pointVector: integer, p_circle: integer): integer
     local l_pointVector: integer = p_pointVector
     local l_circle: integer = p_circle
         local l_cx: integer = jm_readInt_2__hOS__xJSONObject_String(this, l_circle, SVGAsJSONSimpleLoader__uget_KEY_CX(this))
@@ -221,12 +221,12 @@ function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this: integer, p_pointVector:
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N72506: boolean = true
+            local jfirst_N73127: boolean = true
             while true do
-                if not jfirst_N72506 then
+                if not jfirst_N73127 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72506 = false
+                jfirst_N73127 = false
                 if not jt(jb(l_index <= SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this))) then break end
                 do
             local l_angle: integer = jd(jf((jd(jf(jd(jf(Math__sget_PI()) * jf(jd(2.0)))) * jf(jl2d(l_index))))) / jf(jl2d(SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this))))
@@ -237,7 +237,7 @@ function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this: integer, p_pointVector:
             jm_addPoint_3__hOII__xBasicArrayList_int_int(this, l_pointVector, l_x, l_y)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72506::
+            ::jcl_N73127::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -245,7 +245,7 @@ function SVGAsJSONSimpleLoader__m_addCircle_2__pOO(this: integer, p_pointVector:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_addRectangle_2__pOO(this: integer, p_pointVector: integer, p_rectangle: integer): integer
+function SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject(this: integer, p_pointVector: integer, p_rectangle: integer): integer
     local l_pointVector: integer = p_pointVector
     local l_rectangle: integer = p_rectangle
         local l_x: integer = jm_readInt_3__hOSI__xJSONObject_String_int(this, l_rectangle, SVGAsJSONSimpleLoader__uget_KEY_X(this), 0)
@@ -270,21 +270,21 @@ function SVGAsJSONSimpleLoader__m_addRectangle_2__pOO(this: integer, p_pointVect
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_addPoint_3__pOII(this: integer, p_pointVector: integer, p_x: integer, p_y: integer): integer
+function SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int(this: integer, p_pointVector: integer, p_x: integer, p_y: integer): integer
     local l_pointVector: integer = p_pointVector
     local l_x: integer = p_x
     local l_y: integer = p_y
-        jm_add_1__hA(l_pointVector, jr_arrayOfT({l_x, l_y}))
+        jm_add_1__hA__xintA(l_pointVector, jr_arrayOfT({l_x, l_y}))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_addSeparator_1__pO(this: integer, p_pointVector: integer): integer
+function SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList(this: integer, p_pointVector: integer): integer
     local l_pointVector: integer = p_pointVector
-        jm_add_1__hA(l_pointVector, jr_arrayOfT({jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 0), jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 1)}))
+        jm_add_1__hA__xintA(l_pointVector, jr_arrayOfT({jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 0), jr_aget(SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this), 1)}))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_readInt_2__pOS(this: integer, p_anyType: integer, p_key: integer): integer
+function SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String(this: integer, p_anyType: integer, p_key: integer): integer
     local l_anyType: integer = p_anyType
     local l_key: integer = p_key
         local l_value: integer = jm_get_1__hS(l_anyType, l_key)
@@ -296,18 +296,18 @@ function SVGAsJSONSimpleLoader__m_readInt_2__pOS(this: integer, p_anyType: integ
         do return jm_toInt_2__hOS__xAny_String(this, l_value, l_key) end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_readInt_3__pOSI(this: integer, p_anyType: integer, p_key: integer, p_defaultValue: integer): integer
+function SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int(this: integer, p_anyType: integer, p_key: integer, p_defaultValue: integer): integer
     local l_anyType: integer = p_anyType
     local l_key: integer = p_key
     local l_defaultValue: integer = p_defaultValue
-        while true do
+        do
             if jt(jm_has_1__hS(l_anyType, l_key)) then
                 local l_value: integer = jm_get_1__hS(l_anyType, l_key)
-                if jexc ~= 0 then do break end end
-                do return jm_toInt_2__hOS__xAny_String(this, l_value, l_key) end
+                if jexc ~= 0 then goto jtr_N74838 end
+                do local jreturn: integer = jm_toInt_2__hOS__xAny_String(this, l_value, l_key) if jexc ~= 0 then goto jtr_N74838 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N74838::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -318,7 +318,7 @@ function SVGAsJSONSimpleLoader__m_readInt_3__pOSI(this: integer, p_anyType: inte
         do return l_defaultValue end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_toInt_2__pOS(this: integer, p_value: integer, p_key: integer): integer
+function SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String(this: integer, p_value: integer, p_key: integer): integer
     local l_value: integer = p_value
     local l_key: integer = p_key
         if jt(jb(jisa(jclass(l_value), jcid_Number))) then
@@ -331,7 +331,7 @@ function SVGAsJSONSimpleLoader__m_toInt_2__pOS(this: integer, p_value: integer, 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_asObject_2__pOS(this: integer, p_value: integer, p_name: integer): integer
+function SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String(this: integer, p_value: integer, p_name: integer): integer
     local l_value: integer = p_value
     local l_name: integer = p_name
         if jt(jb(jisa(jclass(l_value), jcid_JSONObject))) then
@@ -341,7 +341,7 @@ function SVGAsJSONSimpleLoader__m_asObject_2__pOS(this: integer, p_value: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SVGAsJSONSimpleLoader__m_toPoints_1__pO(this: integer, p_pointVector: integer): integer
+function SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList(this: integer, p_pointVector: integer): integer
     local l_pointVector: integer = p_pointVector
         if jt(jb(jm_size_0(l_pointVector) == 0)) then
             do return SVGAsJSONSimpleLoader__uget_EMPTY_POINTS(this) end
@@ -350,12 +350,12 @@ function SVGAsJSONSimpleLoader__m_toPoints_1__pO(this: integer, p_pointVector: i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N75136: boolean = true
+            local jfirst_N75757: boolean = true
             while true do
-                if not jfirst_N75136 then
+                if not jfirst_N75757 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75136 = false
+                jfirst_N75757 = false
                 if not jt(jb(l_index < jm_size_0(l_pointVector))) then break end
                 do
             local l_point: integer = jm_get_1__hI(l_pointVector, l_index)
@@ -363,7 +363,7 @@ function SVGAsJSONSimpleLoader__m_toPoints_1__pO(this: integer, p_pointVector: i
             jr_aset(l_points, l_index, l_point)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75136::
+            ::jcl_N75757::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -381,24 +381,24 @@ function SVGAsJSONSimpleLoader__s_main_1__pA(p_args: integer): integer
         local l_size: integer = jr_alen(l_points)
         do
             local l_index: integer = 0
-            local jfirst_N75695: boolean = true
+            local jfirst_N76316: boolean = true
             while true do
-                if not jfirst_N75695 then
+                if not jfirst_N76316 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75695 = false
+                jfirst_N76316 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_size2: integer = jr_alen(jr_aget(l_points, l_index))
             if jexc ~= 0 then do break end end
             do
                 local l_index2: integer = 0
-                local jfirst_N75761: boolean = true
+                local jfirst_N76382: boolean = true
                 while true do
-                    if not jfirst_N75761 then
+                    if not jfirst_N76382 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N75761 = false
+                    jfirst_N76382 = false
                     if not jt(jb(l_index2 < l_size2)) then break end
                     do
                 jm_appendint_1__hU(l_stringBuilder, ji(jr_aget(jr_aget(l_points, l_index), l_index2)))
@@ -406,12 +406,12 @@ function SVGAsJSONSimpleLoader__s_main_1__pA(p_args: integer): integer
                 jm_append_1__hS(l_stringBuilder, jgetf_COMMA(CommonSeps__s_getInstance_0()))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N75761::
+                ::jcl_N76382::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75695::
+            ::jcl_N76316::
             end
         end
         if jexc ~= 0 then do return 0 end end

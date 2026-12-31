@@ -86,7 +86,7 @@ function RawKeyEventHandler__m_removeAllListeners_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RawKeyEventHandler__m_addListeners_1__pO(this: integer, p_vector: integer): integer
+function RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(this: integer, p_vector: integer): integer
     local l_vector: integer = p_vector
         local l_eventListenerInterface: integer = 0
         local l_size: integer = jm_size_0(l_vector)
@@ -112,7 +112,7 @@ function RawKeyEventHandler__m_addListeners_1__pO(this: integer, p_vector: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         if jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) then
             jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
@@ -120,7 +120,7 @@ function RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this: integer, p_
         end
     return 0
 end
-function RawKeyEventHandler__m_addListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         if jt(jnot(jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) then
             jm_add_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
@@ -128,13 +128,13 @@ function RawKeyEventHandler__m_addListener_1__pO(this: integer, p_eventListenerI
         end
     return 0
 end
-function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RawKeyEventHandler__m_removeListener_1__pO(this: integer, p_eventListenerInterface: integer): integer
+function RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener(this: integer, p_eventListenerInterface: integer): integer
     local l_eventListenerInterface: integer = p_eventListenerInterface
         jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -148,13 +148,13 @@ function RawKeyEventHandler__m_fireEvent_3__pIIZ(this: integer, p_keyCode: integ
         local l_index: integer = 0
         while jt(jb(l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this)))) do
             do
-            while true do
+            do
                 l_eventListenerInterface = jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68941 end
                 jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N68941 end
             end
+            ::jtr_N68941::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
@@ -171,7 +171,7 @@ function RawKeyEventHandler__m_fireEvent_3__pIIZ(this: integer, p_keyCode: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RawKeyEventHandler__m_process_4__pIIZO(this: integer, p_keyCode: integer, p_deviceId: integer, p_repeated: integer, p_eventListenerInterface: integer): integer
+function RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener(this: integer, p_keyCode: integer, p_deviceId: integer, p_repeated: integer, p_eventListenerInterface: integer): integer
     local l_keyCode: integer = p_keyCode
     local l_deviceId: integer = p_deviceId
     local l_repeated: integer = p_repeated
@@ -195,15 +195,15 @@ function RawKeyEventHandler__m_toString_0(this: integer): integer
         local l_index: integer = 0
         while jt(jb(l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this)))) do
             do
-            while true do
+            do
                 l_eventListenerInterface = jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69858 end
                 jm_append_1__hS(l_stringBuffer, RawKeyEventHandler__sget_LISTENER_LABEL())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69858 end
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(l_eventListenerInterface))
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N69858 end
             end
+            ::jtr_N69858::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

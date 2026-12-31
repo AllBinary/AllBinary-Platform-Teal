@@ -42,7 +42,7 @@ function InputPersistance__new_1(p_name: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputPersistance__m_loadAll_1__pO(this: integer, p_abeClientInformation: integer): integer
+function InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         local l_recordStore: integer = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         if jexc ~= 0 then do return 0 end end
@@ -69,14 +69,14 @@ function InputPersistance__m_loadAll_1__pO(this: integer, p_abeClientInformation
             jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N70432::
+            ::jcl_N70497::
         end
         if jexc ~= 0 then do return 0 end end
         jm_closeRecordStore_0(l_recordStore)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputPersistance__m_save_2__pOO(this: integer, p_abeClientInformation: integer, p_hashtable: integer): integer
+function InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this: integer, p_abeClientInformation: integer, p_hashtable: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_hashtable: integer = p_hashtable
         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
@@ -91,12 +91,12 @@ function InputPersistance__m_save_2__pOO(this: integer, p_abeClientInformation: 
         local l_size: integer = jr_alen(l_inputObjectArray)
         do
             local l_index: integer = 0
-            local jfirst_N71295: boolean = true
+            local jfirst_N71360: boolean = true
             while true do
-                if not jfirst_N71295 then
+                if not jfirst_N71360 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71295 = false
+                jfirst_N71360 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameActionInput = jr_aget(l_inputObjectArray, l_index)
@@ -105,23 +105,23 @@ function InputPersistance__m_save_2__pOO(this: integer, p_abeClientInformation: 
             if jexc ~= 0 then do break end end
             do
                 local l_index2: integer = 0
-                local jfirst_N71420: boolean = true
+                local jfirst_N71485: boolean = true
                 while true do
-                    if not jfirst_N71420 then
+                    if not jfirst_N71485 then
                         l_index2 = ji(l_index2 + 1)
                     end
-                    jfirst_N71420 = false
+                    jfirst_N71485 = false
                     if not jt(jb(l_index2 < jm_size_0(l_list))) then break end
                     do
                 l_input = jm_get_1__hI(l_list, l_index2)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71420::
+                ::jcl_N71485::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71295::
+            ::jcl_N71360::
             end
         end
         if jexc ~= 0 then do return 0 end end

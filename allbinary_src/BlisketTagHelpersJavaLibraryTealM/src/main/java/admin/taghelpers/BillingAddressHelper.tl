@@ -65,16 +65,16 @@ function BillingAddressHelper__m_getAddressForm_0(this: integer): integer
     return 0
 end
 function BillingAddressHelper__m_drop_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_drop_0(BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(BillingAddressHelper__uget_stringUtil(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N91993 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jgetf_DROP(BillingAddressHelper__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N91993 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N91993 end do return jreturn end end
         end
+        ::jtr_N91993::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -89,16 +89,16 @@ function BillingAddressHelper__m_drop_0(this: integer): integer
     return 0
 end
 function BillingAddressHelper__m_create_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jm_createTable_0(BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(BillingAddressHelper__uget_stringUtil(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92444 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_str("create()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N92444 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N92444 end do return jreturn end end
         end
+        ::jtr_N92444::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -113,19 +113,19 @@ function BillingAddressHelper__m_create_0(this: integer): integer
     return 0
 end
 function BillingAddressHelper__m_restore_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_billingAddressesEntity: integer = BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92865 end
             local l_result: integer = jm_restoreTable_2__hOO(AbSqlTableUtil__s_getInstance_0(), l_billingAddressesEntity, BillingAddressHelper__uget_portion(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92865 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_str("restore()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N92865 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N92865 end do return jreturn end end
         end
+        ::jtr_N92865::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -140,17 +140,17 @@ function BillingAddressHelper__m_restore_0(this: integer): integer
     return 0
 end
 function BillingAddressHelper__m_backup_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Backup Successful")
             local l_result: integer = jm_backupTable_1__hO__xBillingAddressesEntity(AbSqlTableUtil__s_getInstance_0(), BillingAddressesEntity__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N93408 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_str("backup()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N93408 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N93408 end do return jreturn end end
         end
+        ::jtr_N93408::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -165,17 +165,17 @@ function BillingAddressHelper__m_backup_0(this: integer): integer
     return 0
 end
 function BillingAddressHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Added Billing Address")
             jm_add_1__hO(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), BillingAddressHelper__uget_streetAddress(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N93898 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_str("add()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N93898 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N93898 end do return jreturn end end
         end
+        ::jtr_N93898::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -190,17 +190,17 @@ function BillingAddressHelper__m_insert_0(this: integer): integer
     return 0
 end
 function BillingAddressHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Updated Billing Address")
             jm_update_1__hO(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), BillingAddressHelper__uget_streetAddress(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94353 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), jr_str("Successfull update of a user Billing Address table"), this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N94353 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N94353 end do return jreturn end end
         end
+        ::jtr_N94353::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -215,20 +215,20 @@ function BillingAddressHelper__m_update_0(this: integer): integer
     return 0
 end
 function BillingAddressHelper__m_setToShippingAddress_0(this: integer): integer
-        while true do
+        do
             local l_shippingAddressesEntityFactory: integer = ShippingAddressesEntityFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94804 end
             local l_streetAddress: integer = jm_getDefault_0(jm_getInstance_1__hS(l_shippingAddressesEntityFactory, jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94804 end
             if jt(jb(l_streetAddress ~= 0)) then
                 jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS(l_shippingAddressesEntityFactory, jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), l_streetAddress)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N94804 end
             else
-                do return jr_str("No Shipping Address") end
+                do local jreturn: integer = jr_str("No Shipping Address") if jexc ~= 0 then goto jtr_N94804 end do return jreturn end end
             end
-            do return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) end
-            break
+            do local jreturn: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) if jexc ~= 0 then goto jtr_N94804 end do return jreturn end end
         end
+        ::jtr_N94804::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -243,17 +243,17 @@ function BillingAddressHelper__m_setToShippingAddress_0(this: integer): integer
     return 0
 end
 function BillingAddressHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Removed Billing Address")
             jm_remove_1__hO__xInteger(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), Integer__new_1(jm_getId_0(BillingAddressHelper__uget_streetAddress(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N95288 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_str("delete()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N95288 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N95288 end do return jreturn end end
         end
+        ::jtr_N95288::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -268,17 +268,17 @@ function BillingAddressHelper__m_delete_0(this: integer): integer
     return 0
 end
 function BillingAddressHelper__m_set_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Set Billing Address")
             jm_setDefault_1__hS(jm_getInstance_1__hS(BillingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(BillingAddressHelper__uget_weblisketSession(this))), jm_getId_0(BillingAddressHelper__uget_streetAddress(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N95766 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BillingAddressHelper__uget_logUtil(this), l_success, this, jr_str("set()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N95766 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N95766 end do return jreturn end end
         end
+        ::jtr_N95766::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

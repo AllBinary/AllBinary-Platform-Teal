@@ -41,7 +41,7 @@ function Unknown__new_1(p_data: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Unknown__m_compareTo_1__pO(this: integer, p_componentInterface: integer): integer
+function Unknown__m_compareTo_1__pO__xHardwareComponentInterface(this: integer, p_componentInterface: integer): integer
     local l_componentInterface: integer = p_componentInterface
         do return 1 end
     return 0

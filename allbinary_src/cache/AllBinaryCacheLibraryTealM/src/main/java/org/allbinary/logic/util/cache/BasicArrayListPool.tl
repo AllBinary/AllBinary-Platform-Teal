@@ -44,7 +44,7 @@ function BasicArrayListPool__m_clear_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicArrayListPool__m_remove_1__pO(this: integer, p_key: integer): integer
+function BasicArrayListPool__m_remove_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         local l_size: integer = jm_size_0(BasicArrayListPool__uget_buffers(this))
         if jexc ~= 0 then do return 0 end end
@@ -55,7 +55,7 @@ function BasicArrayListPool__m_remove_1__pO(this: integer, p_key: integer): inte
         end
     return 0
 end
-function BasicArrayListPool__m_addAll_1__pO(this: integer, p_usedList: integer): integer
+function BasicArrayListPool__m_addAll_1__pO__xBasicArrayList(this: integer, p_usedList: integer): integer
     local l_usedList: integer = p_usedList
         do
             local l_index: integer = jm_size_0(l_usedList)
@@ -77,7 +77,7 @@ function BasicArrayListPool__m_addAll_1__pO(this: integer, p_usedList: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicArrayListPool__m_releaseUsedBackToPool_1__pO(this: integer, p_usedList: integer): integer
+function BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList(this: integer, p_usedList: integer): integer
     local l_usedList: integer = p_usedList
         do
             local l_index: integer = jm_size_0(l_usedList)

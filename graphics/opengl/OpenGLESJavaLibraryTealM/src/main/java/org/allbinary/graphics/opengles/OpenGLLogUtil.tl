@@ -46,7 +46,7 @@ function OpenGLLogUtil__s_getInstance_0(): integer
         do return OpenGLLogUtil__sget_instance() end
     return 0
 end
-function OpenGLLogUtil__m_logError_1__pO(this: integer, p_gl: integer): integer
+function OpenGLLogUtil__m_logError_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         local l_error: integer = jm_glGetError_0(l_gl)
         if jexc ~= 0 then do return 0 end end
@@ -62,7 +62,7 @@ function OpenGLLogUtil__m_logError_1__pO(this: integer, p_gl: integer): integer
                 if jexc ~= 0 then do return 0 end end
                 local l_maxTextureSize: integer = jr_newArray(1)
                 if jexc ~= 0 then do return 0 end end
-                jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+                jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
                 if jexc ~= 0 then do return 0 end end
                 jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0))
                 if jexc ~= 0 then do return 0 end end
@@ -77,7 +77,7 @@ function OpenGLLogUtil__m_logError_1__pO(this: integer, p_gl: integer): integer
         end
     return 0
 end
-function OpenGLLogUtil__m_logError_2__pOO(this: integer, p_gl: integer, p_image: integer): integer
+function OpenGLLogUtil__m_logError_2__pOO__xGL10_Image(this: integer, p_gl: integer, p_image: integer): integer
     local l_gl: integer = p_gl
     local l_image: integer = p_image
         local l_error: integer = jm_glGetError_0(l_gl)
@@ -94,7 +94,7 @@ function OpenGLLogUtil__m_logError_2__pOO(this: integer, p_gl: integer, p_image:
                 if jexc ~= 0 then do return 0 end end
                 local l_maxTextureSize: integer = jr_newArray(1)
                 if jexc ~= 0 then do return 0 end end
-                jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
+                jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize, 0)
                 if jexc ~= 0 then do return 0 end end
                 jm_appendint_1__hI(l_stringBuffer, jr_aget(l_maxTextureSize, 0))
                 if jexc ~= 0 then do return 0 end end

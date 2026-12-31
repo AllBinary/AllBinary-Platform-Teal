@@ -41,7 +41,7 @@ function UpdateMyFontProcessor__new_1(p_keyValueDrawCharArray: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UpdateMyFontProcessor__m_process_1__pO(this: integer, p_graphics: integer): integer
+function UpdateMyFontProcessor__m_process_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_updateMeasurement_1__hO__xGraphics(UpdateMyFontProcessor__uget_updateMeasurementProcessor(this), l_graphics)
         if jexc ~= 0 then do return 0 end end

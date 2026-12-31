@@ -47,17 +47,17 @@ function BasicGroupItemsEntity__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicGroupItemsEntity__m_insert_1__pO(this: integer, p_values: integer): integer
+function BasicGroupItemsEntity__m_insert_1__pO__xBasicArrayList(this: integer, p_values: integer): integer
     local l_values: integer = p_values
-        while true do
+        do
             AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72200 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOU(BasicGroupItemsEntity__uget_logUtil(this), jgetf_SUCCESS(BasicGroupItemsEntity__uget_commonStrings(this)), this, BasicGroupItemsEntity__uget_INSERT(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72200 end
             end
-            break
         end
+        ::jtr_N72200::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -71,15 +71,15 @@ function BasicGroupItemsEntity__m_insert_1__pO(this: integer, p_values: integer)
 end
 function BasicGroupItemsEntity__m_delete_1__pS(this: integer, p_value: integer): integer
     local l_value: integer = p_value
-        while true do
+        do
             AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this)), l_value)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72557 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BasicGroupItemsEntity__uget_logUtil(this), jgetf_SUCCESS(BasicGroupItemsEntity__uget_commonStrings(this)), this, jgetf_delete(BasicGroupItemsEntity__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72557 end
             end
-            break
         end
+        ::jtr_N72557::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -103,7 +103,7 @@ function BasicGroupItemsEntity__m_createTable_0(this: integer): integer
         do return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this)) end
     return 0
 end
-function BasicGroupItemsEntity__m_update_1__pO(this: integer, p_updatedValues: integer): integer
+function BasicGroupItemsEntity__m_update_1__pO__xHashMap(this: integer, p_updatedValues: integer): integer
     local l_updatedValues: integer = p_updatedValues
         AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this))), l_updatedValues)
         if jexc ~= 0 then do return 0 end end

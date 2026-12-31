@@ -39,15 +39,15 @@ function PixelDeltaFactory__clinit(): integer
         if jexc ~= 0 then do return 0 end end
         local l_STATIC_BLOCK: integer = jr_str("Static Block")
         local l_instance: integer = jr_str("PixelDeltaFactory")
-        while true do
+        do
             jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68483 end
             PixelDeltaFactory__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hUU(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68483 end
             jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68483 end
         end
+        ::jtr_N68483::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -86,7 +86,7 @@ function PixelDeltaFactory__s_getInstance_4__pIIII(p_x: integer, p_y: integer, p
         if jexc ~= 0 then do return 0 end end
         local l_colorDelta: integer = ColorDeltaFactory__s_getInstance_2__hII(l_rgb1, l_rgb2)
         if jexc ~= 0 then do return 0 end end
-        local l_pixelDelta: integer = jm_get_1__hU(PixelDeltaFactory__sget_cacheInterface(), PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta(l_point, l_colorDelta))
+        local l_pixelDelta: integer = jm_get_1__hU__xAny(PixelDeltaFactory__sget_cacheInterface(), PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta(l_point, l_colorDelta))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_pixelDelta == 0)) then
             l_pixelDelta = PixelDelta__new_2(l_point, l_colorDelta)

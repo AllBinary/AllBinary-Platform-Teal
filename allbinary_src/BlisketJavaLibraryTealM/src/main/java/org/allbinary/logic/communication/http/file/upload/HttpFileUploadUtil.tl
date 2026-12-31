@@ -57,7 +57,7 @@ function HttpFileUploadUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HttpFileUploadUtil__m_isValid_1__pO(this: integer, p_anyType: integer): integer
+function HttpFileUploadUtil__m_isValid_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         if jt(jb(jt(jb(l_anyType ~= 0)) and jt(jnot((jb(jisa(jclass(l_anyType), jcid_String))))))) then
             if jt(jb(jisa(jclass(l_anyType), jcid_FileItem))) then
@@ -106,7 +106,7 @@ function HttpFileUploadUtil__s_log_1__pO__xFileItemStream(p_fileItem: integer): 
         jm_append_1__hS(l_stringBuffer, jr_str(" Not Calculated Yet"))
         if jexc ~= 0 then do return 0 end end
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) then
-            jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str("log()"))
+            jm_putF_3__hSOS__xString_HttpFileUploadUtil_String(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str("log()"))
             if jexc ~= 0 then do return 0 end end
         end
     return 0
@@ -147,7 +147,7 @@ function HttpFileUploadUtil__s_log_1__pO__xFileItem(p_fileItem: integer): intege
         jm_appendlong_1__hU(l_stringBuffer, jm_getSize_0(l_fileItem))
         if jexc ~= 0 then do return 0 end end
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) then
-            jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str("log()"))
+            jm_putF_3__hSOS__xString_HttpFileUploadUtil_String(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str("log()"))
             if jexc ~= 0 then do return 0 end end
         end
     return 0

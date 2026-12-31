@@ -32,7 +32,7 @@ function StupidTimer__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function StupidTimer__m_visitBool_1__pO(this: integer, p_visitorInterface: integer): integer
+function StupidTimer__m_visitBool_1__pO__xVisitor(this: integer, p_visitorInterface: integer): integer
     local l_visitorInterface: integer = p_visitorInterface
         local l_result: integer = jm_visit_1__hU(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)))
         if jexc ~= 0 then do return 0 end end
@@ -41,7 +41,7 @@ function StupidTimer__m_visitBool_1__pO(this: integer, p_visitorInterface: integ
         do return l_result2 end
     return 0
 end
-function StupidTimer__m_visit_2__pOO(this: integer, p_visitorInterface: integer, p_timeDelayHelper: integer): integer
+function StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper(this: integer, p_visitorInterface: integer, p_timeDelayHelper: integer): integer
     local l_visitorInterface: integer = p_visitorInterface
     local l_timeDelayHelper: integer = p_timeDelayHelper
         local l_tookTooLong: integer = 0

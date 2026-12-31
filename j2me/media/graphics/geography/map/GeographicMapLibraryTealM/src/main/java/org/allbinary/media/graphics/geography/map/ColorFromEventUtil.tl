@@ -58,7 +58,7 @@ function ColorFromEventUtil__s_getInstance_0(): integer
         do return ColorFromEventUtil__sget_instance() end
     return 0
 end
-function ColorFromEventUtil__m_getForegroundColor_1__pO(this: integer, p_gameCanvasInterface: integer): integer
+function ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas(this: integer, p_gameCanvasInterface: integer): integer
     local l_gameCanvasInterface: integer = p_gameCanvasInterface
         local l_color: integer = ColorFromEventUtil__uget_YELLOW(this)
         local l_geographicMapCompositeInterface: integer = jm_getLayerManager_0(l_gameCanvasInterface)

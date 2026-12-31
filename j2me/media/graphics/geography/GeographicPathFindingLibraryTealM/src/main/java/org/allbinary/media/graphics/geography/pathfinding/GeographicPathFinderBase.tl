@@ -51,7 +51,7 @@ function GeographicPathFinderBase__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeographicPathFinderBase__m_searchTotalPath_3__pOOI(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_totalPaths: integer): integer
+function GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_totalPaths: integer): integer
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
     local l_totalPaths: integer = p_totalPaths
@@ -59,7 +59,7 @@ function GeographicPathFinderBase__m_searchTotalPath_3__pOOI(this: integer, p_st
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_totalPaths: integer, p_multipassState: integer): integer
+function GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_totalPaths: integer, p_multipassState: integer): integer
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
     local l_totalPaths: integer = p_totalPaths

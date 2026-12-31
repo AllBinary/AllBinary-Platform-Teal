@@ -71,7 +71,7 @@ function GraphicItemFactory__m_getInstance_1__pS(this: integer, p_itemName: inte
         do return l_graphicsItemInterfaceFactoryInterface end
     return 0
 end
-function GraphicItemFactory__m_getInstance_1__pO(this: integer, p_graphicItemNodeList: integer): integer
+function GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList(this: integer, p_graphicItemNodeList: integer): integer
     local l_graphicItemNodeList: integer = p_graphicItemNodeList
         local l_numberOfItems: integer = jm_size_0(l_graphicItemNodeList)
         if jexc ~= 0 then do return 0 end end
@@ -81,12 +81,12 @@ function GraphicItemFactory__m_getInstance_1__pO(this: integer, p_graphicItemNod
         end
         do
             local l_index: integer = 0
-            local jfirst_N69971: boolean = true
+            local jfirst_N71304: boolean = true
             while true do
-                if not jfirst_N69971 then
+                if not jfirst_N71304 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69971 = false
+                jfirst_N71304 = false
                 if not jt(jb(l_index < l_numberOfItems)) then break end
                 do
             local l_graphicItem: integer = GraphicItemBuilder__s_getInstance_1__hO__xNode(jm_get_1__hI(l_graphicItemNodeList, l_index))
@@ -94,7 +94,7 @@ function GraphicItemFactory__m_getInstance_1__pO(this: integer, p_graphicItemNod
             jm_put_2__hUO(l_graphicItemHashMap, jm_getTreeNode_0(l_graphicItem), l_graphicItem)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69971::
+            ::jcl_N71304::
             end
         end
         if jexc ~= 0 then do return 0 end end

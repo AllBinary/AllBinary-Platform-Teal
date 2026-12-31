@@ -78,10 +78,10 @@ function AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS(this: integer, p_
         if jexc ~= 0 then do return 0 end end
         local l_sqlStatement: integer = jm_toString_0(l_stringBuffer)
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_largest: integer = 0
             local l_rset: integer = AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71796 end
             while jt(jm_next_0(l_rset)) do
                 do
                 local l_intValue: integer = jm_getInt_1__hS(l_rset, l_columnName)
@@ -90,28 +90,28 @@ function AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS(this: integer, p_
                     l_largest = l_intValue
                 end
                 end
-                ::jcl_N71869::
+                ::jcl_N71884::
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71796 end
             local l_largestAsString: integer = jm_toString_0(Integer__new_1(l_largest))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71796 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71796 end
                 jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlColumn__uget_sqlStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71796 end
                 jm_append_1__hS(l_stringBuffer, l_sqlStatement)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71796 end
                 jm_append_1__hS(l_stringBuffer, AbSqlColumn__uget_LARGEST_INT_VALUE_IN_COLUMN(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71796 end
                 jm_append_1__hS(l_stringBuffer, l_largestAsString)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71796 end
                 jm_putF_3__hSOS(AbSqlColumn__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlColumn__uget_METHOD_GET_LARGETS_INTEGER_IN_COLUMN(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71796 end
             end
-            do return l_largestAsString end
-            break
+            do local jreturn: integer = l_largestAsString if jexc ~= 0 then goto jtr_N71796 end do return jreturn end end
         end
+        ::jtr_N71796::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -140,9 +140,9 @@ function AbSqlColumn__m_getColumn_1__pS(this: integer, p_columnName: integer): i
         if jexc ~= 0 then do return 0 end end
         local l_sqlStatement: integer = jm_toString_0(l_stringBuffer)
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_rset: integer = AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72963 end
             while jt(jm_next_0(l_rset)) do
                 do
                 local l_field: integer = jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName))
@@ -150,26 +150,26 @@ function AbSqlColumn__m_getColumn_1__pS(this: integer, p_columnName: integer): i
                 jm_add_1__hS(l_column, l_field)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N73009::
+                ::jcl_N73024::
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72963 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72963 end
                 jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlColumn__uget_sqlStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72963 end
                 jm_append_1__hS(l_stringBuffer, l_sqlStatement)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72963 end
                 jm_append_1__hS(l_stringBuffer, jgetf_COLUMN_VALUE(AbSqlColumn__uget_sqlStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72963 end
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(l_column))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72963 end
                 jm_putF_3__hSOS(AbSqlColumn__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlColumn__uget_METHOD_GET_COLUMN(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72963 end
             end
-            do return l_column end
-            break
+            do local jreturn: integer = l_column if jexc ~= 0 then goto jtr_N72963 end do return jreturn end end
         end
+        ::jtr_N72963::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -212,9 +212,9 @@ function AbSqlColumn__m_getColumnWhere_3__pSSS(this: integer, p_columnName: inte
         if jexc ~= 0 then do return 0 end end
         local l_rset: integer = 0
         local l_field: integer = 0
-        while true do
+        do
             l_rset = AbSqlColumn__u_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74231 end
             while jt(jm_next_0(l_rset)) do
                 do
                 l_field = jm_toString_0(jm_getObject_1__hS(l_rset, l_columnName))
@@ -222,26 +222,26 @@ function AbSqlColumn__m_getColumnWhere_3__pSSS(this: integer, p_columnName: inte
                 jm_add_1__hS(l_column, l_field)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N74260::
+                ::jcl_N74275::
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74231 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74231 end
                 jm_append_1__hS(l_stringBuffer, jgetf_SQL_STATEMENT_LABEL(AbSqlColumn__uget_sqlStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74231 end
                 jm_append_1__hS(l_stringBuffer, l_sqlStatement)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74231 end
                 jm_append_1__hS(l_stringBuffer, jgetf_COLUMN_VALUE(AbSqlColumn__uget_sqlStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74231 end
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(l_column))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74231 end
                 jm_putF_3__hSOS(AbSqlColumn__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, AbSqlColumn__uget_METHOD_GET_COLUMN_WHERE(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74231 end
             end
-            do return l_column end
-            break
+            do local jreturn: integer = l_column if jexc ~= 0 then goto jtr_N74231 end do return jreturn end end
         end
+        ::jtr_N74231::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -48,12 +48,12 @@ function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: intege
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71234: boolean = true
+            local jfirst_N71307: boolean = true
             while true do
-                if not jfirst_N71234 then
+                if not jfirst_N71307 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71234 = false
+                jfirst_N71307 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index)
@@ -61,7 +61,7 @@ function IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width: intege
             jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71234::
+            ::jcl_N71307::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -66,8 +66,8 @@ function PreLogUtil__s_putOE_4__pSOSO(p_specialMessage: integer, p_anyType: inte
     local l_exception: integer = p_exception
         local l_className: integer = jgetf_EMPTY(CommonStrings__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        if jt(jb(jr_strOf(jr_classNameOf(l_anyType)) ~= 0)) then
-            l_className = jr_newString1(jr_strOf(jr_classNameOf(l_anyType)))
+        if jt(jb(jr_strOf(Object__m_getClass_0(l_anyType)) ~= 0)) then
+            l_className = jr_newString1(jr_strOf(Object__m_getClass_0(l_anyType)))
             if jexc ~= 0 then do return 0 end end
         end
         local l_message: integer = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception)

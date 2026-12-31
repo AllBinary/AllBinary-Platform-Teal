@@ -59,7 +59,7 @@ function NoHighScoresFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoHighScoresFactory__m_fetchHighScores_2__pOO(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer): integer
+function NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this: integer, p_gameInfo: integer, p_highScoresResultsListener: integer): integer
     local l_gameInfo: integer = p_gameInfo
     local l_highScoresResultsListener: integer = p_highScoresResultsListener
         jm_putF_3__hSOS(NoHighScoresFactory__uget_logUtil(this), jr_str("Getting No HighScores"), this, jr_str("fetchHighScores"))

@@ -38,7 +38,7 @@ function CollidableInterfaceLayerProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableInterfaceLayerProcessor__m_processAt_3__pOOI(this: integer, p_allBinaryLayerManager: integer, p_layerInterface: integer, p_index: integer): integer
+function CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this: integer, p_allBinaryLayerManager: integer, p_layerInterface: integer, p_index: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     local l_layerInterface: integer = p_layerInterface
     local l_index: integer = p_index
@@ -49,7 +49,7 @@ function CollidableInterfaceLayerProcessor__m_processAt_3__pOOI(this: integer, p
         end
     return 0
 end
-function CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO(this: integer, p_layerInterface: integer): integer
+function CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         if jt(jm_implmentsCollidableInterface_0(l_layerInterface)) then
             do return 1 end

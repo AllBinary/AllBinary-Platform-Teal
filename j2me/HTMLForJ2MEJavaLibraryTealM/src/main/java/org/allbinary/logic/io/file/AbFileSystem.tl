@@ -77,26 +77,26 @@ function AbFileSystem__m_readAsString_1__pS(this: integer, p_fileName: integer):
     local l_fileName: integer = p_fileName
         local l_bytes: integer = jr_newArray(1000000)
         if jexc ~= 0 then do return 0 end end
-        do return jm_readAsString_2__hSA(this, l_fileName, l_bytes) end
+        do return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes) end
     return 0
 end
-function AbFileSystem__m_readAsString_2__pSA(this: integer, p_fileName: integer, p_bytes: integer): integer
+function AbFileSystem__m_readAsString_2__pSA__xString_byteA(this: integer, p_fileName: integer, p_bytes: integer): integer
     local l_fileName: integer = p_fileName
     local l_bytes: integer = p_bytes
         do return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()) end
     return 0
 end
-function AbFileSystem__m_close_1__pO(this: integer, p_closeable: integer): integer
+function AbFileSystem__m_close_1__pO__xAny(this: integer, p_closeable: integer): integer
     local l_closeable: integer = p_closeable
-        while true do
+        do
             if jt(jb(l_closeable ~= 0)) then
                 local l_inputStream: integer = (l_closeable)
                 jm_close_0(l_inputStream)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69528 end
             end
-            do return 1 end
-            break
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N69528 end do return jreturn end end
         end
+        ::jtr_N69528::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

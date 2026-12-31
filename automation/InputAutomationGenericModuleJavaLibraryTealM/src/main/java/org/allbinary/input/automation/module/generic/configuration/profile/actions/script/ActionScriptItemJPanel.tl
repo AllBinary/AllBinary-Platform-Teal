@@ -45,7 +45,7 @@ function ActionScriptItemJPanel__m_getNewActionScriptInputJPanel_0(this: integer
         do return ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this) end
     return 0
 end
-function ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO(this: integer, p_newActionScriptInputJPanel: integer): integer
+function ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel(this: integer, p_newActionScriptInputJPanel: integer): integer
     local l_newActionScriptInputJPanel: integer = p_newActionScriptInputJPanel
         ActionScriptItemJPanel__uset_newActionScriptInputJPanel(this, l_newActionScriptInputJPanel)
     return 0
@@ -54,7 +54,7 @@ function ActionScriptItemJPanel__m_getRemoveJPanel_0(this: integer): integer
         do return ActionScriptItemJPanel__uget_removeJPanel(this) end
     return 0
 end
-function ActionScriptItemJPanel__m_setRemoveJPanel_1__pO(this: integer, p_removeJPanel: integer): integer
+function ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel(this: integer, p_removeJPanel: integer): integer
     local l_removeJPanel: integer = p_removeJPanel
         ActionScriptItemJPanel__uset_removeJPanel(this, l_removeJPanel)
     return 0
@@ -63,7 +63,7 @@ function ActionScriptItemJPanel__m_getScriptItemJPanel_0(this: integer): integer
         do return ActionScriptItemJPanel__uget_scriptItemJPanel(this) end
     return 0
 end
-function ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO(this: integer, p_scriptItemJPanel: integer): integer
+function ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel(this: integer, p_scriptItemJPanel: integer): integer
     local l_scriptItemJPanel: integer = p_scriptItemJPanel
         ActionScriptItemJPanel__uset_scriptItemJPanel(this, l_scriptItemJPanel)
     return 0
@@ -72,7 +72,7 @@ function ActionScriptItemJPanel__m_getNewActionScriptConditionJPanel_0(this: int
         do return ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this) end
     return 0
 end
-function ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO(this: integer, p_newActionScriptConditionJPanel: integer): integer
+function ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel(this: integer, p_newActionScriptConditionJPanel: integer): integer
     local l_newActionScriptConditionJPanel: integer = p_newActionScriptConditionJPanel
         ActionScriptItemJPanel__uset_newActionScriptConditionJPanel(this, l_newActionScriptConditionJPanel)
     return 0
@@ -81,7 +81,7 @@ function ActionScriptItemJPanel__m_getChildActionScriptConditionJPanel_0(this: i
         do return ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this) end
     return 0
 end
-function ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO(this: integer, p_childActionScriptConditionJPanel: integer): integer
+function ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel(this: integer, p_childActionScriptConditionJPanel: integer): integer
     local l_childActionScriptConditionJPanel: integer = p_childActionScriptConditionJPanel
         ActionScriptItemJPanel__uset_childActionScriptConditionJPanel(this, l_childActionScriptConditionJPanel)
     return 0

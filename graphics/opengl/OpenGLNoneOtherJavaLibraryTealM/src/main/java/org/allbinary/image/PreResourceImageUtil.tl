@@ -53,17 +53,17 @@ function PreResourceImageUtil__s_getInstance_0(): integer
         do return PreResourceImageUtil__sget_instance() end
     return 0
 end
-function PreResourceImageUtil__m_encapsulate_1__pO(this: integer, p_image: integer): integer
+function PreResourceImageUtil__m_encapsulate_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         do return l_image end
     return 0
 end
-function PreResourceImageUtil__m_updateGL_2__pOO(this: integer, p_gl: integer, p_image: integer): integer
+function PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image(this: integer, p_gl: integer, p_image: integer): integer
     local l_gl: integer = p_gl
     local l_image: integer = p_image
     return 0
 end
-function PreResourceImageUtil__m_update_2__pOO(this: integer, p_graphics: integer, p_image: integer): integer
+function PreResourceImageUtil__m_update_2__pOO__xGraphics_Image(this: integer, p_graphics: integer, p_image: integer): integer
     local l_graphics: integer = p_graphics
     local l_image: integer = p_image
     return 0

@@ -216,7 +216,7 @@ function ProfileActionScriptItem__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ProfileActionScriptItem__m_process_1__pO(this: integer, p_frame: integer): integer
+function ProfileActionScriptItem__m_process_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -231,7 +231,7 @@ function ProfileActionScriptItem__m_showDialog_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ProfileActionScriptItem__m_actionPerformed_1__pO(this: integer, p_actionEvent: integer): integer
+function ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent(this: integer, p_actionEvent: integer): integer
     local l_actionEvent: integer = p_actionEvent
         if jt(jb(jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0)) then
             jm_showDialog_0(this)
@@ -239,7 +239,7 @@ function ProfileActionScriptItem__m_actionPerformed_1__pO(this: integer, p_actio
         end
     return 0
 end
-function ProfileActionScriptItem__m_setJPopupMenu_1__pO(this: integer, p_jPopupMenu: integer): integer
+function ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu(this: integer, p_jPopupMenu: integer): integer
     local l_jPopupMenu: integer = p_jPopupMenu
         ProfileActionScriptItem__uset_jPopupMenu(this, l_jPopupMenu)
     return 0

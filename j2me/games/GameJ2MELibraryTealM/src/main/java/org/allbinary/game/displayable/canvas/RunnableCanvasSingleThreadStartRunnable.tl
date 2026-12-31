@@ -44,11 +44,11 @@ function RunnableCanvasSingleThreadStartRunnable__new_1(p_demoCanvas: integer): 
     return this
 end
 function RunnableCanvasSingleThreadStartRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_run_0(RunnableCanvasSingleThreadStartRunnable__uget_runnableCanvas(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N76149 end
         end
+        ::jtr_N76149::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

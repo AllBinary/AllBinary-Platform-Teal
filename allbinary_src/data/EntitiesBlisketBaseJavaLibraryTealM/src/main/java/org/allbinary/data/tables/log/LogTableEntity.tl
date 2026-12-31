@@ -64,7 +64,7 @@ function LogTableEntity__m_deleteWhere_2__pSS(this: integer, p_key: integer, p_v
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LogTableEntity__m_insert_1__pO(this: integer, p_values: integer): integer
+function LogTableEntity__m_insert_1__pO__xBasicArrayList(this: integer, p_values: integer): integer
     local l_values: integer = p_values
         AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
         if jexc ~= 0 then do return 0 end end

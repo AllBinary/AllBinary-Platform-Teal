@@ -57,7 +57,7 @@ function RTSLayerEvent__m_getRtsLayer_0(this: integer): integer
         do return RTSLayerEvent__uget_rtsLayer(this) end
     return 0
 end
-function RTSLayerEvent__m_setRtsLayer_1__pO(this: integer, p_rtsLayer: integer): integer
+function RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         RTSLayerEvent__uset_rtsLayer(this, l_rtsLayer)
     return 0

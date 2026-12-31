@@ -60,7 +60,7 @@ function ScaleProcessor__s_getInstance_0(): integer
         do return ScaleProcessor__sget_instanceC() end
     return 0
 end
-function ScaleProcessor__m_update_8__pOAAIDDDD(this: integer, p_originalImage: integer, p_originalImageArray: integer, p_ximageToShowArray: integer, p_unused: integer, p_scaleX: integer, p_scaleY: integer, p_maxScaleX: integer, p_maxScaleY: integer): integer
+function ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this: integer, p_originalImage: integer, p_originalImageArray: integer, p_ximageToShowArray: integer, p_unused: integer, p_scaleX: integer, p_scaleY: integer, p_maxScaleX: integer, p_maxScaleY: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_originalImageArray: integer = p_originalImageArray
     local l_ximageToShowArray: integer = p_ximageToShowArray
@@ -69,11 +69,11 @@ function ScaleProcessor__m_update_8__pOAAIDDDD(this: integer, p_originalImage: i
     local l_scaleY: integer = p_scaleY
     local l_maxScaleX: integer = p_maxScaleX
     local l_maxScaleY: integer = p_maxScaleY
-        while true do
-            jm_scale2_8__hOAAIDDDD(ScaleProcessor__uget_imageScaleUtil(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY)
-            if jexc ~= 0 then do break end end
-            break
+        do
+            jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(ScaleProcessor__uget_imageScaleUtil(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY)
+            if jexc ~= 0 then goto jtr_N72556 end
         end
+        ::jtr_N72556::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

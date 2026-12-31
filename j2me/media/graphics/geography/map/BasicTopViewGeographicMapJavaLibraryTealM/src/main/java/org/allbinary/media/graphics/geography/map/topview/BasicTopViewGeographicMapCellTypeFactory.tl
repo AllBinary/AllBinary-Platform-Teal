@@ -65,12 +65,12 @@ function BasicTopViewGeographicMapCellTypeFactory__init_2(this: integer, p_tileT
         local l_basicPlatormGeographicMapCellType: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N69310: boolean = true
+            local jfirst_N69365: boolean = true
             while true do
-                if not jfirst_N69310 then
+                if not jfirst_N69365 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69310 = false
+                jfirst_N69365 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_key = jr_aget(l_keyArray, l_index)
@@ -107,7 +107,7 @@ function BasicTopViewGeographicMapCellTypeFactory__init_2(this: integer, p_tileT
                 l_OTHER_CELL_TYPE = l_basicPlatormGeographicMapCellType
             end
                 end
-            ::jcl_N69310::
+            ::jcl_N69365::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -151,7 +151,7 @@ function BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(this: intege
         do return jr_aget(jm_getTypes_0(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this)), 0) end
     return 0
 end
-function BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(this: integer, p_cellType: integer): integer
+function BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this: integer, p_cellType: integer): integer
     local l_cellType: integer = p_cellType
         if jt(jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)) then
             do return 1 end

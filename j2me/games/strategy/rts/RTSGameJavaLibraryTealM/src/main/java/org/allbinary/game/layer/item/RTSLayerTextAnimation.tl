@@ -47,7 +47,7 @@ function RTSLayerTextAnimation__new_2(p_text: integer, p_image: integer): intege
     if jexc ~= 0 then return 0 end
     return this
 end
-function RTSLayerTextAnimation__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function RTSLayerTextAnimation__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -57,7 +57,7 @@ function RTSLayerTextAnimation__m_updateMeasurement_1__pO(this: integer, p_graph
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayerTextAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function RTSLayerTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

@@ -51,18 +51,18 @@ function QuoteRequestTag__m_setStoreName_1__pS(this: integer, p_storeName: integ
     return 0
 end
 function QuoteRequestTag__m_email_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hUU(QuoteHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), QuoteRequestTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_helperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70196 end
+            local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N70196 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("email"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70196 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N70196 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70196 end do return jreturn end end
         end
+        ::jtr_N70196::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -82,21 +82,21 @@ function QuoteRequestTag__m_email_0(this: integer): integer
     return 0
 end
 function QuoteRequestTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jb(jm_getCommand_0(this) ~= 0)) then
                 jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), QuoteRequestTag__uget_storeName(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70730 end
                 if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jr_str("EMAIL")) == 0)) then
                     jm_email_0(this)
-                    if jexc ~= 0 then do break end end
-                    do return QuoteRequestTag__uget_EVAL_BODY_INCLUDE(this) end
+                    if jexc ~= 0 then goto jtr_N70730 end
+                    do local jreturn: integer = QuoteRequestTag__uget_EVAL_BODY_INCLUDE(this) if jexc ~= 0 then goto jtr_N70730 end do return jreturn end end
                 else
-                    do return TableTag__m_doStartTag_0(this) end
+                    do local jreturn: integer = TableTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N70730 end do return jreturn end end
                 end
             end
-            do return QuoteRequestTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = QuoteRequestTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N70730 end do return jreturn end end
         end
+        ::jtr_N70730::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

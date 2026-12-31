@@ -52,7 +52,7 @@ function LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0(t
         do return LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this) end
     return 0
 end
-function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -60,15 +60,15 @@ function LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this: integer, p_grap
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this))
-            local jfirst_N75991: boolean = true
+            local jfirst_N76089: boolean = true
             while true do
-                jfirst_N75991 = false
+                jfirst_N76089 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N75991::
+            ::jcl_N76089::
             end
         end
         if jexc ~= 0 then do return 0 end end

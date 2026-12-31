@@ -60,7 +60,7 @@ function RemoveActionScriptItemJPanel__m_initComponents_0(this: integer): intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         local l_genericProfileAction: integer = jm_getGenericProfileAction_0(RemoveActionScriptItemJPanel__uget_genericProfileActionJPanel(this))
         if jexc ~= 0 then do return 0 end end
@@ -93,9 +93,9 @@ function RemoveActionScriptItemJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU(this, l_evt)
+                RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

@@ -60,18 +60,18 @@ function PreGameSelectionGameInputProcessor__m_process_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PreGameSelectionGameInputProcessor__m_onInput_1__pO(this: integer, p_list: integer): integer
+function PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_size: integer = jm_size_0(l_list)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N85179: boolean = true
+            local jfirst_N85263: boolean = true
             while true do
-                if not jfirst_N85179 then
+                if not jfirst_N85263 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N85179 = false
+                jfirst_N85263 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_anyType: integer = jm_get_1__hI(l_list, l_index)
@@ -80,7 +80,7 @@ function PreGameSelectionGameInputProcessor__m_onInput_1__pO(this: integer, p_li
             if jexc ~= 0 then do break end end
             if jt(jb(jt(jb(jt(jb(jt(jb(l_key == Canvas__sget_LEFT())) or jt(jb(l_key == Canvas__sget_RIGHT())))) or jt(jb(l_key == Canvas__sget_UP())))) or jt(jb(l_key == Canvas__sget_DOWN())))) then
                 if jt(jm_isTimeTNT_0(PreGameSelectionGameInputProcessor__uget_inputTimeHelper(this))) then
-                    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
                     if jexc ~= 0 then do break end end
                     jm_processInputKey_1__hI(jm_getPreGameSelectionForm_0(jm_getPreGameSelectorPaintable_0(this)), l_key)
                     if jexc ~= 0 then do break end end
@@ -103,7 +103,7 @@ function PreGameSelectionGameInputProcessor__m_onInput_1__pO(this: integer, p_li
                 end
             end
                 end
-            ::jcl_N85179::
+            ::jcl_N85263::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -115,7 +115,7 @@ function PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0(thi
         do return PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable(this) end
     return 0
 end
-function PreGameSelectionGameInputProcessor__m_processInput_1__pO(this: integer, p_layerManager: integer): integer
+function PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
     return 0
 end
@@ -160,19 +160,19 @@ function PreGameSelectionRunnable__new_2(p_jouter: integer, p_inputProcessor: in
     return this
 end
 function PreGameSelectionRunnable__m_run_0(this: integer): integer
-            while true do
+            do
                 jm_setRunning_1__hZ(this, 1)
-                if jexc ~= 0 then do break end end
-                jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84397 end
+                jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+                if jexc ~= 0 then goto jtr_N84397 end
                 jm_setGameState_1__hU(jgetf_gameCanvas(PreGameSelectionRunnable__uget_inputProcessor(this)), jgetf_nextGameState(PreGameSelectionRunnable__uget_inputProcessor(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84397 end
                 jm_removeListener_1__hU(GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(PreGameSelectionRunnable__uget_inputProcessor(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N84397 end
                 jm_setRunning_1__hZ(this, 0)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N84397 end
             end
+            ::jtr_N84397::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

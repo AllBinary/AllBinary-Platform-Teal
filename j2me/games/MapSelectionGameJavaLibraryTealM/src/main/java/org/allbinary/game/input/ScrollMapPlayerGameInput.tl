@@ -180,20 +180,20 @@ function ScrollMapPlayerGameInput__m_processInputKey_1__pI(this: integer, p_key:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ScrollMapPlayerGameInput__m_processInput_1__pO(this: integer, p_layerManager: integer): integer
+function ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
-        while true do
+        do
             local l_size: integer = jm_size_0(ScrollMapPlayerGameInput__uget_inputList(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81984 end
             local l_key: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N81940: boolean = true
+                local jfirst_N82061: boolean = true
                 while true do
-                    if not jfirst_N81940 then
+                    if not jfirst_N82061 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N81940 = false
+                    jfirst_N82061 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_gameKeyEvent: integer = jm_get_1__hI(ScrollMapPlayerGameInput__uget_inputList(this), l_index)
@@ -203,19 +203,19 @@ function ScrollMapPlayerGameInput__m_processInput_1__pO(this: integer, p_layerMa
                 jm_processInputKey_1__hI(this, l_key)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N81940::
+                ::jcl_N82061::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81984 end
             if jt(ScrollMapPlayerGameInput__uget_isSingleKeyProcessing(this)) then
                 jm_clear_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81984 end
             else
                 jm_update_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81984 end
             end
-            break
         end
+        ::jtr_N81984::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

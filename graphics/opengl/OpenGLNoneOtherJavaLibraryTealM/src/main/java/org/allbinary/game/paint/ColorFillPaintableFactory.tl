@@ -53,7 +53,7 @@ function ColorFillPaintableFactory__s_getInstance_0(): integer
         do return ColorFillPaintableFactory__sget_instance() end
     return 0
 end
-function ColorFillPaintableFactory__m_getInstance_2__pOZ(this: integer, p_basicColor: integer, p_forThreedCanvas: integer): integer
+function ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(this: integer, p_basicColor: integer, p_forThreedCanvas: integer): integer
     local l_basicColor: integer = p_basicColor
     local l_forThreedCanvas: integer = p_forThreedCanvas
         local l_operatingSystem: integer = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())

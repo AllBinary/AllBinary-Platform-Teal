@@ -74,10 +74,10 @@ function UserName__new_1(p_hashMap: integer): integer
     return this
 end
 function UserName__m_isValid_0(this: integer): integer
-        while true do
-            do return jm_isValid_1__hS(this, UserName__uget_userName(this)) end
-            break
+        do
+            do local jreturn: integer = jm_isValid_1__hS(this, UserName__uget_userName(this)) if jexc ~= 0 then goto jtr_N69155 end do return jreturn end end
         end
+        ::jtr_N69155::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -85,7 +85,7 @@ function UserName__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(UserName__uget_logUtil(this), jr_str("Failed to validate form"), this, jr_str("isUserNameValid()"), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -98,24 +98,24 @@ function UserName__m_isValid_1__pS(this: integer, p_aUserName: integer): integer
     local l_aUserName: integer = p_aUserName
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_booleanFactory: integer = BooleanFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69482 end
             local l_valid: integer = jgetf_TRUE(l_booleanFactory)
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_concat(jr_str("UserName: "), l_aUserName), this, jgetf_IS_VALID(l_commonStrings))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69482 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()))) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_str("UserName is invalid"), this, jgetf_IS_VALID(l_commonStrings))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N69482 end
                 end
                 l_valid = jgetf_FALSE(l_booleanFactory)
             end
-            do return l_valid end
-            break
+            do local jreturn: integer = l_valid if jexc ~= 0 then goto jtr_N69482 end do return jreturn end end
         end
+        ::jtr_N69482::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -123,7 +123,7 @@ function UserName__m_isValid_1__pS(this: integer, p_aUserName: integer): integer
                 jm_put_4__hSOSU(UserName__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(l_commonStrings), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

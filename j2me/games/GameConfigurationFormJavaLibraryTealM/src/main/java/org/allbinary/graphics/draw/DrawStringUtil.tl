@@ -58,7 +58,7 @@ function DrawStringUtil__s_getInstance_0(): integer
         do return DrawStringUtil__sget_instance() end
     return 0
 end
-function DrawStringUtil__m_drawCenterString_6__pOSIIII(this: integer, p_graphics: integer, p_string: integer, p_offset: integer, p_length: integer, p_x: integer, p_y: integer): integer
+function DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this: integer, p_graphics: integer, p_string: integer, p_offset: integer, p_length: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
     local l_offset: integer = p_offset
@@ -67,11 +67,11 @@ function DrawStringUtil__m_drawCenterString_6__pOSIIII(this: integer, p_graphics
     local l_y: integer = p_y
         local l_width: integer = (jishr(jm_substringWidth_3__hSII(jm_getFont_0(l_graphics), l_string, l_offset, l_length), 1))
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             jm_drawSubstring_6__hSIIIII(l_graphics, l_string, l_offset, l_length, ji(l_x - l_width), l_y, DrawStringUtil__uget_anchor(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68733 end
         end
+        ::jtr_N68733::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -81,7 +81,7 @@ function DrawStringUtil__m_drawCenterString_6__pOSIIII(this: integer, p_graphics
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this: integer, p_graphics: integer, p_stringArray: integer, p_maxWidth: integer, p_charHeight: integer, p_x: integer, p_y: integer): integer
+function DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int(this: integer, p_graphics: integer, p_stringArray: integer, p_maxWidth: integer, p_charHeight: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_stringArray: integer = p_stringArray
     local l_maxWidth: integer = p_maxWidth
@@ -91,12 +91,12 @@ function DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this: integer, p_graphic
         local l_extraLines: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N69122: boolean = true
+            local jfirst_N69188: boolean = true
             while true do
-                if not jfirst_N69122 then
+                if not jfirst_N69188 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69122 = false
+                jfirst_N69188 = false
                 if not jt(jb(l_index < jr_alen(l_stringArray))) then break end
                 do
             local l_string: integer = jr_aget(l_stringArray, l_index)
@@ -124,7 +124,7 @@ function DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this: integer, p_graphic
                             do
                             l_currentLength = ji(l_currentLength - 1)
                             end
-                            ::jcl_N69667::
+                            ::jcl_N69733::
                         end
                         if jexc ~= 0 then do break end end
                         if jt(jb(l_currentLength <= 4)) then
@@ -136,13 +136,13 @@ function DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this: integer, p_graphic
                     l_offset = ji(l_offset + l_currentLength)
                     l_currentLength = l_linePortion
                     end
-                    ::jcl_N69530::
+                    ::jcl_N69596::
                 end
                 if jexc ~= 0 then do break end end
                 l_extraLines = ji(l_extraLines - 1)
             end
                 end
-            ::jcl_N69122::
+            ::jcl_N69188::
             end
         end
         if jexc ~= 0 then do return 0 end end

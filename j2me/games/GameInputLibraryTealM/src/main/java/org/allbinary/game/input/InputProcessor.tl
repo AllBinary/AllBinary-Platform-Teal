@@ -45,7 +45,7 @@ function InputProcessor__m_keyPressedByDevice_2__pII(this: integer, p_keyCode: i
     local l_deviceId: integer = p_deviceId
     return 0
 end
-function InputProcessor__m_keyReleasedByDevice_3__pOII(this: integer, p_canvas: integer, p_keyCode: integer, p_deviceId: integer): integer
+function InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this: integer, p_canvas: integer, p_keyCode: integer, p_deviceId: integer): integer
     local l_canvas: integer = p_canvas
     local l_keyCode: integer = p_keyCode
     local l_deviceId: integer = p_deviceId

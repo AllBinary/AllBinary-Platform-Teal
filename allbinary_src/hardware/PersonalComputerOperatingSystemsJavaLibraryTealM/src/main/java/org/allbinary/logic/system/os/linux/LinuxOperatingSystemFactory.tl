@@ -58,27 +58,27 @@ function LinuxOperatingSystemFactory__new_0(): integer
     return this
 end
 function LinuxOperatingSystemFactory__m_getOperatingSystemInstance_0(this: integer): integer
-        while true do
+        do
             local l_operatingSystems: integer = OperatingSystems__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69177 end
             local l_osName: integer = jm_getName_0(SystemProperties__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69177 end
             local l_operatingSystemInterface: integer = 0
             if jt(jb(jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) == 0)) then
                 l_operatingSystemInterface = LinuxOS__new_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69177 end
             else
                 if jt(jm_isUnknownSpecificOSAllowed_0(l_operatingSystems)) then
                     l_operatingSystemInterface = LinuxOS__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N69177 end
                 else
                     jthrow(Exception__new_1(jr_concat(jr_str("Specific Linux OS Not Supported: "), l_osName)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N69177 end
                 end
             end
-            do return l_operatingSystemInterface end
-            break
+            do local jreturn: integer = l_operatingSystemInterface if jexc ~= 0 then goto jtr_N69177 end do return jreturn end end
         end
+        ::jtr_N69177::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

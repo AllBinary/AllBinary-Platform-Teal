@@ -68,16 +68,16 @@ function OpenGLConfiguration__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     OpenGLConfiguration__initFields(this)
-        while true do
+        do
             if jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), OpenGLConfiguration__uget_FILE(this))) then
                 jm_read_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72984 end
             else
                 jm_write_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72984 end
             end
-            break
         end
+        ::jtr_N72984::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -175,47 +175,48 @@ function OpenGLConfiguration__m_read_0(this: integer): integer
 end
 function OpenGLConfiguration__m_write_0(this: integer): integer
         local l_closeable: integer = NullCloseable__sget_NULL_CLOSEABLE()
-        while true do
+        do
             PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Write Configuration: "), jm_toString_0(this)), this, jr_str("write"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75202 end
             local l_fileInputStreamFactory: integer = FileStreamFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75202 end
             local l_fileOutputStream: integer = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), OpenGLConfiguration__uget_FILE(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75202 end
             local l_dataOutputStream: integer = AbDataOutputStream__new_1(l_fileOutputStream)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75202 end
             l_closeable = l_dataOutputStream
             if jt(jm_isOpenGL_0(this)) then
                 jm_writeInt_1__hI(l_dataOutputStream, 1)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75202 end
             else
                 jm_writeInt_1__hI(l_dataOutputStream, 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75202 end
             end
             jm_writeUTF_1__hS(l_dataOutputStream, jm_getName_0(jm_getVersionSelector_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75202 end
             jm_writeUTF_1__hS(l_dataOutputStream, jm_getName_0(jm_getType_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75202 end
             jm_writeUTF_1__hS(l_dataOutputStream, jm_getName_0(jm_getImageColor_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75202 end
             jm_writeUTF_1__hS(l_dataOutputStream, jm_getName_0(jm_getColor_0(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75202 end
             jm_flush_0(l_dataOutputStream)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N75202 end
         end
+        ::jtr_N75202::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jthrow(l_e)
-            if jexc ~= 0 then do return 0 end end
+            if jexc ~= 0 then goto jfin_N75202 end
         end
+        ::jfin_N75202::
         do
-            local jsave_N75077: integer = jexc
+            local jsave_N75202: integer = jexc
             jexc = 0
             jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if jexc ~= 0 then do return 0 end end
-            if jexc == 0 then jexc = jsave_N75077 end
+            if jexc == 0 then jexc = jsave_N75202 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -268,7 +269,7 @@ function OpenGLConfiguration__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLConfiguration__m_update_2__pOZ(this: integer, p_gameFeature: integer, p_colorLocked: integer): integer
+function OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this: integer, p_gameFeature: integer, p_colorLocked: integer): integer
     local l_gameFeature: integer = p_gameFeature
     local l_colorLocked: integer = p_colorLocked
         local l_features: integer = Features__s_getInstance_0()
@@ -352,7 +353,7 @@ function OpenGLConfiguration__m_isOpenGL_0(this: integer): integer
         do return OpenGLConfiguration__uget_opengl(this) end
     return 0
 end
-function OpenGLConfiguration__m_setImageColor_1__pO(this: integer, p_imageColor: integer): integer
+function OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(this: integer, p_imageColor: integer): integer
     local l_imageColor: integer = p_imageColor
         OpenGLConfiguration__uset_imageColor(this, l_imageColor)
     return 0
@@ -361,7 +362,7 @@ function OpenGLConfiguration__m_getImageColor_0(this: integer): integer
         do return OpenGLConfiguration__uget_imageColor(this) end
     return 0
 end
-function OpenGLConfiguration__m_setColor_1__pO(this: integer, p_color: integer): integer
+function OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(this: integer, p_color: integer): integer
     local l_color: integer = p_color
         OpenGLConfiguration__uset_color(this, l_color)
     return 0
@@ -370,7 +371,7 @@ function OpenGLConfiguration__m_getColor_0(this: integer): integer
         do return OpenGLConfiguration__uget_color(this) end
     return 0
 end
-function OpenGLConfiguration__m_setVersionSelector_1__pO(this: integer, p_versionSelector: integer): integer
+function OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(this: integer, p_versionSelector: integer): integer
     local l_versionSelector: integer = p_versionSelector
         OpenGLConfiguration__uset_versionSelector(this, l_versionSelector)
     return 0
@@ -379,7 +380,7 @@ function OpenGLConfiguration__m_getVersionSelector_0(this: integer): integer
         do return OpenGLConfiguration__uget_versionSelector(this) end
     return 0
 end
-function OpenGLConfiguration__m_setType_1__pO(this: integer, p_type: integer): integer
+function OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(this: integer, p_type: integer): integer
     local l_type: integer = p_type
         OpenGLConfiguration__uset_type(this, l_type)
     return 0

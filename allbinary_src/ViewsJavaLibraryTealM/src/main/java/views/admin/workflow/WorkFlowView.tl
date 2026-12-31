@@ -42,12 +42,12 @@ function WorkFlowView__new_1(p_transformInfoInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function WorkFlowView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function WorkFlowView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
-            do return 0 end
-            break
+        do
+            do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N71340 end do return jreturn end end
         end
+        ::jtr_N71340::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -66,12 +66,12 @@ function WorkFlowView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function WorkFlowView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N71630 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N71630 end do return jreturn end end
         end
+        ::jtr_N71630::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

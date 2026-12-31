@@ -42,7 +42,7 @@ function AnyRandomDropCellPositionGenerator__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AnyRandomDropCellPositionGenerator__m_update_2__pOO(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
+function AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
     local l_geographicMapInterface: integer = p_geographicMapInterface
         AnyRandomDropCellPositionGenerator__uset_geographicMapInterface(this, l_geographicMapInterface)
@@ -59,9 +59,9 @@ function AnyRandomDropCellPositionGenerator__m_update_2__pOO(this: integer, p_al
         local l_geographicMapCellPosition: integer = 0
         do
             local l_index: integer = l_total
-            local jfirst_N71238: boolean = true
+            local jfirst_N71260: boolean = true
             while true do
-                jfirst_N71238 = false
+                jfirst_N71260 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             l_randomColumn = jm_getAbsoluteNextInt_1__hI(l_randomFactory, jm_getColumns_0(l_tiledLayer))
@@ -75,13 +75,13 @@ function AnyRandomDropCellPositionGenerator__m_update_2__pOO(this: integer, p_al
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N71238::
+            ::jcl_N71260::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AnyRandomDropCellPositionGenerator__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     return 0
 end

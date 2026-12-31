@@ -49,15 +49,15 @@ function KeySingletonFactory__clinit(): integer
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
         local l_STATIC_BLOCK: integer = jr_str("Static Block")
-        while true do
+        do
             do
                 local l_index: integer = 0
-                local jfirst_N72130: boolean = true
+                local jfirst_N72195: boolean = true
                 while true do
-                    if not jfirst_N72130 then
+                    if not jfirst_N72195 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N72130 = false
+                    jfirst_N72195 = false
                     if not jt(jb(l_index < jr_alen(KeySingletonFactory__uget_keyArray(0)))) then break end
                     do
                 local l_keyAsString: integer = AwtKeyEvent__s_getKeyText_1__hO(jr_aget(KeySingletonFactory__uget_keyArray(0), l_index))
@@ -65,12 +65,12 @@ function KeySingletonFactory__clinit(): integer
                 jm_put_2__hSO(KeySingletonFactory__sget_keyStringHashtable(), l_keyAsString, jr_aget(KeySingletonFactory__uget_keyArray(0), l_index))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N72130::
+                ::jcl_N72195::
                 end
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72187 end
         end
+        ::jtr_N72187::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

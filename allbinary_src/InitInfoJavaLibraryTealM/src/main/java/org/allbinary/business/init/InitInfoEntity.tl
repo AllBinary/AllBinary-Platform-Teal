@@ -92,26 +92,26 @@ function InitInfoEntity__new_0(): integer
     return this
 end
 function InitInfoEntity__m_get_0(this: integer): integer
-        while true do
+        do
             local l_keyAndValue: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72978 end
             jm_put_2__hSS(l_keyAndValue, InitInfoEntity__uget_NOTHING(this), InitInfoEntity__uget_NOTHING(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72978 end
             local l_hashMap: integer = InitInfoEntity__u_getRow_1__hO__xHashMap(this, l_keyAndValue)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72978 end
             if jt(jb(l_hashMap ~= 0)) then
                 jm_set_1__hO__xHashMap(InitInfo__s_getInstance_0(), l_hashMap)
-                if jexc ~= 0 then do break end end
-                do return 1 end
+                if jexc ~= 0 then goto jtr_N72978 end
+                do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N72978 end do return jreturn end end
             else
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) then
                     PreLogUtil__s_put_3__hSSS(InitInfoEntity__uget_NOT_IN_DB(this), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_GET(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N72978 end
                 end
-                do return 0 end
+                do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N72978 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N72978::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -125,24 +125,24 @@ function InitInfoEntity__m_get_0(this: integer): integer
     return 0
 end
 function InitInfoEntity__m_is_0(this: integer): integer
-        while true do
+        do
             local l_keyAndValue: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73534 end
             jm_put_2__hSS(l_keyAndValue, InitInfoEntity__uget_NOTHING(this), InitInfoEntity__uget_NOTHING(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73534 end
             local l_hashMap: integer = InitInfoEntity__u_getRow_1__hO__xHashMap(this, l_keyAndValue)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73534 end
             if jt(jb(l_hashMap ~= 0)) then
-                do return 1 end
+                do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N73534 end do return jreturn end end
             else
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0()))) then
                     PreLogUtil__s_put_3__hSSS(InitInfoEntity__uget_NOT_IN_DB(this), InitInfoEntity__uget_NAME(this), InitInfoEntity__uget_METHOD_IS(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73534 end
                 end
-                do return 0 end
+                do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N73534 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N73534::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -161,21 +161,21 @@ function InitInfoEntity__m_update_0(this: integer): integer
     return 0
 end
 function InitInfoEntity__m_add_0(this: integer): integer
-        while true do
+        do
             local l_values: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74134 end
             jm_add_1__hS(l_values, InitInfoEntity__uget_NOTHING(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74134 end
             jm_add_1__hS(l_values, jm_getTesting_0(InitInfo__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74134 end
             jm_add_1__hS(l_values, jm_getTestHtmlPath_0(InitInfo__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74134 end
             jm_add_1__hS(l_values, jm_getMainPath_0(InitInfo__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74134 end
             InitInfoEntity__u_insert_1__hO__xBasicArrayList(this, l_values)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N74134 end
         end
+        ::jtr_N74134::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

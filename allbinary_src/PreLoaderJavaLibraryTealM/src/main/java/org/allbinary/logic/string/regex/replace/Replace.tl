@@ -44,7 +44,7 @@ function Replace__init_2(this: integer, p_key: integer, p_value: integer): integ
     Replace__initFields(this)
         Replace__uset_hashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(Replace__uget_hashMap(this), jr_arrayOfT({l_key}), jr_arrayOfT({l_value}))
+        jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this), jr_arrayOfT({l_key}), jr_arrayOfT({l_value}))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -63,7 +63,7 @@ function Replace__init_b_2(this: integer, p_keys: integer, p_values: integer): i
     Replace__initFields(this)
         Replace__uset_hashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
-        jm_put_2__hAA(Replace__uget_hashMap(this), l_keys, l_values)
+        jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this), l_keys, l_values)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -95,7 +95,7 @@ function Replace__m_all_1__pS(this: integer, p_replace: integer): integer
     return 0
 end
 function Replace__m_upTo_2__pSI(this: integer, p_replace: integer, p_total: integer): integer
-    local l_replace: integer = p_replace
+    local l_replace: integer = p_replace p_replace = 0
     local l_total: integer = p_total
         local l_newStringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -107,17 +107,17 @@ function Replace__m_upTo_2__pSI(this: integer, p_replace: integer, p_total: inte
         local l_size: integer = jr_alen(l_keyArray)
         do
             local l_index2: integer = 0
-            local jfirst_N70822: boolean = true
+            local jfirst_N70862: boolean = true
             while true do
-                if not jfirst_N70822 then
+                if not jfirst_N70862 then
                     l_index2 = ji(l_index2 + 1)
                 end
-                jfirst_N70822 = false
+                jfirst_N70862 = false
                 if not jt(jb(l_index2 < l_size)) then break end
                 do
             l_keys = jr_aget(l_keyArray, l_index2)
             if jexc ~= 0 then do break end end
-            l_values = jm_get_1__hA(Replace__uget_hashMap(this), l_keys)
+            l_values = jm_get_1__hA__xStringA(Replace__uget_hashMap(this), l_keys)
             if jexc ~= 0 then do break end end
             local l_foundTotal: integer = 0
             local l_index: integer = 0
@@ -181,11 +181,11 @@ function Replace__m_upTo_2__pSI(this: integer, p_replace: integer, p_total: inte
                     do break end
                 end
                 end
-                ::jcl_N71106::
+                ::jcl_N71146::
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70822::
+            ::jcl_N70862::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -199,7 +199,7 @@ function Replace__m_upTo_2__pSI(this: integer, p_replace: integer, p_total: inte
     return 0
 end
 function Replace__m_line_1__pS(this: integer, p_replace: integer): integer
-    local l_replace: integer = p_replace
+    local l_replace: integer = p_replace p_replace = 0
         local l_newStringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
         local l_totalNumberOfReplaces: integer = 0
@@ -210,12 +210,12 @@ function Replace__m_line_1__pS(this: integer, p_replace: integer): integer
         local l_size: integer = jr_alen(l_keyArray)
         do
             local l_index2: integer = 0
-            local jfirst_N72830: boolean = true
+            local jfirst_N72870: boolean = true
             while true do
-                if not jfirst_N72830 then
+                if not jfirst_N72870 then
                     l_index2 = ji(l_index2 + 1)
                 end
-                jfirst_N72830 = false
+                jfirst_N72870 = false
                 if not jt(jb(l_index2 < l_size)) then break end
                 do
             l_key = jr_aget(l_keyArray, l_index2)
@@ -249,11 +249,11 @@ function Replace__m_line_1__pS(this: integer, p_replace: integer): integer
                     do break end
                 end
                 end
-                ::jcl_N72977::
+                ::jcl_N73017::
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72830::
+            ::jcl_N72870::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -267,32 +267,32 @@ end
 function Replace__s_main_1__pA(p_args: integer): integer
     Replace__clinit()
     local l_args: integer = p_args
-        while true do
+        do
             local l_stringUtil: integer = StringUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             local l_appUrlGlobals: integer = AppUrlGlobals__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             jm_setWebappPath_1__hS(l_appUrlGlobals, jr_str("G:/mnt/bc/mydev/work/allbinary_src/ToolsJavaLibrary/tools"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             local l_testString: integer = jr_str("\"super gun\" big tank \"goodgunriflegun")
             local l_replace: integer = Replace__new_2(jr_str("gun"), jr_str("abcdefghijklmnopqrstuxwxyzabcdefghijklmnopqrstuxwxyz"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             jr_println(jr_concat(jr_str("Old String: "), l_testString))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             l_testString = jm_all_1__hS(l_replace, l_testString)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             jr_println(jr_concat(jr_str("New String: "), l_testString))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             local l_replaceCat: integer = Replace__new_2(jr_str("abcdefghijklmnopqrstuxwxyzabcdefghijklmnopqrstuxwxyz"), jgetf_EMPTY_STRING(l_stringUtil))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             l_testString = jm_all_1__hS(l_replaceCat, l_testString)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73827 end
             jr_println(jr_concat(jr_str("New String: "), l_testString))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N73827 end
         end
+        ::jtr_N73827::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

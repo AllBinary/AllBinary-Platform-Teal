@@ -68,15 +68,15 @@ function IdGeneratorEntity__m_get_1__pS(this: integer, p_name: integer): integer
         do return Long__s_parseLong_1__hS(l_value) end
     return 0
 end
-function IdGeneratorEntity__m_insert_1__pO(this: integer, p_values: integer): integer
+function IdGeneratorEntity__m_insert_1__pO__xBasicArrayList(this: integer, p_values: integer): integer
     local l_values: integer = p_values
-        while true do
+        do
             AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72854 end
             jm_putF_3__hSOU(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, IdGeneratorEntity__uget_INSERT(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N72854 end
         end
+        ::jtr_N72854::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -88,13 +88,13 @@ function IdGeneratorEntity__m_insert_1__pO(this: integer, p_values: integer): in
 end
 function IdGeneratorEntity__m_delete_1__pS(this: integer, p_value: integer): integer
     local l_value: integer = p_value
-        while true do
+        do
             AbSqlBean__m_deleteWhere_2__hSS(this, IdGeneratorEntity__uget_NAME(this), l_value)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73091 end
             jm_putF_3__hSOS(IdGeneratorEntity__uget_logUtil(this), jgetf_SUCCESS(IdGeneratorEntity__uget_commonStrings(this)), this, jgetf_delete(IdGeneratorEntity__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N73091 end
         end
+        ::jtr_N73091::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -104,7 +104,7 @@ function IdGeneratorEntity__m_delete_1__pS(this: integer, p_value: integer): int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function IdGeneratorEntity__m_update_2__pSO(this: integer, p_name: integer, p_value: integer): integer
+function IdGeneratorEntity__m_update_2__pSO__xString_Long(this: integer, p_name: integer, p_value: integer): integer
     local l_name: integer = p_name
     local l_value: integer = p_value
         local l_map: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -117,7 +117,7 @@ function IdGeneratorEntity__m_update_2__pSO(this: integer, p_name: integer, p_va
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function IdGeneratorEntity__m_update_1__pO(this: integer, p_hashMap: integer): integer
+function IdGeneratorEntity__m_update_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
         AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, IdGeneratorEntity__uget_NAME(this), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this)), l_hashMap)
         if jexc ~= 0 then do return 0 end end

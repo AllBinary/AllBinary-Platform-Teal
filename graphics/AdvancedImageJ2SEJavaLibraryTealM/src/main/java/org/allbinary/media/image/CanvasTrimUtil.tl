@@ -58,7 +58,7 @@ function CanvasTrimUtil__s_getInstance_0(): integer
         do return CanvasTrimUtil__sget_instance() end
     return 0
 end
-function CanvasTrimUtil__m_process_6__pOIIIIO(this: integer, p_imageProcessorInput: integer, p_cutCanvasFromLeftReduction: integer, p_cutCanvasFromTopReduction: integer, p_cutCanvasFromRightReduction: integer, p_cutCanvasFromBottomReduction: integer, p_visitor: integer): integer
+function CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor(this: integer, p_imageProcessorInput: integer, p_cutCanvasFromLeftReduction: integer, p_cutCanvasFromTopReduction: integer, p_cutCanvasFromRightReduction: integer, p_cutCanvasFromBottomReduction: integer, p_visitor: integer): integer
     local l_imageProcessorInput: integer = p_imageProcessorInput
     local l_cutCanvasFromLeftReduction: integer = p_cutCanvasFromLeftReduction
     local l_cutCanvasFromTopReduction: integer = p_cutCanvasFromTopReduction

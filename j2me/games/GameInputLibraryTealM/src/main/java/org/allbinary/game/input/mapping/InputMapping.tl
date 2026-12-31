@@ -66,7 +66,7 @@ function InputMapping__m_removeAll_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputMapping__m_remove_2__pOO(this: integer, p_input: integer, p_mappedToInput: integer): integer
+function InputMapping__m_remove_2__pOO__xInput_Input(this: integer, p_input: integer, p_mappedToInput: integer): integer
     local l_input: integer = p_input
     local l_mappedToInput: integer = p_mappedToInput
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -118,13 +118,13 @@ function InputMapping__m_remove_2__pOO(this: integer, p_input: integer, p_mapped
         end
     return 0
 end
-function InputMapping__m_addMapping_1__pO(this: integer, p_inputToGameKeyMapping: integer): integer
+function InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this: integer, p_inputToGameKeyMapping: integer): integer
     local l_inputToGameKeyMapping: integer = p_inputToGameKeyMapping
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function InputMapping__m_add_2__pOO(this: integer, p_input: integer, p_mappedToInput: integer): integer
+function InputMapping__m_add_2__pOO__xInput_Input(this: integer, p_input: integer, p_mappedToInput: integer): integer
     local l_input: integer = p_input
     local l_mappedToInput: integer = p_mappedToInput
         local l_list: integer = jm_getMappedInput_1__hO__xInput(this, l_input)
@@ -137,12 +137,12 @@ function InputMapping__m_add_2__pOO(this: integer, p_input: integer, p_mappedToI
         end
     return 0
 end
-function InputMapping__m_isMapped_1__pO(this: integer, p_input: integer): integer
+function InputMapping__m_isMapped_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         do return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input) end
     return 0
 end
-function InputMapping__m_getMappedInput_1__pO(this: integer, p_id: integer): integer
+function InputMapping__m_getMappedInput_1__pO__xInput(this: integer, p_id: integer): integer
     local l_id: integer = p_id
         local l_mappingInputCanBeNullList: integer = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id)
         if jexc ~= 0 then do return 0 end end

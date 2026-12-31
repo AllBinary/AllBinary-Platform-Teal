@@ -58,11 +58,11 @@ function GameGraphicsResourceUtil__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     GameGraphicsResourceUtil__initFields(this)
-        while true do
+        do
             GameGraphicsResourceUtil__uset_name(this, jm_getString_0(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69071 end
         end
+        ::jtr_N69071::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -99,7 +99,7 @@ function GameGraphicsResourceUtil__m_getString_0(this: integer): integer
         do return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature) end
     return 0
 end
-function GameGraphicsResourceUtil__m_getStringForFeature_1__pO(this: integer, p_graphicsFeature: integer): integer
+function GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature(this: integer, p_graphicsFeature: integer): integer
     local l_graphicsFeature: integer = p_graphicsFeature
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end

@@ -44,13 +44,13 @@ function GeographicMapCellPositionEvent__new_2(p_anyType: integer, p_geographicM
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeographicMapCellPositionEvent__m_init_1__pO(this: integer, p_anyType: integer): integer
+function GeographicMapCellPositionEvent__m_init_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         jm_setSource_1__hO__xAny(this, l_anyType)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
     return 0

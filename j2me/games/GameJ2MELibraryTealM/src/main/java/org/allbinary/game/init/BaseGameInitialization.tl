@@ -66,7 +66,7 @@ function BaseGameInitialization__m_initKey_1__pI(this: integer, p_portion: integ
     local l_portion: integer = p_portion
     return 0
 end
-function BaseGameInitialization__m_initKeyMapping_2__pOI(this: integer, p_abeClientInformation: integer, p_portion: integer): integer
+function BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int(this: integer, p_abeClientInformation: integer, p_portion: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_portion: integer = p_portion
         if jt(jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))) then
@@ -79,7 +79,7 @@ function BaseGameInitialization__m_initKeyMapping_2__pOI(this: integer, p_abeCli
         end
     return 0
 end
-function BaseGameInitialization__m_init_3__pOOI(this: integer, p_abeClientInformation: integer, p_commandListener: integer, p_level: integer): integer
+function BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this: integer, p_abeClientInformation: integer, p_commandListener: integer, p_level: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_commandListener: integer = p_commandListener
     local l_level: integer = p_level

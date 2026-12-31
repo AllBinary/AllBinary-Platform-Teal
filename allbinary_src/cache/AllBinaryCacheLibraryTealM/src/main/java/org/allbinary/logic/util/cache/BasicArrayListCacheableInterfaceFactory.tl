@@ -37,7 +37,7 @@ function BasicArrayListCacheableInterfaceFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO(this: integer, p_key: integer): integer
+function BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         do return BasicArrayListCacheable__new_0() end
     return 0

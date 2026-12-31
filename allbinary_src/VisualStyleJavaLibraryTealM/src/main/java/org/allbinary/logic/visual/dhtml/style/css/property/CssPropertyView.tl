@@ -79,7 +79,7 @@ function CssPropertyView__m_getProperty_0(this: integer): integer
         do return CssPropertyView__uget_cssProperty(this) end
     return 0
 end
-function CssPropertyView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function CssPropertyView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return jm_toXmlNode_1__hO__xDocument(CssPropertyView__uget_cssProperty(this), l_document) end
     return 0

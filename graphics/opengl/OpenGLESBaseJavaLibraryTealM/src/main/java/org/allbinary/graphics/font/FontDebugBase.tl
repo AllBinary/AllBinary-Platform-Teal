@@ -42,19 +42,19 @@ function FontDebugBase__s_getInstance_0(): integer
         do return FontDebugBase__sget_instanceBase() end
     return 0
 end
-function FontDebugBase__m_debugMetrics_4__pODOO(this: integer, p_currentFont: integer, p_convertedTextSize: integer, p_displayMetrics: integer, p_stringBuffer: integer): integer
+function FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker(this: integer, p_currentFont: integer, p_convertedTextSize: integer, p_displayMetrics: integer, p_stringBuffer: integer): integer
     local l_currentFont: integer = p_currentFont
     local l_convertedTextSize: integer = p_convertedTextSize
     local l_displayMetrics: integer = p_displayMetrics
     local l_stringBuffer: integer = p_stringBuffer
     return 0
 end
-function FontDebugBase__m_debugDpi_2__pIO(this: integer, p_densityDpi: integer, p_stringBuffer: integer): integer
+function FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker(this: integer, p_densityDpi: integer, p_stringBuffer: integer): integer
     local l_densityDpi: integer = p_densityDpi
     local l_stringBuffer: integer = p_stringBuffer
     return 0
 end
-function FontDebugBase__m_debugDimension_4__pODIO(this: integer, p_currentFont: integer, p_convertedTextSize: integer, p_longestDimensionTotalPixels: integer, p_stringBuffer: integer): integer
+function FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker(this: integer, p_currentFont: integer, p_convertedTextSize: integer, p_longestDimensionTotalPixels: integer, p_stringBuffer: integer): integer
     local l_currentFont: integer = p_currentFont
     local l_convertedTextSize: integer = p_convertedTextSize
     local l_longestDimensionTotalPixels: integer = p_longestDimensionTotalPixels

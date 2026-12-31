@@ -57,7 +57,7 @@ function LockedUtil__m_isLocked_0(this: integer): integer
         do return 1 end
     return 0
 end
-function LockedUtil__m_isLockedFeature_1__pO(this: integer, p_lockableFeatrue: integer): integer
+function LockedUtil__m_isLockedFeature_1__pO__xLockableFeature(this: integer, p_lockableFeatrue: integer): integer
     local l_lockableFeatrue: integer = p_lockableFeatrue
         do return 1 end
     return 0

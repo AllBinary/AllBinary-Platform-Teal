@@ -37,7 +37,7 @@ function ComparableObject__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ComparableObject__m_compareTo_1__pO(this: integer, p_anyType: integer): integer
+function ComparableObject__m_compareTo_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         if jt(jb(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))) then
             do return (-1) end

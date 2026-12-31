@@ -61,22 +61,22 @@ function KeySpecFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeySpecFactory__m_getInstance_2__pSA(this: integer, p_algorithm: integer, p_keyData: integer): integer
+function KeySpecFactory__m_getInstance_2__pSA__xString_byteA(this: integer, p_algorithm: integer, p_keyData: integer): integer
     local l_algorithm: integer = p_algorithm
     local l_keyData: integer = p_keyData
-        while true do
+        do
             local l_tsUtil: integer = TsUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N66861 end
             if jt(jb(jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0)) then
-                do return DESKeySpec__new_1(l_keyData) end
+                do local jreturn: integer = DESKeySpec__new_1(l_keyData) if jexc ~= 0 then goto jtr_N66861 end do return jreturn end end
             elseif jt(jb(jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0)) then
-                do return DESedeKeySpec__new_1(l_keyData) end
+                do local jreturn: integer = DESedeKeySpec__new_1(l_keyData) if jexc ~= 0 then goto jtr_N66861 end do return jreturn end end
             else
                 jthrow(RuntimeException__new_0())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N66861 end
             end
-            break
         end
+        ::jtr_N66861::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

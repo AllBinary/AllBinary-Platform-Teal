@@ -49,12 +49,12 @@ function AbTransformer__m_getTransformInfoInterface_0(this: integer): integer
         do return AbTransformer__uget_transformInfoInterface(this) end
     return 0
 end
-function AbTransformer__m_setInputStream_1__pO(this: integer, p_inputStream: integer): integer
+function AbTransformer__m_setInputStream_1__pO__xInputStream(this: integer, p_inputStream: integer): integer
     local l_inputStream: integer = p_inputStream
         AbTransformer__uset_inputStream(this, l_inputStream)
     return 0
 end
-function AbTransformer__m_setURIResolver_1__pO(this: integer, p_uriResolver: integer): integer
+function AbTransformer__m_setURIResolver_1__pO__xURIResolver(this: integer, p_uriResolver: integer): integer
     local l_uriResolver: integer = p_uriResolver
         AbTransformer__uset_uriResolver(this, l_uriResolver)
     return 0
@@ -73,26 +73,26 @@ function AbTransformer__m_getStreamSource_0(this: integer): integer
 end
 function AbTransformer__m_translate_1__pS(this: integer, p_xmlDocumentStr: integer): integer
     local l_xmlDocumentStr: integer = p_xmlDocumentStr
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AbTransformer__uget_logUtil(this), jr_concat(jr_str("xml: \n"), l_xmlDocumentStr), this, jr_str("translate(String xmlDocumentStr)"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71454 end
             end
             if jt(jb(jm_getURIResolver_0(this) == 0)) then
                 jthrow(Exception__new_1(jr_str("No URIResolver")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71454 end
             end
             local l_result: integer = jm_translate_3__hOOO(XslHelper__s_getInstance_0(), jm_getURIResolver_0(this), StreamSource__new_1(jm_getInputStream_0(this)), StreamSource__new_1(StringBufferInputStream__new_1(l_xmlDocumentStr)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71454 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(AbTransformer__uget_logUtil(this), jr_concat(jr_str("translated xml: "), l_result), this, jr_str("translate(String xmlDocumentStr)"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71454 end
             end
             local l_transformInfoObjectConfigGeneratorInterface: integer = jm_getInstance_1__hO(TransformInfoObjectConfigGeneratorFactory__s_getInstance_0(), jm_getTransformInfoInterface_0(this))
-            if jexc ~= 0 then do break end end
-            do return jm_process_1__hS(l_transformInfoObjectConfigGeneratorInterface, l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N71454 end
+            do local jreturn: integer = jm_process_1__hS(l_transformInfoObjectConfigGeneratorInterface, l_result) if jexc ~= 0 then goto jtr_N71454 end do return jreturn end end
         end
+        ::jtr_N71454::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

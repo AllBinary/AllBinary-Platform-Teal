@@ -38,7 +38,7 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0(): i
     if jexc ~= 0 then return 0 end
     return this
 end
-function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this: integer, p_allBinaryLayerManager: integer, p_layerInterface: integer, p_startIndex: integer): integer
+function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this: integer, p_allBinaryLayerManager: integer, p_layerInterface: integer, p_startIndex: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     local l_layerInterface: integer = p_layerInterface
     local l_startIndex: integer = p_startIndex
@@ -54,12 +54,12 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
             local l_collidableBase2: integer = 0
             do
                 local l_index: integer = ji(l_startIndex + 1)
-                local jfirst_N70569: boolean = true
+                local jfirst_N70600: boolean = true
                 while true do
-                    if not jfirst_N70569 then
+                    if not jfirst_N70600 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70569 = false
+                    jfirst_N70600 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index)
@@ -73,14 +73,14 @@ function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processA
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70569::
+                ::jcl_N70600::
                 end
             end
             if jexc ~= 0 then do return 0 end end
         end
     return 0
 end
-function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this: integer, p_layerInterface: integer): integer
+function OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         if jt(jm_implmentsCollidableInterface_0(l_layerInterface)) then
             do return 1 end

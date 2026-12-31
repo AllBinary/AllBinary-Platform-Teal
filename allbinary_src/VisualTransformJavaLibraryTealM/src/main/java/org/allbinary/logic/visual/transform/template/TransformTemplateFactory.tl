@@ -57,19 +57,19 @@ function TransformTemplateFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TransformTemplateFactory__m_getInstance_4__pOSOO(this: integer, p_abeClientInformation: integer, p_templateName: integer, p_propertiesHashMap: integer, p_pageContext: integer): integer
+function TransformTemplateFactory__m_getInstance_4__pOSOO__xAbeClientInformationInterface_String_HashMap_PageContext(this: integer, p_abeClientInformation: integer, p_templateName: integer, p_propertiesHashMap: integer, p_pageContext: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_templateName: integer = p_templateName
     local l_propertiesHashMap: integer = p_propertiesHashMap
     local l_pageContext: integer = p_pageContext
-        while true do
+        do
             local l_transformInfoEntity: integer = TransformInfoEntityBuilder__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72809 end
             local l_transformInfoInterface: integer = jm_get_3__hSOO__xString_HashMap_PageContext(l_transformInfoEntity, l_templateName, l_propertiesHashMap, l_pageContext)
-            if jexc ~= 0 then do break end end
-            do return jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface) end
-            break
+            if jexc ~= 0 then goto jtr_N72809 end
+            do local jreturn: integer = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface) if jexc ~= 0 then goto jtr_N72809 end do return jreturn end end
         end
+        ::jtr_N72809::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

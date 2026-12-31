@@ -50,7 +50,7 @@ function Points__m_getPoints_0(this: integer): integer
         do return Points__uget_pointVector(this) end
     return 0
 end
-function Points__m_addPoints_1__pO(this: integer, p_vector: integer): integer
+function Points__m_addPoints_1__pO__xBasicArrayList(this: integer, p_vector: integer): integer
     local l_vector: integer = p_vector
         jm_addAll2_1__hO__xBasicArrayList(Points__uget_pointVector(this), l_vector)
         if jexc ~= 0 then do return 0 end end

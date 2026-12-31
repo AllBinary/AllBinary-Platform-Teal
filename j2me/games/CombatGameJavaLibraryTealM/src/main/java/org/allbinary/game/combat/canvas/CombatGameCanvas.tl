@@ -61,7 +61,7 @@ function CombatGameCanvas__m_CombatGameCanvas_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CombatGameCanvas__m_initApp_1__pO(this: integer, p_abeClientInformation: integer): integer
+function CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         jm_CombatGameCanvas_init_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -99,15 +99,15 @@ function CombatGameCanvas__m_processPlayingGame_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-            local jfirst_N84425: boolean = true
+            local jfirst_N84587: boolean = true
             while true do
-                jfirst_N84425 = false
+                jfirst_N84587 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_process_1__hU(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index), CombatGameCanvas__uget_gameLayerManager(this))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N84425::
+            ::jcl_N84587::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -118,15 +118,15 @@ function CombatGameCanvas__m_cleanupGame_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-            local jfirst_N84620: boolean = true
+            local jfirst_N84782: boolean = true
             while true do
-                jfirst_N84620 = false
+                jfirst_N84782 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_clear_0(jm_getList_0(jr_aget(CombatGameCanvas__sget_basicLayerProcessor(), l_index)))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N84620::
+            ::jcl_N84782::
             end
         end
         if jexc ~= 0 then do return 0 end end

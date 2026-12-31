@@ -44,10 +44,10 @@ end
 function AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this: integer, p_hashMap: integer, p_pageContext: integer): integer
     local l_hashMap: integer = p_hashMap
     local l_pageContext: integer = p_pageContext
-        while true do
-            do return AuthenticationHelper__new_2(l_hashMap, l_pageContext) end
-            break
+        do
+            do local jreturn: integer = AuthenticationHelper__new_2(l_hashMap, l_pageContext) if jexc ~= 0 then goto jtr_N69132 end do return jreturn end end
         end
+        ::jtr_N69132::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -63,10 +63,10 @@ end
 function AuthenticationHelperFactory__m_getInstance_2__pOO__xHashMap_HttpServletRequest(this: integer, p_hashMap: integer, p_httpServletRequest: integer): integer
     local l_hashMap: integer = p_hashMap
     local l_httpServletRequest: integer = p_httpServletRequest
-        while true do
-            do return AuthenticationHelper__new_b_2(l_hashMap, l_httpServletRequest) end
-            break
+        do
+            do local jreturn: integer = AuthenticationHelper__new_b_2(l_hashMap, l_httpServletRequest) if jexc ~= 0 then goto jtr_N69431 end do return jreturn end end
         end
+        ::jtr_N69431::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

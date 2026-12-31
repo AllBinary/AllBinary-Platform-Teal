@@ -26,7 +26,7 @@ function CryptFileWriter__new_2(p_decryptedExtension: integer, p_encryptedExtens
     if jexc ~= 0 then return 0 end
     return this
 end
-function CryptFileWriter__m_write_2__pOO(this: integer, p_fileAbPath: integer, p_document: integer): integer
+function CryptFileWriter__m_write_2__pOO__xAbPath_Document(this: integer, p_fileAbPath: integer, p_document: integer): integer
     local l_fileAbPath: integer = p_fileAbPath
     local l_document: integer = p_document
     return 0

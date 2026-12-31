@@ -37,7 +37,7 @@ function RaceTracksPathPrinter__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RaceTracksPathPrinter__m_printPath_1__pO(this: integer, p_list: integer): integer
+function RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_size: integer = jm_size_0(l_list)
         if jexc ~= 0 then do return 0 end end
@@ -62,7 +62,7 @@ function RaceTracksPathPrinter__m_printPath_1__pO(this: integer, p_list: integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RaceTracksPathPrinter__m_printPaths_1__pO(this: integer, p_list: integer): integer
+function RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_size: integer = jm_size_0(l_list)
         if jexc ~= 0 then do return 0 end end

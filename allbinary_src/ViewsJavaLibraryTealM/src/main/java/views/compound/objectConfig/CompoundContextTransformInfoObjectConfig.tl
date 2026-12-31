@@ -113,12 +113,12 @@ function CompoundContextTransformInfoObjectConfig__m_get_0(this: integer): integ
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N73973: boolean = true
+            local jfirst_N75106: boolean = true
             while true do
-                if not jfirst_N73973 then
+                if not jfirst_N75106 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73973 = false
+                jfirst_N75106 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_objectConfigTransformInfoDomNode: integer = jm_get_1__hI(l_viewVector, l_index)
@@ -160,7 +160,7 @@ function CompoundContextTransformInfoObjectConfig__m_get_0(this: integer): integ
             l_rootView = jm_all_1__hS(l_replace, l_rootView)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73973::
+            ::jcl_N75106::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -54,7 +54,7 @@ function ImageScaleUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleNominatorX: integer, p_scaleDenominatorX: integer, p_scaleNominatorY: integer, p_scaleDenominatorY: integer, p_cached: integer): integer
+function ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleNominatorX: integer, p_scaleDenominatorX: integer, p_scaleNominatorY: integer, p_scaleDenominatorY: integer, p_cached: integer): integer
     local l_imageCache: integer = p_imageCache
     local l_originalImage: integer = p_originalImage
     local l_scaleNominatorX: integer = p_scaleNominatorX
@@ -65,7 +65,7 @@ function ImageScaleUtil__m_createImage2_7__pOODDDDZ(this: integer, p_imageCache:
         do return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1) end
     return 0
 end
-function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleNominatorX: integer, p_scaleDenominatorX: integer, p_scaleNominatorY: integer, p_scaleDenominatorY: integer, p_cached: integer, p_mutable: integer): integer
+function ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleNominatorX: integer, p_scaleDenominatorX: integer, p_scaleNominatorY: integer, p_scaleDenominatorY: integer, p_cached: integer, p_mutable: integer): integer
     local l_imageCache: integer = p_imageCache
     local l_originalImage: integer = p_originalImage
     local l_scaleNominatorX: integer = p_scaleNominatorX
@@ -79,7 +79,7 @@ function ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this: integer, p_imageCache
         do return jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached) end
     return 0
 end
-function ImageScaleUtil__m_createImage_5__pOODDZ(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleX: integer, p_scaleY: integer, p_cached: integer): integer
+function ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean(this: integer, p_imageCache: integer, p_originalImage: integer, p_scaleX: integer, p_scaleY: integer, p_cached: integer): integer
     local l_imageCache: integer = p_imageCache
     local l_originalImage: integer = p_originalImage
     local l_scaleX: integer = p_scaleX
@@ -88,7 +88,7 @@ function ImageScaleUtil__m_createImage_5__pOODDZ(this: integer, p_imageCache: in
         do return jm_createImageInternal_3__hODD__xImage_float_float(this, l_originalImage, l_scaleX, l_scaleY) end
     return 0
 end
-function ImageScaleUtil__m_createImageInternal_3__pODD(this: integer, p_originalImage: integer, p_scaleX: integer, p_scaleY: integer): integer
+function ImageScaleUtil__m_createImageInternal_3__pODD__xImage_float_float(this: integer, p_originalImage: integer, p_scaleX: integer, p_scaleY: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_scaleX: integer = p_scaleX
     local l_scaleY: integer = p_scaleY
@@ -110,7 +110,7 @@ function ImageScaleUtil__m_createImageInternal_3__pODD(this: integer, p_original
             if jexc ~= 0 then do return 0 end end
             local l_canvasSurface: integer = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage)
             if jexc ~= 0 then do return 0 end end
-            jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
+            jm_drawImage_9__hOIIIIIIII__xCoreImage_int_int_int_int_int_int_int_int(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
             if jexc ~= 0 then do return 0 end end
             do return l_image end
         else

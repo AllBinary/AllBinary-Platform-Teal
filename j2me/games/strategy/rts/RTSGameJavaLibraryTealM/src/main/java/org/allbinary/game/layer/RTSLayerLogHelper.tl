@@ -53,12 +53,12 @@ function RTSLayerLogHelper__s_getInstance_0(): integer
         do return RTSLayerLogHelper__sget_instance() end
     return 0
 end
-function RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_pathsList: integer): integer
+function RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_pathsList: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_pathsList: integer = p_pathsList
     return 0
 end
-function RTSLayerLogHelper__m_trackTo_5__pOOIIS(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_nextUnvisitedPathGeographicMapCellPosition: integer, p_dx: integer, p_dy: integer, p_reason: integer): integer
+function RTSLayerLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_nextUnvisitedPathGeographicMapCellPosition: integer, p_dx: integer, p_dy: integer, p_reason: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_nextUnvisitedPathGeographicMapCellPosition: integer = p_nextUnvisitedPathGeographicMapCellPosition
     local l_dx: integer = p_dx
@@ -66,7 +66,7 @@ function RTSLayerLogHelper__m_trackTo_5__pOOIIS(this: integer, p_associatedAdvan
     local l_reason: integer = p_reason
     return 0
 end
-function RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_dx: integer, p_dy: integer, p_angleInfo: integer, p_angle: integer, p_movementAngle: integer, p_evading: integer, p_targetAngle: integer): integer
+function RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_dx: integer, p_dy: integer, p_angleInfo: integer, p_angle: integer, p_movementAngle: integer, p_evading: integer, p_targetAngle: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_dx: integer = p_dx
     local l_dy: integer = p_dy
@@ -77,56 +77,56 @@ function RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI(this: integer, p_associatedAdv
     local l_targetAngle: integer = p_targetAngle
     return 0
 end
-function RTSLayerLogHelper__m_doneMoving_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_closeEnough_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_movingLeft_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_movingRight_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_movingUp_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_movingDown_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_currentMoveEnded_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_evade_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_evade_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_rotateLeft_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_rotateRight_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_handle_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_movementAngle: integer): integer
+function RTSLayerLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_movementAngle: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_movementAngle: integer = p_movementAngle
     return 0
 end
-function RTSLayerLogHelper__m_noRotation_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function RTSLayerLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     return 0
 end
-function RTSLayerLogHelper__m_notOnPath_4__pOOOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_geographicMapCellHistory: integer, p_currentGeographicMapCellPosition: integer, p_pathList: integer): integer
+function RTSLayerLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_geographicMapCellHistory: integer, p_currentGeographicMapCellPosition: integer, p_pathList: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_geographicMapCellHistory: integer = p_geographicMapCellHistory
     local l_currentGeographicMapCellPosition: integer = p_currentGeographicMapCellPosition

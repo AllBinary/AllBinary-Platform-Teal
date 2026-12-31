@@ -53,7 +53,7 @@ function PostGameCommandFactory__s_getInstance_0(): integer
         do return PostGameCommandFactory__sget_instance() end
     return 0
 end
-function PostGameCommandFactory__m_addCommands_1__pO(this: integer, p_canvas: integer): integer
+function PostGameCommandFactory__m_addCommands_1__pO__xMyCanvas(this: integer, p_canvas: integer): integer
     local l_canvas: integer = p_canvas
         local l_operatingSystemInterface: integer = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end

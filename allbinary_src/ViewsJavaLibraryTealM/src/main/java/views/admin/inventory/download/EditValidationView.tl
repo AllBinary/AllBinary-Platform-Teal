@@ -57,12 +57,12 @@ function EditValidationView__m_getFormData_0(this: integer): integer
 end
 function EditValidationView__m_isValid_0(this: integer): integer
         if jt(jb(jt(jb(EditValidationView__uget_id(this) == 0)) or jt(jnot(jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)))))) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         EditValidationView__uset_itemInterface(this, jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(EditValidationView__uget_itemInterface(this) == 0)) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         local l_downloadable: integer = Integer__s_parseInt_1__hS(jm_getDownloads_0(EditValidationView__uget_itemInterface(this)))
         if jexc ~= 0 then do return 0 end end
@@ -72,21 +72,21 @@ function EditValidationView__m_isValid_0(this: integer): integer
             local l_vector: integer = jm_getForItem_2__hUS(l_downloadItemsEntity, EditValidationView__uget_id(this), EditValidationView__uget_downloadItemId(this))
             if jexc ~= 0 then do return 0 end end
             if jt(jb(jm_size_0(l_vector) ~= 1)) then
-                do return 0 end
+                do return Boolean__sget_FALSE() end
             end
             EditValidationView__uset_downloadableItem(this, jm_get_1__hI(l_vector, 0))
             if jexc ~= 0 then do return 0 end end
         else
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function EditValidationView__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function EditValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function EditValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

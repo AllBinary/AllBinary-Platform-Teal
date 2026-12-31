@@ -56,7 +56,7 @@ function IndependentVectorExplosionRotationAnimationFactory__m_init_0(this: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO(this: integer, p_animationInterface: integer): integer
+function IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this: integer, p_animationInterface: integer): integer
     local l_animationInterface: integer = p_animationInterface
         local l_frame: integer = 0
         if jt(jb(l_animationInterface ~= 0)) then

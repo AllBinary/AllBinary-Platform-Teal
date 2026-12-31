@@ -64,12 +64,12 @@ function UserNameOrderHistoryView__m_addDomNodeInterfaces_0(this: integer): inte
     return 0
 end
 function UserNameOrderHistoryView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N77867 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N77867 end do return jreturn end end
         end
+        ::jtr_N77867::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -83,25 +83,25 @@ function UserNameOrderHistoryView__m_view_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UserNameOrderHistoryView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function UserNameOrderHistoryView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_node: integer = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78114 end
             local l_orderHistoryEntity: integer = OrderHistoryEntity__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78114 end
             local l_orderReviewVector: integer = jm_getOrders_1__hS(l_orderHistoryEntity, UserNameOrderHistoryView__uget_userName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78114 end
             local l_size: integer = jm_size_0(l_orderReviewVector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78114 end
             do
                 local l_index: integer = 0
-                local jfirst_N77180: boolean = true
+                local jfirst_N78323: boolean = true
                 while true do
-                    if not jfirst_N77180 then
+                    if not jfirst_N78323 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N77180 = false
+                    jfirst_N78323 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_orderHistory: integer = jm_get_1__hI(l_orderReviewVector, l_index)
@@ -113,29 +113,29 @@ function UserNameOrderHistoryView__m_toXmlNode_1__pO(this: integer, p_document: 
                 jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_orderHistory, l_document))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N77180::
+                ::jcl_N78323::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78114 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(UserNameOrderHistoryView__uget_logUtil(this), jr_str("Attempt to View a users order history"), this, jr_str("view"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78114 end
             end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()))
-            if jexc ~= 0 then do break end end
-            do return l_node end
-            break
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()))
+            if jexc ~= 0 then goto jtr_N78114 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()))
+            if jexc ~= 0 then goto jtr_N78114 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()))
+            if jexc ~= 0 then goto jtr_N78114 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()))
+            if jexc ~= 0 then goto jtr_N78114 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()))
+            if jexc ~= 0 then goto jtr_N78114 end
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()))
+            if jexc ~= 0 then goto jtr_N78114 end
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N78114 end do return jreturn end end
         end
+        ::jtr_N78114::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -153,17 +153,17 @@ function UserNameOrderHistoryView__m_isValid_0(this: integer): integer
             jm_putF_3__hSOS(UserNameOrderHistoryView__uget_logUtil(this), jr_str("Started"), this, jgetf_IS_VALID(UserNameOrderHistoryView__uget_commonStrings(this)))
             if jexc ~= 0 then do return 0 end end
         end
-        if jt(jb(jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this)) == 1)) then
-            do return 1 end
+        if jt(jb(jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this)) == Boolean__sget_TRUE())) then
+            do return Boolean__sget_TRUE() end
         end
-        do return 0 end
+        do return Boolean__sget_FALSE() end
     return 0
 end
 function UserNameOrderHistoryView__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function UserNameOrderHistoryView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function UserNameOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
@@ -172,7 +172,7 @@ function UserNameOrderHistoryView__m_validationInfo_0(this: integer): integer
         if jt(jb(UserNameOrderHistoryView__uget_userName(this) == 0)) then
             do return jr_str("No User Name Specified<br />") end
         end
-        if jt(jb(jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this)) == 0)) then
+        if jt(jb(jm_isValid_1__hS(UserName__s_getInstance_0(), UserNameOrderHistoryView__uget_userName(this)) == Boolean__sget_FALSE())) then
             do return jr_str("Invalid User Name<br />") end
         end
         do return jr_str("Unknown Error<br />") end

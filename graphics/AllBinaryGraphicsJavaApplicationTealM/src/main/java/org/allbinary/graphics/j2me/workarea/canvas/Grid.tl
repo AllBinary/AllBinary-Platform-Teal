@@ -89,7 +89,7 @@ function Grid__m_showGrid_1__pZ(this: integer, p_value: integer): integer
     return 0
 end
 function Grid__m_setZoom_1__pI(this: integer, p_zoom: integer): integer
-    local l_zoom: integer = p_zoom
+    local l_zoom: integer = p_zoom p_zoom = 0
         Grid__uset_zoom(this, l_zoom)
         if jt(jb(Grid__uget_zoom(this) < 1)) then
             l_zoom = 1

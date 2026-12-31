@@ -110,54 +110,56 @@ end
 function OpenGLCapabilities__m_requireInitialization_0(this: integer): integer
     return 0
 end
-function OpenGLCapabilities__m_initCapabilities_1__pO(this: integer, p_gl: integer): integer
+function OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         local l_METHOD_NAME: integer = jr_str("initGLCapabilities")
-        while true do
+        do
             local l_features: integer = Features__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             local l_openGLFeatureFactory: integer = OpenGLFeatureFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             local l_openGLImageSpecificFactory: integer = OpenGLImageSpecificFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             OpenGLCapabilities__uset_glVersionString(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_VERSION()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             local l_GL_SHADING_LANGUAGE_VERSION: integer = 0x8b8c
-            OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION))
-            if jexc ~= 0 then do break end end
+            local l_fixedES: integer = jb(jt(jb(OpenGLCapabilities__uget_glVersionString(this) ~= 0)) and jt((jb(jt(jb(jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str("OpenGL ES-CM 1."))) or jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str("OpenGL ES-CL 1."))))) or jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str("OpenGL ES 1.")))))))
+            if jexc ~= 0 then goto jtr_N75269 end
+            OpenGLCapabilities__uset_glShaderVersionString(this, (jt(l_fixedES) and 0 or jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION)))
+            if jexc ~= 0 then goto jtr_N75269 end
             if jt(jb(OpenGLCapabilities__uget_glShaderVersionString(this) == 0)) then
                 OpenGLCapabilities__uset_glShaderVersionString(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)))
             end
-            while true do
+            do
                 if jt(jb(jt(jb(OpenGLCapabilities__uget_glShaderVersionString(this) ~= 0)) and jt(jb(String__m_indexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 46) >= 0)))) then
                     local l_startIndex: integer = String__m_lastIndexOfChar_1(OpenGLCapabilities__uget_glShaderVersionString(this), 32)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75847 end
                     if jt(jb(l_startIndex >= 0)) then
                         OpenGLCapabilities__uset_glShaderVersionString(this, jm_substring_1__hI(OpenGLCapabilities__uget_glShaderVersionString(this), ji(l_startIndex + 1)))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N75847 end
                     end
                     OpenGLCapabilities__uset_shaderVersion(this, Integer__s_parseInt_1__hS(jm_replace_2__hSS(OpenGLCapabilities__uget_glShaderVersionString(this), jgetf_PERIOD(CommonSeps__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75847 end
                 end
-                break
             end
+            ::jtr_N75847::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0
                 local l_commonStrings: integer = CommonStrings__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75269 end
                 jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75269 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             OpenGLCapabilities__uset_glRenderer(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_RENDERER()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             OpenGLCapabilities__uset_glVendor(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_VENDOR()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             OpenGLCapabilities__uset_glExtensions(this, jm_glGetString_1__hI(l_gl, GL10__sget_GL_EXTENSIONS()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             if jt(jb(jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), OpenGLCapabilities__uget_GL_EXT_GPU_SHADER_100(this)) >= 0)) then
                 OpenGLCapabilities__uset_glExtensionGPUShader100(this, 1)
             else
@@ -186,6 +188,14 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this: integer, p_gl: integ
                 OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_0(this))
             elseif jt(jb(jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str(" 1.1")) >= 0)) then
                 OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this))
+            elseif jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str("OpenGL ES 2.0"))) then
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_2_0(this))
+            elseif jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str("OpenGL ES 3.0"))) then
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_0(this))
+            elseif jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str("OpenGL ES 3.1"))) then
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_1(this))
+            elseif jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_str("OpenGL ES 3.2"))) then
+                OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_2(this))
             else
                 OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this))
             end
@@ -202,54 +212,54 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this: integer, p_gl: integ
             end
             if jt(OpenGLCapabilities__uget_possiblyAccelerated(this)) then
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_str("VBO:?")), (jb(OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this)))), jr_str("||")), jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))), this, l_METHOD_NAME)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75269 end
                 if jt((jb(jt(jb(OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this))) or jt(jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))))) then
                     if jt(AndroidUtil__s_isAndroid_0()) then
                         PreLogUtil__s_put_3__hSOS(jr_str("VBO implementation was detected, but disabled by default for Android"), this, l_METHOD_NAME)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N75269 end
                     else
                         PreLogUtil__s_put_3__hSOS(jr_str("VBO implementation was detected, but disabled for now"), this, l_METHOD_NAME)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N75269 end
                     end
                 end
             end
             local l_stringUtil: integer = StringUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             if jt(jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) then
                 if jt(OpenGLCapabilities__uget_vertexBufferObjectSupport(this)) then
                     jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0())
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75269 end
                 else
                     jm_append_1__hS(l_stringBuffer, jr_str("OpenGL is on but "))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75269 end
                     jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(l_stringUtil, jgetf_OPENGL_DRAW_TEXTURE(l_openGLFeatureFactory)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75269 end
                     jm_append_1__hS(l_stringBuffer, jr_str(" was not available"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75269 end
                     PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75269 end
                     jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75269 end
                 end
             else
                 jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(l_stringUtil, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75269 end
                 jm_append_1__hS(l_stringBuffer, jr_str(" is not on"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75269 end
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75269 end
                 jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75269 end
             end
             local l_maxTextureSizeArray: integer = jr_newArray(1)
-            if jexc ~= 0 then do break end end
-            jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
+            jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0)
+            if jexc ~= 0 then goto jtr_N75269 end
             OpenGLCapabilities__uset_maxTextureSize(this, jr_aget(l_maxTextureSizeArray, 0))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75269 end
             OpenGLCapabilities__uset_initialized(this, 1)
-            break
         end
+        ::jtr_N75269::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -261,7 +271,7 @@ function OpenGLCapabilities__m_initCapabilities_1__pO(this: integer, p_gl: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLCapabilities__m_isExtension_1__pO(this: integer, p_gameFeature: integer): integer
+function OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         local l_index: integer = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature))
         if jexc ~= 0 then do return 0 end end
@@ -377,21 +387,21 @@ function OpenGLCapabilities__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" GL_EXTENSIONS: "))
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             local l_tokenizer: integer = Tokenizer__new_1(jgetf_SPACE(l_commonSeps))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80583 end
             local l_list: integer = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80583 end
             local l_size: integer = jm_size_0(l_list)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N80583 end
             do
                 local l_index: integer = 0
-                local jfirst_N79144: boolean = true
+                local jfirst_N80764: boolean = true
                 while true do
-                    if not jfirst_N79144 then
+                    if not jfirst_N80764 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N79144 = false
+                    jfirst_N80764 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
@@ -399,12 +409,12 @@ function OpenGLCapabilities__m_toString_0(this: integer): integer
                 jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(OpenGLCapabilities__uget_stringUtil(this), jr_aget(jgetf_objectArray(l_list), l_index)))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N79144::
+                ::jcl_N80764::
                 end
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N80583 end
         end
+        ::jtr_N80583::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

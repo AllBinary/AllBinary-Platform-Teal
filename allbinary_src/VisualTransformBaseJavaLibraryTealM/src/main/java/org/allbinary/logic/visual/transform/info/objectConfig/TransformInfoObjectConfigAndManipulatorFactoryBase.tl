@@ -48,7 +48,7 @@ function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pO
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer): integer
+function TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this: integer, p_abeClientInformation: integer, p_transformInfoInterface: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_transformInfoInterface: integer = p_transformInfoInterface
         jthrow(RuntimeException__new_0())

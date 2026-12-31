@@ -47,10 +47,10 @@ function AddValidationView__new_1(p_transformInfoInterface: integer): integer
     return this
 end
 function AddValidationView__m_isValid_0(this: integer): integer
-        while true do
-            do return 1 end
-            break
+        do
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N73020 end do return jreturn end end
         end
+        ::jtr_N73020::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -58,26 +58,26 @@ function AddValidationView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(AddValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(AddValidationView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function AddValidationView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73258 end
             if jt(jb(jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), jm_getName_0(AddValidationView__uget_workFlowInterface(this)), jm_getStoreName_0(jm_getTransformInfoInterface_0(this))) ~= 0)) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(AddValidationView__uget_logUtil(this), jr_str("Workflow already exist"), this, jr_str("validationInfo()"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73258 end
                 end
                 jm_append_1__hS(l_stringBuffer, jr_str("The WorkFlow name you selected is already in use.<br/>  Please select another Name.<br />"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73258 end
             end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N73258 end do return jreturn end end
         end
+        ::jtr_N73258::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -94,7 +94,7 @@ function AddValidationView__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function AddValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function AddValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

@@ -60,12 +60,12 @@ function ShippingMethods__m_getShippingInterface_1__pS(this: integer, p_name: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70384: boolean = true
+            local jfirst_N70491: boolean = true
             while true do
-                if not jfirst_N70384 then
+                if not jfirst_N70491 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70384 = false
+                jfirst_N70491 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_shipping = jm_get_1__hI(ShippingMethods__uget_shippingVector(this), l_index)
@@ -74,7 +74,7 @@ function ShippingMethods__m_getShippingInterface_1__pS(this: integer, p_name: in
                 do return l_shipping end
             end
                 end
-            ::jcl_N70384::
+            ::jcl_N70491::
             end
         end
         if jexc ~= 0 then do return 0 end end

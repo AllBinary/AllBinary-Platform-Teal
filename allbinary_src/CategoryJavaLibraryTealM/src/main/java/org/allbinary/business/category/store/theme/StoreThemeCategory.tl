@@ -114,7 +114,7 @@ function StoreThemeCategory__m_getTransformInfoInterface_0(this: integer): integ
         do return StoreThemeCategory__uget_transformInfoInterface(this) end
     return 0
 end
-function StoreThemeCategory__m_addThemes_1__pO(this: integer, p_node: integer): integer
+function StoreThemeCategory__m_addThemes_1__pO__xNode(this: integer, p_node: integer): integer
     local l_node: integer = p_node
         local l_themesNode: integer = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(ThemesData__s_getInstance_0()), jm_getChildNodes_0(l_node))
         if jexc ~= 0 then do return 0 end end
@@ -122,12 +122,12 @@ function StoreThemeCategory__m_addThemes_1__pO(this: integer, p_node: integer): 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71278: boolean = true
+            local jfirst_N72611: boolean = true
             while true do
-                if not jfirst_N71278 then
+                if not jfirst_N72611 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71278 = false
+                jfirst_N72611 = false
                 if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                 do
             local l_themeNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -137,13 +137,13 @@ function StoreThemeCategory__m_addThemes_1__pO(this: integer, p_node: integer): 
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N71278::
+            ::jcl_N72611::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function StoreThemeCategory__m_addTheme_1__pO(this: integer, p_themeValidation: integer): integer
+function StoreThemeCategory__m_addTheme_1__pO__xThemeValidation(this: integer, p_themeValidation: integer): integer
     local l_themeValidation: integer = p_themeValidation
         jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), l_themeValidation)
         if jexc ~= 0 then do return 0 end end
@@ -155,9 +155,9 @@ function StoreThemeCategory__m_getThemes_0(this: integer): integer
 end
 function StoreThemeCategory__m_isValid_0(this: integer): integer
         if jt(jnot(jm_booleanValue_0(Category__m_isValid_0(this)))) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function StoreThemeCategory__m_toHashMap_0(this: integer): integer

@@ -44,14 +44,14 @@ function EditValidationView__new_1(p_transformInfoInterface: integer): integer
 end
 function EditValidationView__m_isValid_0(this: integer): integer
         if jt(jb(jm_getUserName_0(jm_getWeblisketSession_0(this)) ~= 0)) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         local l_billingAddressesEntity: integer = BillingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)))
         if jexc ~= 0 then do return 0 end end
         EditValidationView__uset_streetAddress(this, jm_get_1__hO__xInteger(l_billingAddressesEntity, Integer__new_1(EditValidationView__uget_value(this))))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(EditValidationView__uget_streetAddress(this) == 0)) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         do return jm_isValid_0(EditValidationView__uget_streetAddress(this)) end
     return 0
@@ -64,7 +64,7 @@ function EditValidationView__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function EditValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function EditValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

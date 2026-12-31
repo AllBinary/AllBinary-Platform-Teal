@@ -109,47 +109,47 @@ function PermissionItemsRequestHelper__m_getHashMap_0(this: integer): integer
     return 0
 end
 function PermissionItemsRequestHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_calendar: integer = Calendar__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             local l_time: integer = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             local l_values: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_id(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_number(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_enabled(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_who(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_what(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_type(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_remoteAddr(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_startTime(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_endTime(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, PermissionItemsRequestHelper__uget_price(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, l_time)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_add_1__hS(l_values, l_time)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             jm_insert_1__hO__xBasicArrayList(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73414 end
             local l_success: integer = jr_concat(jr_concat(jr_str("Successfully inserted "), PermissionItemsRequestHelper__uget_id(this)), jr_str(" into items table"))
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73414 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N73414 end do return jreturn end end
         end
+        ::jtr_N73414::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -164,17 +164,17 @@ function PermissionItemsRequestHelper__m_insert_0(this: integer): integer
     return 0
 end
 function PermissionItemsRequestHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             jm_delete_1__hS(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), PermissionItemsRequestHelper__uget_id(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74459 end
             local l_success: integer = jr_str("Successfully deleted")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74459 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N74459 end do return jreturn end end
         end
+        ::jtr_N74459::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -189,19 +189,19 @@ function PermissionItemsRequestHelper__m_delete_0(this: integer): integer
     return 0
 end
 function PermissionItemsRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Update Pricing Successful")
             local l_values: integer = jm_getHashMap_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74892 end
             jm_update_1__hO__xHashMap(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74892 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PermissionItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), PermissionItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74892 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N74892 end do return jreturn end end
         end
+        ::jtr_N74892::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -37,7 +37,7 @@ function RTSLayerFormFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RTSLayerFormFactory__m_getInstance_1__pO(this: integer, p_rtsLayer: integer): integer
+function RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

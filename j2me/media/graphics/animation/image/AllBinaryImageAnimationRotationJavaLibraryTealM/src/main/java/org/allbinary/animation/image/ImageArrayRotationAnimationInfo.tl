@@ -49,7 +49,7 @@ function ImageArrayRotationAnimationInfo__new_5(p_imageArray: integer, p_angleIn
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA(this: integer, p_imageArray: integer): integer
+function ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA(this: integer, p_imageArray: integer): integer
     local l_imageArray: integer = p_imageArray
         ImageArrayRotationAnimationInfo__uset_imageArray(this, l_imageArray)
     return 0

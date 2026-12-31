@@ -75,13 +75,17 @@ function AllBinaryMidlet__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryMidlet__m_setDisplay_1__pO(this: integer, p_newDisplay: integer): integer
+function AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this: integer, p_newDisplay: integer): integer
     local l_newDisplay: integer = p_newDisplay
         local l_title: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_newDisplay ~= NullCanvas__sget_NULL_CANVAS())) then
             l_title = jm_getTitle_0(l_newDisplay)
             if jexc ~= 0 then do return 0 end end
+            if jt(jb(l_title == 0)) then
+                l_title = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+                if jexc ~= 0 then do return 0 end end
+            end
             jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this))
             if jexc ~= 0 then do return 0 end end
         end
@@ -126,15 +130,15 @@ end
 function AllBinaryMidlet__m_destroyApp_1__pZ(this: integer, p_unconditional: integer): integer
     local l_unconditional: integer = p_unconditional
         local l_METHOD_NAME: integer = jr_str("AllBinaryMidlet::destroyApp")
-        while true do
+        do
             jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jgetf_START(AllBinaryMidlet__uget_commonStrings(this)), this, l_METHOD_NAME)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N88485 end
             PreLogUtil__s_put_3__hSOS(Memory__s_getInfo_0(), this, l_METHOD_NAME)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N88485 end
             jm_setDestroyed_1__hZ(this, 1)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N88485 end
         end
+        ::jtr_N88485::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -144,7 +148,7 @@ function AllBinaryMidlet__m_destroyApp_1__pZ(this: integer, p_unconditional: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryMidlet__m_setStartStateHashtable_1__pO(this: integer, p_hashtable: integer): integer
+function AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this: integer, p_hashtable: integer): integer
     local l_hashtable: integer = p_hashtable
         jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str("setStartStateHashtable"))
         if jexc ~= 0 then do return 0 end end
@@ -163,7 +167,7 @@ function AllBinaryMidlet__m_getCurrentStateHashtable_0(this: integer): integer
         do return jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) end
     return 0
 end
-function AllBinaryMidlet__m_commandAction_2__pOO(this: integer, p_command: integer, p_displayable: integer): integer
+function AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(this: integer, p_command: integer, p_displayable: integer): integer
     local l_command: integer = p_command
     local l_displayable: integer = p_displayable
     return 0

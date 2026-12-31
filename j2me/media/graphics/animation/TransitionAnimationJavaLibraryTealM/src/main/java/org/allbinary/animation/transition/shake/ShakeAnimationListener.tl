@@ -46,7 +46,7 @@ end
 function ShakeAnimationListener__m_onLargeShakeEvent_0(this: integer): integer
     return 0
 end
-function ShakeAnimationListener__m_onShakeEvent_1__pO(this: integer, p_shakeEvent: integer): integer
+function ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent(this: integer, p_shakeEvent: integer): integer
     local l_shakeEvent: integer = p_shakeEvent
     return 0
 end

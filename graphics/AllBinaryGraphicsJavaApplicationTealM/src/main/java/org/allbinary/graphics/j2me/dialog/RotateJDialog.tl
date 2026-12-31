@@ -94,19 +94,19 @@ function RotateJDialog__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RotateJDialog__m_jButton1ActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function RotateJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
-            jm_put_2__hUU(RotateJDialog__uget_hashMap(this), Integer__s_valueOf_1__hI(0), Integer__s_valueOfString_1(jm_getText_0(RotateJDialog__uget_angleIncrementJTextField(this))))
-            if jexc ~= 0 then do break end end
-            jm_put_2__hUU(RotateJDialog__uget_hashMap(this), Integer__s_valueOf_1__hI(1), Integer__s_valueOfString_1(jm_getText_0(RotateJDialog__uget_totalRotationJTextField(this))))
-            if jexc ~= 0 then do break end end
+        do
+            jm_put_2__hUU__xInteger_Integer(RotateJDialog__uget_hashMap(this), Integer__s_valueOf_1__hI(0), Integer__s_valueOfString_1(jm_getText_0(RotateJDialog__uget_angleIncrementJTextField(this))))
+            if jexc ~= 0 then goto jtr_N75316 end
+            jm_put_2__hUU__xInteger_Integer(RotateJDialog__uget_hashMap(this), Integer__s_valueOf_1__hI(1), Integer__s_valueOfString_1(jm_getText_0(RotateJDialog__uget_totalRotationJTextField(this))))
+            if jexc ~= 0 then goto jtr_N75316 end
             jm_onHashMap_1__hO((jm_getParent_0(this)), RotateJDialog__uget_hashMap(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75316 end
             jm_setVisible_1__hZ(this, 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N75316 end
         end
+        ::jtr_N75316::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -143,9 +143,9 @@ function RotateJDialog_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RotateJDialog_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function RotateJDialog_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                RotateJDialog_1__u_jButton1ActionPerformed_1__hU(this, l_evt)
+                RotateJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -194,7 +194,7 @@ function RotateJDialog_3__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function RotateJDialog_3__m_windowClosing_1__pO(this: integer, p_e: integer): integer
+function RotateJDialog_3__m_windowClosing_1__pO__xAwtWindowEvent(this: integer, p_e: integer): integer
     local l_e: integer = p_e
                         System__s_exit_1__hI(0)
                         if jexc ~= 0 then do return 0 end end

@@ -56,7 +56,7 @@ function RaceTrackDropCellPositionGenerator__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_raceTrackGeographicMapCellType: integer = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition)
         if jexc ~= 0 then do return 0 end end
@@ -67,7 +67,7 @@ function RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this: integ
         do return 0 end
     return 0
 end
-function RaceTrackDropCellPositionGenerator__m_update_2__pOO(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
+function RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
     local l_geographicMapInterface: integer = p_geographicMapInterface
         jm_init_0(this)
@@ -87,12 +87,12 @@ function RaceTrackDropCellPositionGenerator__m_update_2__pOO(this: integer, p_al
         local l_ahead: integer = 0
         do
             local l_index: integer = l_lastIndex
-            local jfirst_N72918: boolean = true
+            local jfirst_N72957: boolean = true
             while true do
-                if not jfirst_N72918 then
+                if not jfirst_N72957 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N72918 = false
+                jfirst_N72957 = false
                 if not jt(jb(l_index > 0)) then break end
                 do
             l_geographicMapCellPosition = jm_get_1__hI(l_trackedList, l_index)
@@ -112,11 +112,11 @@ function RaceTrackDropCellPositionGenerator__m_update_2__pOO(this: integer, p_al
                     do break end
                 end
                 end
-                ::jcl_N73032::
+                ::jcl_N73071::
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72918::
+            ::jcl_N72957::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -124,24 +124,24 @@ function RaceTrackDropCellPositionGenerator__m_update_2__pOO(this: integer, p_al
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_size - 1)
-            local jfirst_N73353: boolean = true
+            local jfirst_N73392: boolean = true
             while true do
-                if not jfirst_N73353 then
+                if not jfirst_N73392 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N73353 = false
+                jfirst_N73392 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this, l_allBinaryGameLayerManager, l_index)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73353::
+            ::jcl_N73392::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(jm_isTime_1__hL(RaceTrackDropCellPositionGenerator__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) then
             local l_index: integer = jm_getRandomIndex_1__hO(RaceTrackDropCellPositionGenerator__uget_basicArrayListUtil(this), RaceTrackDropCellPositionGenerator__uget_list(this))
@@ -151,7 +151,7 @@ function RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this: integer, 
         end
     return 0
 end
-function RaceTrackDropCellPositionGenerator__m_drop_2__pOI(this: integer, p_allBinaryLayerManager: integer, p_index: integer): integer
+function RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this: integer, p_allBinaryLayerManager: integer, p_index: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     local l_index: integer = p_index
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))

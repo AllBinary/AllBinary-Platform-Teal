@@ -51,33 +51,33 @@ function OrderHistoryTag__m_setStatus_1__pS(this: integer, p_value: integer): in
     return 0
 end
 function OrderHistoryTag__m_setOrderStatus_0(this: integer): integer
-        while true do
+        do
             local l_request: integer = jm_getRequest_0(OrderHistoryTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70250 end
             local l_anyType: integer = jm_getInstance_2__hUU(OrderHistoryRequestHelperFactory__new_0(), jm_getPropertiesHashMap_0(this), OrderHistoryTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70250 end
             if jt(jb(OrderHistoryTag__uget_status(this) == 0)) then
-                local l_helperClass: integer = jr_classNameOf(l_anyType)
-                if jexc ~= 0 then do break end end
+                local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+                if jexc ~= 0 then goto jtr_N70250 end
                 local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jr_str("setOrderStatus"), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70250 end
                 local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-                if jexc ~= 0 then do break end end
-                do return l_result end
+                if jexc ~= 0 then goto jtr_N70250 end
+                do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70250 end do return jreturn end end
             else
-                local l_helperClass: integer = jr_classNameOf(l_anyType)
-                if jexc ~= 0 then do break end end
-                local l_methodParams: integer = jr_arrayOfT({jr_classNameOf(OrderHistoryTag__uget_status(this))})
-                if jexc ~= 0 then do break end end
-                local l_method: integer = jm_getMethod_2__hSA(l_helperClass, jr_str("setOrderStatus"), l_methodParams)
-                if jexc ~= 0 then do break end end
+                local l_helperClass: integer = Object__m_getClass_0(l_anyType)
+                if jexc ~= 0 then goto jtr_N70250 end
+                local l_methodParams: integer = jr_arrayOfT({Object__m_getClass_0(OrderHistoryTag__uget_status(this))})
+                if jexc ~= 0 then goto jtr_N70250 end
+                local l_method: integer = jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str("setOrderStatus"), l_methodParams)
+                if jexc ~= 0 then goto jtr_N70250 end
                 local l_methodArgs: integer = jr_arrayOfT({OrderHistoryTag__uget_status(this)})
-                local l_result: integer = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
-                if jexc ~= 0 then do break end end
-                do return l_result end
+                local l_result: integer = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
+                if jexc ~= 0 then goto jtr_N70250 end
+                do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N70250 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N70250::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -97,22 +97,22 @@ function OrderHistoryTag__m_setOrderStatus_0(this: integer): integer
     return 0
 end
 function OrderHistoryTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_isEnabled_0(this)) then
                 if jt(jb(jm_getCommand_0(this) ~= 0)) then
                     jm_put_2__hSS(jm_getPropertiesHashMap_0(this), OrderHistoryData__sget_STATUS(), OrderHistoryTag__uget_status(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71174 end
                     if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), OrderHistoryData__sget_SETSTATUS()) == 0)) then
                         jm_setOrderStatus_0(this)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N71174 end
                     else
-                        do return TableTag__m_doStartTag_0(this) end
+                        do local jreturn: integer = TableTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N71174 end do return jreturn end end
                     end
                 end
             end
-            do return OrderHistoryTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = OrderHistoryTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N71174 end do return jreturn end end
         end
+        ::jtr_N71174::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

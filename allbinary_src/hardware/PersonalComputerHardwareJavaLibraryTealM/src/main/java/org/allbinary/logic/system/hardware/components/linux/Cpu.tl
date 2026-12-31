@@ -66,11 +66,11 @@ end
 function Cpu__m_init_1__pS(this: integer, p_filePath: integer): integer
     local l_filePath: integer = p_filePath
         local l_lineNumberReader: integer = 0
-        while true do
+        do
             jm_init_2__hOS__xLineNumberReader_String(this, l_lineNumberReader, l_filePath)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N89153 end
         end
+        ::jtr_N89153::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -84,33 +84,33 @@ function Cpu__m_init_1__pS(this: integer, p_filePath: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Cpu__m_init_2__pOS(this: integer, p_lineNumberReader: integer, p_filePath: integer): integer
-    local l_lineNumberReader: integer = p_lineNumberReader
+function Cpu__m_init_2__pOS__xLineNumberReader_String(this: integer, p_lineNumberReader: integer, p_filePath: integer): integer
+    local l_lineNumberReader: integer = p_lineNumberReader p_lineNumberReader = 0
     local l_filePath: integer = p_filePath
-        while true do
+        do
             local l_fileReader: integer = FileReader__new_1(l_filePath)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N89472 end
             l_lineNumberReader = LineNumberReader__new_1(l_fileReader)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N89472 end
             Cpu__uset_cpuHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N89472 end
             if jt(jb(l_lineNumberReader == 0)) then
-                local l_fileVector: integer = jm_search_2__hSU(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())))
-                if jexc ~= 0 then do break end end
+                local l_fileVector: integer = jm_search_2__hSU__xString_AbFile(SubDirectory__s_getInstance_0(), l_filePath, AbFile__s_createAbFile_1__hS(jgetf_PATH_START(FilePathData__s_getInstance_0())))
+                if jexc ~= 0 then goto jtr_N89472 end
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OS(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(Cpu__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str("Cpu File BasicArrayList Size: ")), jm_size_0(l_fileVector))), this, jgetf_CONSTRUCTOR(Cpu__uget_commonStrings(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N89472 end
                 end
                 if jt(jnot(jm_isEmpty_0(l_fileVector))) then
                     local l_file: integer = jm_get_1__hI(l_fileVector, 0)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N89472 end
                     l_lineNumberReader = LineNumberReader__new_1(FileReader__new_1(jm_getPath_0(l_file)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N89472 end
                 end
             end
             if jt(jb(l_lineNumberReader ~= 0)) then
                 local l_nextLine: integer = jm_readLine_0(l_lineNumberReader)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N89472 end
                 while jt(jb(l_nextLine ~= 0)) do
                     do
                     local l_index: integer = String__m_indexOfChar_1(l_nextLine, 58)
@@ -157,20 +157,21 @@ function Cpu__m_init_2__pOS(this: integer, p_lineNumberReader: integer, p_filePa
                     l_nextLine = jm_readLine_0(l_lineNumberReader)
                     if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N90171::
+                    ::jcl_N90204::
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N89472 end
             end
-            break
         end
+        ::jtr_N89472::
+        ::jfin_N89472::
         do
-            local jsave_N89439: integer = jexc
+            local jsave_N89472: integer = jexc
             jexc = 0
             if jt(jb(l_lineNumberReader ~= 0)) then
                 jm_close_0(l_lineNumberReader)
             if jexc ~= 0 then do return 0 end end
             end
-            if jexc == 0 then jexc = jsave_N89439 end
+            if jexc == 0 then jexc = jsave_N89472 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -224,35 +225,35 @@ function Cpu__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_stringMaker: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_PROCESSOR())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getProcessor_0(this)))
+        jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_PROCESSOR())), jgetf_COLON_SEP(l_commonLabels)), jm_getProcessor_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_VENDORID())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getVendorId_0(this)))
+        jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_VENDORID())), jgetf_COLON_SEP(l_commonLabels)), jm_getVendorId_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUFAMILY())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getCpuFamily_0(this)))
+        jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUFAMILY())), jgetf_COLON_SEP(l_commonLabels)), jm_getCpuFamily_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODEL())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getModel_0(this)))
+        jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODEL())), jgetf_COLON_SEP(l_commonLabels)), jm_getModel_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODELNAME())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getModelName_0(this)))
+        jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_MODELNAME())), jgetf_COLON_SEP(l_commonLabels)), jm_getModelName_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_STEPPING())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getStepping_0(this)))
+        jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_STEPPING())), jgetf_COLON_SEP(l_commonLabels)), jm_getStepping_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUMHZ())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getCpuSpeed_0(this)))
+        jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CPUMHZ())), jgetf_COLON_SEP(l_commonLabels)), jm_getCpuSpeed_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringMaker, jgetf_NEW_LINE(l_commonSeps))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CACHESIZE())), jgetf_COLON_SEP(l_commonLabels)), jr_strOf(jm_getCacheSize_0(this)))
+        jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_toString_0(CpuInfo__sget_CACHESIZE())), jgetf_COLON_SEP(l_commonLabels)), jm_getCacheSize_0(this))
         if jexc ~= 0 then do return 0 end end
         do return jm_toString_0(l_stringMaker) end
     return 0

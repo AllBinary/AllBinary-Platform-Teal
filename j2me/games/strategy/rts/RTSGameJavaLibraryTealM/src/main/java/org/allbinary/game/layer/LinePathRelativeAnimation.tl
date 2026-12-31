@@ -53,7 +53,7 @@ function LinePathRelativeAnimation__s_getInstance_0(): integer
         do return LinePathRelativeAnimation__sget_instanceC() end
     return 0
 end
-function LinePathRelativeAnimation__m_paint_4__pOOOO(this: integer, p_graphics: integer, p_point: integer, p_nextPoint: integer, p_tiledLayer: integer): integer
+function LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer(this: integer, p_graphics: integer, p_point: integer, p_nextPoint: integer, p_tiledLayer: integer): integer
     local l_graphics: integer = p_graphics
     local l_point: integer = p_point
     local l_nextPoint: integer = p_nextPoint

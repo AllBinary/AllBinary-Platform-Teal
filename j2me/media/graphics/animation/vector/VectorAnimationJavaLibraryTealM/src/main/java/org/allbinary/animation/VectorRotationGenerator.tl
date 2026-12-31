@@ -61,25 +61,25 @@ function VectorRotationGenerator__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function VectorRotationGenerator__m_getInstance_1__pO(this: integer, p_vectorRotationInfo: integer): integer
+function VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(this: integer, p_vectorRotationInfo: integer): integer
     local l_vectorRotationInfo: integer = p_vectorRotationInfo
         do return jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo)) end
     return 0
 end
-function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: integer, p_width: integer, p_height: integer, p_points: integer, p_frames: integer): integer
+function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(this: integer, p_width: integer, p_height: integer, p_points: integer, p_frames: integer): integer
     local l_width: integer = p_width
     local l_height: integer = p_height
     local l_points: integer = p_points
     local l_frames: integer = p_frames
-        while true do
+        do
             local l_totalAngle: integer = jgetf_TOTAL_ANGLE(VectorRotationGenerator__uget_angleFactory(this))
             local l_angleIncrement: integer = jidiv(l_totalAngle, l_frames)
             local l_pointsBasicArrayList: integer = BasicArrayListS__new_1(jidiv(l_totalAngle, l_angleIncrement))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69014 end
             local l_pointBasicArrayList: integer = BasicArrayListS__new_1(jr_alen(l_points))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69014 end
             local l_pointFactory: integer = PointFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69014 end
             local l_size: integer = jr_alen(l_points)
             do
                 local l_index: integer = 0
@@ -97,7 +97,7 @@ function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: integer, p_
                 ::jcl_N69311::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69014 end
             local l_index: integer = 0
             while jt(jb(l_index < l_totalAngle)) do
                 do
@@ -107,12 +107,12 @@ function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: integer, p_
                 end
                 ::jcl_N69510::
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69014 end
             local l_newPoints: integer = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
-            if jexc ~= 0 then do break end end
-            do return l_newPoints end
-            break
+            if jexc ~= 0 then goto jtr_N69014 end
+            do local jreturn: integer = l_newPoints if jexc ~= 0 then goto jtr_N69014 end do return jreturn end end
         end
+        ::jtr_N69014::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -125,7 +125,7 @@ function VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this: integer, p_width: integer, p_height: integer, p_pointBasicArrayList: integer, p_angle: integer): integer
+function VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(this: integer, p_width: integer, p_height: integer, p_pointBasicArrayList: integer, p_angle: integer): integer
     local l_width: integer = p_width
     local l_height: integer = p_height
     local l_pointBasicArrayList: integer = p_pointBasicArrayList

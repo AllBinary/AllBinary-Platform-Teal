@@ -86,18 +86,18 @@ function OpenGLESImage__new_3(p_image: integer, p_bitmapFactory: integer, p_text
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLESImage__m_set_1__pO(this: integer, p_gl: integer): integer
+function OpenGLESImage__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLESImage__m_initTexture_1__pO(this: integer, p_gl: integer): integer
+function OpenGLESImage__m_initTexture_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         do return 0 end
     return 0
 end
-function OpenGLESImage__m_drawRegion_9__pOIDDDDIII(this: integer, p_gl: integer, p_viewHeight: integer, p_x_src: integer, p_y_src: integer, p_width: integer, p_height: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(this: integer, p_gl: integer, p_viewHeight: integer, p_x_src: integer, p_y_src: integer, p_width: integer, p_height: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_gl: integer = p_gl
     local l_viewHeight: integer = p_viewHeight
     local l_x_src: integer = p_x_src
@@ -109,7 +109,7 @@ function OpenGLESImage__m_drawRegion_9__pOIDDDDIII(this: integer, p_gl: integer,
     local l_z: integer = p_z
     return 0
 end
-function OpenGLESImage__m_draw_4__pOIII(this: integer, p_gl: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int(this: integer, p_gl: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_gl: integer = p_gl
     local l_x: integer = p_x
     local l_y: integer = p_y

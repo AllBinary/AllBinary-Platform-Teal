@@ -37,7 +37,7 @@ function AnalogControllerVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AnalogControllerVisitor__m_process_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_analogLocationInputProcessor: integer): integer
+function AnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this: integer, p_allbinaryLayerManager: integer, p_analogLocationInputProcessor: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_analogLocationInputProcessor: integer = p_analogLocationInputProcessor
     return 0

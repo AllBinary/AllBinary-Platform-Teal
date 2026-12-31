@@ -42,7 +42,7 @@ function HighScoresHelperBase__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HighScoresHelperBase__m_setHighScoresArray_1__pA(this: integer, p_highScoresArrayP: integer): integer
+function HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(this: integer, p_highScoresArrayP: integer): integer
     local l_highScoresArrayP: integer = p_highScoresArrayP
         if jt(jb(l_highScoresArrayP ~= 0)) then
             local l_commonStrings: integer = CommonStrings__s_getInstance_0()
@@ -67,7 +67,7 @@ function HighScoresHelperBase__m_isAnyHighScores_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HighScoresHelperBase__m_setSelectedHighScores_1__pO(this: integer, p_selectedHighScores: integer): integer
+function HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(this: integer, p_selectedHighScores: integer): integer
     local l_selectedHighScores: integer = p_selectedHighScores
     return 0
 end

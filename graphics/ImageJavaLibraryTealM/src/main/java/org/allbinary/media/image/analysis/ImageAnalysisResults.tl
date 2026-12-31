@@ -47,7 +47,7 @@ function ImageAnalysisResults__m_getImageColorRangeResults_0(this: integer): int
         do return ImageAnalysisResults__uget_imageColorRangeResults(this) end
     return 0
 end
-function ImageAnalysisResults__m_setImageColorRangeResults_1__pO(this: integer, p_imageColorRangeResults: integer): integer
+function ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults(this: integer, p_imageColorRangeResults: integer): integer
     local l_imageColorRangeResults: integer = p_imageColorRangeResults
         ImageAnalysisResults__uset_imageColorRangeResults(this, l_imageColorRangeResults)
     return 0
@@ -65,7 +65,7 @@ function ImageAnalysisResults__m_getImageColorResults_0(this: integer): integer
         do return ImageAnalysisResults__uget_imageColorResults(this) end
     return 0
 end
-function ImageAnalysisResults__m_setImageColorResults_1__pO(this: integer, p_imageColorResults: integer): integer
+function ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults(this: integer, p_imageColorResults: integer): integer
     local l_imageColorResults: integer = p_imageColorResults
         ImageAnalysisResults__uset_imageColorResults(this, l_imageColorResults)
     return 0

@@ -43,28 +43,28 @@ function StatesView__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function StatesView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function StatesView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_node: integer = jm_createElement_1__hS(l_document, StreetAddressData__sget_STATES())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71316 end
             local l_statesFile: integer = jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_LINEDATAPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jr_str("states.txt"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71316 end
             local l_lineReader: integer = LineReader__new_1(l_statesFile)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71316 end
             while jt(jm_hasNext_0(l_lineReader)) do
                 do
                 local l_option: integer = jm_next_0(l_lineReader)
                 if jexc ~= 0 then do break end end
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_STATE(), l_option))
+                jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, StreetAddressData__sget_STATE(), l_option))
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N70379::
+                ::jcl_N71517::
             end
-            if jexc ~= 0 then do break end end
-            do return l_node end
-            break
+            if jexc ~= 0 then goto jtr_N71316 end
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N71316 end do return jreturn end end
         end
+        ::jtr_N71316::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -46,7 +46,7 @@ function JTreeInterfaceFactory__s_getInstance_0(): integer
         do return JTreeInterfaceFactory__sget_instance() end
     return 0
 end
-function JTreeInterfaceFactory__m_set_1__pO(this: integer, p_jTreeInterface: integer): integer
+function JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface(this: integer, p_jTreeInterface: integer): integer
     local l_jTreeInterface: integer = p_jTreeInterface
         JTreeInterfaceFactory__uset_jTreeInterface(this, l_jTreeInterface)
     return 0

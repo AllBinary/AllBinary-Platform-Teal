@@ -31,22 +31,22 @@ function AndroidMediaPlayerWrapperListener__init_1(this: integer, p_androidMedia
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     AndroidMediaPlayerWrapperListener__initFields(this)
-        while true do
+        do
             jm_putF_3__hSOS(AndroidMediaPlayerWrapperListener__uget_logUtil(this), jgetf_START(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(AndroidMediaPlayerWrapperListener__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71625 end
             AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapper(this, l_androidMediaPlayerWrapper)
             local l_mediaPlayer: integer = jm_getMediaPlayer_0(l_androidMediaPlayerWrapper)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71625 end
             jm_setOnCompletionListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnCompletionListener(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71625 end
             jm_setOnBufferingUpdateListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnBufferingUpdateListener(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71625 end
             jm_setOnPreparedListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnPreparedListener(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71625 end
             jm_setOnErrorListener_1__hO(l_mediaPlayer, AndroidMediaPlayerWrapperListener__uget_mOnErrorListener(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71625 end
         end
+        ::jtr_N71625::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -89,7 +89,7 @@ function MediaPlayerOnBufferingUpdateListener__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(this: integer, p_mediaPlayer: integer, p_i: integer): integer
+function MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(this: integer, p_mediaPlayer: integer, p_i: integer): integer
     local l_mediaPlayer: integer = p_mediaPlayer
     local l_i: integer = p_i
     return 0
@@ -120,7 +120,7 @@ function MediaPlayerOnPreparedListener__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MediaPlayerOnPreparedListener__m_onPrepared_1__pO(this: integer, p_mp: integer): integer
+function MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(this: integer, p_mp: integer): integer
     local l_mp: integer = p_mp
     return 0
 end
@@ -150,7 +150,7 @@ function MediaPlayerOnErrorListener__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MediaPlayerOnErrorListener__m_onError_3__pOII(this: integer, p_mp: integer, p_what: integer, p_extra: integer): integer
+function MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(this: integer, p_mp: integer, p_what: integer, p_extra: integer): integer
     local l_mp: integer = p_mp
     local l_what: integer = p_what
     local l_extra: integer = p_extra
@@ -183,7 +183,7 @@ function MediaPlayerOnCompletionListener__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MediaPlayerOnCompletionListener__m_onCompletion_1__pO(this: integer, p_mp: integer): integer
+function MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(this: integer, p_mp: integer): integer
     local l_mp: integer = p_mp
     return 0
 end
@@ -218,7 +218,7 @@ function AndroidMediaPlayerOnBufferingUpdateListener__new_2(p_jouter: integer, p
     if jexc ~= 0 then return 0 end
     return this
 end
-function AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(this: integer, p_mediaPlayer: integer, p_i: integer): integer
+function AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(this: integer, p_mediaPlayer: integer, p_i: integer): integer
     local l_mediaPlayer: integer = p_mediaPlayer
     local l_i: integer = p_i
             local l_logUtil: integer = LogUtil__s_getInstance_0()
@@ -260,7 +260,7 @@ function AndroidMediaPlayerOnPreparedListener__new_2(p_jouter: integer, p_androi
     if jexc ~= 0 then return 0 end
     return this
 end
-function AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO(this: integer, p_mp: integer): integer
+function AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(this: integer, p_mp: integer): integer
     local l_mp: integer = p_mp
             local l_logUtil: integer = LogUtil__s_getInstance_0()
             if jexc ~= 0 then do return 0 end end
@@ -303,7 +303,7 @@ function AndroidMediaPlayerOnErrorListener__new_2(p_jouter: integer, p_androidMe
     if jexc ~= 0 then return 0 end
     return this
 end
-function AndroidMediaPlayerOnErrorListener__m_onError_3__pOII(this: integer, p_mp: integer, p_what: integer, p_extra: integer): integer
+function AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(this: integer, p_mp: integer, p_what: integer, p_extra: integer): integer
     local l_mp: integer = p_mp
     local l_what: integer = p_what
     local l_extra: integer = p_extra
@@ -347,7 +347,7 @@ function AndroidMediaPlayerOnCompletionListener__new_2(p_jouter: integer, p_andr
     if jexc ~= 0 then return 0 end
     return this
 end
-function AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO(this: integer, p_mp: integer): integer
+function AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(this: integer, p_mp: integer): integer
     local l_mp: integer = p_mp
             local l_logUtil: integer = LogUtil__s_getInstance_0()
             if jexc ~= 0 then do return 0 end end

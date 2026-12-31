@@ -56,12 +56,12 @@ function InitInfo2__s_getInstance_0(): integer
         do return InitInfo2__sget_instance() end
     return 0
 end
-function InitInfo2__m_isTestHtmlPathValid_1__pO(this: integer, p_value: integer): integer
+function InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         do return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value) end
     return 0
 end
-function InitInfo2__m_isMainPathValid_1__pO(this: integer, p_value: integer): integer
+function InitInfo2__m_isMainPathValid_1__pO__xAbPath(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         do return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value) end
     return 0

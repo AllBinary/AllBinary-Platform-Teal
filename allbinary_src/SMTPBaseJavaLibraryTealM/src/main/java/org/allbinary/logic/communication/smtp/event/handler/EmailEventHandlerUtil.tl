@@ -57,7 +57,7 @@ function EmailEventHandlerUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this: integer, p_abeClientInformation: integer, p_userEmailEventNameData: integer, p_userVector: integer): integer
+function EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(this: integer, p_abeClientInformation: integer, p_userEmailEventNameData: integer, p_userVector: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_userEmailEventNameData: integer = p_userEmailEventNameData
     local l_userVector: integer = p_userVector
@@ -81,12 +81,12 @@ function EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this: integer, p_abeCl
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71244: boolean = true
+            local jfirst_N71396: boolean = true
             while true do
-                if not jfirst_N71244 then
+                if not jfirst_N71396 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71244 = false
+                jfirst_N71396 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_userInterface: integer = jm_get_1__hI(l_userVector, l_index)
@@ -96,7 +96,7 @@ function EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this: integer, p_abeCl
             jm_addListener_1__hO__xBasicArrayList(l_userEmailEventHandler, l_vector)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71244::
+            ::jcl_N71396::
             end
         end
         if jexc ~= 0 then do return 0 end end

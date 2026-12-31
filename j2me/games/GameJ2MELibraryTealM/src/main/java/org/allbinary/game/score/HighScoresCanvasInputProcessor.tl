@@ -49,26 +49,32 @@ function HighScoresCanvasInputProcessor__m_close_0(this: integer): integer
 end
 function HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
-        PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
-        if jexc ~= 0 then do return 0 end end
-        jm_update_0(this)
-        if jexc ~= 0 then do return 0 end end
+        do
+            PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if jexc ~= 0 then do return 0 end end
+            jm_update_0(this)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
-        PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
-        if jexc ~= 0 then do return 0 end end
-        jm_update_0(this)
-        if jexc ~= 0 then do return 0 end end
+        do
+            PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if jexc ~= 0 then do return 0 end end
+            jm_update_0(this)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
-        PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
-        if jexc ~= 0 then do return 0 end end
-        jm_update_0(this)
-        if jexc ~= 0 then do return 0 end end
+        do
+            PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
+            if jexc ~= 0 then do return 0 end end
+            jm_update_0(this)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer

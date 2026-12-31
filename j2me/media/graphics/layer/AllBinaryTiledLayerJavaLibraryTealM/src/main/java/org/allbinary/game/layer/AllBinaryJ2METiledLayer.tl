@@ -38,7 +38,7 @@ function AllBinaryJ2METiledLayer__init_4(this: integer, p_dataId: integer, p_til
         AllBinaryJ2METiledLayer__initFields(this)
         AllBinaryJ2METiledLayer__uset_tiledLayerP(this, l_tiledLayer)
         AllBinaryJ2METiledLayer__uset_debugColor(this, l_debugColor)
-        jm_setCells_1__hA(this, l_mapTwoDArray)
+        jm_setCells_1__hA__xintAA(this, l_mapTwoDArray)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -49,13 +49,13 @@ function AllBinaryJ2METiledLayer__new_4(p_dataId: integer, p_tiledLayer: integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryJ2METiledLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this: integer, p_graphics: integer): integer
+function AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -85,25 +85,25 @@ function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this: integer, p_graphics: 
         if jexc ~= 0 then do return 0 end end
         do
             local l_rowIndex: integer = l_firstRow
-            local jfirst_N70553: boolean = true
+            local jfirst_N70681: boolean = true
             while true do
-                if not jfirst_N70553 then
+                if not jfirst_N70681 then
                     l_rowIndex = ji(l_rowIndex + 1)
                     l_y = ji(l_y + l_tileHeight)
                 end
-                jfirst_N70553 = false
+                jfirst_N70681 = false
                 if not jt(jb(l_rowIndex < l_totalRows)) then break end
                 do
             l_x = l_x0
             do
                 local l_columnIndex: integer = l_firstColumn
-                local jfirst_N70586: boolean = true
+                local jfirst_N70714: boolean = true
                 while true do
-                    if not jfirst_N70586 then
+                    if not jfirst_N70714 then
                         l_columnIndex = ji(l_columnIndex + 1)
                         l_x = ji(l_x + l_tileWidth)
                     end
-                    jfirst_N70586 = false
+                    jfirst_N70714 = false
                     if not jt(jb(l_columnIndex < l_totalColumns)) then break end
                     do
                 l_tile = jm_getCell_2__hII(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_columnIndex, l_rowIndex)
@@ -113,7 +113,7 @@ function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this: integer, p_graphics: 
                     if jexc ~= 0 then do break end end
                 end
                 if jt(jb(l_tile == 0)) then
-                    goto jcl_N70586
+                    goto jcl_N70714
                 end
                 l_tile = ji(l_tile - 1)
                 jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
@@ -121,12 +121,12 @@ function AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this: integer, p_graphics: 
                 jm_drawString_4__hSIII(l_graphics, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_columnIndex), jgetf_COMMA(l_commonSeps)), l_rowIndex), jgetf_COLON(l_commonSeps)), l_tile)), ji(l_x + 5), ji(l_y + 10), 0)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70586::
+                ::jcl_N70714::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70553::
+            ::jcl_N70681::
             end
         end
         if jexc ~= 0 then do return 0 end end

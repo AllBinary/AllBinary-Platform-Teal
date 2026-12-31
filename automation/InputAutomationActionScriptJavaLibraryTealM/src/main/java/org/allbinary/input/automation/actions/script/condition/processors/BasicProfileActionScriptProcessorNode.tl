@@ -54,7 +54,7 @@ function BasicProfileActionScriptProcessorNode__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, GenericProfileActionScriptProcessorData__sget_NAME())
         if jexc ~= 0 then do return 0 end end

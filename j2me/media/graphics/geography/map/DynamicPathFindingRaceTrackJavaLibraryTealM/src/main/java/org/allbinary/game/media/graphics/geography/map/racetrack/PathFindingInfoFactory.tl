@@ -76,14 +76,14 @@ function PathFindingInfoFactory__new_2(p_pathFinderGraphVisitorFactoryInterface:
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: integer, p_geographicMapInterface: integer, p_mapArray: integer): integer
+function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(this: integer, p_geographicMapInterface: integer, p_mapArray: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_mapArray: integer = p_mapArray
         local l_pathFindingInfo: integer = PathFindingInfo__new_3(jm_getPathFindingNodeCostInfoFactoryInterface_0(PathFindingInfoFactory__uget_pathFindingInfo(this)), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1))
         if jexc ~= 0 then do return 0 end end
         jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+        jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
         if jexc ~= 0 then do return 0 end end
         jm_init_3__hOOU(PathFindingInfoFactory__uget_basicGeographicMapPathFinder(this), l_geographicMapInterface, PathFindingInfoFactory__uget_basicGeographicMapGraph(this), jm_getInstance_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinderGraphVisitorFactoryInterface(this), l_geographicMapInterface))
         if jexc ~= 0 then do return 0 end end
@@ -92,17 +92,17 @@ function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: integ
         do return l_pathFindingInfo end
     return 0
 end
-function PathFindingInfoFactory__m_init_3__pOOA(this: integer, p_geographicMapInterface: integer, p_pathFindingInfo: integer, p_mapArray: integer): integer
+function PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(this: integer, p_geographicMapInterface: integer, p_pathFindingInfo: integer, p_mapArray: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_pathFindingInfo: integer = p_pathFindingInfo
     local l_mapArray: integer = p_mapArray
-        BasePathFindingInfoFactory__m_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+        BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
         if jexc ~= 0 then do return 0 end end
-        jm_buildPathFindingNodes_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
+        jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO(this: integer, p_geographicMapInterface: integer, p_pathFindingInfo: integer, p_mapArray: integer, p_cellPosition: integer): integer
+function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition(this: integer, p_geographicMapInterface: integer, p_pathFindingInfo: integer, p_mapArray: integer, p_cellPosition: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_pathFindingInfo: integer = p_pathFindingInfo
     local l_mapArray: integer = p_mapArray
@@ -127,12 +127,12 @@ function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO
         local l_costToEnd: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N72838: boolean = true
+            local jfirst_N72850: boolean = true
             while true do
-                if not jfirst_N72838 then
+                if not jfirst_N72850 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72838 = false
+                jfirst_N72850 = false
                 if not jt(jb(l_index < PathFindingInfoFactory__uget_MAX_DIRECTIONS(this))) then break end
                 do
             l_row = jm_getBorderingRow_2__hIO__xint_GeographicMapCellPosition(l_basicGeographicMapUtil, l_index, l_cellPosition)
@@ -149,13 +149,13 @@ function PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N72838::
+            ::jcl_N72850::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA(this: integer, p_geographicMapInterface: integer, p_pathFindingInfo: integer, p_mapArray: integer): integer
+function PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA(this: integer, p_geographicMapInterface: integer, p_pathFindingInfo: integer, p_mapArray: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_pathFindingInfo: integer = p_pathFindingInfo
     local l_mapArray: integer = p_mapArray
@@ -169,33 +169,33 @@ function PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA(this: integer, 
         if jexc ~= 0 then do return 0 end end
         do
             local l_column: integer = 0
-            local jfirst_N73667: boolean = true
+            local jfirst_N73679: boolean = true
             while true do
-                if not jfirst_N73667 then
+                if not jfirst_N73679 then
                     l_column = ji(l_column + 1)
                 end
-                jfirst_N73667 = false
+                jfirst_N73679 = false
                 if not jt(jb(l_column < l_totalColumns)) then break end
                 do
             do
                 local l_row: integer = 0
-                local jfirst_N73675: boolean = true
+                local jfirst_N73687: boolean = true
                 while true do
-                    if not jfirst_N73675 then
+                    if not jfirst_N73687 then
                         l_row = ji(l_row + 1)
                     end
-                    jfirst_N73675 = false
+                    jfirst_N73687 = false
                     if not jt(jb(l_row < l_totalRows)) then break end
                     do
                 jm_buildPathFindingNodesForCellPosition_4__hOOAU(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray, jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_column, l_row))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N73675::
+                ::jcl_N73687::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73667::
+            ::jcl_N73679::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -43,7 +43,7 @@ function ClassUtil__s_viewAll_2__pOS__xAny_String(p_anyType: integer, p_lineBrea
     local l_anyType: integer = p_anyType
     local l_lineBreak: integer = p_lineBreak
         if jt(jb(l_anyType ~= 0)) then
-            do return ClassUtil__s_viewAll_2__hUS(jr_classNameOf(l_anyType), l_lineBreak) end
+            do return ClassUtil__s_viewAll_2__hUS(Object__m_getClass_0(l_anyType), l_lineBreak) end
         else
             do return jr_str("Object Null") end
         end
@@ -99,15 +99,15 @@ function ClassUtil__s_viewAll_2__pOS__xClass_String(p_myClass: integer, p_lineBr
                 end
             end
             if jexc ~= 0 then do return 0 end end
-            jm_append_1__hU(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
+            jm_append_1__hU__xString(l_stringBuffer, InterfaceUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
             if jexc ~= 0 then do return 0 end end
             jm_append_1__hS(l_stringBuffer, l_lineBreak)
             if jexc ~= 0 then do return 0 end end
-            jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
+            jm_append_1__hU__xString(l_stringBuffer, ConstructorUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
             if jexc ~= 0 then do return 0 end end
             jm_append_1__hS(l_stringBuffer, l_lineBreak)
             if jexc ~= 0 then do return 0 end end
-            jm_append_1__hU(l_stringBuffer, MethodUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
+            jm_append_1__hU__xString(l_stringBuffer, MethodUtil__s_viewAll_2__hOS__xClass_String(l_myClass, l_lineBreak))
             if jexc ~= 0 then do return 0 end end
             do return jm_toString_0(l_stringBuffer) end
         else

@@ -56,17 +56,17 @@ function ABCustomForm__m_delete_1__pI(this: integer, p_itemNum: integer): intege
     local l_itemNum: integer = p_itemNum
     return 0
 end
-function ABCustomForm__m_append_1__pO(this: integer, p_item: integer): integer
+function ABCustomForm__m_append_1__pO__xABCustomItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         do return (-1) end
     return 0
 end
-function ABCustomForm__m_insert_2__pIO(this: integer, p_itemNum: integer, p_item: integer): integer
+function ABCustomForm__m_insert_2__pIO__xint_ABCustomItem(this: integer, p_itemNum: integer, p_item: integer): integer
     local l_itemNum: integer = p_itemNum
     local l_item: integer = p_item
     return 0
 end
-function ABCustomForm__m_set_2__pIO(this: integer, p_itemNum: integer, p_item: integer): integer
+function ABCustomForm__m_set_2__pIO__xint_ABCustomItem(this: integer, p_itemNum: integer, p_item: integer): integer
     local l_itemNum: integer = p_itemNum
     local l_item: integer = p_item
     return 0
@@ -81,7 +81,7 @@ function ABCustomForm__m_getWidth_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ABCustomForm__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function ABCustomForm__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

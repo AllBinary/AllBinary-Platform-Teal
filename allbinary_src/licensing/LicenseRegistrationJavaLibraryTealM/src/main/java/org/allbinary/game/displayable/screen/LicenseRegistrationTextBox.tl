@@ -70,7 +70,7 @@ function LicenseRegistrationTextBox__new_3(p_cmdListener: integer, p_backgrounBa
     if jexc ~= 0 then return 0 end
     return this
 end
-function LicenseRegistrationTextBox__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_removeAllCommands_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -85,13 +85,13 @@ function LicenseRegistrationTextBox__m_initCommands_1__pO(this: integer, p_cmdLi
     return 0
 end
 function LicenseRegistrationTextBox__m_open_0(this: integer): integer
-        while true do
+        do
             local l_virtualKeyboardEventHandler: integer = VirtualKeyboardEventHandler__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N85121 end
             jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N85121 end
         end
+        ::jtr_N85121::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -108,13 +108,13 @@ function LicenseRegistrationTextBox__m_open_0(this: integer): integer
     return 0
 end
 function LicenseRegistrationTextBox__m_close_0(this: integer): integer
-        while true do
+        do
             local l_virtualKeyboardEventHandler: integer = VirtualKeyboardEventHandler__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N85393 end
             jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_HIDE_EVENT(l_virtualKeyboardEventHandler))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N85393 end
         end
+        ::jtr_N85393::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -129,7 +129,7 @@ function LicenseRegistrationTextBox__m_close_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LicenseRegistrationTextBox__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function LicenseRegistrationTextBox__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)
         if jexc ~= 0 then do return 0 end end

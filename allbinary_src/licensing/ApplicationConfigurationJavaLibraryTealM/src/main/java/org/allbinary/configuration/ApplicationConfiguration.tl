@@ -46,16 +46,16 @@ function ApplicationConfiguration__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     ApplicationConfiguration__initFields(this)
-        while true do
+        do
             if jt(jm_isFile_1__hS(FileFactory__s_getInstance_0(), ApplicationConfiguration__uget_FILE(this))) then
                 jm_read_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72080 end
             else
                 jm_write_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72080 end
             end
-            break
         end
+        ::jtr_N72080::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -123,58 +123,59 @@ function ApplicationConfiguration__m_read_0(this: integer): integer
 end
 function ApplicationConfiguration__m_write_0(this: integer): integer
         local l_closeable: integer = NullCloseable__sget_NULL_CLOSEABLE()
-        while true do
+        do
             jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str("Write Configuration: "), jm_toString_0(this)), this, jr_str("write"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73201 end
             local l_fileInputStreamFactory: integer = FileStreamFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73201 end
             local l_fileOutputStream: integer = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ApplicationConfiguration__uget_FILE(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73201 end
             local l_dataOutputStream: integer = AbDataOutputStream__new_1(l_fileOutputStream)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73201 end
             l_closeable = l_dataOutputStream
             if jt(jm_isFullscreen_0(this)) then
                 jm_writeInt_1__hI(l_dataOutputStream, 1)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73201 end
             else
                 jm_writeInt_1__hI(l_dataOutputStream, 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73201 end
             end
             if jt(jm_isProgressBarView_0(this)) then
                 jm_writeInt_1__hI(l_dataOutputStream, 1)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73201 end
             else
                 jm_writeInt_1__hI(l_dataOutputStream, 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73201 end
             end
             if jt(jm_isShowTitleBar_0(this)) then
                 jm_writeInt_1__hI(l_dataOutputStream, 1)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73201 end
             else
                 jm_writeInt_1__hI(l_dataOutputStream, 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73201 end
             end
             jm_flush_0(l_dataOutputStream)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N73201 end
         end
+        ::jtr_N73201::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
             jthrow(l_e)
-            if jexc ~= 0 then do return 0 end end
+            if jexc ~= 0 then goto jfin_N73201 end
         end
+        ::jfin_N73201::
         do
-            local jsave_N73076: integer = jexc
+            local jsave_N73201: integer = jexc
             jexc = 0
             jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if jexc ~= 0 then do return 0 end end
-            if jexc == 0 then jexc = jsave_N73076 end
+            if jexc == 0 then jexc = jsave_N73201 end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ApplicationConfiguration__m_update_1__pO(this: integer, p_gameFeature: integer): integer
+function ApplicationConfiguration__m_update_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         if jt(jb(l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))) then
             local l_features: integer = Features__s_getInstance_0()

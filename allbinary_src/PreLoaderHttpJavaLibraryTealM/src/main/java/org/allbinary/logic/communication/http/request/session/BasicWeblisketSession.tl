@@ -45,7 +45,7 @@ function BasicWeblisketSession__new_1(p_pageContext: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicWeblisketSession__m_setRole_1__pO(this: integer, p_aRole: integer): integer
+function BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole(this: integer, p_aRole: integer): integer
     local l_aRole: integer = p_aRole
         jm_setAttribute_2__hSO__xString_BasicUserRole(BasicWeblisketSession__uget_session(this), jm_toString_0(BasicUserRoleData__sget_NAME()), l_aRole)
         if jexc ~= 0 then do return 0 end end
@@ -78,7 +78,7 @@ function BasicWeblisketSession__m_setAuthenticated_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicWeblisketSession__m_setAttempts_1__pO(this: integer, p_value: integer): integer
+function BasicWeblisketSession__m_setAttempts_1__pO__xInteger(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         jm_setAttribute_2__hSO__xString_Integer(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value)
         if jexc ~= 0 then do return 0 end end

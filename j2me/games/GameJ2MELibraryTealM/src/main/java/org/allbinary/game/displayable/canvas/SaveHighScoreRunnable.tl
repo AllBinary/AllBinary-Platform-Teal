@@ -48,16 +48,16 @@ end
 function SaveHighScoreRunnable__m_run_0(this: integer): integer
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
+        do
             if jt(SaveHighScoreRunnable__uget_isLast(this)) then
                 jm_submit_0(SaveHighScoreRunnable__uget_textBox(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N82829 end
             else
                 jm_saveHighScore_0(SaveHighScoreRunnable__uget_textBox(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N82829 end
             end
-            break
         end
+        ::jtr_N82829::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

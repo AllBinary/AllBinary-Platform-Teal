@@ -63,27 +63,27 @@ function GameInputMotionEventProcessorAPI1__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameInputMotionEventProcessorAPI1__m_process_1__pO(this: integer, p_motionEvent: integer): integer
+function GameInputMotionEventProcessorAPI1__m_process_1__pO__xMotionEvent(this: integer, p_motionEvent: integer): integer
     local l_motionEvent: integer = p_motionEvent
-        while true do
+        do
             local l_x: integer = ji(jm_getX_0(l_motionEvent))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68512 end
             local l_y: integer = ji(jm_getY_0(l_motionEvent))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68512 end
             local l_action: integer = jm_getAction_0(l_motionEvent)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68512 end
             if jt(jb(l_action == MotionEvent__sget_ACTION_DOWN())) then
                 jm_processStartMotionEvent_4__hIIUI(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68512 end
             elseif jt(jb(jt(jb(l_action == MotionEvent__sget_ACTION_UP())) or jt(jb(l_action == MotionEvent__sget_ACTION_CANCEL())))) then
                 jm_processEndMotionEvent_4__hIIUI(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68512 end
             elseif jt(jb(l_action == MotionEvent__sget_ACTION_MOVE())) then
                 jm_processDraggedMotionEvent_4__hIIUI(GameInputMotionEventProcessorAPI1__uget_motionRecognizer(this), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68512 end
             end
-            break
         end
+        ::jtr_N68512::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

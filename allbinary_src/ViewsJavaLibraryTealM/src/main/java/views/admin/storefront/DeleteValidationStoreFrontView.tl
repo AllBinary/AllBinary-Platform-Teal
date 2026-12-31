@@ -43,19 +43,19 @@ function DeleteValidationStoreFrontView__new_1(p_transformInfoInterface: integer
     return this
 end
 function DeleteValidationStoreFrontView__m_isValid_0(this: integer): integer
-        while true do
-            local l_valid: integer = 1
-            if jt(jb(jm_isNameValid_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0)) then
-                l_valid = 0
+        do
+            local l_valid: integer = Boolean__sget_TRUE()
+            if jt(jb(jm_isNameValid_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)) == Boolean__sget_FALSE())) then
+                l_valid = Boolean__sget_FALSE()
             end
             if jt(jb(StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0)) then
-                l_valid = 0
+                l_valid = Boolean__sget_FALSE()
             end
             DeleteValidationStoreFrontView__uset_newStoreFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this))))
-            if jexc ~= 0 then do break end end
-            do return l_valid end
-            break
+            if jexc ~= 0 then goto jtr_N72373 end
+            do local jreturn: integer = l_valid if jexc ~= 0 then goto jtr_N72373 end do return jreturn end end
         end
+        ::jtr_N72373::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -63,26 +63,26 @@ function DeleteValidationStoreFrontView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(DeleteValidationStoreFrontView__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(DeleteValidationStoreFrontView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function DeleteValidationStoreFrontView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
-            if jt(jb(jm_isNameValid_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0)) then
+            if jexc ~= 0 then goto jtr_N72874 end
+            if jt(jb(jm_isNameValid_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)) == Boolean__sget_FALSE())) then
                 jm_append_1__hS(l_stringBuffer, jm_nameValidationInfo_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72874 end
             end
             if jt(jb(StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this))) == 0)) then
                 jm_append_1__hS(l_stringBuffer, jr_concat(jr_strOf(DeleteValidationStoreFrontView__uget_newStoreFrontInterface(this)), jr_str(" does not exist.<br>")))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72874 end
             end
-            do return jr_str("Unkown Error") end
-            break
+            do local jreturn: integer = jr_str("Unkown Error") if jexc ~= 0 then goto jtr_N72874 end do return jreturn end end
         end
+        ::jtr_N72874::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -99,7 +99,7 @@ function DeleteValidationStoreFrontView__m_toValidationInfoDoc_0(this: integer):
         do return 0 end
     return 0
 end
-function DeleteValidationStoreFrontView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function DeleteValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

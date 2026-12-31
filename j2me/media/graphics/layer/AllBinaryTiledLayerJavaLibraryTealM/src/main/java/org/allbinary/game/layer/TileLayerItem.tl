@@ -46,7 +46,7 @@ function TileLayerItem__new_6(p_label: integer, p_tiledLayer: integer, p_layout:
     if jexc ~= 0 then return 0 end
     return this
 end
-function TileLayerItem__m_setOwner_1__pO(this: integer, p_owner: integer): integer
+function TileLayerItem__m_setOwner_1__pO__xScreen(this: integer, p_owner: integer): integer
     local l_owner: integer = p_owner
     return 0
 end
@@ -76,7 +76,7 @@ function TileLayerItem__m_getPrefContentWidth_1__pI(this: integer, p_height: int
         do return jm_getWidth_0(TileLayerItem__uget_tiledLayer(this)) end
     return 0
 end
-function TileLayerItem__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -86,7 +86,7 @@ function TileLayerItem__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TileLayerItem__m_paintUnselected_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

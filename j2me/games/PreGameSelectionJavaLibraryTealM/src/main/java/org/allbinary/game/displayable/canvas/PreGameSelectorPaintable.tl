@@ -54,7 +54,7 @@ function PreGameSelectorPaintable__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PreGameSelectorPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function PreGameSelectorPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
         if jexc ~= 0 then do return 0 end end

@@ -53,7 +53,7 @@ function InventoryItemViewParentTagHelper__s_getInstance_0(): integer
         do return InventoryItemViewParentTagHelper__sget_instance() end
     return 0
 end
-function InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(this: integer, p_inventoryTag: integer): integer
+function InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag(this: integer, p_inventoryTag: integer): integer
     local l_inventoryTag: integer = p_inventoryTag
         if jt(jb(l_inventoryTag ~= 0)) then
             jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag))
@@ -69,7 +69,7 @@ function InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(this: in
                 if jexc ~= 0 then do return 0 end end
                 jm_append_1__hS(l_stringBuffer, jr_str("InventoryItemView and not: "))
                 if jexc ~= 0 then do return 0 end end
-                jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(jm_getHelper_0(l_inventoryTag))))
+                jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(jm_getHelper_0(l_inventoryTag))))
                 if jexc ~= 0 then do return 0 end end
                 jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
                 if jexc ~= 0 then do return 0 end end
@@ -81,7 +81,7 @@ function InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(this: in
         end
     return 0
 end
-function InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO(this: integer, p_inventoryTag: integer): integer
+function InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag(this: integer, p_inventoryTag: integer): integer
     local l_inventoryTag: integer = p_inventoryTag
         if jt(jb(l_inventoryTag ~= 0)) then
             jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag))
@@ -97,7 +97,7 @@ function InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1_
                 if jexc ~= 0 then do return 0 end end
                 jm_append_1__hS(l_stringBuffer, jr_str("DownloadableInventoryItemView and not: "))
                 if jexc ~= 0 then do return 0 end end
-                jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(jm_getHelper_0(l_inventoryTag))))
+                jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(jm_getHelper_0(l_inventoryTag))))
                 if jexc ~= 0 then do return 0 end end
                 jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
                 if jexc ~= 0 then do return 0 end end
@@ -109,7 +109,7 @@ function InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1_
         end
     return 0
 end
-function InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(this: integer, p_inventoryTag: integer): integer
+function InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag(this: integer, p_inventoryTag: integer): integer
     local l_inventoryTag: integer = p_inventoryTag
         if jt(jb(l_inventoryTag ~= 0)) then
             jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag))
@@ -125,7 +125,7 @@ function InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(this: 
                 if jexc ~= 0 then do return 0 end end
                 jm_append_1__hS(l_stringBuffer, jr_str("specific TYPE_ID and not: "))
                 if jexc ~= 0 then do return 0 end end
-                jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(jm_getHelper_0(l_inventoryTag))))
+                jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(jm_getHelper_0(l_inventoryTag))))
                 if jexc ~= 0 then do return 0 end end
                 jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
                 if jexc ~= 0 then do return 0 end end
@@ -137,7 +137,7 @@ function InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(this: 
         end
     return 0
 end
-function InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO(this: integer, p_helperObject: integer): integer
+function InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny(this: integer, p_helperObject: integer): integer
     local l_helperObject: integer = p_helperObject
         if jt(jnot((jb(jisa(jclass(l_helperObject), jcid_ValidationViewHelper))))) then
             local l_stringBuffer: integer = StringMaker__new_0()
@@ -148,7 +148,7 @@ function InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO(
             if jexc ~= 0 then do return 0 end end
             jm_append_1__hS(l_stringBuffer, jr_str("and not: "))
             if jexc ~= 0 then do return 0 end end
-            jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(l_helperObject)))
+            jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(l_helperObject)))
             if jexc ~= 0 then do return 0 end end
             jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)))
             if jexc ~= 0 then do return 0 end end

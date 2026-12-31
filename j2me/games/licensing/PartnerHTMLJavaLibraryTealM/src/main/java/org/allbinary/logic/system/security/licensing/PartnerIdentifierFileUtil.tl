@@ -59,14 +59,14 @@ function PartnerIdentifierFileUtil__s_getInstance_0(): integer
     return 0
 end
 function PartnerIdentifierFileUtil__m_get_0(this: integer): integer
-        while true do
+        do
             local l_resourceUtil: integer = ResourceUtil__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68664 end
             local l_partnerString: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            do return l_partnerString end
-            break
+            if jexc ~= 0 then goto jtr_N68664 end
+            do local jreturn: integer = l_partnerString if jexc ~= 0 then goto jtr_N68664 end do return jreturn end end
         end
+        ::jtr_N68664::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

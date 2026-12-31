@@ -46,18 +46,18 @@ function RTSLayerInfoPaintable__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayerInfoPaintable__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function RTSLayerInfoPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_1__hO__xGraphics(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO(this: integer, p_hudPaintable: integer): integer
+function RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable(this: integer, p_hudPaintable: integer): integer
     local l_hudPaintable: integer = p_hudPaintable
         RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable)
     return 0
 end
-function RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO(this: integer, p_hudPaintable: integer): integer
+function RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable(this: integer, p_hudPaintable: integer): integer
     local l_hudPaintable: integer = p_hudPaintable
         jm_updateSelectionInfo_0(l_hudPaintable)
         if jexc ~= 0 then do return 0 end end

@@ -60,7 +60,7 @@ function CanvasDrawLineString__new_2(p_x: integer, p_y: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CanvasDrawLineString__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -70,7 +70,7 @@ function CanvasDrawLineString__m_updateMeasurement_1__pO(this: integer, p_graphi
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CanvasDrawLineString__m_paint_3__pOSI(this: integer, p_graphics: integer, p_string: integer, p_line: integer): integer
+function CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int(this: integer, p_graphics: integer, p_string: integer, p_line: integer): integer
     local l_graphics: integer = p_graphics
     local l_string: integer = p_string
     local l_line: integer = p_line

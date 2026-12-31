@@ -41,7 +41,7 @@ function SelectAdvancedRTSLayerVisitor__new_1(p_selectedRTSLayersPlayerGameInput
     if jexc ~= 0 then return 0 end
     return this
 end
-function SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         local l_selectedLayer: integer = l_anyType
         if jt(jb(jt(jb(l_selectedLayer ~= CollidableDestroyableDamageableLayer__s_getNullInstance_0())) and jt(jb(jm_getType_0(l_selectedLayer) == BuildingLayer__s_getStaticType_0())))) then
@@ -54,12 +54,12 @@ function SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this: integer, p_anyType: 
             local l_unitLayer: integer = 0
             do
                 local l_index: integer = ji(jm_size_0(l_list) - 1)
-                local jfirst_N78922: boolean = true
+                local jfirst_N78966: boolean = true
                 while true do
-                    if not jfirst_N78922 then
+                    if not jfirst_N78966 then
                         l_index = ji(l_index - 1)
                     end
-                    jfirst_N78922 = false
+                    jfirst_N78966 = false
                     if not jt(jb(l_index >= 0)) then break end
                     do
                 l_currentRTSLayer = jm_get_1__hI(l_list, l_index)
@@ -72,7 +72,7 @@ function SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this: integer, p_anyType: 
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N78922::
+                ::jcl_N78966::
                 end
             end
             if jexc ~= 0 then do return 0 end end

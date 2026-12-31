@@ -44,7 +44,7 @@ function PreGameLockablePaintable__new_2(p_paintableForm: integer, p_lockedIndex
     if jexc ~= 0 then return 0 end
     return this
 end
-function PreGameLockablePaintable__m_paint_4__pOIII(this: integer, p_graphics: integer, p_currentIndex: integer, p_x: integer, p_y: integer): integer
+function PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_currentIndex: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_currentIndex: integer = p_currentIndex
     local l_x: integer = p_x

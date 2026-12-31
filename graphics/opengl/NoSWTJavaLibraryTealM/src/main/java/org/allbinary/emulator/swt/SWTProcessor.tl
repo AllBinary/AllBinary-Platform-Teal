@@ -56,7 +56,7 @@ function SWTProcessor__s_getInstance_0(): integer
         do return SWTProcessor__sget_instance() end
     return 0
 end
-function SWTProcessor__m_process_1__pO(this: integer, p_display: integer): integer
+function SWTProcessor__m_process_1__pO__xEclipseDisplay(this: integer, p_display: integer): integer
     local l_display: integer = p_display
         jm_sleep_0(l_display)
         if jexc ~= 0 then do return 0 end end

@@ -50,7 +50,7 @@ function WorkWaypoint__new_1(p_ownerLayer: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function WorkWaypoint__m_visit_1__pO(this: integer, p_unitLayer: integer): integer
+function WorkWaypoint__m_visit_1__pO__xUnitLayer(this: integer, p_unitLayer: integer): integer
     local l_unitLayer: integer = p_unitLayer
         if jt(jb(jr_aget(jm_getGroupInterface_0(l_unitLayer), 0) ~= jr_aget(jm_getGroupInterface_0(WorkWaypoint__uget_ownerLayer(this)), 0))) then
             do return 0 end
@@ -65,9 +65,9 @@ function WorkWaypoint__m_visit_1__pO(this: integer, p_unitLayer: integer): integ
             local l_geologicalResource: integer = 0
             do
                 local l_index: integer = jm_size_0(l_occupyList)
-                local jfirst_N79331: boolean = true
+                local jfirst_N79379: boolean = true
                 while true do
-                    jfirst_N79331 = false
+                    jfirst_N79379 = false
                     if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                     do
                 l_geologicalGeographicMapCellPosition = jm_get_1__hI(l_occupyList, l_index)
@@ -78,13 +78,13 @@ function WorkWaypoint__m_visit_1__pO(this: integer, p_unitLayer: integer): integ
                     l_outOfResources = 0
                     local l_maxResourceLoad: integer = jm_getMaxResourceLoad_0(l_unitLayer)
                     if jexc ~= 0 then do break end end
-                    jm_removeAt_1(l_geologicalResource, l_maxResourceLoad)
+                    jm_remove_1__hI(l_geologicalResource, l_maxResourceLoad)
                     if jexc ~= 0 then do break end end
                     jm_setLoad_1__hI(l_unitLayer, l_maxResourceLoad)
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N79331::
+                ::jcl_N79379::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -111,7 +111,7 @@ function WorkWaypoint__m_visit_1__pO(this: integer, p_unitLayer: integer): integ
                         do break end
                     end
                     end
-                    ::jcl_N79918::
+                    ::jcl_N79966::
                 end
                 if jexc ~= 0 then do return 0 end end
             end

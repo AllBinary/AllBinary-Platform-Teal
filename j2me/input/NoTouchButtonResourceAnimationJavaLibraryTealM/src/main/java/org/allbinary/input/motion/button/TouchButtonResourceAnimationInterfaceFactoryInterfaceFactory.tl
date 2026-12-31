@@ -46,11 +46,11 @@ function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1(p_n
 end
 function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: integer, p_level: integer): integer
     local l_level: integer = p_level
-        jm_initImageCache_2__hUI(this, ImageCacheFactory__s_getInstance_0(), l_level)
+        jm_initImageCache_2__hUI__xImageCache_int(this, ImageCacheFactory__s_getInstance_0(), l_level)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: integer, p_imageCache: integer, p_level: integer): integer
+function TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this: integer, p_imageCache: integer, p_level: integer): integer
     local l_imageCache: integer = p_imageCache
     local l_level: integer = p_level
         if jt(jm_isInitialized_0(this)) then

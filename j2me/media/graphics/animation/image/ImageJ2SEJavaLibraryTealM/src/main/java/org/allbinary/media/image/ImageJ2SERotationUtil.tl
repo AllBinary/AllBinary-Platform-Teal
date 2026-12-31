@@ -61,13 +61,13 @@ function ImageJ2SERotationUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageJ2SERotationUtil__m_getRotatedImage_2__pOI(this: integer, p_bufferedImage: integer, p_totalAngle: integer): integer
+function ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int(this: integer, p_bufferedImage: integer, p_totalAngle: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_totalAngle: integer = p_totalAngle
         do return jm_getRotatedImageRadians_2__hOD__xImage_double(this, l_bufferedImage, jd(jf(jd(jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle)))) / jf(jd(360.0)))) end
     return 0
 end
-function ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD(this: integer, p_bufferedImage: integer, p_radians: integer): integer
+function ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double(this: integer, p_bufferedImage: integer, p_radians: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_radians: integer = p_radians
         local l_newBufferedImage: integer = jm_create_2__hUU(ImageJ2SERotationUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0))
@@ -75,7 +75,7 @@ function ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD(this: integer, p
         do return jm_drawRotatedImageRadians_4__hOOUD(this, l_bufferedImage, l_newBufferedImage, jm_createGraphics_0(l_newBufferedImage), l_radians) end
     return 0
 end
-function ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD(this: integer, p_bufferedImage: integer, p_newBufferedImage: integer, p_g: integer, p_radians: integer): integer
+function ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double(this: integer, p_bufferedImage: integer, p_newBufferedImage: integer, p_g: integer, p_radians: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_newBufferedImage: integer = p_newBufferedImage
     local l_g: integer = p_g
@@ -89,7 +89,7 @@ function ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD(this: integer
         do return l_newBufferedImage end
     return 0
 end
-function ImageJ2SERotationUtil__m_rotateImage_3__pOOI(this: integer, p_bufferedImage: integer, p_newBufferedImage: integer, p_totalAngle: integer): integer
+function ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int(this: integer, p_bufferedImage: integer, p_newBufferedImage: integer, p_totalAngle: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_newBufferedImage: integer = p_newBufferedImage
     local l_totalAngle: integer = p_totalAngle
@@ -102,7 +102,7 @@ function ImageJ2SERotationUtil__m_rotateImage_3__pOOI(this: integer, p_bufferedI
         do return jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this, l_bufferedImage, l_newBufferedImage, l_g, jd(jf(jd(jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle)))) / jf(jd(360.0)))) end
     return 0
 end
-function ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI(this: integer, p_bufferedImage: integer, p_newBufferedImage: integer, p_totalAngle: integer): integer
+function ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int(this: integer, p_bufferedImage: integer, p_newBufferedImage: integer, p_totalAngle: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_newBufferedImage: integer = p_newBufferedImage
     local l_totalAngle: integer = p_totalAngle
@@ -111,7 +111,7 @@ function ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI(this: integer, p_bu
         do return jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this, l_bufferedImage, l_newBufferedImage, l_g, jd(jf(jd(jf(ImageJ2SERotationUtil__uget_TWO_PIE(this)) * jf(jl2d(l_totalAngle)))) / jf(jd(360.0)))) end
     return 0
 end
-function ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(this: integer, p_bufferedImage: integer, p_numberOfFrames: integer, p_totalAngle: integer): integer
+function ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int(this: integer, p_bufferedImage: integer, p_numberOfFrames: integer, p_totalAngle: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_numberOfFrames: integer = p_numberOfFrames
     local l_totalAngle: integer = p_totalAngle
@@ -121,26 +121,26 @@ function ImageJ2SERotationUtil__m_getRotatedImages_3__pOII(this: integer, p_buff
         local l_size: integer = jr_alen(l_bufferedImageArray)
         do
             local l_index: integer = 0
-            local jfirst_N72905: boolean = true
+            local jfirst_N72978: boolean = true
             while true do
-                if not jfirst_N72905 then
+                if not jfirst_N72978 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72905 = false
+                jfirst_N72978 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_radians: integer = jd(jf((jd(jf(l_arc) / jf(jl2d(l_size))))) * jf(jl2d(l_index)))
             jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImageRadians_2__hOD__xImage_double(this, l_bufferedImage, l_radians))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72905::
+            ::jcl_N72978::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_bufferedImageArray end
     return 0
 end
-function ImageJ2SERotationUtil__m_createSpriteImage_1__pA(this: integer, p_bufferedImageArray: integer): integer
+function ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA(this: integer, p_bufferedImageArray: integer): integer
     local l_bufferedImageArray: integer = p_bufferedImageArray
         local l_columns: integer = 9
         local l_rows: integer = 0
@@ -163,12 +163,12 @@ function ImageJ2SERotationUtil__m_createSpriteImage_1__pA(this: integer, p_buffe
         local l_nextBufferedImage: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N73792: boolean = true
+            local jfirst_N73865: boolean = true
             while true do
-                if not jfirst_N73792 then
+                if not jfirst_N73865 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N73792 = false
+                jfirst_N73865 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jt(jb(jidiv(l_index, 9) ~= 0)) and jt(jb(jirem(l_index, 9) == 0)))) then
@@ -181,7 +181,7 @@ function ImageJ2SERotationUtil__m_createSpriteImage_1__pA(this: integer, p_buffe
             if jexc ~= 0 then do break end end
             l_columnIndex = ji(l_columnIndex + 1)
                 end
-            ::jcl_N73792::
+            ::jcl_N73865::
             end
         end
         if jexc ~= 0 then do return 0 end end

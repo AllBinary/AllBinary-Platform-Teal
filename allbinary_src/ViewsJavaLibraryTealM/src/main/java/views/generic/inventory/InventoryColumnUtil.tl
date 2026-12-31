@@ -58,7 +58,7 @@ function InventoryColumnUtil__s_getInstance_0(): integer
         do return InventoryColumnUtil__sget_instance() end
     return 0
 end
-function InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this: integer, p_inventoryEntity: integer, p_category: integer, p_column: integer): integer
+function InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String(this: integer, p_inventoryEntity: integer, p_category: integer, p_column: integer): integer
     local l_inventoryEntity: integer = p_inventoryEntity
     local l_category: integer = p_category
     local l_column: integer = p_column
@@ -72,12 +72,12 @@ function InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this: integer, p_inve
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71716: boolean = true
+            local jfirst_N71726: boolean = true
             while true do
-                if not jfirst_N71716 then
+                if not jfirst_N71726 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71716 = false
+                jfirst_N71726 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_hashMap: integer = jm_get_1__hI(l_vectorOfHashMaps, l_index)
@@ -89,7 +89,7 @@ function InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this: integer, p_inve
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N71716::
+            ::jcl_N71726::
             end
         end
         if jexc ~= 0 then do return 0 end end

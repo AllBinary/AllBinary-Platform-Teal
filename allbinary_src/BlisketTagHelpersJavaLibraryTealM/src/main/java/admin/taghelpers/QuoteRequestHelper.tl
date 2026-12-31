@@ -64,19 +64,19 @@ function QuoteRequestHelper__m_validationInfo_0(this: integer): integer
     return 0
 end
 function QuoteRequestHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_values: integer = jm_toVector_0(QuoteRequestHelper__uget_quoteRequest(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72194 end
             jm_insert_1__hO__xBasicArrayList(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72194 end
             local l_success: integer = jr_str("New QuoteRequest Successfully added to the QuoteRequest Table")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(QuoteRequestHelper__uget_logUtil(this), l_success, this, jr_str("add()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72194 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N72194 end do return jreturn end end
         end
+        ::jtr_N72194::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -91,19 +91,19 @@ function QuoteRequestHelper__m_insert_0(this: integer): integer
     return 0
 end
 function QuoteRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_values: integer = jm_toHashMap_0(QuoteRequestHelper__uget_quoteRequest(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72670 end
             jm_update_2__hSO__xString_HashMap(jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), jm_getUserName_0(QuoteRequestHelper__uget_quoteRequest(this)), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72670 end
             local l_success: integer = jr_str("New QuoteRequest Successfully updated")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(QuoteRequestHelper__uget_logUtil(this), l_success, this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72670 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N72670 end do return jreturn end end
         end
+        ::jtr_N72670::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

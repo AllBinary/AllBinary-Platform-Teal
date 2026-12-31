@@ -53,38 +53,38 @@ function RTSLayer2LogHelper__s_getInstance_0(): integer
         do return RTSLayer2LogHelper__sget_instance() end
     return 0
 end
-function RTSLayer2LogHelper__m_steeringUp_1__pO(this: integer, p_pathFindingLayerInterface: integer): integer
+function RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface(this: integer, p_pathFindingLayerInterface: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
     return 0
 end
-function RTSLayer2LogHelper__m_steeringFireOrStop_1__pO(this: integer, p_pathFindingLayerInterface: integer): integer
+function RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface(this: integer, p_pathFindingLayerInterface: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
     return 0
 end
-function RTSLayer2LogHelper__m_buildingAbove_1__pO(this: integer, p_pathFindingLayerInterface: integer): integer
+function RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface(this: integer, p_pathFindingLayerInterface: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
     return 0
 end
-function RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI(this: integer, p_pathFindingLayerInterface: integer, p_angle: integer): integer
-    local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
-    local l_angle: integer = p_angle
-    return 0
-end
-function RTSLayer2LogHelper__m_buildingChaseRight_2__pOI(this: integer, p_pathFindingLayerInterface: integer, p_angle: integer): integer
+function RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int(this: integer, p_pathFindingLayerInterface: integer, p_angle: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
     local l_angle: integer = p_angle
     return 0
 end
-function RTSLayer2LogHelper__m_buildingDown_1__pO(this: integer, p_pathFindingLayerInterface: integer): integer
-    local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
-    return 0
-end
-function RTSLayer2LogHelper__m_buildingChaseDown_2__pOI(this: integer, p_pathFindingLayerInterface: integer, p_angle: integer): integer
+function RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int(this: integer, p_pathFindingLayerInterface: integer, p_angle: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
     local l_angle: integer = p_angle
     return 0
 end
-function RTSLayer2LogHelper__m_buildingChaseUp_2__pOI(this: integer, p_pathFindingLayerInterface: integer, p_angle: integer): integer
+function RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface(this: integer, p_pathFindingLayerInterface: integer): integer
+    local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
+    return 0
+end
+function RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int(this: integer, p_pathFindingLayerInterface: integer, p_angle: integer): integer
+    local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
+    local l_angle: integer = p_angle
+    return 0
+end
+function RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int(this: integer, p_pathFindingLayerInterface: integer, p_angle: integer): integer
     local l_pathFindingLayerInterface: integer = p_pathFindingLayerInterface
     local l_angle: integer = p_angle
     return 0

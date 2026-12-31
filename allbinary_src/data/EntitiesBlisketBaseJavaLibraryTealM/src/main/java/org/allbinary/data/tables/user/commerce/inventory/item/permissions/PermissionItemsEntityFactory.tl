@@ -61,10 +61,10 @@ function PermissionItemsEntityFactory__s_getPermissionItemsEntityInstance_0(): i
     PermissionItemsEntityFactory__clinit()
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
-            do return PermissionItemsEntity__new_0() end
-            break
+        do
+            do local jreturn: integer = PermissionItemsEntity__new_0() if jexc ~= 0 then goto jtr_N71429 end do return jreturn end end
         end
+        ::jtr_N71429::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -45,7 +45,7 @@ function ABStringComponent__m_getForegroundBasicColor_0(this: integer): integer
         do return jgetf_WHITE(BasicColorFactory__s_getInstance_0()) end
     return 0
 end
-function ABStringComponent__m_setForegroundBasicColor_1__pO(this: integer, p_foregroundBasicColor: integer): integer
+function ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor(this: integer, p_foregroundBasicColor: integer): integer
     local l_foregroundBasicColor: integer = p_foregroundBasicColor
     return 0
 end

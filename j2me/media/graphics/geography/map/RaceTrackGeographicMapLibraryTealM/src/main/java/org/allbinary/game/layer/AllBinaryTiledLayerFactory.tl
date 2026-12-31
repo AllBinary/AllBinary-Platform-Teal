@@ -37,7 +37,7 @@ function AllBinaryTiledLayerFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryTiledLayerFactory__m_getInstance_2__pOO(this: integer, p_raceTrackInfo: integer, p_raceTrackData: integer): integer
+function AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(this: integer, p_raceTrackInfo: integer, p_raceTrackData: integer): integer
     local l_raceTrackInfo: integer = p_raceTrackInfo
     local l_raceTrackData: integer = p_raceTrackData
         local l_allbinaryTiledLayer: integer = 0
@@ -50,7 +50,7 @@ function AllBinaryTiledLayerFactory__m_getInstance_2__pOO(this: integer, p_raceT
         do return l_allbinaryTiledLayer end
     return 0
 end
-function AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO(this: integer, p_raceTrackData: integer): integer
+function AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(this: integer, p_raceTrackData: integer): integer
     local l_raceTrackData: integer = p_raceTrackData
         local l_smallIntegerSingletonFactory: integer = SmallIntegerSingletonFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end

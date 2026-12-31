@@ -40,7 +40,7 @@ function TestRemoteLogUtil__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     TestRemoteLogUtil__initFields(this)
-        jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), TestRemoteLogUtil__sget_PATH())
+        jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(Object__m_getClass_0(this)), TestRemoteLogUtil__sget_PATH())
         if jexc ~= 0 then do return 0 end end
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end

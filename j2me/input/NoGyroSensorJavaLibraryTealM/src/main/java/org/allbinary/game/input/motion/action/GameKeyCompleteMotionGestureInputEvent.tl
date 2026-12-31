@@ -53,7 +53,7 @@ end
 function GameKeyCompleteMotionGestureInputEvent__m_update_0(this: integer): integer
     return 0
 end
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this: integer, p_gameKeyEvent: integer): integer
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent(this: integer, p_gameKeyEvent: integer): integer
     local l_gameKeyEvent: integer = p_gameKeyEvent
         GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent)
     return 0
@@ -62,7 +62,7 @@ function GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(this: integ
         do return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this) end
     return 0
 end
-function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this: integer, p_gameKey: integer): integer
+function GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey(this: integer, p_gameKey: integer): integer
     local l_gameKey: integer = p_gameKey
         GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey)
     return 0

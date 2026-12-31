@@ -43,7 +43,7 @@ function MathUtil__s_getInstance_0(): integer
     return 0
 end
 function MathUtil__m_getTotalDigits_1__pI(this: integer, p_digits: integer): integer
-    local l_digits: integer = p_digits
+    local l_digits: integer = p_digits p_digits = 0
         local l_total: integer = 0
         while jt(jb(l_digits > 0)) do
             do

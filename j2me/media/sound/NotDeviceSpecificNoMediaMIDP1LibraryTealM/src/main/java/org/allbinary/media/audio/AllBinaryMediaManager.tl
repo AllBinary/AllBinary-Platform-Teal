@@ -16,6 +16,16 @@
 -- jpackage org.allbinary.media.audio
 -- jclass AllBinaryMediaManager extends Object
 global AllBinaryMediaManager__sinit: integer = 0
+global AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT: integer = 0
+function AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT(): integer
+    AllBinaryMediaManager__clinit()
+    return AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT
+end
+function AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    AllBinaryMediaManager__clinit()
+    AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global AllBinaryMediaManager__sv_THIS: integer = 0
 function AllBinaryMediaManager__sget_THIS(): integer
     AllBinaryMediaManager__clinit()
@@ -30,6 +40,7 @@ function AllBinaryMediaManager__clinit(): integer
     if AllBinaryMediaManager__sinit ~= 0 then return 0 end
     AllBinaryMediaManager__sinit = 1
     Object__clinit()
+    AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     AllBinaryMediaManager__sv_THIS = jr_str("AllBinaryMediaManagerNoMediaMIDP1")
     return 0
 end
@@ -120,6 +131,8 @@ function AllBinaryMediaManager__s_playTone_3__pIII(p_frequency: integer, p_time:
     local l_frequency: integer = p_frequency
     local l_time: integer = p_time
     local l_volume: integer = p_volume
+        do
+        end
     return 0
 end
 function AllBinaryMediaManager__s_getSupportedContentTypes_1__pS(p_protocol: integer): integer

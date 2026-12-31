@@ -89,7 +89,7 @@ function AdvertisementArea__m_setDescription_1__pS(this: integer, p_description:
         AdvertisementArea__uset_description(this, l_description)
     return 0
 end
-function AdvertisementArea__m_setConstraints_1__pO(this: integer, p_advertisementConstraintsInterface: integer): integer
+function AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface(this: integer, p_advertisementConstraintsInterface: integer): integer
     local l_advertisementConstraintsInterface: integer = p_advertisementConstraintsInterface
         AdvertisementArea__uset_advertisementAreaConstraintsInterface(this, AdvertisementArea__uget_advertisementAreaConstraintsInterface(this))
     return 0

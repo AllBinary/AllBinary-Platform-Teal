@@ -82,7 +82,7 @@ function BasicUserRole__m_getSessionInactivityTimeout_0(this: integer): integer
         do return BasicUserRole__uget_sessionInactivityTimeout(this) end
     return 0
 end
-function BasicUserRole__m_equals_1__pO(this: integer, p_basicUserRole: integer): integer
+function BasicUserRole__m_equals_1__pO__xBasicUserRole(this: integer, p_basicUserRole: integer): integer
     local l_basicUserRole: integer = p_basicUserRole
         if jt(jb(jm_getRoleId_0(this) == jm_getRoleId_0(l_basicUserRole))) then
             do return 1 end

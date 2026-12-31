@@ -48,20 +48,20 @@ function GameFrameRunnable__new_1(p_allBinaryGameCanvas: integer): integer
     return this
 end
 function GameFrameRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             local l_allBinaryGameCanvas: integer = GameFrameRunnable__uget_allBinaryGameCanvas(this)
             jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(l_allBinaryGameCanvas), jm_setStartTime_0(GameFrameRunnable__uget_gameTickTimeDelayHelper(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81861 end
             jm_update_0(GameFrameRunnable__uget_gameTickDisplayInfoSingleton(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81861 end
             jm_processGame_0(l_allBinaryGameCanvas)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81861 end
             if jt(jb(jt(jnot(jm_isRunning_0(l_allBinaryGameCanvas))) or jt(jm_isPaused_0(l_allBinaryGameCanvas)))) then
                 jm_notifyDonePainting_0(l_allBinaryGameCanvas)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81861 end
             end
-            break
         end
+        ::jtr_N81861::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

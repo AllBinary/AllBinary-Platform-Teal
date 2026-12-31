@@ -41,7 +41,7 @@ function TenderType__new_1(p_name: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TenderType__m_isEqual_1__pO(this: integer, p_tenderType: integer): integer
+function TenderType__m_isEqual_1__pO__xTenderType(this: integer, p_tenderType: integer): integer
     local l_tenderType: integer = p_tenderType
         if jt(jb(jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_tenderType)) == 0)) then
             do return 1 end

@@ -42,7 +42,7 @@ function BaseMusicService__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BaseMusicService__m_onBind_1__pO(this: integer, p_intent: integer): integer
+function BaseMusicService__m_onBind_1__pO__xIntent(this: integer, p_intent: integer): integer
     local l_intent: integer = p_intent
         jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_BIND(BaseMusicService__uget_commonStateStrings(this)))
         if jexc ~= 0 then do return 0 end end
@@ -98,7 +98,7 @@ function BaseMusicService__m_start_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BaseMusicService__m_onStart_2__pOI(this: integer, p_intent: integer, p_startid: integer): integer
+function BaseMusicService__m_onStart_2__pOI__xIntent_int(this: integer, p_intent: integer, p_startid: integer): integer
     local l_intent: integer = p_intent
     local l_startid: integer = p_startid
         jm_onStartCommandIntent_1__hO__xIntent(this, l_intent)
@@ -107,7 +107,7 @@ function BaseMusicService__m_onStart_2__pOI(this: integer, p_intent: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BaseMusicService__m_onStartCommand_3__pOII(this: integer, p_intent: integer, p_flags: integer, p_startId: integer): integer
+function BaseMusicService__m_onStartCommand_3__pOII__xIntent_int_int(this: integer, p_intent: integer, p_flags: integer, p_startId: integer): integer
     local l_intent: integer = p_intent
     local l_flags: integer = p_flags
     local l_startId: integer = p_startId
@@ -116,7 +116,7 @@ function BaseMusicService__m_onStartCommand_3__pOII(this: integer, p_intent: int
         do return Service__sget_START_STICKY() end
     return 0
 end
-function BaseMusicService__m_onStartCommandIntent_1__pO(this: integer, p_intent: integer): integer
+function BaseMusicService__m_onStartCommandIntent_1__pO__xIntent(this: integer, p_intent: integer): integer
     local l_intent: integer = p_intent
         jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_ON_START_COMMAND(BaseMusicService__uget_commonStateStrings(this)))
         if jexc ~= 0 then do return 0 end end
@@ -206,7 +206,7 @@ function MusicRunnable__m_run_0(this: integer): integer
             if jexc ~= 0 then do return 0 end end
             local l_commonStateStrings: integer = CommonStateStrings__s_getInstance_0()
             if jexc ~= 0 then do return 0 end end
-            while true do
+            do
                 while jt(jm_isPlaying_0(MusicRunnable__uget_player(this))) do
                     do
                     jm_putF_3__hSOS(l_logUtil, jgetf_WAITING_FOR_MUSIC_TO_END(MusicRunnable__uget_baseMusicService(this)), this, jgetf_ON_START_COMMAND(l_commonStateStrings))
@@ -216,11 +216,11 @@ function MusicRunnable__m_run_0(this: integer): integer
                     end
                     ::jcl_N73565::
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73557 end
                 jm_onStartCommandIntent_1__hO(MusicRunnable__uget_baseMusicService(this), MusicRunnable__uget_intent(this))
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N73557 end
             end
+            ::jtr_N73557::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

@@ -24,23 +24,23 @@ function ShaderOpenGLProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ShaderOpenGLProcessor__m_process0_1__pO(this: integer, p_gl: integer): integer
+function ShaderOpenGLProcessor__m_process0_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end
-function ShaderOpenGLProcessor__m_process1_1__pO(this: integer, p_gl: integer): integer
+function ShaderOpenGLProcessor__m_process1_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end
-function ShaderOpenGLProcessor__m_process_1__pO(this: integer, p_gl: integer): integer
+function ShaderOpenGLProcessor__m_process_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end
-function ShaderOpenGLProcessor__m_process2_1__pO(this: integer, p_gl: integer): integer
+function ShaderOpenGLProcessor__m_process2_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end
-function ShaderOpenGLProcessor__m_process3_1__pO(this: integer, p_gl: integer): integer
+function ShaderOpenGLProcessor__m_process3_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end

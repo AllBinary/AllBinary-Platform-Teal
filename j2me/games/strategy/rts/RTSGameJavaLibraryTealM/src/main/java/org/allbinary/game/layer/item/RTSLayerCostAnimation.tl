@@ -57,7 +57,7 @@ function RTSLayerCostAnimation__new_2(p_image: integer, p_layerInterfaceFactoryI
     if jexc ~= 0 then return 0 end
     return this
 end
-function RTSLayerCostAnimation__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -69,19 +69,19 @@ function RTSLayerCostAnimation__m_updateMeasurement_1__pO(this: integer, p_graph
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayerCostAnimation__m_onEvent_1__pO(this: integer, p_event: integer): integer
+function RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_event: integer): integer
     local l_event: integer = p_event
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayerCostAnimation__m_onTechEvent_1__pO(this: integer, p_event: integer): integer
+function RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject(this: integer, p_event: integer): integer
     local l_event: integer = p_event
-        while true do
+        do
             jm_update_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N75172 end
         end
+        ::jtr_N75172::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -101,7 +101,7 @@ function RTSLayerCostAnimation__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSLayerCostAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

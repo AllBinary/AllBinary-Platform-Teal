@@ -60,7 +60,7 @@ function ConstructorUtil__s_viewAll_2__pOS(p_myClass: integer, p_lineBreak: inte
                 jfirst_N66843 = false
                 if not jt(jb(l_index < jr_alen(l_constructor))) then break end
                 do
-            jm_append_1__hU(l_stringBuffer, ConstructorUtil__s_view_2__hOS(jr_aget(l_constructor, l_index), l_lineBreak))
+            jm_append_1__hU__xString(l_stringBuffer, ConstructorUtil__s_view_2__hOS(jr_aget(l_constructor, l_index), l_lineBreak))
             if jexc ~= 0 then do break end end
                 end
             ::jcl_N66843::

@@ -53,7 +53,7 @@ function TiledLayerUtil__s_getInstance_0(): integer
         do return TiledLayerUtil__sget_instance() end
     return 0
 end
-function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(this: integer, p_terrainTiledLayer: integer, p_x: integer, p_width: integer, p_mapBorderBufferWidth: integer): integer
+function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int(this: integer, p_terrainTiledLayer: integer, p_x: integer, p_width: integer, p_mapBorderBufferWidth: integer): integer
     local l_terrainTiledLayer: integer = p_terrainTiledLayer
     local l_x: integer = p_x
     local l_width: integer = p_width
@@ -70,7 +70,7 @@ function TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(this: integer, p_terrainTi
         do return l_newX end
     return 0
 end
-function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(this: integer, p_terrainTiledLayer: integer, p_y: integer, p_height: integer, p_mapBorderBufferHeight: integer): integer
+function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int(this: integer, p_terrainTiledLayer: integer, p_y: integer, p_height: integer, p_mapBorderBufferHeight: integer): integer
     local l_terrainTiledLayer: integer = p_terrainTiledLayer
     local l_y: integer = p_y
     local l_height: integer = p_height
@@ -87,7 +87,7 @@ function TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(this: integer, p_terrainTi
         do return l_newY end
     return 0
 end
-function TiledLayerUtil__m_keepOnMapX_3__pOII(this: integer, p_terrainTiledLayer: integer, p_x: integer, p_width: integer): integer
+function TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int(this: integer, p_terrainTiledLayer: integer, p_x: integer, p_width: integer): integer
     local l_terrainTiledLayer: integer = p_terrainTiledLayer
     local l_x: integer = p_x
     local l_width: integer = p_width
@@ -103,7 +103,7 @@ function TiledLayerUtil__m_keepOnMapX_3__pOII(this: integer, p_terrainTiledLayer
         do return l_newX end
     return 0
 end
-function TiledLayerUtil__m_keepOnMapY_3__pOII(this: integer, p_terrainTiledLayer: integer, p_y: integer, p_height: integer): integer
+function TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int(this: integer, p_terrainTiledLayer: integer, p_y: integer, p_height: integer): integer
     local l_terrainTiledLayer: integer = p_terrainTiledLayer
     local l_y: integer = p_y
     local l_height: integer = p_height

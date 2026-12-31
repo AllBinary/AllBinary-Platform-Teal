@@ -46,7 +46,7 @@ function AllBinaryAdjustedSpriteRotationAnimation__new_5(p_sprite: integer, p_im
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(this: integer, p_g: integer, p_x: integer, p_y: integer): integer
+function AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_g: integer, p_x: integer, p_y: integer): integer
     local l_g: integer = p_g
     local l_x: integer = p_x
     local l_y: integer = p_y

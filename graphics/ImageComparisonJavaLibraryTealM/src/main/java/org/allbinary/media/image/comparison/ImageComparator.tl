@@ -41,7 +41,7 @@ function ImageComparator__new_1(p_imageComparatorConstraintsInterface: integer):
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageComparator__m_process_2__pOO(this: integer, p_imageComparisonInfo: integer, p_point: integer): integer
+function ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint(this: integer, p_imageComparisonInfo: integer, p_point: integer): integer
     local l_imageComparisonInfo: integer = p_imageComparisonInfo
     local l_point: integer = p_point
         local l_isCollsionWithAvoidRectangles: integer = jm_isCollisionWithAvoidRectangles_1__hO__xGPoint(ImageComparator__uget_imageComparatorConstraintsInterface(this), l_point)
@@ -69,7 +69,7 @@ function ImageComparator__m_process_2__pOO(this: integer, p_imageComparisonInfo:
                 if jt(jb(jr_iabs(ji(l_rgb1 - l_rgb2)) <= jm_getTolerance_0(l_imageComparisonInfo))) then
                     jsetf_pixelsThatMatch(l_imageComparisonInfo, ji(jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1))
                 else
-                    jm_add_1__hU(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2))
+                    jm_add_1__hU__xPixelDelta(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2))
                     if jexc ~= 0 then do return 0 end end
                 end
             end
@@ -78,7 +78,7 @@ function ImageComparator__m_process_2__pOO(this: integer, p_imageComparisonInfo:
         end
     return 0
 end
-function ImageComparator__m_compare_5__pOOOOI(this: integer, p_bufferedImage1: integer, p_bufferedImage2: integer, p_frameOne: integer, p_frameTwo: integer, p_tolerance: integer): integer
+function ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int(this: integer, p_bufferedImage1: integer, p_bufferedImage2: integer, p_frameOne: integer, p_frameTwo: integer, p_tolerance: integer): integer
     local l_bufferedImage1: integer = p_bufferedImage1
     local l_bufferedImage2: integer = p_bufferedImage2
     local l_frameOne: integer = p_frameOne
@@ -87,7 +87,7 @@ function ImageComparator__m_compare_5__pOOOOI(this: integer, p_bufferedImage1: i
         do return jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(this, l_bufferedImage1, l_bufferedImage2, l_frameOne, l_frameTwo, l_tolerance, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) end
     return 0
 end
-function ImageComparator__m_compare_6__pOOOOIS(this: integer, p_bufferedImage1: integer, p_bufferedImage2: integer, p_frameOne: integer, p_frameTwo: integer, p_tolerance: integer, p_name: integer): integer
+function ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(this: integer, p_bufferedImage1: integer, p_bufferedImage2: integer, p_frameOne: integer, p_frameTwo: integer, p_tolerance: integer, p_name: integer): integer
     local l_bufferedImage1: integer = p_bufferedImage1
     local l_bufferedImage2: integer = p_bufferedImage2
     local l_frameOne: integer = p_frameOne

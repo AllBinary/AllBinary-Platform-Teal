@@ -47,12 +47,12 @@ function TopBarView__m_addDomNodeInterfaces_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TopBarView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function TopBarView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
-            do return jm_toXmlNode_1__hO__xDocument(TopBarView__uget_heading(this), l_document) end
-            break
+        do
+            do local jreturn: integer = jm_toXmlNode_1__hO__xDocument(TopBarView__uget_heading(this), l_document) if jexc ~= 0 then goto jtr_N71673 end do return jreturn end end
         end
+        ::jtr_N71673::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -67,12 +67,12 @@ function TopBarView__m_toXmlNode_1__pO(this: integer, p_document: integer): inte
     return 0
 end
 function TopBarView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N71944 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N71944 end do return jreturn end end
         end
+        ::jtr_N71944::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

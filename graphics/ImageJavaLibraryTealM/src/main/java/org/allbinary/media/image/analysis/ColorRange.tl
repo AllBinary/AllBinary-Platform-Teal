@@ -99,7 +99,7 @@ function ColorRange__m_setMaxBlue_1__pI(this: integer, p_maxBlue: integer): inte
         ColorRange__uset_maxBlue(this, l_maxBlue)
     return 0
 end
-function ColorRange__m_isInRange_1__pO(this: integer, p_color: integer): integer
+function ColorRange__m_isInRange_1__pO__xColor(this: integer, p_color: integer): integer
     local l_color: integer = p_color
         if jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jt(jb(jm_getRed_0(l_color) >= jm_getMinRed_0(this))) and jt(jb(jm_getRed_0(l_color) <= jm_getMaxRed_0(this))))) and jt(jb(jm_getGreen_0(l_color) >= jm_getMinGreen_0(this))))) and jt(jb(jm_getGreen_0(l_color) <= jm_getMaxGreen_0(this))))) and jt(jb(jm_getBlue_0(l_color) >= jm_getMinBlue_0(this))))) and jt(jb(jm_getBlue_0(l_color) <= jm_getMaxBlue_0(this))))) then
             do return 1 end

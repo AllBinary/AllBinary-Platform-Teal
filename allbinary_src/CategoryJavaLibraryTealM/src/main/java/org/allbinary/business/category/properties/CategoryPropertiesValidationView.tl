@@ -47,14 +47,14 @@ function CategoryPropertiesValidationView__m_isValid_0(this: integer): integer
     return 0
 end
 function CategoryPropertiesValidationView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70219 end
             jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(CategoryPropertiesValidationView__uget_categoryPropertiesInterface(this)))
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            if jexc ~= 0 then goto jtr_N70219 end
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N70219 end do return jreturn end end
         end
+        ::jtr_N70219::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -71,7 +71,7 @@ function CategoryPropertiesValidationView__m_toValidationInfoDoc_0(this: integer
         do return 0 end
     return 0
 end
-function CategoryPropertiesValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function CategoryPropertiesValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

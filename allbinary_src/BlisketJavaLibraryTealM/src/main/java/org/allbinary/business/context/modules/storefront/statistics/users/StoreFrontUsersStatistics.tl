@@ -43,12 +43,12 @@ function StoreFrontUsersStatistics__init_1(this: integer, p_storeFrontInterface:
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70029: boolean = true
+            local jfirst_N70158: boolean = true
             while true do
-                if not jfirst_N70029 then
+                if not jfirst_N70158 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70029 = false
+                jfirst_N70158 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_userInterface: integer = jm_get_1__hI(l_userVector, l_index)
@@ -60,7 +60,7 @@ function StoreFrontUsersStatistics__init_1(this: integer, p_storeFrontInterface:
             jm_put_2__hOO__xUserRole_Long(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_nextUserRole, l_currentNumberOfUsersForRole)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70029::
+            ::jcl_N70158::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -73,7 +73,7 @@ function StoreFrontUsersStatistics__new_1(p_storeFrontInterface: integer): integ
     if jexc ~= 0 then return 0 end
     return this
 end
-function StoreFrontUsersStatistics__m_getNewTotal_1__pO(this: integer, p_userRole: integer): integer
+function StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole(this: integer, p_userRole: integer): integer
     local l_userRole: integer = p_userRole
         local l_numberOfUsersForRoleLong: integer = jm_get_1__hO__xUserRole(StoreFrontUsersStatistics__uget_totalUsersByRoleHashMap(this), l_userRole)
         if jexc ~= 0 then do return 0 end end
@@ -108,12 +108,12 @@ function StoreFrontUsersStatistics__m_toHashMap_0(this: integer): integer
         local l_size: integer = jr_alen(l_userRoleArray)
         do
             local l_index: integer = 0
-            local jfirst_N71049: boolean = true
+            local jfirst_N71178: boolean = true
             while true do
-                if not jfirst_N71049 then
+                if not jfirst_N71178 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71049 = false
+                jfirst_N71178 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_nextUserRole = jr_aget(l_userRoleArray, l_index)
@@ -123,7 +123,7 @@ function StoreFrontUsersStatistics__m_toHashMap_0(this: integer): integer
             jm_put_2__hSS(l_hashMap, jm_toString_0(l_nextUserRole), jm_toString_0(l_totalForRole))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71049::
+            ::jcl_N71178::
             end
         end
         if jexc ~= 0 then do return 0 end end

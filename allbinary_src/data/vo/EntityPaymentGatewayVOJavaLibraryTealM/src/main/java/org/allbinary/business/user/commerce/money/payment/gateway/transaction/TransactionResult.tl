@@ -35,20 +35,20 @@ function TransactionResult__init_1(this: integer, p_result: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     TransactionResult__initFields(this)
-        while true do
+        do
             TransactionResult__uset_result(this, l_result)
             local l_tokenizer: integer = Tokenizer__new_1(jgetf_AMPERSAND(CommonSeps__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70799 end
             local l_tokens: integer = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_result, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70799 end
             local l_tokenizer2: integer = Tokenizer__new_1(jgetf_EQUALS(CommonSeps__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70799 end
             local l_hashtable: integer = jm_getTokens_1__hO__xBasicArrayList(l_tokenizer2, l_tokens)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70799 end
             jm_putAll_1__hO__xABHashtable(TransactionResult__uget_keyValuePairs(this), l_hashtable)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N70799 end
         end
+        ::jtr_N70799::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -67,7 +67,7 @@ function TransactionResult__new_1(p_result: integer): integer
     return this
 end
 function TransactionResult__init_b_1(this: integer, p_keyValuePairs: integer): integer
-    local l_keyValuePairs: integer = p_keyValuePairs
+    local l_keyValuePairs: integer = p_keyValuePairs p_keyValuePairs = 0
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     TransactionResult__initFields(this)
@@ -151,12 +151,12 @@ function TransactionResult__m_getValues_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_i: integer = 0
-            local jfirst_N71551: boolean = true
+            local jfirst_N72777: boolean = true
             while true do
-                if not jfirst_N71551 then
+                if not jfirst_N72777 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N71551 = false
+                jfirst_N72777 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_key: integer = jm_get_1__hI(l_keyVector, l_i)
@@ -171,7 +171,7 @@ function TransactionResult__m_getValues_0(this: integer): integer
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N71551::
+            ::jcl_N72777::
             end
         end
         if jexc ~= 0 then do return 0 end end

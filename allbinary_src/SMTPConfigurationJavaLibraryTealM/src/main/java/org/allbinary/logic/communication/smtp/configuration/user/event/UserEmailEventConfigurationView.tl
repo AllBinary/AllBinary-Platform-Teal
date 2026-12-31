@@ -70,7 +70,7 @@ function UserEmailEventConfigurationView__new_b_1(p_userEmailEventConfigurationI
     if jexc ~= 0 then return 0 end
     return this
 end
-function UserEmailEventConfigurationView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_userEmailEventConfigurationMapping: integer = UserEmailEventConfigurationMapping__new_1(jm_getUserEmailEventConfigurationInterface_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -85,7 +85,7 @@ function UserEmailEventConfigurationView__m_getUserEmailEventConfigurationInterf
         do return UserEmailEventConfigurationView__uget_userEmailEventConfigurationInterface(this) end
     return 0
 end
-function UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO(this: integer, p_userEmailEventConfigurationInterface: integer): integer
+function UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface(this: integer, p_userEmailEventConfigurationInterface: integer): integer
     local l_userEmailEventConfigurationInterface: integer = p_userEmailEventConfigurationInterface
         UserEmailEventConfigurationView__uset_userEmailEventConfigurationInterface(this, l_userEmailEventConfigurationInterface)
     return 0

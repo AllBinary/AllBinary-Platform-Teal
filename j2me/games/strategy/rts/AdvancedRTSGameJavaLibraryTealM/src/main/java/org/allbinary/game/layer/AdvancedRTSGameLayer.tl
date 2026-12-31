@@ -79,7 +79,7 @@ function AdvancedRTSGameLayer__new_18(p_remoteInfo: integer, p_parentLayer: inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this: integer, p_geographicMapInterface: integer): integer
+function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this: integer, p_geographicMapInterface: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
         RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface)
         if jexc ~= 0 then do return 0 end end
@@ -87,7 +87,7 @@ function AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO(this: integer, p_g
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AdvancedRTSGameLayer__m_initVisibility_1__pO(this: integer, p_rtsPlayerLayerInterface: integer): integer
+function AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(this: integer, p_rtsPlayerLayerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
         local l_advancedRTSPlayerLayerInterface: integer = l_rtsPlayerLayerInterface
         if jt(jb(jt(jm_isLocalPlayer_0(l_advancedRTSPlayerLayerInterface)) or jt(jb(jm_getGameType_0(l_advancedRTSPlayerLayerInterface) == jgetf_BOT(GameTypeFactory__s_getInstance_0()))))) then
@@ -99,7 +99,7 @@ function AdvancedRTSGameLayer__m_initVisibility_1__pO(this: integer, p_rtsPlayer
         end
     return 0
 end
-function AdvancedRTSGameLayer__m_construct_1__pO(this: integer, p_rtsPlayerLayerInterface: integer): integer
+function AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: integer, p_rtsPlayerLayerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
         RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -129,7 +129,7 @@ function AdvancedRTSGameLayer__m_getParentLayer_0(this: integer): integer
         do return AdvancedRTSGameLayer__uget_parentLayer(this) end
     return 0
 end
-function AdvancedRTSGameLayer__m_setParentLayer_1__pO(this: integer, p_parentLayer: integer): integer
+function AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface(this: integer, p_parentLayer: integer): integer
     local l_parentLayer: integer = p_parentLayer
         AdvancedRTSGameLayer__uset_parentLayer(this, l_parentLayer)
     return 0
@@ -138,7 +138,7 @@ function AdvancedRTSGameLayer__m_getWaypointBehavior_0(this: integer): integer
         do return AdvancedRTSGameLayer__uget_waypointBehaviorBase(this) end
     return 0
 end
-function AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO(this: integer, p_unitWaypointHelper: integer): integer
+function AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase(this: integer, p_unitWaypointHelper: integer): integer
     local l_unitWaypointHelper: integer = p_unitWaypointHelper
         AdvancedRTSGameLayer__uset_waypointBehaviorBase(this, l_unitWaypointHelper)
     return 0
@@ -172,7 +172,7 @@ function AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0(this: intege
         do return 0 end
     return 0
 end
-function AdvancedRTSGameLayer__m_buildingChase_2__pOO(this: integer, p_allbinaryLayer: integer, p_cellPosition: integer): integer
+function AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition(this: integer, p_allbinaryLayer: integer, p_cellPosition: integer): integer
     local l_allbinaryLayer: integer = p_allbinaryLayer
     local l_cellPosition: integer = p_cellPosition
         local l_geographicMapCellPosition: integer = jm_getCurrentGeographicMapCellPosition_0(this)
@@ -303,21 +303,21 @@ function AdvancedRTSGameLayer__m_setSelected_1__pZ(this: integer, p_selected: in
         end
     return 0
 end
-function AdvancedRTSGameLayer__m_onDestroyed_1__pO(this: integer, p_destroyedEvent: integer): integer
+function AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent(this: integer, p_destroyedEvent: integer): integer
     local l_destroyedEvent: integer = p_destroyedEvent
-        while true do
+        do
             local l_layerInterface: integer = jm_getLayerInterface_0(l_destroyedEvent)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N98696 end
             if jt(jb(l_layerInterface == this)) then
                 jm_removeListener_1__hO(DestroyedEventHandler__s_getInstance_0(), this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N98696 end
                 local l_waypoint: integer = jm_getWaypoint_0(jm_getWaypointBehavior_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N98696 end
                 jm_reset_0(l_waypoint)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N98696 end
             end
-            break
         end
+        ::jtr_N98696::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

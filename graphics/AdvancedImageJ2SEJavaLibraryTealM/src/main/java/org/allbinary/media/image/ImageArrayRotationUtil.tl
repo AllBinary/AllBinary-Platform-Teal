@@ -60,7 +60,7 @@ function ImageArrayRotationUtil__s_getInstance_0(): integer
         do return ImageArrayRotationUtil__sget_instance() end
     return 0
 end
-function ImageArrayRotationUtil__m_process_3__pOSO(this: integer, p_imageProcessorInput: integer, p_input: integer, p_visitor: integer): integer
+function ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor(this: integer, p_imageProcessorInput: integer, p_input: integer, p_visitor: integer): integer
     local l_imageProcessorInput: integer = p_imageProcessorInput
     local l_input: integer = p_input
     local l_visitor: integer = p_visitor

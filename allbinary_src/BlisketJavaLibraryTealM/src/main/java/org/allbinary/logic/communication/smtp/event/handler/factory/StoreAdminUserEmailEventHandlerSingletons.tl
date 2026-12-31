@@ -65,7 +65,7 @@ function StoreAdminUserEmailEventHandlerSingletons__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO(this: integer, p_userEmailEventNameData: integer, p_abeClientInformation: integer, p_storeFrontInterface: integer): integer
+function StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface(this: integer, p_userEmailEventNameData: integer, p_abeClientInformation: integer, p_storeFrontInterface: integer): integer
     local l_userEmailEventNameData: integer = p_userEmailEventNameData
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_storeFrontInterface: integer = p_storeFrontInterface

@@ -61,10 +61,10 @@ function NumberStringHudFactory__s_getInstance_0(): integer
     return 0
 end
 function NumberStringHudFactory__m_createHud_0(this: integer): integer
-        while true do
-            do return NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0())) end
-            break
+        do
+            do local jreturn: integer = NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0())) if jexc ~= 0 then goto jtr_N69449 end do return jreturn end end
         end
+        ::jtr_N69449::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

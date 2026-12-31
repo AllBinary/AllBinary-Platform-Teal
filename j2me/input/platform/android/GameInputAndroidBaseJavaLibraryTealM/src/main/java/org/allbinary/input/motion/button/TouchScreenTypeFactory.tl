@@ -53,7 +53,7 @@ function TouchScreenTypeFactory__s_getInstance_0(): integer
         do return TouchScreenTypeFactory__sget_instance() end
     return 0
 end
-function TouchScreenTypeFactory__m_update_1__pO(this: integer, p_activity: integer): integer
+function TouchScreenTypeFactory__m_update_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end

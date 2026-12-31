@@ -51,7 +51,7 @@ function GameInitializationUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameInitializationUtil__m_initDemo_3__pOOO(this: integer, p_abeClientInformation: integer, p_canvas: integer, p_gameInitializationInterfaceFactoryInterface: integer): integer
+function GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this: integer, p_abeClientInformation: integer, p_canvas: integer, p_gameInitializationInterfaceFactoryInterface: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_canvas: integer = p_canvas
     local l_gameInitializationInterfaceFactoryInterface: integer = p_gameInitializationInterfaceFactoryInterface
@@ -81,7 +81,7 @@ function GameInitializationUtil__m_initDemo_3__pOOO(this: integer, p_abeClientIn
         end
     return 0
 end
-function GameInitializationUtil__m_initGame_3__pOOO(this: integer, p_abeClientInformation: integer, p_canvas: integer, p_gameInitializationInterfaceFactoryInterface: integer): integer
+function GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this: integer, p_abeClientInformation: integer, p_canvas: integer, p_gameInitializationInterfaceFactoryInterface: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_canvas: integer = p_canvas
     local l_gameInitializationInterfaceFactoryInterface: integer = p_gameInitializationInterfaceFactoryInterface

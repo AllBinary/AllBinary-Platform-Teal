@@ -53,7 +53,7 @@ function VectorAnimationInterfaceFactory__m_getInstance_1__pI(this: integer, p_i
         do return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this))) end
     return 0
 end
-function VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         VectorAnimationInterfaceFactory__uset_basicColor(this, l_basicColor)
     return 0
@@ -62,7 +62,7 @@ function VectorAnimationInterfaceFactory__m_getBasicColorP_0(this: integer): int
         do return VectorAnimationInterfaceFactory__uget_basicColor(this) end
     return 0
 end
-function VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

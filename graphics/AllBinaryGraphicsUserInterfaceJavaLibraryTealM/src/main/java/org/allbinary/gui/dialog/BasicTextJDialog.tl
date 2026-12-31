@@ -52,7 +52,7 @@ function BasicTextJDialog__m_setText_1__pS(this: integer, p_text: integer): inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicTextJDialog__m_addCloseListener_1__pO(this: integer, p_closeListenerInterface: integer): integer
+function BasicTextJDialog__m_addCloseListener_1__pO__xCloseJDialogListenerInterface(this: integer, p_closeListenerInterface: integer): integer
     local l_closeListenerInterface: integer = p_closeListenerInterface
         BasicTextJDialog__uset_closeListenerInterface(this, l_closeListenerInterface)
     return 0
@@ -100,7 +100,7 @@ function BasicTextJDialog__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicTextJDialog__m_jButton1ActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function BasicTextJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setVisible_1__hZ(this, 0)
         if jexc ~= 0 then do return 0 end end
@@ -135,9 +135,9 @@ function BasicTextJDialog_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicTextJDialog_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function BasicTextJDialog_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU(this, l_evt)
+                BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

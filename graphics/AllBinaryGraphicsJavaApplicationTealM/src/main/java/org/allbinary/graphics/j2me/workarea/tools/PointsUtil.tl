@@ -53,7 +53,7 @@ function PointsUtil__s_getInstance_0(): integer
         do return PointsUtil__sget_instance() end
     return 0
 end
-function PointsUtil__m_doTransforms_3__pOOO(this: integer, p_pointVector: integer, p_angle: integer, p_fulcrumPoint: integer): integer
+function PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint(this: integer, p_pointVector: integer, p_angle: integer, p_fulcrumPoint: integer): integer
     local l_pointVector: integer = p_pointVector
     local l_angle: integer = p_angle
     local l_fulcrumPoint: integer = p_fulcrumPoint

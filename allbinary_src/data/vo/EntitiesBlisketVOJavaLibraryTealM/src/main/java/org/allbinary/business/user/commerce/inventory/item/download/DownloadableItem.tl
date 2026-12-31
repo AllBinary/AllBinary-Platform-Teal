@@ -134,7 +134,7 @@ function DownloadableItem__m_toVector_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_values: integer = BasicArrayListD__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_add_1__hO(l_values, DownloadableItem__u_getId_0(this))
+        jm_add_1__hO__xString(l_values, DownloadableItem__u_getId_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_add_1__hS(l_values, DownloadableItem__uget_basicItemId(this))
         if jexc ~= 0 then do return 0 end end

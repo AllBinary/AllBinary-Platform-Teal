@@ -54,18 +54,18 @@ function BasicPaintablesCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphi
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1)
-            local jfirst_N85173: boolean = true
+            local jfirst_N79179: boolean = true
             while true do
-                if not jfirst_N85173 then
+                if not jfirst_N79179 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N85173 = false
+                jfirst_N79179 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N85173::
+            ::jcl_N79179::
             end
         end
         if jexc ~= 0 then do return 0 end end

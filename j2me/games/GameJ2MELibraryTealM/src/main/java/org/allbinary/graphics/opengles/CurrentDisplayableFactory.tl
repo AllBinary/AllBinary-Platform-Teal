@@ -93,7 +93,7 @@ function CurrentDisplayableFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CurrentDisplayableFactory__m_setMyCanvas_1__pO(this: integer, p_displayable: integer): integer
+function CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas(this: integer, p_displayable: integer): integer
     local l_displayable: integer = p_displayable
         if jt(jb(jisa(jclass(CurrentDisplayableFactory__uget_displayable(this)), jcid_MyCanvas))) then
             if jt(jm_hasChild_1__hO__xMyCanvas(l_displayable, CurrentDisplayableFactory__uget_displayable(this))) then
@@ -106,14 +106,14 @@ function CurrentDisplayableFactory__m_setMyCanvas_1__pO(this: integer, p_display
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CurrentDisplayableFactory__m_setDisplayable_1__pO(this: integer, p_displayable: integer): integer
+function CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable(this: integer, p_displayable: integer): integer
     local l_displayable: integer = p_displayable
         CurrentDisplayableFactory__uset_displayable(this, l_displayable)
         jm_setOpenGlReadydisplayable_1__hO__xDisplayable(this, l_displayable)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO(this: integer, p_openGlReadydisplayable: integer): integer
+function CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable(this: integer, p_openGlReadydisplayable: integer): integer
     local l_openGlReadydisplayable: integer = p_openGlReadydisplayable
         CurrentDisplayableFactory__uset_openGlReadydisplayable(this, l_openGlReadydisplayable)
         jm_update_0(this)
@@ -124,7 +124,7 @@ function CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0(this: integer)
         do return CurrentDisplayableFactory__uget_openGlReadydisplayable(this) end
     return 0
 end
-function CurrentDisplayableFactory__m_setRunnable_1__pO(this: integer, p_runnable: integer): integer
+function CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable(this: integer, p_runnable: integer): integer
     local l_runnable: integer = p_runnable
         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this), l_runnable))), this, CurrentDisplayableFactory__uget_SET_RUNNABLE(this))
         if jexc ~= 0 then do return 0 end end
@@ -139,9 +139,9 @@ function CurrentDisplayableFactory__m_setRunnable_1__pO(this: integer, p_runnabl
     return 0
 end
 function CurrentDisplayableFactory__m_clearRunnable_0(this: integer): integer
-        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, CurrentDisplayableFactory__uget_CLEAR_RUNNABLE(this))
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU__xNullRunnable(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, CurrentDisplayableFactory__uget_CLEAR_RUNNABLE(this))
         if jexc ~= 0 then do return 0 end end
-        jm_setUsedRunnable_1__hU(this, NullWaitGameRunnable__s_getInstance_0())
+        jm_setUsedRunnable_1__hU__xGameRunnable(this, NullWaitGameRunnable__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -156,9 +156,9 @@ function CurrentDisplayableFactory__m_update_0(this: integer): integer
             jm_append_1__hS(l_stringMaker, jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_openGlReadydisplayable(this)))
             if jexc ~= 0 then do return 0 end end
             if jt(jb(jt(SWTUtil__sget_isSWT()) and jt(jnot(jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))))) then
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), SWTUtil__sget_SWT()), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)))
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), SWTUtil__sget_SWT()), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU__xNullRunnable(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)))
                 if jexc ~= 0 then do return 0 end end
-                jm_setUsedRunnable_1__hU(this, NullWaitGameRunnable__s_getInstance_0())
+                jm_setUsedRunnable_1__hU__xGameRunnable(this, NullWaitGameRunnable__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
             elseif jt(J2MEUtil__s_isHTML_0()) then
                 PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hU(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jgetf_SPACE(l_commonSeps)), jgetf_HTML(GraphicsStrings__s_getInstance_0())), jgetf_SPACE(l_commonSeps)), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this)))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)))
@@ -171,9 +171,9 @@ function CurrentDisplayableFactory__m_update_0(this: integer): integer
                 jm_setUsedRunnable_1__hO(this, CurrentDisplayableFactory__uget_runnable(this))
                 if jexc ~= 0 then do return 0 end end
             else
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)))
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hU__xNullRunnable(CurrentDisplayableFactory__uget_stringUtil(this), NullRunnable__s_getInstance_0()))), this, jgetf_UPDATE(CurrentDisplayableFactory__uget_commonStrings(this)))
                 if jexc ~= 0 then do return 0 end end
-                jm_setUsedRunnable_1__hU(this, NullWaitGameRunnable__s_getInstance_0())
+                jm_setUsedRunnable_1__hU__xGameRunnable(this, NullWaitGameRunnable__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
             end
         end
@@ -187,7 +187,7 @@ function CurrentDisplayableFactory__m_getUsedRunnable_0(this: integer): integer
         do return CurrentDisplayableFactory__uget_usedRunnable(this) end
     return 0
 end
-function CurrentDisplayableFactory__m_setUsedRunnable_1__pO(this: integer, p_usedRunnable: integer): integer
+function CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable(this: integer, p_usedRunnable: integer): integer
     local l_usedRunnable: integer = p_usedRunnable
         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), CurrentDisplayableFactory__uget_RUNNABLE(this)), jm_toString_1__hO(CurrentDisplayableFactory__uget_stringUtil(this), CurrentDisplayableFactory__uget_runnable(this))), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGameRunnable(CurrentDisplayableFactory__uget_stringUtil(this), l_usedRunnable))), this, CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this))
         if jexc ~= 0 then do return 0 end end

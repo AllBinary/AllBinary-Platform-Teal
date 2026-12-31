@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.media.audio
 -- jclass BasicPlayer extends Object implements Player Controllable2
--- jfield BasicPlayer commonStrings listenersList stateP loopCountP
+-- jfield BasicPlayer lockObject commonStrings listenersList stateP loopCountP
 global BasicPlayer__sinit: integer = 0
 global BasicPlayer__sv_CONTROL_TYPE: integer = 0
 function BasicPlayer__sget_CONTROL_TYPE(): integer
@@ -35,6 +35,8 @@ function BasicPlayer__clinit(): integer
     return 0
 end
 function BasicPlayer__initFields(this: integer): integer
+    BasicPlayer__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     BasicPlayer__uset_commonStrings(this, CommonStrings__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     BasicPlayer__uset_listenersList(this, BasicArrayListD__new_0())
@@ -74,15 +76,17 @@ end
 function BasicPlayer__m_close_0(this: integer): integer
     return 0
 end
-function BasicPlayer__m_addPlayerListener_1__pO(this: integer, p_playerListener: integer): integer
+function BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener(this: integer, p_playerListener: integer): integer
     local l_playerListener: integer = p_playerListener
-        if jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))) then
-            jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
-            if jexc ~= 0 then do return 0 end end
+        do
+            if jt(jnot(jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))) then
+                jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
+                if jexc ~= 0 then do return 0 end end
+            end
         end
     return 0
 end
-function BasicPlayer__m_removePlayerListener_1__pO(this: integer, p_playerListener: integer): integer
+function BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener(this: integer, p_playerListener: integer): integer
     local l_playerListener: integer = p_playerListener
         jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
         if jexc ~= 0 then do return 0 end end
@@ -94,7 +98,9 @@ function BasicPlayer__m_getState_0(this: integer): integer
 end
 function BasicPlayer__m_setState_1__pI(this: integer, p_state: integer): integer
     local l_state: integer = p_state
-        BasicPlayer__uset_stateP(this, l_state)
+        do
+            BasicPlayer__uset_stateP(this, l_state)
+        end
     return 0
 end
 function BasicPlayer__m_getDuration_0(this: integer): integer
@@ -116,7 +122,9 @@ function BasicPlayer__m_realize_0(this: integer): integer
 end
 function BasicPlayer__m_setLoopCount_1__pI(this: integer, p_count: integer): integer
     local l_count: integer = p_count
-        BasicPlayer__uset_loopCountP(this, l_count)
+        do
+            BasicPlayer__uset_loopCountP(this, l_count)
+        end
     return 0
 end
 function BasicPlayer__m_getLoopCount_0(this: integer): integer
@@ -125,17 +133,23 @@ function BasicPlayer__m_getLoopCount_0(this: integer): integer
 end
 function BasicPlayer__m_setMediaTime_1__pL(this: integer, p_now: integer): integer
     local l_now: integer = p_now
-        do return 0 end
+        do
+            do return 0 end
+        end
     return 0
 end
 function BasicPlayer__m_start_0(this: integer): integer
-        jm_setState_1__hU(this, Player__sget_STARTED())
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_setState_1__hU(this, Player__sget_STARTED())
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function BasicPlayer__m_stop_0(this: integer): integer
-        jm_setState_1__hI(this, Player__sget_PREFETCHED())
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_setState_1__hI(this, Player__sget_PREFETCHED())
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function BasicPlayer__m_setVolume_2__pII(this: integer, p_leftVolume: integer, p_rightVolume: integer): integer

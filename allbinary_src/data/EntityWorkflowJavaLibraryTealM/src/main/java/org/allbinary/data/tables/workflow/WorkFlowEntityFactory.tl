@@ -58,10 +58,10 @@ function WorkFlowEntityFactory__new_0(): integer
     return this
 end
 function WorkFlowEntityFactory__m_create2_0(this: integer): integer
-        while true do
-            do return WorkFlowEntity__new_0() end
-            break
+        do
+            do local jreturn: integer = WorkFlowEntity__new_0() if jexc ~= 0 then goto jtr_N71241 end do return jreturn end end
         end
+        ::jtr_N71241::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

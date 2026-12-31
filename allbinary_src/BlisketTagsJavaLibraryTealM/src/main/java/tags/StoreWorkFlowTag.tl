@@ -53,20 +53,20 @@ function StoreWorkFlowTag__m_setName_1__pS(this: integer, p_value: integer): int
     return 0
 end
 function StoreWorkFlowTag__m_process_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreWorkFlowTag__uget_logUtil(this), jgetf_START(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_PROCESS(StoreWorkFlowTag__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70126 end
             end
-            local l_helperClass: integer = jr_classNameOf(jm_getHelper_0(this))
-            if jexc ~= 0 then do break end end
+            local l_helperClass: integer = Object__m_getClass_0(jm_getHelper_0(this))
+            if jexc ~= 0 then goto jtr_N70126 end
             local l_method: integer = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(StoreWorkFlowTag__uget_commonStrings(this)), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70126 end
             local l_result: integer = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
-            if jexc ~= 0 then do break end end
-            do return jm_intValue_0(l_result) end
-            break
+            if jexc ~= 0 then goto jtr_N70126 end
+            do local jreturn: integer = jm_intValue_0(l_result) if jexc ~= 0 then goto jtr_N70126 end do return jreturn end end
         end
+        ::jtr_N70126::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -81,16 +81,16 @@ function StoreWorkFlowTag__m_process_0(this: integer): integer
     return 0
 end
 function StoreWorkFlowTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreWorkFlowTag__uget_logUtil(this), jgetf_START(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(StoreWorkFlowTag__uget_tagStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70690 end
             end
             jm_setHelper_0(this)
-            if jexc ~= 0 then do break end end
-            do return jm_process_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N70690 end
+            do local jreturn: integer = jm_process_0(this) if jexc ~= 0 then goto jtr_N70690 end do return jreturn end end
         end
+        ::jtr_N70690::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

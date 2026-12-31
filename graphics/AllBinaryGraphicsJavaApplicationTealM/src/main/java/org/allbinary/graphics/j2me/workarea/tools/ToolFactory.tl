@@ -66,12 +66,12 @@ function ToolFactory__s_getInstance_0(): integer
 end
 function ToolFactory__m_setSelectedTool_1__pS(this: integer, p_tool: integer): integer
     local l_tool: integer = p_tool
-        while true do
+        do
             jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_concat(ToolFactory__uget_SELECTED_LABEL(this), l_tool))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67921 end
             ToolFactory__uset_tool(this, l_tool)
-            break
         end
+        ::jtr_N67921::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -46,7 +46,7 @@ function LineAnimationFactory__m_getInstance_1__pI(this: integer, p_instanceId: 
         do return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this)) end
     return 0
 end
-function LineAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function LineAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

@@ -48,7 +48,7 @@ function NullXmlRpcHandler__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullXmlRpcHandler__m_execute_2__pSO(this: integer, p_method: integer, p_params: integer): integer
+function NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList(this: integer, p_method: integer, p_params: integer): integer
     local l_method: integer = p_method
     local l_params: integer = p_params
         do return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) end

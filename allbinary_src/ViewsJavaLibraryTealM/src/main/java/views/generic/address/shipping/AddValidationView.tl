@@ -42,10 +42,10 @@ end
 function AddValidationView__m_isValid_0(this: integer): integer
         AddValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this)))
         if jexc ~= 0 then do return 0 end end
-        if jt(jb(jm_isValid_0(AddValidationView__uget_streetAddress(this)) == 0)) then
-            do return 0 end
+        if jt(jb(jm_isValid_0(AddValidationView__uget_streetAddress(this)) == Boolean__sget_FALSE())) then
+            do return Boolean__sget_FALSE() end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function AddValidationView__m_validationInfo_0(this: integer): integer
@@ -56,7 +56,7 @@ function AddValidationView__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function AddValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function AddValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

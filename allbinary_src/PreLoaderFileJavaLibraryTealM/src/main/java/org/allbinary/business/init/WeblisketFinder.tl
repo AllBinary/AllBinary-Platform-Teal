@@ -74,12 +74,12 @@ function WeblisketFinder__new_0(): integer
 end
 function WeblisketFinder__m_findAll_1__pS(this: integer, p_path: integer): integer
     local l_path: integer = p_path
-        while true do
+        do
             jm_putF_3__hSOS(WeblisketFinder__uget_logUtil(this), jgetf_START(WeblisketFinder__uget_commonStrings(this)), this, jr_str("findAll"))
-            if jexc ~= 0 then do break end end
-            do return jm_search_2__hSU(WeblisketFinder__uget_subDirectory(this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path)) end
-            break
+            if jexc ~= 0 then goto jtr_N70410 end
+            do local jreturn: integer = jm_search_2__hSU__xString_AbFile(WeblisketFinder__uget_subDirectory(this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path)) if jexc ~= 0 then goto jtr_N70410 end do return jreturn end end
         end
+        ::jtr_N70410::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -94,19 +94,19 @@ function WeblisketFinder__m_findAll_1__pS(this: integer, p_path: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WeblisketFinder__m_getInstallationPath_1__pO(this: integer, p_file: integer): integer
+function WeblisketFinder__m_getInstallationPath_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
-        while true do
+        do
             local l_filePath: integer = jm_getPath_0(l_file)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70820 end
             local l_end: integer = jm_indexOf_1__hS(l_filePath, WeblisketFinder__uget_KEY(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70820 end
             if jt(jb(l_end < 0)) then
-                do return 0 end
+                do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N70820 end do return jreturn end end
             end
-            do return jm_substring_2__hII(l_filePath, 0, l_end) end
-            break
+            do local jreturn: integer = jm_substring_2__hII(l_filePath, 0, l_end) if jexc ~= 0 then goto jtr_N70820 end do return jreturn end end
         end
+        ::jtr_N70820::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

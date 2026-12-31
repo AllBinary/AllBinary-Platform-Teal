@@ -53,33 +53,33 @@ function ImageModifierUtil__s_getInstanceOrCreate_0(): integer
         do return ImageModifierUtil__sget_instance() end
     return 0
 end
-function ImageModifierUtil__m_setColor_4__pOOIO(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_basicColor: integer): integer
+function ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_basicColor: integer): integer
     local l_unusedOriginalImage: integer = p_unusedOriginalImage
     local l_image: integer = p_image
     local l_imageIndex: integer = p_imageIndex
     local l_basicColor: integer = p_basicColor
     return 0
 end
-function ImageModifierUtil__m_changeColor_4__pOOIO(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_basicColor: integer): integer
+function ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this: integer, p_unusedOriginalImage: integer, p_image: integer, p_imageIndex: integer, p_basicColor: integer): integer
     local l_unusedOriginalImage: integer = p_unusedOriginalImage
     local l_image: integer = p_image
     local l_imageIndex: integer = p_imageIndex
     local l_basicColor: integer = p_basicColor
     return 0
 end
-function ImageModifierUtil__m_setAlpha_4__pOOII(this: integer, p_originalImage: integer, p_image: integer, p_imageIndex: integer, p_alphaInt: integer): integer
+function ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this: integer, p_originalImage: integer, p_image: integer, p_imageIndex: integer, p_alphaInt: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_image: integer = p_image
     local l_imageIndex: integer = p_imageIndex
     local l_alphaInt: integer = p_alphaInt
     return 0
 end
-function ImageModifierUtil__m_getImageArray_1__pA(this: integer, p_originalImageArray: integer): integer
+function ImageModifierUtil__m_getImageArray_1__pA__xImageA(this: integer, p_originalImageArray: integer): integer
     local l_originalImageArray: integer = p_originalImageArray
         do return l_originalImageArray end
     return 0
 end
-function ImageModifierUtil__m_handleImage_3__pAIO(this: integer, p_imageArray: integer, p_index: integer, p_image: integer): integer
+function ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this: integer, p_imageArray: integer, p_index: integer, p_image: integer): integer
     local l_imageArray: integer = p_imageArray
     local l_index: integer = p_index
     local l_image: integer = p_image

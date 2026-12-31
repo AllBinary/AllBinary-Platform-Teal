@@ -62,23 +62,23 @@ function WebCommandProcessor__s_getInstance_0(): integer
         do return WebCommandProcessor__sget_instance() end
     return 0
 end
-function WebCommandProcessor__m_process_3__pOOO(this: integer, p_midletCommandListener: integer, p_command: integer, p_canvas: integer): integer
+function WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this: integer, p_midletCommandListener: integer, p_command: integer, p_canvas: integer): integer
     local l_midletCommandListener: integer = p_midletCommandListener
     local l_command: integer = p_command
     local l_canvas: integer = p_canvas
-        while true do
+        do
             local l_context: integer = jm_getContext_0(WebCommandProcessor__uget_aboutCommandProcessor(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78216 end
             local l_intent: integer = Intent__new_2(l_context, jm_loadClass_1__hS(jm_getClassClassLoader_1__hO(TsUtil__s_getInstance_0(), this), WebCommandProcessor__uget_WEB_VIEW_ACTIVITY(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78216 end
             jm_putExtra_2__hSO__xString_String(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78216 end
             jm_setFlags_1__hU(l_intent, Intent__sget_FLAG_ACTIVITY_NEW_TASK())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78216 end
             jm_startActivity_1__hO__xIntent(l_context, l_intent)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N78216 end
         end
+        ::jtr_N78216::
         if jexc ~= 0 and (jr_catch(jcid_ClassNotFoundException)) then
             local l_e: integer = jexc
             jexc = 0

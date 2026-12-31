@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.io.file.path
 -- jclass AbPathUtilOld extends Object
--- jfield AbPathUtilOld logUtil abPathData filePathData
+-- jfield AbPathUtilOld lockObject logUtil abPathData filePathData
 global AbPathUtilOld__sinit: integer = 0
 global AbPathUtilOld__sv_instance: integer = 0
 function AbPathUtilOld__sget_instance(): integer
@@ -46,6 +46,8 @@ function AbPathUtilOld__clinit(): integer
     return 0
 end
 function AbPathUtilOld__initFields(this: integer): integer
+    AbPathUtilOld__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     AbPathUtilOld__uset_logUtil(this, LogUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     AbPathUtilOld__uset_abPathData(this, AbPathData__s_getInstance_0())
@@ -158,7 +160,7 @@ function AbPathUtilOld__m_isValidEnd_1__pS(this: integer, p_path: integer): inte
     return 0
 end
 function AbPathUtilOld__m_adjustStart_1__pS(this: integer, p_path: integer): integer
-    local l_path: integer = p_path
+    local l_path: integer = p_path p_path = 0
         if jt(jnot(jm_isValidStart_1__hS(this, l_path))) then
             l_path = jr_concat(jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)), l_path)
         end
@@ -166,7 +168,7 @@ function AbPathUtilOld__m_adjustStart_1__pS(this: integer, p_path: integer): int
     return 0
 end
 function AbPathUtilOld__m_adjustEnd_1__pS(this: integer, p_path: integer): integer
-    local l_path: integer = p_path
+    local l_path: integer = p_path p_path = 0
         if jt(jnot(jm_isValidEnd_1__hS(this, l_path))) then
             l_path = jr_concat(l_path, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
         end
@@ -174,7 +176,7 @@ function AbPathUtilOld__m_adjustEnd_1__pS(this: integer, p_path: integer): integ
     return 0
 end
 function AbPathUtilOld__m_adjust_1__pS(this: integer, p_path: integer): integer
-    local l_path: integer = p_path
+    local l_path: integer = p_path p_path = 0
         if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path)) then
             do return jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)) end
         end
@@ -187,43 +189,47 @@ function AbPathUtilOld__m_adjust_1__pS(this: integer, p_path: integer): integer
 end
 function AbPathUtilOld__m_getNameFromPath_1__pS(this: integer, p_categoryPath: integer): integer
     local l_categoryPath: integer = p_categoryPath
-        local l_endIndex: integer = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
-        if jexc ~= 0 then do return 0 end end
-        if jt(jb(l_endIndex < 0)) then
-            l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+        do
+            local l_endIndex: integer = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
             if jexc ~= 0 then do return 0 end end
-        end
-        if jt(jb(l_endIndex < 0)) then
-            do return l_categoryPath end
-        end
-        if jt(jb(jm_length_0(l_categoryPath) == ji(l_endIndex + 1))) then
-            local l_categoryName: integer = jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
-            if jexc ~= 0 then do return 0 end end
-            do return jm_getNameFromPath_1__hS(this, l_categoryName) end
-        else
-            local l_categoryName: integer = jm_substring_1__hI(l_categoryPath, ji(l_endIndex + 1))
-            if jexc ~= 0 then do return 0 end end
-            do return l_categoryName end
+            if jt(jb(l_endIndex < 0)) then
+                l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+                if jexc ~= 0 then do return 0 end end
+            end
+            if jt(jb(l_endIndex < 0)) then
+                do return l_categoryPath end
+            end
+            if jt(jb(jm_length_0(l_categoryPath) == ji(l_endIndex + 1))) then
+                local l_categoryName: integer = jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
+                if jexc ~= 0 then do return 0 end end
+                do return jm_getNameFromPath_1__hS(this, l_categoryName) end
+            else
+                local l_categoryName: integer = jm_substring_1__hI(l_categoryPath, ji(l_endIndex + 1))
+                if jexc ~= 0 then do return 0 end end
+                do return l_categoryName end
+            end
         end
     return 0
 end
 function AbPathUtilOld__m_removeNameFromPath_1__pS(this: integer, p_categoryPath: integer): integer
     local l_categoryPath: integer = p_categoryPath
-        local l_endIndex: integer = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
-        if jexc ~= 0 then do return 0 end end
-        if jt(jb(l_endIndex < 0)) then
-            l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+        do
+            local l_endIndex: integer = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
             if jexc ~= 0 then do return 0 end end
-        end
-        if jt(jb(l_endIndex < 0)) then
-            do return AbPath__s_createAbPath_0() end
-        end
-        if jt(jb(jm_length_0(l_categoryPath) == ji(l_endIndex + 1))) then
-            do return jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_categoryPath, 0, ji(l_endIndex - 1))) end
-        else
-            local l_categoryName: integer = jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
-            if jexc ~= 0 then do return 0 end end
-            do return AbPath__new_2(l_categoryName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) end
+            if jt(jb(l_endIndex < 0)) then
+                l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+                if jexc ~= 0 then do return 0 end end
+            end
+            if jt(jb(l_endIndex < 0)) then
+                do return AbPath__s_createAbPath_0() end
+            end
+            if jt(jb(jm_length_0(l_categoryPath) == ji(l_endIndex + 1))) then
+                do return jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_categoryPath, 0, ji(l_endIndex - 1))) end
+            else
+                local l_categoryName: integer = jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
+                if jexc ~= 0 then do return 0 end end
+                do return AbPath__new_2(l_categoryName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())) end
+            end
         end
     return 0
 end

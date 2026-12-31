@@ -75,7 +75,7 @@ function RTSPlayerGameInput__new_7(p_gameCanvas: integer, p_inputList: integer, 
     if jexc ~= 0 then return 0 end
     return this
 end
-function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(RTSPlayerGameInput__uget_selectedRTSLayerPlayerGameInput(this), l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -85,15 +85,15 @@ function RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this: integer,
         end
     return 0
 end
-function RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO(this: integer, p_displayChangeEvent: integer): integer
+function RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: integer, p_displayChangeEvent: integer): integer
     local l_displayChangeEvent: integer = p_displayChangeEvent
-        while true do
+        do
             jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jgetf_START(RTSPlayerGameInput__uget_commonStrings(this)), this, jr_str("onDisplayChangeEvent"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N96585 end
             jm_update_0(jm_getRTSLayerInfoPaintable_0(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N96585 end
         end
+        ::jtr_N96585::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -142,22 +142,22 @@ function RTSPlayerGameInput__m_initInputProcessors_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSPlayerGameInput__m_processInput_1__pO(this: integer, p_layerManager: integer): integer
+function RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
-        while true do
+        do
             jm_processMotionInput_1__hO__xAllBinaryLayerManager(this, l_layerManager)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N97814 end
             local l_size: integer = jm_size_0(RTSPlayerGameInput__uget_inputList(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N97814 end
             local l_key: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N97708: boolean = true
+                local jfirst_N97917: boolean = true
                 while true do
-                    if not jfirst_N97708 then
+                    if not jfirst_N97917 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N97708 = false
+                    jfirst_N97917 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_gameKeyEvent: integer = jm_get_1__hI(RTSPlayerGameInput__uget_inputList(this), l_index)
@@ -173,19 +173,19 @@ function RTSPlayerGameInput__m_processInput_1__pO(this: integer, p_layerManager:
                 jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent(jr_aget(RTSPlayerGameInput__uget_removeInputProcessorArray(this), l_key), l_layerManager, l_gameKeyEvent)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N97708::
+                ::jcl_N97917::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N97814 end
             if jt(jm_isIsSingleKeyProcessing_0(this)) then
                 jm_clear_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N97814 end
             else
                 jm_update_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N97814 end
             end
-            break
         end
+        ::jtr_N97814::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -195,11 +195,11 @@ function RTSPlayerGameInput__m_processInput_1__pO(this: integer, p_layerManager:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSPlayerGameInput__m_processMotionInput_1__pO(this: integer, p_layerManager: integer): integer
+function RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
     return 0
 end
-function RTSPlayerGameInput__m_select_1__pO(this: integer, p_motionGestureEvent: integer): integer
+function RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent(this: integer, p_motionGestureEvent: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
         local l_point: integer = jm_getCurrentPoint_0(l_motionGestureEvent)
         if jexc ~= 0 then do return 0 end end
@@ -216,7 +216,7 @@ function RTSPlayerGameInput__m_select_1__pO(this: integer, p_motionGestureEvent:
         local l_geographicMapCellPosition: integer = jm_getCellPositionAtXYNoThrow_2__hII(l_geographicMapInterface, l_x, l_y)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_geographicMapCellPosition ~= SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION())) then
-            jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+            jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             local l_layer: integer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(RTSPlayerGameInput__uget_layerPositionFinderInterface(this), l_geographicMapCellPosition)
             if jexc ~= 0 then do return 0 end end
@@ -238,14 +238,14 @@ function RTSPlayerGameInput__m_select_1__pO(this: integer, p_motionGestureEvent:
         end
     return 0
 end
-function RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO(this: integer, p_rtsLayer: integer, p_geographicMapCellPosition: integer): integer
+function RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition(this: integer, p_rtsLayer: integer, p_geographicMapCellPosition: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer(jm_getSelectedBuildingPlayerGameInput_0(this), l_rtsLayer)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RTSPlayerGameInput__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function RTSPlayerGameInput__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_geographicMapCellPosition: integer = jm_getSelectedGeographicCellPosition_0(jm_getSelectedRtsFormInput_0(this))
         if jexc ~= 0 then do return 0 end end
@@ -264,12 +264,12 @@ function RTSPlayerGameInput__m_paint_1__pO(this: integer, p_graphics: integer): 
         if jt(jb(jm_size_0(l_list) > 0)) then
             do
                 local l_index: integer = ji(jm_size_0(l_list) - 1)
-                local jfirst_N100237: boolean = true
+                local jfirst_N100446: boolean = true
                 while true do
-                    if not jfirst_N100237 then
+                    if not jfirst_N100446 then
                         l_index = ji(l_index - 1)
                     end
-                    jfirst_N100237 = false
+                    jfirst_N100446 = false
                     if not jt(jb(l_index >= 0)) then break end
                     do
                 local l_rtsLayer: integer = jm_get_1__hI(l_list, l_index)
@@ -281,7 +281,7 @@ function RTSPlayerGameInput__m_paint_1__pO(this: integer, p_graphics: integer): 
                 jm_drawRect_4__hIIII(l_graphics, ji(jm_getXP_0(l_rtsLayer) - jm_getXP_0(l_allBinaryTiledLayer)), ji(jm_getYP_0(l_rtsLayer) - jm_getYP_0(l_allBinaryTiledLayer)), l_width, l_height)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N100237::
+                ::jcl_N100446::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -308,7 +308,7 @@ function RTSPlayerGameInput__m_getSelectedRtsFormInput_0(this: integer): integer
         do return RTSPlayerGameInput__uget_selectedRtsFormInput(this) end
     return 0
 end
-function RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO(this: integer, p_selectedRtsFormInput: integer): integer
+function RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput(this: integer, p_selectedRtsFormInput: integer): integer
     local l_selectedRtsFormInput: integer = p_selectedRtsFormInput
         jm_putF_3__hSOS(RTSPlayerGameInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("RTSFormInput: ")), jm_toString_1__hO__xRTSFormInput(StringUtil__s_getInstance_0(), l_selectedRtsFormInput))), this, jr_str("setSelectedRtsFormInput"))
         if jexc ~= 0 then do return 0 end end

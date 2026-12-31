@@ -54,12 +54,12 @@ function Directory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Directory__m_create_1__pO(this: integer, p_directoryAbPath: integer): integer
+function Directory__m_create_1__pO__xAbPath(this: integer, p_directoryAbPath: integer): integer
     local l_directoryAbPath: integer = p_directoryAbPath
         do return jm_create_1__hS(this, jm_toFileSystemString_0(l_directoryAbPath)) end
     return 0
 end
-function Directory__m_remove_1__pO(this: integer, p_existingDirectoryAbPath: integer): integer
+function Directory__m_remove_1__pO__xAbPath(this: integer, p_existingDirectoryAbPath: integer): integer
     local l_existingDirectoryAbPath: integer = p_existingDirectoryAbPath
         jm_remove_1__hS(this, jm_toFileSystemString_0(l_existingDirectoryAbPath))
         if jexc ~= 0 then do return 0 end end
@@ -67,19 +67,19 @@ function Directory__m_remove_1__pO(this: integer, p_existingDirectoryAbPath: int
 end
 function Directory__m_create_1__pS(this: integer, p_directory: integer): integer
     local l_directory: integer = p_directory
-        while true do
+        do
             local l_directoryFile: integer = jm_getInstance_1__hS(FileFactory__s_getInstance_0(), l_directory)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68768 end
             if jt(jnot(jm_isDirectory_0(l_directoryFile))) then
                 PreLogUtil__s_put_3__hSOS(jr_concat(jr_str("Creating Directories: "), l_directory), this, jr_str("create"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68768 end
                 if jt(jnot(jm_mkdirs_0(l_directoryFile))) then
-                    do return 0 end
+                    do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N68768 end do return jreturn end end
                 end
             end
-            do return 1 end
-            break
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N68768 end do return jreturn end end
         end
+        ::jtr_N68768::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -108,13 +108,13 @@ function Directory__m_remove_1__pS(this: integer, p_existingDirectory: integer):
         end
     return 0
 end
-function Directory__m_search_2__pOO(this: integer, p_fileFilter: integer, p_file: integer): integer
+function Directory__m_search_2__pOO__xFileFilter_AbFile(this: integer, p_fileFilter: integer, p_file: integer): integer
     local l_fileFilter: integer = p_fileFilter
     local l_file: integer = p_file
         do return jm_search_3__hOOZ__xFileFilter_AbFile_boolean(this, l_fileFilter, l_file, 0) end
     return 0
 end
-function Directory__m_search_3__pOOZ(this: integer, p_fileFilter: integer, p_file: integer, p_isRecursiveSearch: integer): integer
+function Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean(this: integer, p_fileFilter: integer, p_file: integer, p_isRecursiveSearch: integer): integer
     local l_fileFilter: integer = p_fileFilter
     local l_file: integer = p_file
     local l_isRecursiveSearch: integer = p_isRecursiveSearch
@@ -127,7 +127,7 @@ function Directory__m_search_3__pOOZ(this: integer, p_fileFilter: integer, p_fil
             if jt(jb(l_fileArray == 0)) then
                 do return l_fileList end
             end
-            local l_files: integer = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+            local l_files: integer = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
             if jexc ~= 0 then do return 0 end end
             if jt(jb(l_files == 0)) then
                 do return l_fileList end
@@ -135,12 +135,12 @@ function Directory__m_search_3__pOOZ(this: integer, p_fileFilter: integer, p_fil
             local l_size: integer = jr_alen(l_files)
             do
                 local l_index: integer = 0
-                local jfirst_N69872: boolean = true
+                local jfirst_N69992: boolean = true
                 while true do
-                    if not jfirst_N69872 then
+                    if not jfirst_N69992 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N69872 = false
+                    jfirst_N69992 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 jm_add_1__hO(l_fileList, jr_aget(l_files, l_index))
@@ -152,7 +152,7 @@ function Directory__m_search_3__pOOZ(this: integer, p_fileFilter: integer, p_fil
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N69872::
+                ::jcl_N69992::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -160,12 +160,12 @@ function Directory__m_search_3__pOOZ(this: integer, p_fileFilter: integer, p_fil
         do return l_fileList end
     return 0
 end
-function Directory__m_search_1__pO(this: integer, p_file: integer): integer
+function Directory__m_search_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         do return jm_search_2__hOZ__xAbFile_boolean(this, l_file, 0) end
     return 0
 end
-function Directory__m_search_2__pOZ(this: integer, p_file: integer, p_isRecursiveSearch: integer): integer
+function Directory__m_search_2__pOZ__xAbFile_boolean(this: integer, p_file: integer, p_isRecursiveSearch: integer): integer
     local l_file: integer = p_file
     local l_isRecursiveSearch: integer = p_isRecursiveSearch
         local l_fileList: integer = BasicArrayListD__new_0()
@@ -177,19 +177,19 @@ function Directory__m_search_2__pOZ(this: integer, p_file: integer, p_isRecursiv
             if jt(jb(l_fileArray == 0)) then
                 do return l_fileList end
             end
-            local l_files: integer = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+            local l_files: integer = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
             if jexc ~= 0 then do return 0 end end
             if jt(jb(l_files == 0)) then
                 do return l_fileList end
             end
             do
                 local l_index: integer = 0
-                local jfirst_N70609: boolean = true
+                local jfirst_N70729: boolean = true
                 while true do
-                    if not jfirst_N70609 then
+                    if not jfirst_N70729 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70609 = false
+                    jfirst_N70729 = false
                     if not jt(jb(l_index < jr_alen(l_files))) then break end
                     do
                 jm_add_1__hO(l_fileList, jr_aget(l_files, l_index))
@@ -201,7 +201,7 @@ function Directory__m_search_2__pOZ(this: integer, p_file: integer, p_isRecursiv
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70609::
+                ::jcl_N70729::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -209,13 +209,13 @@ function Directory__m_search_2__pOZ(this: integer, p_file: integer, p_isRecursiv
         do return l_fileList end
     return 0
 end
-function Directory__m_search_2__pSO(this: integer, p_searchValue: integer, p_file: integer): integer
+function Directory__m_search_2__pSO__xString_AbFile(this: integer, p_searchValue: integer, p_file: integer): integer
     local l_searchValue: integer = p_searchValue
     local l_file: integer = p_file
         do return jm_search_3__hSOZ__xString_AbFile_boolean(this, l_searchValue, l_file, 0) end
     return 0
 end
-function Directory__m_search_3__pSOZ(this: integer, p_searchValue: integer, p_file: integer, p_isRecursiveSearch: integer): integer
+function Directory__m_search_3__pSOZ__xString_AbFile_boolean(this: integer, p_searchValue: integer, p_file: integer, p_isRecursiveSearch: integer): integer
     local l_searchValue: integer = p_searchValue
     local l_file: integer = p_file
     local l_isRecursiveSearch: integer = p_isRecursiveSearch
@@ -228,19 +228,19 @@ function Directory__m_search_3__pSOZ(this: integer, p_searchValue: integer, p_fi
             if jt(jb(l_fileArray == 0)) then
                 do return l_fileList end
             end
-            local l_files: integer = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+            local l_files: integer = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
             if jexc ~= 0 then do return 0 end end
             if jt(jb(l_files == 0)) then
                 do return l_fileList end
             end
             do
                 local l_index: integer = 0
-                local jfirst_N71354: boolean = true
+                local jfirst_N71474: boolean = true
                 while true do
-                    if not jfirst_N71354 then
+                    if not jfirst_N71474 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71354 = false
+                    jfirst_N71474 = false
                     if not jt(jb(l_index < jr_alen(l_files))) then break end
                     do
                 if jt(jb(jm_indexOf_1__hS(jm_getPath_0(jr_aget(l_files, l_index)), l_searchValue) >= 0)) then
@@ -254,7 +254,7 @@ function Directory__m_search_3__pSOZ(this: integer, p_searchValue: integer, p_fi
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N71354::
+                ::jcl_N71474::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -262,13 +262,13 @@ function Directory__m_search_3__pSOZ(this: integer, p_searchValue: integer, p_fi
         do return l_fileList end
     return 0
 end
-function Directory__m_search_2__pIO(this: integer, p_level: integer, p_file: integer): integer
+function Directory__m_search_2__pIO__xint_AbFile(this: integer, p_level: integer, p_file: integer): integer
     local l_level: integer = p_level
     local l_file: integer = p_file
         do return jm_search_3__hIOZ__xint_AbFile_boolean(this, l_level, l_file, 0) end
     return 0
 end
-function Directory__m_search_3__pIOZ(this: integer, p_level: integer, p_file: integer, p_isRecursiveSearch: integer): integer
+function Directory__m_search_3__pIOZ__xint_AbFile_boolean(this: integer, p_level: integer, p_file: integer, p_isRecursiveSearch: integer): integer
     local l_level: integer = p_level
     local l_file: integer = p_file
     local l_isRecursiveSearch: integer = p_isRecursiveSearch
@@ -281,19 +281,19 @@ function Directory__m_search_3__pIOZ(this: integer, p_level: integer, p_file: in
             if jt(jb(l_fileArray == 0)) then
                 do return l_fileList end
             end
-            local l_files: integer = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray)
+            local l_files: integer = FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray)
             if jexc ~= 0 then do return 0 end end
             if jt(jb(l_files == 0)) then
                 do return l_fileList end
             end
             do
                 local l_index: integer = 0
-                local jfirst_N72194: boolean = true
+                local jfirst_N72314: boolean = true
                 while true do
-                    if not jfirst_N72194 then
+                    if not jfirst_N72314 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N72194 = false
+                    jfirst_N72314 = false
                     if not jt(jb(l_index < jr_alen(l_files))) then break end
                     do
                 jm_add_1__hO(l_fileList, jr_aget(l_files, l_index))
@@ -306,7 +306,7 @@ function Directory__m_search_3__pIOZ(this: integer, p_level: integer, p_file: in
                 jm_addAllList_1__hO__xBasicArrayList(l_fileList, l_recursiveFileList)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N72194::
+                ::jcl_N72314::
                 end
             end
             if jexc ~= 0 then do return 0 end end

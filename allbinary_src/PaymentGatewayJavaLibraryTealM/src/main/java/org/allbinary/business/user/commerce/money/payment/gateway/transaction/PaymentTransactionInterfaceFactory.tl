@@ -57,24 +57,24 @@ function PaymentTransactionInterfaceFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PaymentTransactionInterfaceFactory__m_getInstance_1__pO(this: integer, p_orderReview: integer): integer
+function PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory(this: integer, p_orderReview: integer): integer
     local l_orderReview: integer = p_orderReview
-        while true do
+        do
             local l_gatewayName: integer = jm_getPaymentMethod_0(l_orderReview)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70731 end
             if jt(jb(l_gatewayName ~= 0)) then
                 local l_paymentType: integer = jm_get_1__hS(PaymentTypeUtil__s_getInstance_0(), l_gatewayName)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70731 end
                 local l_paymentTransactionInterfaceFactoryInterface: integer = jm_getPaymentTransactionInterfaceFactoryInterface_0(l_paymentType)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70731 end
                 local l_paymentTransactionInterface: integer = jm_getInstance_1__hO__xOrderHistory(l_paymentTransactionInterfaceFactoryInterface, l_orderReview)
-                if jexc ~= 0 then do break end end
-                do return l_paymentTransactionInterface end
+                if jexc ~= 0 then goto jtr_N70731 end
+                do local jreturn: integer = l_paymentTransactionInterface if jexc ~= 0 then goto jtr_N70731 end do return jreturn end end
             end
             jthrow(Exception__new_1(jr_concat(jr_concat(jr_str("Failed to create PaymentTransactionInterface: "), jr_str("GatewayName is: ")), l_gatewayName)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N70731 end
         end
+        ::jtr_N70731::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -97,18 +97,18 @@ function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this: 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N74391: boolean = true
+            local jfirst_N74458: boolean = true
             while true do
-                if not jfirst_N74391 then
+                if not jfirst_N74458 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74391 = false
+                jfirst_N74458 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII__xImage_int_int_int_int(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74391::
+            ::jcl_N74458::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -121,7 +121,7 @@ function AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this: 
         end
     return 0
 end
-function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA(this: integer, p_imageArray: integer): integer
+function AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA(this: integer, p_imageArray: integer): integer
     local l_imageArray: integer = p_imageArray
         AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this, l_imageArray)
     return 0

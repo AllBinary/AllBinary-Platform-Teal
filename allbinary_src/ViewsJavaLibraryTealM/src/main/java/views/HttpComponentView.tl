@@ -43,7 +43,7 @@ function HttpComponentView__init_1(this: integer, p_transformInfoInterface: inte
         end
         HttpComponentView__uset_domNodeInterfaceVector(this, BasicArrayListD__new_0())
         if jexc ~= 0 then do return 0 end end
-        jm_setTransformDocumentInterface_1__hU(this, TransformHttpRequestDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)))
+        jm_setTransformDocumentInterface_1__hU__xTransformDocumentInterface(this, TransformHttpRequestDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -62,29 +62,29 @@ function HttpComponentView__m_getTransformDocumentInterface_0(this: integer): in
         do return HttpComponentView__uget_transformDocumentInterface(this) end
     return 0
 end
-function HttpComponentView__m_setTransformDocumentInterface_1__pO(this: integer, p_transformDocumentInterface: integer): integer
+function HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this: integer, p_transformDocumentInterface: integer): integer
     local l_transformDocumentInterface: integer = p_transformDocumentInterface
         HttpComponentView__uset_transformDocumentInterface(this, l_transformDocumentInterface)
     return 0
 end
-function HttpComponentView__m_addDomNodeInterface_1__pO(this: integer, p_domNodeInterface: integer): integer
+function HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface(this: integer, p_domNodeInterface: integer): integer
     local l_domNodeInterface: integer = p_domNodeInterface
         jm_add_1__hO__xDomNodeInterface(HttpComponentView__uget_domNodeInterfaceVector(this), l_domNodeInterface)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function HttpComponentView__m_toXmlDoc_0(this: integer): integer
-        while true do
+        do
             local l_size: integer = jm_size_0(HttpComponentView__uget_domNodeInterfaceVector(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73522 end
             do
                 local l_index: integer = 0
-                local jfirst_N72441: boolean = true
+                local jfirst_N73579: boolean = true
                 while true do
-                    if not jfirst_N72441 then
+                    if not jfirst_N73579 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N72441 = false
+                    jfirst_N73579 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_domNodeInterface: integer = jm_get_1__hI(HttpComponentView__uget_domNodeInterfaceVector(this), l_index)
@@ -92,13 +92,13 @@ function HttpComponentView__m_toXmlDoc_0(this: integer): integer
                 jm_appendChild_1__hU(jm_getBaseNode_0(HttpComponentView__uget_transformDocumentInterface(this)), jm_toXmlNode_1__hU(l_domNodeInterface, jm_getDoc_0(HttpComponentView__uget_transformDocumentInterface(this))))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N72441::
+                ::jcl_N73579::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return jm_getDoc_0(jm_getTransformDocumentInterface_0(this)) end
-            break
+            if jexc ~= 0 then goto jtr_N73522 end
+            do local jreturn: integer = jm_getDoc_0(jm_getTransformDocumentInterface_0(this)) if jexc ~= 0 then goto jtr_N73522 end do return jreturn end end
         end
+        ::jtr_N73522::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -129,16 +129,16 @@ function HttpComponentView__m_getDoc_0(this: integer): integer
     return 0
 end
 function HttpComponentView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_toXmlDoc_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74355 end
             local l_success: integer = XmlDocumentHelper__s_toString_1__hO(jm_getDoc_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74355 end
             local l_result: integer = jm_translate_1__hS(BasicTransformer__new_2(HttpComponentView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N74355 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N74355 end do return jreturn end end
         end
+        ::jtr_N74355::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

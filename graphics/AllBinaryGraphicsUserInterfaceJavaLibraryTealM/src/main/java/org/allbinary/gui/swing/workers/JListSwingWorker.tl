@@ -58,7 +58,7 @@ function JListSwingWorker__m_getJList_0(this: integer): integer
         do return JListSwingWorker__uget_jList(this) end
     return 0
 end
-function JListSwingWorker__m_setJList_1__pO(this: integer, p_jList: integer): integer
+function JListSwingWorker__m_setJList_1__pO__xJList(this: integer, p_jList: integer): integer
     local l_jList: integer = p_jList
         JListSwingWorker__uset_jList(this, l_jList)
     return 0
@@ -67,7 +67,7 @@ function JListSwingWorker__m_getListModel_0(this: integer): integer
         do return JListSwingWorker__uget_listModel(this) end
     return 0
 end
-function JListSwingWorker__m_setListModel_1__pO(this: integer, p_listModel: integer): integer
+function JListSwingWorker__m_setListModel_1__pO__xListModel(this: integer, p_listModel: integer): integer
     local l_listModel: integer = p_listModel
         JListSwingWorker__uset_listModel(this, l_listModel)
     return 0

@@ -60,11 +60,11 @@ function ABTextFieldItem__m_getFontHeight_0(this: integer): integer
         do return jm_getHeight_0(ABTextFieldItem__uget_font(this)) end
     return 0
 end
-function ABTextFieldItem__m_setBackgroundBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
     return 0
 end
-function ABTextFieldItem__m_setForegroundBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
     return 0
 end

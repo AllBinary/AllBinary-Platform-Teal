@@ -43,7 +43,7 @@ function UspsShippingModule__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UspsShippingModule__m_getCost_1__pO(this: integer, p_order: integer): integer
+function UspsShippingModule__m_getCost_1__pO__xOrderInterface(this: integer, p_order: integer): integer
     local l_order: integer = p_order
         do return Money__new_0() end
     return 0

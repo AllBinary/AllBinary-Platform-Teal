@@ -48,7 +48,7 @@ function BasicConstantVelocityMovement__new_2(p_basicDecimal: integer, p_velocit
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicConstantVelocityMovement__m_init_3__pOII(this: integer, p_speedBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
+function BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int(this: integer, p_speedBasicDecimal: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_speedBasicDecimal: integer = p_speedBasicDecimal
     local l_angle: integer = p_angle
     local l_otherAngle: integer = p_otherAngle
@@ -59,7 +59,7 @@ function BasicConstantVelocityMovement__m_init_3__pOII(this: integer, p_speedBas
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this: integer, p_layer: integer, p_radius: integer, p_angle: integer, p_otherAngle: integer): integer
+function BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this: integer, p_layer: integer, p_radius: integer, p_angle: integer, p_otherAngle: integer): integer
     local l_layer: integer = p_layer
     local l_radius: integer = p_radius
     local l_angle: integer = p_angle
@@ -76,7 +76,7 @@ function BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicConstantVelocityMovement__m_process_1__pO(this: integer, p_layer: integer): integer
+function BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this: integer, p_layer: integer): integer
     local l_layer: integer = p_layer
         jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityZBasicDecimalP_0(BasicConstantVelocityMovement__uget_velocityProperties(this))))
         if jexc ~= 0 then do return 0 end end
@@ -95,12 +95,12 @@ function BasicConstantVelocityMovement__m_getVelocityProperties_0(this: integer)
         do return BasicConstantVelocityMovement__uget_velocityProperties(this) end
     return 0
 end
-function BasicConstantVelocityMovement__m_setVelocityProperties_1__pO(this: integer, p_velocityProperties: integer): integer
+function BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties(this: integer, p_velocityProperties: integer): integer
     local l_velocityProperties: integer = p_velocityProperties
         BasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties)
     return 0
 end
-function BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(this: integer, p_speedBasicDecimal: integer): integer
+function BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal(this: integer, p_speedBasicDecimal: integer): integer
     local l_speedBasicDecimal: integer = p_speedBasicDecimal
         BasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal)
     return 0

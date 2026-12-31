@@ -53,7 +53,7 @@ function AndroidImageUtil__s_getInstance_0(): integer
         do return AndroidImageUtil__sget_instance() end
     return 0
 end
-function AndroidImageUtil__m_paintBitmap_3__pOOO(this: integer, p_bitmap: integer, p_originalBitmap: integer, p_paint: integer): integer
+function AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint(this: integer, p_bitmap: integer, p_originalBitmap: integer, p_paint: integer): integer
     local l_bitmap: integer = p_bitmap
     local l_originalBitmap: integer = p_originalBitmap
     local l_paint: integer = p_paint
@@ -67,7 +67,7 @@ function AndroidImageUtil__m_paintBitmap_3__pOOO(this: integer, p_bitmap: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AndroidImageUtil__m_paint_3__pOOO(this: integer, p_image: integer, p_originalImage: integer, p_paint: integer): integer
+function AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint(this: integer, p_image: integer, p_originalImage: integer, p_paint: integer): integer
     local l_image: integer = p_image
     local l_originalImage: integer = p_originalImage
     local l_paint: integer = p_paint
@@ -81,7 +81,7 @@ function AndroidImageUtil__m_paint_3__pOOO(this: integer, p_image: integer, p_or
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AndroidImageUtil__m_rotate_4__pOOOO(this: integer, p_image: integer, p_originalImage: integer, p_matrix: integer, p_paint: integer): integer
+function AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint(this: integer, p_image: integer, p_originalImage: integer, p_matrix: integer, p_paint: integer): integer
     local l_image: integer = p_image
     local l_originalImage: integer = p_originalImage
     local l_matrix: integer = p_matrix

@@ -69,16 +69,16 @@ function AllBinaryPreloaderActivator__s_getBundleContext_0(): integer
         do return AllBinaryPreloaderActivator__sget_context() end
     return 0
 end
-function AllBinaryPreloaderActivator__m_start_1__pO(this: integer, p_context: integer): integer
+function AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext(this: integer, p_context: integer): integer
     local l_context: integer = p_context
-        while true do
+        do
             jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str("start"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69341 end
             AllBinaryPreloaderActivator__sset_context(l_context)
             jm_registerAsService_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69341 end
         end
+        ::jtr_N69341::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -105,7 +105,7 @@ function AllBinaryPreloaderActivator__m_registerAsService_0(this: integer): inte
         end
     return 0
 end
-function AllBinaryPreloaderActivator__m_stop_1__pO(this: integer, p_context: integer): integer
+function AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext(this: integer, p_context: integer): integer
     local l_context: integer = p_context
         jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str("stop"))
         if jexc ~= 0 then do return 0 end end

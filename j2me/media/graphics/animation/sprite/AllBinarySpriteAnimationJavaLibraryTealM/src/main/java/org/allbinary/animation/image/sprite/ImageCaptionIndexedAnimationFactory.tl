@@ -90,7 +90,7 @@ function ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI(this: integer,
         do return CaptionIndexedAnimation__new_9(l_animationInterface, l_movieIndexedAnimationInterface, l_player, ImageCaptionIndexedAnimationFactory__uget_captionDx(this), ImageCaptionIndexedAnimationFactory__uget_captionDy(this), ImageCaptionIndexedAnimationFactory__uget_dx(this), ImageCaptionIndexedAnimationFactory__uget_dy(this), ImageCaptionIndexedAnimationFactory__uget_time(this), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this))) end
     return 0
 end
-function ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
         ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties)
     return 0

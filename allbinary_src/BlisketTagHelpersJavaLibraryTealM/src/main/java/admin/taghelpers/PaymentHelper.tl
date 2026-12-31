@@ -57,23 +57,23 @@ function PaymentHelper__m_getFormData_0(this: integer): integer
     return 0
 end
 function PaymentHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Added Payment")
             local l_paymentEntity: integer = jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N91011 end
             local l_paymentInterface: integer = PaymentFactory__s_getInstance_1__hO(PaymentHelper__uget_request(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N91011 end
             jm_add_2__hSO__xString_PaymentInterface(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), l_paymentInterface)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N91011 end
             jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N91011 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentHelper__uget_logUtil(this), l_success, this, jr_str("addPayment()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N91011 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N91011 end do return jreturn end end
         end
+        ::jtr_N91011::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -88,19 +88,19 @@ function PaymentHelper__m_insert_0(this: integer): integer
     return 0
 end
 function PaymentHelper__m_select_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Selected Payment")
             local l_paymentEntity: integer = jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N91647 end
             jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(PaymentHelper__uget_value(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N91647 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentHelper__uget_logUtil(this), l_success, this, jr_str("selectPayment()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N91647 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N91647 end do return jreturn end end
         end
+        ::jtr_N91647::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -115,25 +115,25 @@ function PaymentHelper__m_select_0(this: integer): integer
     return 0
 end
 function PaymentHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Successfully Removed Payment")
             local l_paymentEntity: integer = jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92149 end
             jm_remove_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(PaymentHelper__uget_value(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92149 end
             local l_paymentInterface: integer = jm_getDefault_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92149 end
             if jt(jb(l_paymentInterface == 0)) then
                 jm_setDefault_2__hSO__xString_Integer(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)), Integer__new_1(jm_getLastId_1__hS(l_paymentEntity, jm_getUserName_0(PaymentHelper__uget_weblisketSession(this)))))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N92149 end
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentHelper__uget_logUtil(this), l_success, this, jr_str("removePayment()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N92149 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N92149 end do return jreturn end end
         end
+        ::jtr_N92149::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -148,18 +148,18 @@ function PaymentHelper__m_delete_0(this: integer): integer
     return 0
 end
 function PaymentHelper__m_drop_0(this: integer): integer
-        while true do
+        do
             local l_paymentEntity: integer = jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92838 end
             local l_success: integer = jm_dropTable_0(l_paymentEntity)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92838 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentHelper__uget_logUtil(this), l_success, this, jgetf_DROP(PaymentHelper__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N92838 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N92838 end do return jreturn end end
         end
+        ::jtr_N92838::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -174,18 +174,18 @@ function PaymentHelper__m_drop_0(this: integer): integer
     return 0
 end
 function PaymentHelper__m_create_0(this: integer): integer
-        while true do
+        do
             local l_paymentEntity: integer = jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N93314 end
             local l_success: integer = jm_createTable_0(l_paymentEntity)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N93314 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentHelper__uget_logUtil(this), l_success, this, jr_str("create()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N93314 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N93314 end do return jreturn end end
         end
+        ::jtr_N93314::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -200,17 +200,17 @@ function PaymentHelper__m_create_0(this: integer): integer
     return 0
 end
 function PaymentHelper__m_restore_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Restore Successful")
             local l_result: integer = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0()), PaymentHelper__uget_portion(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N93760 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentHelper__uget_logUtil(this), l_success, this, jr_str("restore()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N93760 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N93760 end do return jreturn end end
         end
+        ::jtr_N93760::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -225,17 +225,17 @@ function PaymentHelper__m_restore_0(this: integer): integer
     return 0
 end
 function PaymentHelper__m_backup_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Backup Successful")
             local l_result: integer = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N94243 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentHelper__uget_logUtil(this), l_success, this, jr_str("backup()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N94243 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N94243 end do return jreturn end end
         end
+        ::jtr_N94243::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

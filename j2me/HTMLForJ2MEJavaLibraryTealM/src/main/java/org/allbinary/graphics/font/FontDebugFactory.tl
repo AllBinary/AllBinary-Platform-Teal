@@ -53,7 +53,7 @@ function FontDebugFactory__s_getInstance_0(): integer
         do return FontDebugFactory__sget_instance() end
     return 0
 end
-function FontDebugFactory__m_setFont_2__pOO(this: integer, p_font: integer, p_graphics: integer): integer
+function FontDebugFactory__m_setFont_2__pOO__xFont_Graphics(this: integer, p_font: integer, p_graphics: integer): integer
     local l_font: integer = p_font
     local l_graphics: integer = p_graphics
         jm_setFont_1__hO__xFont(l_graphics, l_font)

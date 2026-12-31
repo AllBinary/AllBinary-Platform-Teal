@@ -38,7 +38,7 @@ function NoThirdPartyStore__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoThirdPartyStore__m_authorize_1__pO(this: integer, p_clientInformationInterface: integer): integer
+function NoThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this: integer, p_clientInformationInterface: integer): integer
     local l_clientInformationInterface: integer = p_clientInformationInterface
         jm_setAuthorized_1__hZ(this, 1)
         if jexc ~= 0 then do return 0 end end

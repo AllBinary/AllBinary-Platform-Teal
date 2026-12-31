@@ -84,10 +84,10 @@ function ImageArraySpecialAnimation__m_isComplete_0(this: integer): integer
         end
     return 0
 end
-function ImageArraySpecialAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
-    local l_x: integer = p_x
-    local l_y: integer = p_y
+    local l_x: integer = p_x p_x = 0
+    local l_y: integer = p_y p_y = 0
         l_x = ji(jm_getLastHalfWidth_0(DisplayInfoSingleton__s_getInstance_0()) - (jishr(jm_getWidth_0(jm_getImage_1__hI(this, jm_getIndex_0(ImageArraySpecialAnimation__uget_circularIndexUtil(this)))), 1)))
         if jexc ~= 0 then do return 0 end end
         l_y = 5

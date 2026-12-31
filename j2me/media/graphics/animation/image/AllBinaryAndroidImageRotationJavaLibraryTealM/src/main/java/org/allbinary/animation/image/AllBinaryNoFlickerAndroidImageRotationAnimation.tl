@@ -64,7 +64,7 @@ function AllBinaryNoFlickerAndroidImageRotationAnimation__new_5(p_originalImage:
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         local l_changed: integer = 0
         if jt(jb(jt(jb(jm_getBasicColorP_0(this) == 0)) or jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) ~= jm_intValue_0(l_basicColor))))) then
@@ -82,7 +82,7 @@ function AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO
         end
     return 0
 end
-function AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO(this: integer, p_basicColor: integer): integer
+function AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if jexc ~= 0 then do return 0 end end
@@ -157,7 +157,7 @@ function AllBinaryNoFlickerAndroidImageRotationAnimation__m_swap_0(this: integer
         end
     return 0
 end
-function AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

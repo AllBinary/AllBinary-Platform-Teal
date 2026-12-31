@@ -48,12 +48,12 @@ function DemoCanvasBasicStartInputProcessor__m_processInputList_0(this: integer)
         local l_gameKeyEvent: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N76742: boolean = true
+            local jfirst_N76865: boolean = true
             while true do
-                if not jfirst_N76742 then
+                if not jfirst_N76865 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N76742 = false
+                jfirst_N76865 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -61,7 +61,7 @@ function DemoCanvasBasicStartInputProcessor__m_processInputList_0(this: integer)
             jm_putF_3__hSOS(DemoCanvasBasicStartInputProcessor__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Start GameKey: ")), jm_toString_1__hO__xGameKeyEvent(StringUtil__s_getInstance_0(), l_gameKeyEvent))), this, jgetf_PROCESS_INPUT(GameInputStrings__s_getInstance_0()))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N76742::
+            ::jcl_N76865::
             end
         end
         if jexc ~= 0 then do return 0 end end

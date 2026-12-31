@@ -61,18 +61,18 @@ function GameInputMotionEventProcessorAPI5__init_0(this: integer): integer
         GameInputMotionEventProcessorAPI5__uset_TOTAL_MINUS_ONE(this, l_size)
         do
             local l_index: integer = 0
-            local jfirst_N69629: boolean = true
+            local jfirst_N69639: boolean = true
             while true do
-                if not jfirst_N69629 then
+                if not jfirst_N69639 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69629 = false
+                jfirst_N69639 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_index, AllMotionRecognizer__new_0())
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69629::
+            ::jcl_N69639::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -97,30 +97,30 @@ function GameInputMotionEventProcessorAPI5__m_isValid_1__pI(this: integer, p_poi
         end
     return 0
 end
-function GameInputMotionEventProcessorAPI5__m_process_1__pO(this: integer, p_motionEvent: integer): integer
+function GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent(this: integer, p_motionEvent: integer): integer
     local l_motionEvent: integer = p_motionEvent
-        while true do
+        do
             local l_action: integer = jm_getAction_0(l_motionEvent)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69968 end
             local l_total: integer = jr_alen(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this))
             if jt(jb(l_total > jm_getPointerCount_0(l_motionEvent))) then
                 l_total = jm_getPointerCount_0(l_motionEvent)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69968 end
             else
                 local l_message: integer = jr_str("Log that Android has more pointers than I have expected so increase it motionEvent.getPointerCount(): ")
                 ForcedLogUtil__s_log_2__hSO(jr_concat(l_message, jr_strOf(jm_getPointerCount_0(l_motionEvent))), this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69968 end
             end
             local l_totalMinusOne: integer = ji(l_total - 1)
             if jt(jb(l_action == MotionEvent__sget_ACTION_DOWN())) then
                 do
                     local l_pointerIndex: integer = l_totalMinusOne
-                    local jfirst_N71572: boolean = true
+                    local jfirst_N71582: boolean = true
                     while true do
-                        if not jfirst_N71572 then
+                        if not jfirst_N71582 then
                             l_pointerIndex = ji(l_pointerIndex - 1)
                         end
-                        jfirst_N71572 = false
+                        jfirst_N71582 = false
                         if not jt(jb(l_pointerIndex >= 0)) then break end
                         do
                     local l_pointerId: integer = jm_getPointerId_1__hI(l_motionEvent, l_pointerIndex)
@@ -136,19 +136,19 @@ function GameInputMotionEventProcessorAPI5__m_process_1__pO(this: integer, p_mot
                         if jexc ~= 0 then do break end end
                     end
                         end
-                    ::jcl_N71572::
+                    ::jcl_N71582::
                     end
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69968 end
             elseif jt(jb(jt(jb(l_action == MotionEvent__sget_ACTION_UP())) or jt(jb(l_action == MotionEvent__sget_ACTION_CANCEL())))) then
                 do
                     local l_pointerIndex: integer = l_totalMinusOne
-                    local jfirst_N70985: boolean = true
+                    local jfirst_N70995: boolean = true
                     while true do
-                        if not jfirst_N70985 then
+                        if not jfirst_N70995 then
                             l_pointerIndex = ji(l_pointerIndex - 1)
                         end
-                        jfirst_N70985 = false
+                        jfirst_N70995 = false
                         if not jt(jb(l_pointerIndex >= 0)) then break end
                         do
                     local l_pointerId: integer = jm_getPointerId_1__hI(l_motionEvent, l_pointerIndex)
@@ -164,19 +164,19 @@ function GameInputMotionEventProcessorAPI5__m_process_1__pO(this: integer, p_mot
                         if jexc ~= 0 then do break end end
                     end
                         end
-                    ::jcl_N70985::
+                    ::jcl_N70995::
                     end
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69968 end
             elseif jt(jb(l_action == MotionEvent__sget_ACTION_MOVE())) then
                 do
                     local l_pointerIndex: integer = l_totalMinusOne
-                    local jfirst_N70406: boolean = true
+                    local jfirst_N70416: boolean = true
                     while true do
-                        if not jfirst_N70406 then
+                        if not jfirst_N70416 then
                             l_pointerIndex = ji(l_pointerIndex - 1)
                         end
-                        jfirst_N70406 = false
+                        jfirst_N70416 = false
                         if not jt(jb(l_pointerIndex >= 0)) then break end
                         do
                     local l_pointerId: integer = jm_getPointerId_1__hI(l_motionEvent, l_pointerIndex)
@@ -192,13 +192,13 @@ function GameInputMotionEventProcessorAPI5__m_process_1__pO(this: integer, p_mot
                         if jexc ~= 0 then do break end end
                     end
                         end
-                    ::jcl_N70406::
+                    ::jcl_N70416::
                     end
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69968 end
             end
-            break
         end
+        ::jtr_N69968::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

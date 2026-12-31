@@ -53,18 +53,18 @@ function AbeClientLicense__init_1(this: integer, p_hashtable: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69126: boolean = true
+            local jfirst_N69191: boolean = true
             while true do
-                if not jfirst_N69126 then
+                if not jfirst_N69191 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69126 = false
+                jfirst_N69191 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_add_1__hU(AbeClientLicense__uget_servers(this), jm_get_1__hI(l_vector, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69126::
+            ::jcl_N69191::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -129,7 +129,7 @@ function AbeClientLicense__m_toString_0(this: integer): integer
         local l_BREAK: integer = jr_str("<br/>")
         jm_append_1__hS(l_stringBuffer, jr_str("License Id: "))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getLicenseId_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getLicenseId_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, l_BREAK)
         if jexc ~= 0 then do return 0 end end
@@ -151,12 +151,12 @@ function AbeClientLicense__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70742: boolean = true
+            local jfirst_N70807: boolean = true
             while true do
-                if not jfirst_N70742 then
+                if not jfirst_N70807 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70742 = false
+                jfirst_N70807 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_nextServerString: integer = jm_get_1__hI(l_serverVector, l_index)
@@ -168,7 +168,7 @@ function AbeClientLicense__m_toString_0(this: integer): integer
             jm_append_1__hS(l_stringBuffer, l_BREAK)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70742::
+            ::jcl_N70807::
             end
         end
         if jexc ~= 0 then do return 0 end end

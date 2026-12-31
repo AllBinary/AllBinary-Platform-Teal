@@ -35,7 +35,7 @@ function LogUtil__clinit(): integer
     return 0
 end
 function LogUtil__initFields(this: integer): integer
-    LogUtil__uset_logger(this, Logger__s_getLogger_1__hS(jm_getName_0(jr_str("LogUtil"))))
+    LogUtil__uset_logger(this, Logger__s_getLogger_1__hS(jm_getName_0(jr_classObject(jcid_LogUtil))))
     if jexc ~= 0 then return 0 end
     LogUtil__uset_logFormatUtil(this, LogFormatUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
@@ -59,7 +59,7 @@ function LogUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LogUtil__m_putL_1__pO(this: integer, p_log: integer): integer
+function LogUtil__m_putL_1__pO__xLog(this: integer, p_log: integer): integer
     local l_log: integer = p_log
         local l_specialMessage: integer = jm_getSpecialMessage_0(l_log)
         if jexc ~= 0 then do return 0 end end
@@ -73,7 +73,7 @@ function LogUtil__m_putL_1__pO(this: integer, p_log: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LogUtil__m_putF_3__pSOS(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer): integer
+function LogUtil__m_putF_3__pSOS__xString_Any_String(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer): integer
     local l_specialMessage: integer = p_specialMessage
     local l_anyType: integer = p_anyType
     local l_functionName: integer = p_functionName
@@ -89,31 +89,31 @@ function LogUtil__m_putFS_3__pSSS(this: integer, p_specialMessage: integer, p_cl
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LogUtil__m_put_4__pSOSO(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer, p_exception: integer): integer
+function LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this: integer, p_specialMessage: integer, p_anyType: integer, p_functionName: integer, p_exception: integer): integer
     local l_specialMessage: integer = p_specialMessage
     local l_anyType: integer = p_anyType
     local l_functionName: integer = p_functionName
     local l_exception: integer = p_exception
-        while true do
+        do
             local l_className: integer = jgetf_EMPTY(CommonStrings__s_getInstance_0())
-            if jexc ~= 0 then do break end end
-            local l_clazz: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70059 end
+            local l_clazz: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N70059 end
             if jt(jb(jm_getName_0(l_clazz) ~= 0)) then
                 l_className = jm_getName_0(l_clazz)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70059 end
             end
             local l_message: integer = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70059 end
             if jt(jb(l_exception ~= 0)) then
                 jm_log_3__hUSO(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70059 end
             else
                 jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70059 end
             end
-            break
         end
+        ::jtr_N70059::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -121,23 +121,23 @@ function LogUtil__m_put_4__pSOSO(this: integer, p_specialMessage: integer, p_any
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LogUtil__m_putS_4__pSSSO(this: integer, p_specialMessage: integer, p_className: integer, p_functionName: integer, p_exception: integer): integer
+function LogUtil__m_putS_4__pSSSO__xString_String_String_Any(this: integer, p_specialMessage: integer, p_className: integer, p_functionName: integer, p_exception: integer): integer
     local l_specialMessage: integer = p_specialMessage
     local l_className: integer = p_className
     local l_functionName: integer = p_functionName
     local l_exception: integer = p_exception
-        while true do
+        do
             local l_message: integer = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70628 end
             if jt(jb(l_exception ~= 0)) then
                 jm_log_3__hUSO(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70628 end
             else
                 jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70628 end
             end
-            break
         end
+        ::jtr_N70628::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

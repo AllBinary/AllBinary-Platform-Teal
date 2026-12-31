@@ -47,7 +47,7 @@ function VehicleProperties__m_getVehicleFrictionProperties_0(this: integer): int
         do return VehicleProperties__uget_vehicleFrictionProperties(this) end
     return 0
 end
-function VehicleProperties__m_setVehicleFrictionProperties_1__pO(this: integer, p_vehicleFrictionProperties: integer): integer
+function VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties(this: integer, p_vehicleFrictionProperties: integer): integer
     local l_vehicleFrictionProperties: integer = p_vehicleFrictionProperties
         VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties)
     return 0

@@ -38,7 +38,7 @@ function StringComparator__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function StringComparator__m_compare_2__pOO(this: integer, p_anyType: integer, p_object2: integer): integer
+function StringComparator__m_compare_2__pOO__xAny_Any(this: integer, p_anyType: integer, p_object2: integer): integer
     local l_anyType: integer = p_anyType
     local l_object2: integer = p_object2
         local l_string: integer = l_anyType

@@ -63,10 +63,10 @@ function NullGameCanvas__initFields(this: integer): integer
 end
 function NullGameCanvas__s_createNull_0(): integer
     NullGameCanvas__clinit()
-        while true do
-            do return NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0()) end
-            break
+        do
+            do local jreturn: integer = NullGameCanvas__new_1(AllBinaryGameLayerManager__s_getNullInstance_0()) if jexc ~= 0 then goto jtr_N83468 end do return jreturn end end
         end
+        ::jtr_N83468::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -116,7 +116,9 @@ function NullGameCanvas__new_1(p_gameLayerManager: integer): integer
     return this
 end
 function NullGameCanvas__m_isGameOver_0(this: integer): integer
-        do return 0 end
+        do
+            do return 0 end
+        end
     return 0
 end
 function NullGameCanvas__m_setRunning_1__pZ(this: integer, p_running: integer): integer
@@ -125,20 +127,26 @@ function NullGameCanvas__m_setRunning_1__pZ(this: integer, p_running: integer): 
     return 0
 end
 function NullGameCanvas__m_isRunning_0(this: integer): integer
-        do return NullGameCanvas__uget_runningNull(this) end
+        do
+            do return NullGameCanvas__uget_runningNull(this) end
+        end
     return 0
 end
 function NullGameCanvas__m_pause_0(this: integer): integer
-        jm_setPaused_1__hZ(this, 1)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_setPaused_1__hZ(this, 1)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function NullGameCanvas__m_unPause_0(this: integer): integer
-        jm_setPaused_1__hZ(this, 0)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_setPaused_1__hZ(this, 0)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
-function NullGameCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function NullGameCanvas__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_removeAllCommands_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -150,18 +158,18 @@ function NullGameCanvas__m_buildGameInit_1__pZ(this: integer, p_isProgress: inte
     local l_isProgress: integer = p_isProgress
     return 0
 end
-function NullGameCanvas__m_draw_1__pO(this: integer, p_graphics: integer): integer
+function NullGameCanvas__m_draw_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end
 function NullGameCanvas__m_run_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this), jgetf_START_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N84950 end
             jm_putF_3__hSOS(NullGameCanvas__uget_logUtil(this), jgetf_END_RUNNABLE(NullGameCanvas__uget_commonStrings(this)), this, jgetf_RUN(NullGameCanvas__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N84950 end
         end
+        ::jtr_N84950::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

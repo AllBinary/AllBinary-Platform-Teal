@@ -62,12 +62,12 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this: i
         local l_list: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N69264: boolean = true
+            local jfirst_N69682: boolean = true
             while true do
-                if not jfirst_N69264 then
+                if not jfirst_N69682 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69264 = false
+                jfirst_N69682 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index)
@@ -81,7 +81,7 @@ function BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this: i
             jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69264::
+            ::jcl_N69682::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -101,12 +101,12 @@ function BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this: inte
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69939: boolean = true
+            local jfirst_N70357: boolean = true
             while true do
-                if not jfirst_N69939 then
+                if not jfirst_N70357 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69939 = false
+                jfirst_N70357 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_key = jr_aget(jgetf_objectArray(l_keyList), l_index)
@@ -130,7 +130,7 @@ function BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this: inte
                 end
             end
                 end
-            ::jcl_N69939::
+            ::jcl_N70357::
             end
         end
         if jexc ~= 0 then do return 0 end end

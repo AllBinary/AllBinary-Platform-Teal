@@ -77,7 +77,7 @@ function TrueTypeFontUtilBase__new_1(p_scale: integer): integer
     return this
 end
 function TrueTypeFontUtilBase__m_getAsTextureSize_1__pI(this: integer, p_textureSize: integer): integer
-    local l_textureSize: integer = p_textureSize
+    local l_textureSize: integer = p_textureSize p_textureSize = 0
         if jt(jb(l_textureSize <= 64)) then
             l_textureSize = 64
         elseif jt(jb(l_textureSize <= 128)) then
@@ -93,7 +93,7 @@ function TrueTypeFontUtilBase__m_getAsTextureSize_1__pI(this: integer, p_texture
     return 0
 end
 function TrueTypeFontUtilBase__m_getCellSize_1__pI(this: integer, p_cellSize: integer): integer
-    local l_cellSize: integer = p_cellSize
+    local l_cellSize: integer = p_cellSize p_cellSize = 0
         if jt(jb(l_cellSize <= 16)) then
             l_cellSize = 16
         elseif jt(jb(l_cellSize <= 32)) then

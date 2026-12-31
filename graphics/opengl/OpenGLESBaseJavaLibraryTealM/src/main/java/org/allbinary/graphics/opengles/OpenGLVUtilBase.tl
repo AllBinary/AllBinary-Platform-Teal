@@ -37,21 +37,21 @@ function OpenGLVUtilBase__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLVUtilBase__m_glTexEnvix_4__pOIII(this: integer, p_gl: integer, p_target: integer, p_pname: integer, p_param: integer): integer
+function OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int(this: integer, p_gl: integer, p_target: integer, p_pname: integer, p_param: integer): integer
     local l_gl: integer = p_gl
     local l_target: integer = p_target
     local l_pname: integer = p_pname
     local l_param: integer = p_param
     return 0
 end
-function OpenGLVUtilBase__m_glTexParameterix_4__pOIII(this: integer, p_gl: integer, p_target: integer, p_pname: integer, p_param: integer): integer
+function OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int(this: integer, p_gl: integer, p_target: integer, p_pname: integer, p_param: integer): integer
     local l_gl: integer = p_gl
     local l_target: integer = p_target
     local l_pname: integer = p_pname
     local l_param: integer = p_param
     return 0
 end
-function OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ(this: integer, p_gl: integer, p_textureId: integer, p_target: integer, p_generateMipMap: integer): integer
+function OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean(this: integer, p_gl: integer, p_textureId: integer, p_target: integer, p_generateMipMap: integer): integer
     local l_gl: integer = p_gl
     local l_textureId: integer = p_textureId
     local l_target: integer = p_target

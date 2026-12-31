@@ -48,7 +48,7 @@ function NullEventListener__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullEventListener__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
     return 0
 end

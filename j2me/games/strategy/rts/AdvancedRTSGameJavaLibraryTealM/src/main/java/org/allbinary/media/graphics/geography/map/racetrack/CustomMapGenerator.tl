@@ -62,33 +62,33 @@ function CustomMapGenerator__m_copyMapIntoCustomMap_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(l_mapArray) - 1)
-            local jfirst_N77438: boolean = true
+            local jfirst_N77476: boolean = true
             while true do
-                if not jfirst_N77438 then
+                if not jfirst_N77476 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N77438 = false
+                jfirst_N77476 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             do
                 local l_index2: integer = l_startIndex2
-                local jfirst_N77446: boolean = true
+                local jfirst_N77484: boolean = true
                 while true do
-                    if not jfirst_N77446 then
+                    if not jfirst_N77484 then
                         l_index2 = ji(l_index2 - 1)
                     end
-                    jfirst_N77446 = false
+                    jfirst_N77484 = false
                     if not jt(jb(l_index2 >= 0)) then break end
                     do
                 jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIIU(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2)))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N77446::
+                ::jcl_N77484::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77438::
+            ::jcl_N77476::
             end
         end
         if jexc ~= 0 then do return 0 end end

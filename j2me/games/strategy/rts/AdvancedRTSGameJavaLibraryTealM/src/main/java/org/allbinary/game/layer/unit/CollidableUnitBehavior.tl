@@ -44,7 +44,7 @@ function CollidableUnitBehavior__new_1(p_collidable: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CollidableUnitBehavior__m_collideNone_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface)
@@ -56,7 +56,7 @@ function CollidableUnitBehavior__m_collideNone_2__pOO(this: integer, p_ownerLaye
         end
     return 0
 end
-function CollidableUnitBehavior__m_steer_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         local l_ownerUnitLayer: integer = l_ownerLayer
@@ -78,7 +78,7 @@ function CollidableUnitBehavior__m_steer_2__pOO(this: integer, p_ownerLayer: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CollidableUnitBehavior__m_chase_2__pOO(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
+function CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this: integer, p_ownerLayer: integer, p_collidableInterfaceCompositeInterface: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_collidableInterfaceCompositeInterface: integer = p_collidableInterfaceCompositeInterface
         local l_rtsLayer: integer = l_collidableInterfaceCompositeInterface
@@ -97,7 +97,7 @@ function CollidableUnitBehavior__m_chase_2__pOO(this: integer, p_ownerLayer: int
         end
     return 0
 end
-function CollidableUnitBehavior__m_collideUnit_2__pOO(this: integer, p_ownerLayer: integer, p_unitLayer: integer): integer
+function CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer(this: integer, p_ownerLayer: integer, p_unitLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
     local l_unitLayer: integer = p_unitLayer
         local l_ownerUnitLayer: integer = l_ownerLayer
@@ -205,27 +205,27 @@ function SimpleSteeringVisitor__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SimpleSteeringVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function SimpleSteeringVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
             local l_logUtil: integer = LogUtil__s_getInstance_0()
             if jexc ~= 0 then do return 0 end end
-            while true do
+            do
                 local l_ownerLayer: integer = l_anyType
                 if jt(jb(jm_size_0(jm_getList_0(this)) > 0)) then
                     local l_allbinaryLayer: integer = jm_get_1__hI(jm_getList_0(this), 0)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N87060 end
                     local l_clear: integer = jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(SimpleSteeringVisitor__uget_jouter(this), l_ownerLayer, l_allbinaryLayer)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N87060 end
                     if jt(l_clear) then
                         jm_clear_0(jm_getList_0(this))
-                        if jexc ~= 0 then do break end end
-                        do return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) end
+                        if jexc ~= 0 then goto jtr_N87060 end
+                        do local jreturn: integer = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) if jexc ~= 0 then goto jtr_N87060 end do return jreturn end end
                     end
-                    do return jgetf_TRUE(BooleanFactory__s_getInstance_0()) end
+                    do local jreturn: integer = jgetf_TRUE(BooleanFactory__s_getInstance_0()) if jexc ~= 0 then goto jtr_N87060 end do return jreturn end end
                 end
-                do return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) end
-                break
+                do local jreturn: integer = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) if jexc ~= 0 then goto jtr_N87060 end do return jreturn end end
             end
+            ::jtr_N87060::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

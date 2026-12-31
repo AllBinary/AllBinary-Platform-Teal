@@ -38,7 +38,7 @@ function MachineAccessControlAddress__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MachineAccessControlAddress__m_compareTo_1__pO(this: integer, p_componentInterface: integer): integer
+function MachineAccessControlAddress__m_compareTo_1__pO__xHardwareComponentInterface(this: integer, p_componentInterface: integer): integer
     local l_componentInterface: integer = p_componentInterface
         do return 1 end
     return 0

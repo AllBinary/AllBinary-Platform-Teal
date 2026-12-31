@@ -72,7 +72,7 @@ function GeographicMapCellHistory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeographicMapCellHistory__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -94,7 +94,7 @@ function GeographicMapCellHistory__m_getSize_0(this: integer): integer
         do return jm_size_0(GeographicMapCellHistory__uget_list(this)) end
     return 0
 end
-function GeographicMapCellHistory__m_trackAll_1__pO(this: integer, p_list: integer): integer
+function GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         local l_size: integer = jm_size_0(l_list)
         if jexc ~= 0 then do return 0 end end
@@ -105,12 +105,12 @@ function GeographicMapCellHistory__m_trackAll_1__pO(this: integer, p_list: integ
         local l_geographicMapCellPosition: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N74055: boolean = true
+            local jfirst_N74184: boolean = true
             while true do
-                if not jfirst_N74055 then
+                if not jfirst_N74184 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74055 = false
+                jfirst_N74184 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_geographicMapCellPosition = jm_get_1__hI(l_list, l_index)
@@ -118,13 +118,13 @@ function GeographicMapCellHistory__m_trackAll_1__pO(this: integer, p_list: integ
             jm_track_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N74055::
+            ::jcl_N74184::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeographicMapCellHistory__m_track_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         if jt(jnot(jm_contains_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition))) then
             jm_add_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
@@ -142,7 +142,7 @@ function GeographicMapCellHistory__m_getVisited_0(this: integer): integer
         do return GeographicMapCellHistory__uget_visitedList(this) end
     return 0
 end
-function GeographicMapCellHistory__m_getAfterIfNotLast_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_localList: integer = GeographicMapCellHistory__uget_list(this)
         local l_index: integer = jm_indexOf_1__hO__xGeographicMapCellPosition(l_localList, l_geographicMapCellPosition)
@@ -161,12 +161,12 @@ function GeographicMapCellHistory__m_getFirstUnvisited_0(this: integer): integer
         local l_value: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N74966: boolean = true
+            local jfirst_N75095: boolean = true
             while true do
-                if not jfirst_N74966 then
+                if not jfirst_N75095 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74966 = false
+                jfirst_N75095 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_value = jm_get_1__hI(GeographicMapCellHistory__uget_visitedList(this), l_index)
@@ -175,7 +175,7 @@ function GeographicMapCellHistory__m_getFirstUnvisited_0(this: integer): integer
                 do return jm_get_1__hI(l_localList, l_index) end
             end
                 end
-            ::jcl_N74966::
+            ::jcl_N75095::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -189,12 +189,12 @@ function GeographicMapCellHistory__m_getFirstUnvisitedIndex_0(this: integer): in
         local l_value: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N75358: boolean = true
+            local jfirst_N75487: boolean = true
             while true do
-                if not jfirst_N75358 then
+                if not jfirst_N75487 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75358 = false
+                jfirst_N75487 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_value = jm_get_1__hI(GeographicMapCellHistory__uget_visitedList(this), l_index)
@@ -203,14 +203,14 @@ function GeographicMapCellHistory__m_getFirstUnvisitedIndex_0(this: integer): in
                 do return l_index end
             end
                 end
-            ::jcl_N75358::
+            ::jcl_N75487::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return 0 end
     return 0
 end
-function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(this: integer, p_pathList: integer): integer
+function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList(this: integer, p_pathList: integer): integer
     local l_pathList: integer = p_pathList
         local l_inPathButNotTrackedList: integer = BasicArrayListD__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -220,12 +220,12 @@ function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(this: integer,
         local l_geographicMapCellPosition: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N75744: boolean = true
+            local jfirst_N75873: boolean = true
             while true do
-                if not jfirst_N75744 then
+                if not jfirst_N75873 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75744 = false
+                jfirst_N75873 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_geographicMapCellPosition = jm_get_1__hI(l_pathList, l_index)
@@ -235,14 +235,14 @@ function GeographicMapCellHistory__m_getInPathButNotTracked_1__pO(this: integer,
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N75744::
+            ::jcl_N75873::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_inPathButNotTrackedList end
     return 0
 end
-function GeographicMapCellHistory__m_isVisited_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_index: integer = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
         if jexc ~= 0 then do return 0 end end
@@ -257,7 +257,7 @@ function GeographicMapCellHistory__m_isVisited_1__pO(this: integer, p_geographic
         do return 0 end
     return 0
 end
-function GeographicMapCellHistory__m_visit_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_index: integer = jm_indexOf_1__hO__xGeographicMapCellPosition(GeographicMapCellHistory__uget_list(this), l_geographicMapCellPosition)
         if jexc ~= 0 then do return 0 end end
@@ -293,7 +293,7 @@ function GeographicMapCellHistory__m_isAllVisited2_0(this: integer): integer
         end
     return 0
 end
-function GeographicMapCellHistory__m_isPortionVisited_1__pO(this: integer, p_basicDecimal: integer): integer
+function GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal(this: integer, p_basicDecimal: integer): integer
     local l_basicDecimal: integer = p_basicDecimal
         local l_size: integer = jm_getSize_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -315,25 +315,25 @@ function GeographicMapCellHistory__m_reset_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(l_size - 1)
-            local jfirst_N77356: boolean = true
+            local jfirst_N77485: boolean = true
             while true do
-                if not jfirst_N77356 then
+                if not jfirst_N77485 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N77356 = false
+                jfirst_N77485 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             jm_set_2__hIO__xint_Boolean(l_localVisitedList, l_index, l_localFalseBoolean)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77356::
+            ::jcl_N77485::
             end
         end
         if jexc ~= 0 then do return 0 end end
         GeographicMapCellHistory__uset_totalVisited(this, 0)
     return 0
 end
-function GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(this: integer, p_graphics: integer, p_tiledLayer: integer, p_point: integer): integer
+function GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint(this: integer, p_graphics: integer, p_tiledLayer: integer, p_point: integer): integer
     local l_graphics: integer = p_graphics
     local l_tiledLayer: integer = p_tiledLayer
     local l_point: integer = p_point
@@ -350,24 +350,24 @@ function GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO(this
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeographicMapCellHistory__m_paintNotVisited_2__pOO(this: integer, p_graphics: integer, p_geographicMapInterface: integer): integer
+function GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap(this: integer, p_graphics: integer, p_geographicMapInterface: integer): integer
     local l_graphics: integer = p_graphics
     local l_geographicMapInterface: integer = p_geographicMapInterface
-        while true do
+        do
             jm_process_1__hO__xGraphics(GeographicMapCellHistory__uget_myFontProcessor(this), l_graphics)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78206 end
             jm_setColor_1__hI(l_graphics, GeographicMapCellHistory__uget_RED(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78206 end
             local l_localVisitedList: integer = GeographicMapCellHistory__uget_visitedList(this)
             local l_size: integer = jm_size_0(l_localVisitedList)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78206 end
             local l_geographicMapCellPosition: integer = 0
             local l_isCellVisitedBoolean: integer = 0
             do
                 local l_index: integer = l_size
-                local jfirst_N78302: boolean = true
+                local jfirst_N78431: boolean = true
                 while true do
-                    jfirst_N78302 = false
+                    jfirst_N78431 = false
                     if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                     do
                 l_geographicMapCellPosition = jm_get_1__hI(GeographicMapCellHistory__uget_list(this), l_index)
@@ -379,12 +379,12 @@ function GeographicMapCellHistory__m_paintNotVisited_2__pOO(this: integer, p_gra
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N78302::
+                ::jcl_N78431::
                 end
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N78206 end
         end
+        ::jtr_N78206::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

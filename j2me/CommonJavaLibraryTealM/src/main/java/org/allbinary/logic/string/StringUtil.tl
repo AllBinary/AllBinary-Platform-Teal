@@ -103,7 +103,7 @@ function StringUtil__m_count_2__pSC(this: integer, p_string: integer, p_aChar: i
         do return l_count end
     return 0
 end
-function StringUtil__m_toString_1__pO(this: integer, p_anyType: integer): integer
+function StringUtil__m_toString_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         if jt(jb(l_anyType ~= 0)) then
             do return jm_toString_0(l_anyType) end

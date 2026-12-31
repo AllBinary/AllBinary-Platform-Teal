@@ -89,19 +89,19 @@ end
 function IndexedBasicArrayListCache__m_addDefault_0(this: integer): integer
     return 0
 end
-function IndexedBasicArrayListCache__m_addObject_1__pO(this: integer, p_anyType: integer): integer
+function IndexedBasicArrayListCache__m_addObject_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function IndexedBasicArrayListCache__m_add_1__pO(this: integer, p_cacheableInterface: integer): integer
+function IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface(this: integer, p_cacheableInterface: integer): integer
     local l_cacheableInterface: integer = p_cacheableInterface
         jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function IndexedBasicArrayListCache__m_addArray_1__pA(this: integer, p_cacheableInterfaces: integer): integer
+function IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA(this: integer, p_cacheableInterfaces: integer): integer
     local l_cacheableInterfaces: integer = p_cacheableInterfaces
         jthrow(Exception__new_1(jr_str("No Imple")))
         if jexc ~= 0 then do return 0 end end

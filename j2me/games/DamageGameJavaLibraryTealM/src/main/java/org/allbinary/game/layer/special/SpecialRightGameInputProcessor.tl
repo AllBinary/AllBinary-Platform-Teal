@@ -39,7 +39,7 @@ function SpecialRightGameInputProcessor__new_1(p_collidableDestroyableDamageable
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpecialRightGameInputProcessor__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function SpecialRightGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
         jm_right_0(SpecialRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))

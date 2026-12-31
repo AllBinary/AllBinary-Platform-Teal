@@ -59,7 +59,7 @@ function ImageColorResults__m_getColorRange_0(this: integer): integer
         do return ImageColorResults__uget_colorRange(this) end
     return 0
 end
-function ImageColorResults__m_setColorRange_1__pO(this: integer, p_colorRange: integer): integer
+function ImageColorResults__m_setColorRange_1__pO__xColorRange(this: integer, p_colorRange: integer): integer
     local l_colorRange: integer = p_colorRange
         ImageColorResults__uset_colorRange(this, l_colorRange)
     return 0
@@ -68,7 +68,7 @@ function ImageColorResults__m_getColorAverage_0(this: integer): integer
         do return ImageColorResults__uget_colorAverage(this) end
     return 0
 end
-function ImageColorResults__m_setColorAverage_1__pO(this: integer, p_colorAverage: integer): integer
+function ImageColorResults__m_setColorAverage_1__pO__xColorAverage(this: integer, p_colorAverage: integer): integer
     local l_colorAverage: integer = p_colorAverage
         ImageColorResults__uset_colorAverage(this, l_colorAverage)
     return 0

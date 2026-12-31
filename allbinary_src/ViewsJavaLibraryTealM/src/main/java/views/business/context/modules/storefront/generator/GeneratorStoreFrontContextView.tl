@@ -58,10 +58,10 @@ function GeneratorStoreFrontContextView__m_view_1__pS(this: integer, p_group: in
     return 0
 end
 function GeneratorStoreFrontContextView__m_view_0(this: integer): integer
-        while true do
-            do return jm_view_1__hS(this, jgetf_ALL(TransformInfosData__s_getInstance_0())) end
-            break
+        do
+            do local jreturn: integer = jm_view_1__hS(this, jgetf_ALL(TransformInfosData__s_getInstance_0())) if jexc ~= 0 then goto jtr_N70288 end do return jreturn end end
         end
+        ::jtr_N70288::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

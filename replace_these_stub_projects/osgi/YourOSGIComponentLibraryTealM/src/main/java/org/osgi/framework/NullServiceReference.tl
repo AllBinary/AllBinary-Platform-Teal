@@ -46,7 +46,7 @@ function NullServiceReference__m_getPropertyKeys_0(this: integer): integer
         do return jm_getArrayInstance_0(StringUtil__s_getInstance_0()) end
     return 0
 end
-function NullServiceReference__m_compareTo_1__pO(this: integer, p_o: integer): integer
+function NullServiceReference__m_compareTo_1__pO__xAny(this: integer, p_o: integer): integer
     local l_o: integer = p_o
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

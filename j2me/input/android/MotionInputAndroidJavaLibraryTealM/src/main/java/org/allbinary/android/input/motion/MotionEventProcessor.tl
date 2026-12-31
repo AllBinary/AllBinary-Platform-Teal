@@ -38,7 +38,7 @@ function MotionEventProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function MotionEventProcessor__m_process_1__pO(this: integer, p_motionEvent: integer): integer
+function MotionEventProcessor__m_process_1__pO__xMotionEvent(this: integer, p_motionEvent: integer): integer
     local l_motionEvent: integer = p_motionEvent
     return 0
 end

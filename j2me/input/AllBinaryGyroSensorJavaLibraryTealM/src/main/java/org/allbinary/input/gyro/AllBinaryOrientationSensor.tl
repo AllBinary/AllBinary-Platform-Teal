@@ -41,7 +41,7 @@ function AllBinaryOrientationSensor__initFields(this: integer): integer
     if jexc ~= 0 then return 0 end
     return 0
 end
-function AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO(this: integer, p_completeMotionGestureInputEventListenerInterface: integer): integer
+function AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO__xCompleteMotionGestureInputEventListenerInterface(this: integer, p_completeMotionGestureInputEventListenerInterface: integer): integer
     local l_completeMotionGestureInputEventListenerInterface: integer = p_completeMotionGestureInputEventListenerInterface
         AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface)
     return 0

@@ -57,7 +57,7 @@ function OSGIServiceUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OSGIServiceUtil__m_getServicesObjectVector_2__pOA(this: integer, p_bundleContext: integer, p_serviceReferences: integer): integer
+function OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA(this: integer, p_bundleContext: integer, p_serviceReferences: integer): integer
     local l_bundleContext: integer = p_bundleContext
     local l_serviceReferences: integer = p_serviceReferences
         local l_vector: integer = BasicArrayListD__new_0()
@@ -68,12 +68,12 @@ function OSGIServiceUtil__m_getServicesObjectVector_2__pOA(this: integer, p_bund
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N68816: boolean = true
+                local jfirst_N68838: boolean = true
                 while true do
-                    if not jfirst_N68816 then
+                    if not jfirst_N68838 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N68816 = false
+                    jfirst_N68838 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_serviceReference: integer = jr_aget(l_serviceReferences, l_index)
@@ -89,7 +89,7 @@ function OSGIServiceUtil__m_getServicesObjectVector_2__pOA(this: integer, p_bund
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N68816::
+                ::jcl_N68838::
                 end
             end
             if jexc ~= 0 then do return 0 end end

@@ -85,7 +85,7 @@ function LayerManagerLogging__s_getInstance_0(): integer
         do return LayerManagerLogging__sget_instance() end
     return 0
 end
-function LayerManagerLogging__m_append_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManagerLogging__m_append_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
         if jexc ~= 0 then do return 0 end end
@@ -93,7 +93,7 @@ function LayerManagerLogging__m_append_1__pO(this: integer, p_layerInterface: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerManagerLogging__m_appendAt_2__pOI(this: integer, p_layerInterface: integer, p_index: integer): integer
+function LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int(this: integer, p_layerInterface: integer, p_index: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_index: integer = p_index
         jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
@@ -102,7 +102,7 @@ function LayerManagerLogging__m_appendAt_2__pOI(this: integer, p_layerInterface:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LayerManagerLogging__m_remove_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         if jt(jb(l_layerInterface == 0)) then
             jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
@@ -117,7 +117,7 @@ function LayerManagerLogging__m_remove_1__pO(this: integer, p_layerInterface: in
         end
     return 0
 end
-function LayerManagerLogging__m_removeResult_3__pOOZ(this: integer, p_layerManager: integer, p_layerInterface: integer, p_result: integer): integer
+function LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean(this: integer, p_layerManager: integer, p_layerInterface: integer, p_result: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_layerInterface: integer = p_layerInterface
     local l_result: integer = p_result
@@ -142,7 +142,7 @@ function LayerManagerLogging__m_removeResult_3__pOOZ(this: integer, p_layerManag
         end
     return 0
 end
-function LayerManagerLogging__m_log_1__pO(this: integer, p_layerManager: integer): integer
+function LayerManagerLogging__m_log_1__pO__xLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
         jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
         if jexc ~= 0 then do return 0 end end
@@ -157,12 +157,12 @@ function LayerManagerLogging__m_log_1__pO(this: integer, p_layerManager: integer
         local l_allBinaryLayer: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N72931: boolean = true
+            local jfirst_N72952: boolean = true
             while true do
-                if not jfirst_N72931 then
+                if not jfirst_N72952 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72931 = false
+                jfirst_N72952 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_allBinaryLayer = (jm_getLayerAt_1__hI(l_layerManager, l_index))
@@ -170,7 +170,7 @@ function LayerManagerLogging__m_log_1__pO(this: integer, p_layerManager: integer
             jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this), jm_getName_0(l_allBinaryLayer)), jgetf_COMMA(l_commonSeps))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72931::
+            ::jcl_N72952::
             end
         end
         if jexc ~= 0 then do return 0 end end

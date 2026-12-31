@@ -45,7 +45,7 @@ function PathFinderGraphHackVisitorFactory__new_3(p_edgeMinimum: integer, p_minP
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathFinderGraphHackVisitorFactory__m_getInstance_1__pO(this: integer, p_geographicMapInterface: integer): integer
+function PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap(this: integer, p_geographicMapInterface: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
         do return PathFinderGraphHackVisitor__new_4(l_geographicMapInterface, PathFinderGraphHackVisitorFactory__uget_edgeMinimum(this), PathFinderGraphHackVisitorFactory__uget_minPathWeight(this), PathFinderGraphHackVisitorFactory__uget_maxPathWeight(this)) end
     return 0

@@ -55,11 +55,11 @@ function WaypointPathRunnableBase__m_setRunning_1__pZ(this: integer, p_isRunning
         WaypointPathRunnableBase__uset_runningP(this, l_isRunning)
     return 0
 end
-function WaypointPathRunnableBase__m_setThread_1__pO(this: integer, p_thread: integer): integer
+function WaypointPathRunnableBase__m_setThread_1__pO__xThread(this: integer, p_thread: integer): integer
     local l_thread: integer = p_thread
     return 0
 end
-function WaypointPathRunnableBase__m_setTargetLayer_1__pO(this: integer, p_waypointLayer: integer): integer
+function WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface(this: integer, p_waypointLayer: integer): integer
     local l_waypointLayer: integer = p_waypointLayer
         WaypointPathRunnableBase__uset_targetPathFindingLayer(this, l_waypointLayer)
         jm_setPriority_0(this)
@@ -81,7 +81,7 @@ function WaypointPathRunnableBase__m_getTargetLayer_0(this: integer): integer
         do return WaypointPathRunnableBase__uget_targetPathFindingLayer(this) end
     return 0
 end
-function WaypointPathRunnableBase__m_setUnitLayer_1__pO(this: integer, p_unitLayer: integer): integer
+function WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface(this: integer, p_unitLayer: integer): integer
     local l_unitLayer: integer = p_unitLayer
         WaypointPathRunnableBase__uset_pathFindingLayer(this, l_unitLayer)
     return 0

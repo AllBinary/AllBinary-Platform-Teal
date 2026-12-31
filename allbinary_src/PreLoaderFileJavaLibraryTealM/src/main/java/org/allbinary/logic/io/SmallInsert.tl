@@ -49,16 +49,16 @@ function SmallInsert__new_1(p_fileName: integer): integer
 end
 function SmallInsert__m_atBeginning_1__pS(this: integer, p_text: integer): integer
     local l_text: integer = p_text
-        while true do
+        do
             local l_idFile: integer = FileOutputStream__new_1(SmallInsert__uget_fileName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69277 end
             local l_idOutData: integer = DataOutputStream__new_1(l_idFile)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69277 end
             jm_writeBytes_1__hS(l_idOutData, jr_concat(l_text, SmallInsert__uget_string(this)))
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N69277 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N69277 end do return jreturn end end
         end
+        ::jtr_N69277::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -74,33 +74,33 @@ end
 function SmallInsert__m_after_2__pSS(this: integer, p_text: integer, p_after: integer): integer
     local l_text: integer = p_text
     local l_after: integer = p_after
-        while true do
+        do
             local l_index: integer = jm_indexOf_1__hS(SmallInsert__uget_string(this), l_after)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69657 end
             if jt(jb(l_index < 0)) then
                 jr_println(jr_concat(jr_concat(jr_concat(jr_str("No such start: "), l_after), jr_str(" in: ")), SmallInsert__uget_string(this)))
-                if jexc ~= 0 then do break end end
-                do return 0 end
+                if jexc ~= 0 then goto jtr_N69657 end
+                do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N69657 end do return jreturn end end
             end
             l_index = ji(l_index + jm_length_0(l_after))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69657 end
             local l_start: integer = jm_substring_2__hII(SmallInsert__uget_string(this), 0, l_index)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69657 end
             local l_end: integer = jm_substring_2__hII(SmallInsert__uget_string(this), ji(l_index + 1), jm_length_0(SmallInsert__uget_string(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69657 end
             local l_idFile: integer = FileOutputStream__new_1(SmallInsert__uget_fileName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69657 end
             local l_idOutData: integer = DataOutputStream__new_1(l_idFile)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69657 end
             jm_writeBytes_1__hS(l_idOutData, jr_concat(jr_concat(l_start, l_text), l_end))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69657 end
             jm_close_0(l_idOutData)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69657 end
             jm_close_0(l_idFile)
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N69657 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N69657 end do return jreturn end end
         end
+        ::jtr_N69657::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -115,16 +115,16 @@ function SmallInsert__m_after_2__pSS(this: integer, p_text: integer, p_after: in
 end
 function SmallInsert__m_atEnd_1__pS(this: integer, p_text: integer): integer
     local l_text: integer = p_text
-        while true do
+        do
             local l_idFile: integer = FileOutputStream__new_1(SmallInsert__uget_fileName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70458 end
             local l_idOutData: integer = DataOutputStream__new_1(l_idFile)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70458 end
             jm_writeBytes_1__hS(l_idOutData, jr_concat(SmallInsert__uget_string(this), l_text))
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N70458 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N70458 end do return jreturn end end
         end
+        ::jtr_N70458::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

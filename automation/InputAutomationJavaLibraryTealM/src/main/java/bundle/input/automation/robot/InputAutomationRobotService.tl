@@ -31,7 +31,7 @@ function InputAutomationRobotService__init_1(this: integer, p_inputRobotInterfac
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     InputAutomationRobotService__initFields(this)
-        jm_setInputRobotInterfaceArray_1__hA(this, l_inputRobotInterfaceArray)
+        jm_setInputRobotInterfaceArray_1__hA__xInputRobotInterfaceA(this, l_inputRobotInterfaceArray)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -46,7 +46,7 @@ function InputAutomationRobotService__m_getInputRobotInterfaceArray_0(this: inte
         do return InputAutomationRobotService__uget_inputRobotInterfaceArray(this) end
     return 0
 end
-function InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA(this: integer, p_inputRobotInterfaceArray: integer): integer
+function InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA__xInputRobotInterfaceA(this: integer, p_inputRobotInterfaceArray: integer): integer
     local l_inputRobotInterfaceArray: integer = p_inputRobotInterfaceArray
         InputAutomationRobotService__uset_inputRobotInterfaceArray(this, l_inputRobotInterfaceArray)
     return 0

@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.input.automation.module.game.test
 -- jclass TestModuleFactory extends AbstractInputAutomationFactory
--- jfield TestModuleFactory blankModuleConfigurationJPanel
+-- jfield TestModuleFactory lockObject blankModuleConfigurationJPanel
 global TestModuleFactory__sinit: integer = 0
 global TestModuleFactory__sv_NAME: integer = 0
 function TestModuleFactory__sget_NAME(): integer
@@ -35,6 +35,8 @@ function TestModuleFactory__clinit(): integer
     return 0
 end
 function TestModuleFactory__initFields(this: integer): integer
+    TestModuleFactory__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     return 0
 end
 function TestModuleFactory__init_0(this: integer): integer
@@ -59,7 +61,9 @@ function TestModuleFactory__m_getConfigurationJPanel_0(this: integer): integer
     return 0
 end
 function TestModuleFactory__m_getInstance_0(this: integer): integer
-        do return 0 end
+        do
+            do return 0 end
+        end
     return 0
 end
 

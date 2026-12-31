@@ -57,7 +57,7 @@ function BasicAIProcessor__new_6(p_name: integer, p_geographicMapCellHistory: in
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicAIProcessor__m_setNewPath_2__pOO(this: integer, p_geographicMapCellHistory: integer, p_chosenPathList: integer): integer
+function BasicAIProcessor__m_setNewPath_2__pOO__xGeographicMapCellHistory_BasicArrayList(this: integer, p_geographicMapCellHistory: integer, p_chosenPathList: integer): integer
     local l_geographicMapCellHistory: integer = p_geographicMapCellHistory
     local l_chosenPathList: integer = p_chosenPathList
         jm_setGeographicMapCellHistory_1__hO__xGeographicMapCellHistory(this, l_geographicMapCellHistory)
@@ -78,7 +78,7 @@ function BasicAIProcessor__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO(this: integer, p_currentGeographicMapCellPosition: integer): integer
+function BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPosition(this: integer, p_currentGeographicMapCellPosition: integer): integer
     local l_currentGeographicMapCellPosition: integer = p_currentGeographicMapCellPosition
         local l_keyDirection: integer = (-1)
         local l_goToGeographicMapCellPosition: integer = jm_getNextChosenOnPathGeographicMapCellPosition_0(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this))
@@ -101,7 +101,7 @@ function BasicAIProcessor__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicAIProcessor__m_processAI_2__pOO(this: integer, p_myManager: integer, p_currentGeographicMapCellPosition: integer): integer
+function BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPosition(this: integer, p_myManager: integer, p_currentGeographicMapCellPosition: integer): integer
     local l_myManager: integer = p_myManager
     local l_currentGeographicMapCellPosition: integer = p_currentGeographicMapCellPosition
         local l_keyDirection: integer = (-1)
@@ -132,7 +132,7 @@ function BasicAIProcessor__m_getGeographicMapCellPathHistoryInfo_0(this: integer
         do return BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this) end
     return 0
 end
-function BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO(this: integer, p_geographicMapCellPathHistoryInfo: integer): integer
+function BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO__xGeographicMapCellPathHistoryInfo(this: integer, p_geographicMapCellPathHistoryInfo: integer): integer
     local l_geographicMapCellPathHistoryInfo: integer = p_geographicMapCellPathHistoryInfo
         BasicAIProcessor__uset_geographicMapCellPathHistoryInfo(this, l_geographicMapCellPathHistoryInfo)
     return 0
@@ -141,7 +141,7 @@ function BasicAIProcessor__m_getGeographicMapCellHistory_0(this: integer): integ
         do return BasicAIProcessor__uget_geographicMapCellHistory(this) end
     return 0
 end
-function BasicAIProcessor__m_setGeographicMapCellHistory_1__pO(this: integer, p_geographicMapCellHistory: integer): integer
+function BasicAIProcessor__m_setGeographicMapCellHistory_1__pO__xGeographicMapCellHistory(this: integer, p_geographicMapCellHistory: integer): integer
     local l_geographicMapCellHistory: integer = p_geographicMapCellHistory
         BasicAIProcessor__uset_geographicMapCellHistory(this, l_geographicMapCellHistory)
     return 0

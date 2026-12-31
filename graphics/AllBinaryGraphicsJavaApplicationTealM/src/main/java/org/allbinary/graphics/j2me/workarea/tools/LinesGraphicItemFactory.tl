@@ -37,7 +37,7 @@ function LinesGraphicItemFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LinesGraphicItemFactory__m_getInstance_1__pO(this: integer, p_canvasJPanel: integer): integer
+function LinesGraphicItemFactory__m_getInstance_1__pO__xCanvasJPanel(this: integer, p_canvasJPanel: integer): integer
     local l_canvasJPanel: integer = p_canvasJPanel
         do return LinesGraphicItem__new_0() end
     return 0

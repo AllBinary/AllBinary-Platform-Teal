@@ -52,7 +52,7 @@ function NullWriter__m_write_1__pI(this: integer, p_c: integer): integer
     local l_c: integer = p_c
     return 0
 end
-function NullWriter__m_write_3__pAII(this: integer, p_cbuf: integer, p_off: integer, p_len: integer): integer
+function NullWriter__m_write_3__pAII__xcharA_int_int(this: integer, p_cbuf: integer, p_off: integer, p_len: integer): integer
     local l_cbuf: integer = p_cbuf
     local l_off: integer = p_off
     local l_len: integer = p_len

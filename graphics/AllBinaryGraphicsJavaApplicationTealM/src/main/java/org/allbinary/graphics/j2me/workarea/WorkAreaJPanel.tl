@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics.j2me.workarea
 -- jclass WorkAreaJPanel extends JPanel implements WorkAreaJPanelInterface MyCanvasEventListener EventListener Runnable
--- jfield WorkAreaJPanel logUtil canvasJPanelList canvasHolderJPanel name selectedFrame propertiesJPanel workAreaJTreeJPanel isPlaying innerJPanel
+-- jfield WorkAreaJPanel lockObject logUtil canvasJPanelList canvasHolderJPanel name selectedFrame propertiesJPanel workAreaJTreeJPanel isPlaying innerJPanel
 global WorkAreaJPanel__sinit: integer = 0
 global WorkAreaJPanel__sv_document: integer = 0
 function WorkAreaJPanel__sget_document(): integer
@@ -34,6 +34,8 @@ function WorkAreaJPanel__clinit(): integer
     return 0
 end
 function WorkAreaJPanel__initFields(this: integer): integer
+    WorkAreaJPanel__uset_lockObject(this, jr_newArray(0))
+    if jexc ~= 0 then return 0 end
     WorkAreaJPanel__uset_logUtil(this, LogUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     WorkAreaJPanel__uset_isPlaying(this, 0)
@@ -48,25 +50,25 @@ function WorkAreaJPanel__init_4(this: integer, p_name: integer, p_dimension: int
     JPanel__init_0(this)
     if jexc ~= 0 then return 0 end
     WorkAreaJPanel__initFields(this)
-        while true do
+        do
             jm_initComponents_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75033 end
             WorkAreaJPanel__uset_name(this, l_name)
             jm_initMyComponents_1__hO__xDimension(this, l_dimension)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75033 end
             WorkAreaJPanel__uset_workAreaJTreeJPanel(this, WorkAreaJTreeJPanel__new_1(WorkAreaJPanel__uget_name(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75033 end
             local l_canvasJPanel: integer = CanvasJPanel__new_4(WorkAreaJPanel__uget_workAreaJTreeJPanel(this), jm_getSize_0(this), l_x, l_y)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75033 end
             jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75033 end
             WorkAreaJPanel__uset_selectedFrame(this, 0)
             jm_set_1__hO(WorkAreaJPanel__uget_propertiesJPanel(this), WorkAreaJPanel__uget_workAreaJTreeJPanel(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75033 end
             jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N75033 end
         end
+        ::jtr_N75033::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -89,25 +91,25 @@ function WorkAreaJPanel__init_2(this: integer, p_workAreaDom: integer, p_dimensi
     JPanel__init_0(this)
     if jexc ~= 0 then return 0 end
     WorkAreaJPanel__initFields(this)
-        while true do
+        do
             jm_initComponents_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75519 end
             WorkAreaJPanel__uset_name(this, jm_getName_0(l_workAreaDom))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75519 end
             jm_initMyComponents_1__hO__xDimension(this, l_dimension)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75519 end
             local l_canvasNodeList: integer = jm_getCanvasNodes_0(l_workAreaDom)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75519 end
             local l_numberOfFrames: integer = jm_size_0(l_canvasNodeList)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75519 end
             do
                 local l_index: integer = 0
-                local jfirst_N75398: boolean = true
+                local jfirst_N75686: boolean = true
                 while true do
-                    if not jfirst_N75398 then
+                    if not jfirst_N75686 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N75398 = false
+                    jfirst_N75686 = false
                     if not jt(jb(l_index < l_numberOfFrames)) then break end
                     do
                 local l_node: integer = jm_get_1__hI(l_canvasNodeList, l_index)
@@ -117,17 +119,17 @@ function WorkAreaJPanel__init_2(this: integer, p_workAreaDom: integer, p_dimensi
                 jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N75398::
+                ::jcl_N75686::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75519 end
             WorkAreaJPanel__uset_selectedFrame(this, 0)
             jm_add_1__hO__xComponent(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75519 end
             jm_set_1__hO(WorkAreaJPanel__uget_propertiesJPanel(this), WorkAreaJPanel__uget_workAreaJTreeJPanel(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N75519 end
         end
+        ::jtr_N75519::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -148,7 +150,7 @@ function WorkAreaJPanel__new_2(p_workAreaDom: integer, p_dimension: integer): in
     if jexc ~= 0 then return 0 end
     return this
 end
-function WorkAreaJPanel__m_initMyComponents_1__pO(this: integer, p_dimension: integer): integer
+function WorkAreaJPanel__m_initMyComponents_1__pO__xDimension(this: integer, p_dimension: integer): integer
     local l_dimension: integer = p_dimension
         WorkAreaJPanel__uset_workAreaJTreeJPanel(this, WorkAreaJTreeJPanel__new_1(WorkAreaJPanel__uget_name(this)))
         if jexc ~= 0 then do return 0 end end
@@ -217,12 +219,12 @@ function WorkAreaJPanel__m_getCanvasHashMap_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N77447: boolean = true
+            local jfirst_N77735: boolean = true
             while true do
-                if not jfirst_N77447 then
+                if not jfirst_N77735 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77447 = false
+                jfirst_N77735 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_canvasJPanel: integer = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index)
@@ -230,7 +232,7 @@ function WorkAreaJPanel__m_getCanvasHashMap_0(this: integer): integer
             jm_put_2__hUO(l_canvasJPanelHashMap, jm_getTreeNode_0(l_canvasJPanel), Integer__new_1(l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77447::
+            ::jcl_N77735::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -238,15 +240,21 @@ function WorkAreaJPanel__m_getCanvasHashMap_0(this: integer): integer
     return 0
 end
 function WorkAreaJPanel__m_play_0(this: integer): integer
-        WorkAreaJPanel__uset_isPlaying(this, 1)
+        do
+            WorkAreaJPanel__uset_isPlaying(this, 1)
+        end
     return 0
 end
 function WorkAreaJPanel__m_stop_0(this: integer): integer
-        WorkAreaJPanel__uset_isPlaying(this, 0)
+        do
+            WorkAreaJPanel__uset_isPlaying(this, 0)
+        end
     return 0
 end
 function WorkAreaJPanel__m_isPlaying_0(this: integer): integer
-        do return WorkAreaJPanel__uget_isPlaying(this) end
+        do
+            do return WorkAreaJPanel__uget_isPlaying(this) end
+        end
     return 0
 end
 function WorkAreaJPanel__m_getName_0(this: integer): integer
@@ -292,12 +300,12 @@ function WorkAreaJPanel__m_changeZoom_1__pI(this: integer, p_factor: integer): i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N78385: boolean = true
+            local jfirst_N78727: boolean = true
             while true do
-                if not jfirst_N78385 then
+                if not jfirst_N78727 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78385 = false
+                jfirst_N78727 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_canvasJPanel: integer = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index)
@@ -305,7 +313,7 @@ function WorkAreaJPanel__m_changeZoom_1__pI(this: integer, p_factor: integer): i
             jm_setZoom_1__hI(jm_getGrid_0(l_canvasJPanel), ji(jm_getZoom_0(jm_getGrid_0(l_canvasJPanel)) + l_factor))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78385::
+            ::jcl_N78727::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -315,7 +323,7 @@ function WorkAreaJPanel__m_getCurrentFrame_0(this: integer): integer
         do return jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), WorkAreaJPanel__uget_selectedFrame(this)) end
     return 0
 end
-function WorkAreaJPanel__m_initDuplicate_1__pO(this: integer, p_newCanvasJPanel: integer): integer
+function WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel(this: integer, p_newCanvasJPanel: integer): integer
     local l_newCanvasJPanel: integer = p_newCanvasJPanel
         if jt(jb(l_newCanvasJPanel ~= 0)) then
             jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasJPanelList(this), l_newCanvasJPanel)
@@ -345,12 +353,12 @@ function WorkAreaJPanel__m_autoRotate_2__pII(this: integer, p_increments: intege
         local l_incrementAngle: integer = (jidiv(l_totalAngle, l_increments))
         do
             local l_index: integer = 1
-            local jfirst_N79237: boolean = true
+            local jfirst_N79579: boolean = true
             while true do
-                if not jfirst_N79237 then
+                if not jfirst_N79579 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N79237 = false
+                jfirst_N79579 = false
                 if not jt(jb(l_index < l_increments)) then break end
                 do
             local l_canvasJPanel: integer = jm_getCurrentFrame_0(this)
@@ -362,7 +370,7 @@ function WorkAreaJPanel__m_autoRotate_2__pII(this: integer, p_increments: intege
             jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N79237::
+            ::jcl_N79579::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -380,12 +388,12 @@ function WorkAreaJPanel__m_autoExplode_2__pII(this: integer, p_numberOfFrames: i
     local l_explodeType: integer = p_explodeType
         do
             local l_index: integer = 1
-            local jfirst_N79638: boolean = true
+            local jfirst_N79980: boolean = true
             while true do
-                if not jfirst_N79638 then
+                if not jfirst_N79980 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N79638 = false
+                jfirst_N79980 = false
                 if not jt(jb(l_index < l_numberOfFrames)) then break end
                 do
             local l_canvasJPanel: integer = jm_getCurrentFrame_0(this)
@@ -397,7 +405,7 @@ function WorkAreaJPanel__m_autoExplode_2__pII(this: integer, p_numberOfFrames: i
             jm_initDuplicate_1__hO__xCanvasJPanel(this, l_newCanvasJPanel)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N79638::
+            ::jcl_N79980::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -416,21 +424,23 @@ function WorkAreaJPanel__m_autoMirror_0(this: integer): integer
 end
 function WorkAreaJPanel__m_select_1__pI(this: integer, p_index: integer): integer
     local l_index: integer = p_index
-        if jt(jb(l_index < jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this)))) then
-            local l_canvasJPanel: integer = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index)
-            if jexc ~= 0 then do return 0 end end
-            if jt(jb(l_canvasJPanel ~= 0)) then
-                jm_removeAll_0(WorkAreaJPanel__uget_canvasHolderJPanel(this))
+        do
+            if jt(jb(l_index < jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this)))) then
+                local l_canvasJPanel: integer = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index)
                 if jexc ~= 0 then do return 0 end end
-                jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel)
-                if jexc ~= 0 then do return 0 end end
-                WorkAreaJPanel__uset_selectedFrame(this, l_index)
-                jm_changed_0(l_canvasJPanel)
-                if jexc ~= 0 then do return 0 end end
-                jm_repaint_0(WorkAreaJPanel__uget_canvasHolderJPanel(this))
-                if jexc ~= 0 then do return 0 end end
-                jm_repaint_0(l_canvasJPanel)
-                if jexc ~= 0 then do return 0 end end
+                if jt(jb(l_canvasJPanel ~= 0)) then
+                    jm_removeAll_0(WorkAreaJPanel__uget_canvasHolderJPanel(this))
+                    if jexc ~= 0 then do return 0 end end
+                    jm_add_1__hO__xCanvasJPanel(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel)
+                    if jexc ~= 0 then do return 0 end end
+                    WorkAreaJPanel__uset_selectedFrame(this, l_index)
+                    jm_changed_0(l_canvasJPanel)
+                    if jexc ~= 0 then do return 0 end end
+                    jm_repaint_0(WorkAreaJPanel__uget_canvasHolderJPanel(this))
+                    if jexc ~= 0 then do return 0 end end
+                    jm_repaint_0(l_canvasJPanel)
+                    if jexc ~= 0 then do return 0 end end
+                end
             end
         end
     return 0
@@ -469,12 +479,12 @@ function WorkAreaJPanel__m_toDocument_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N81123: boolean = true
+            local jfirst_N81483: boolean = true
             while true do
-                if not jfirst_N81123 then
+                if not jfirst_N81483 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N81123 = false
+                jfirst_N81483 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_canvasJPanel: integer = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index)
@@ -482,7 +492,7 @@ function WorkAreaJPanel__m_toDocument_0(this: integer): integer
             jm_appendChild_1__hU(l_framesNode, jm_toDom_0(l_canvasJPanel))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N81123::
+            ::jcl_N81483::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -506,39 +516,39 @@ function WorkAreaJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Key Pressed1"))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Key Pressed2"))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_str("Key Pressed3"))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel__m_keyPressed_1__pO(this: integer, p_keyEvent: integer): integer
+function WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent(this: integer, p_keyEvent: integer): integer
     local l_keyEvent: integer = p_keyEvent
         jm_keyPressed_1__hO__xAwtKeyEvent(jm_getCurrentFrame_0(this), l_keyEvent)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel__m_keyReleased_1__pO(this: integer, p_keyEvent: integer): integer
+function WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent(this: integer, p_keyEvent: integer): integer
     local l_keyEvent: integer = p_keyEvent
     return 0
 end
-function WorkAreaJPanel__m_keyTyped_1__pO(this: integer, p_keyEvent: integer): integer
+function WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent(this: integer, p_keyEvent: integer): integer
     local l_keyEvent: integer = p_keyEvent
     return 0
 end
-function WorkAreaJPanel__m_delete_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         local l_canvasJPanelHashMap: integer = jm_getCanvasHashMap_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -547,7 +557,7 @@ function WorkAreaJPanel__m_delete_1__pO(this: integer, p_evt: integer): integer
             if jexc ~= 0 then do return 0 end end
             local l_frameInt: integer = jm_get_1__hU(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt))
             if jexc ~= 0 then do return 0 end end
-            jm_removeAt_1(WorkAreaJPanel__uget_canvasJPanelList(this), jm_intValue_0(l_frameInt))
+            jm_remove_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), jm_intValue_0(l_frameInt))
             if jexc ~= 0 then do return 0 end end
             jm_select_1__hI(this, jm_intValue_0(l_frameInt))
             if jexc ~= 0 then do return 0 end end
@@ -568,7 +578,7 @@ function WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent(this: integer, p_evt: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel__m_rotate_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         local l_canvasJPanelHashMap: integer = jm_getCanvasHashMap_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -588,13 +598,13 @@ function WorkAreaJPanel__m_rotate_1__pO(this: integer, p_evt: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel__m_explode_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_explodeAll_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel__m_autoExplode_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_autoExplode_2__hII(this, 10, 0)
         if jexc ~= 0 then do return 0 end end
@@ -607,14 +617,14 @@ function WorkAreaJPanel__m_center_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel__m_center_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_center_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function WorkAreaJPanel__m_run_0(this: integer): integer
-        while true do
+        do
             while jt(1) do
                 do
                 if jt(jm_isPlaying_0(this)) then
@@ -622,12 +632,12 @@ function WorkAreaJPanel__m_run_0(this: integer): integer
                     if jexc ~= 0 then do break end end
                     do
                         local l_index: integer = 0
-                        local jfirst_N83661: boolean = true
+                        local jfirst_N84021: boolean = true
                         while true do
-                            if not jfirst_N83661 then
+                            if not jfirst_N84021 then
                                 l_index = ji(l_index + 1)
                             end
-                            jfirst_N83661 = false
+                            jfirst_N84021 = false
                             if not jt(jb(l_index < l_size)) then break end
                             do
                         if jt(jnot(jm_isPlaying_0(this))) then
@@ -638,7 +648,7 @@ function WorkAreaJPanel__m_run_0(this: integer): integer
                         Thread__s_sleep_1__hI(100)
                         if jexc ~= 0 then do break end end
                             end
-                        ::jcl_N83661::
+                        ::jcl_N84021::
                         end
                     end
                     if jexc ~= 0 then do break end end
@@ -649,11 +659,11 @@ function WorkAreaJPanel__m_run_0(this: integer): integer
                 Thread__s_sleep_1__hI(250)
                 if jexc ~= 0 then do break end end
                 end
-                ::jcl_N83551::
+                ::jcl_N83911::
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N83903 end
         end
+        ::jtr_N83903::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -679,21 +689,21 @@ function WorkAreaJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function WorkAreaJPanel_1__m_keyTyped_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU(this, l_evt)
+                WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel_1__m_keyPressed_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU(this, l_evt)
+                WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkAreaJPanel_1__m_keyReleased_1__pO(this: integer, p_evt: integer): integer
+function WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU(this, l_evt)
+                WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

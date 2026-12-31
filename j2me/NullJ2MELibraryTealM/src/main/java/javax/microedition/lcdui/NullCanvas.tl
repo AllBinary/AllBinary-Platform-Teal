@@ -49,24 +49,24 @@ function NullCanvas__m_getCommandStack_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullCanvas__m_isCommand_1__pO(this: integer, p_command: integer): integer
+function NullCanvas__m_isCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function NullCanvas__m_addCommand_1__pO(this: integer, p_command: integer): integer
+function NullCanvas__m_addCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
     return 0
 end
-function NullCanvas__m_removeCommand_1__pO(this: integer, p_command: integer): integer
+function NullCanvas__m_removeCommand_1__pO__xCommand(this: integer, p_command: integer): integer
     local l_command: integer = p_command
     return 0
 end
 function NullCanvas__m_removeAllCommands_0(this: integer): integer
     return 0
 end
-function NullCanvas__m_setCommandListener_1__pO(this: integer, p_l: integer): integer
+function NullCanvas__m_setCommandListener_1__pO__xCommandListener(this: integer, p_l: integer): integer
     local l_l: integer = p_l
     return 0
 end
@@ -92,7 +92,7 @@ end
 function NullCanvas__m_process_0(this: integer): integer
     return 0
 end
-function NullCanvas__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function NullCanvas__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
     return 0
 end

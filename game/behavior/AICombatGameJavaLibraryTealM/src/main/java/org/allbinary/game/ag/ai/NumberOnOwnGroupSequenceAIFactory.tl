@@ -40,7 +40,7 @@ function NumberOnOwnGroupSequenceAIFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: integer, p_hashtable: integer, p_artificialIntelligenceInterface: integer, p_ownerLayerInterface: integer, p_gameInput: integer): integer
+function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this: integer, p_hashtable: integer, p_artificialIntelligenceInterface: integer, p_ownerLayerInterface: integer, p_gameInput: integer): integer
     local l_hashtable: integer = p_hashtable
     local l_artificialIntelligenceInterface: integer = p_artificialIntelligenceInterface
     local l_ownerLayerInterface: integer = p_ownerLayerInterface
@@ -51,12 +51,12 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71220: boolean = true
+            local jfirst_N71297: boolean = true
             while true do
-                if not jfirst_N71220 then
+                if not jfirst_N71297 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71220 = false
+                jfirst_N71297 = false
                 if not jt(jb(l_index < jr_alen(l_integerArray))) then break end
                 do
             local l_integerCanBeNull: integer = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
@@ -67,7 +67,7 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: integer
             jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71220::
+            ::jcl_N71297::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -99,18 +99,18 @@ function NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: integer
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71984: boolean = true
+            local jfirst_N72061: boolean = true
             while true do
-                if not jfirst_N71984 then
+                if not jfirst_N72061 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71984 = false
+                jfirst_N72061 = false
                 if not jt(jb(l_index < jr_alen(l_numberOnSameTeam))) then break end
                 do
             jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71984::
+            ::jcl_N72061::
             end
         end
         if jexc ~= 0 then do return 0 end end

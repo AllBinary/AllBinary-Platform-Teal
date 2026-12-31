@@ -57,12 +57,12 @@ function HardwareFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HardwareFactory__m_getInstance_1__pO(this: integer, p_os: integer): integer
+function HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface(this: integer, p_os: integer): integer
     local l_os: integer = p_os
-        while true do
-            do return HardwareFactory__uget_SINGLETON(this) end
-            break
+        do
+            do local jreturn: integer = HardwareFactory__uget_SINGLETON(this) if jexc ~= 0 then goto jtr_N66929 end do return jreturn end end
         end
+        ::jtr_N66929::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

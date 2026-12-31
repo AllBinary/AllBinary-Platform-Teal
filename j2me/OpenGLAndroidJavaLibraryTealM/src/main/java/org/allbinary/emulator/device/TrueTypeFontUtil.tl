@@ -64,23 +64,23 @@ function TrueTypeFontUtil__new_0(): integer
     return this
 end
 function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: integer): integer
-        while true do
+        do
             local l_commonStrings: integer = CommonStrings__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83287 end
             local l_file: integer = jm_getFilesDir_0(jm_getContext_0(ResourceUtil__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83287 end
             local l_path: integer = jr_concat(jr_strOf(jm_getAbsolutePath_0(l_file)), jgetf_FONT_ATLAS(CanvasStrings__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83287 end
             jm_putF_3__hSOS(TrueTypeFontUtil__uget_logUtil(this), l_path, this, jgetf_CONSTRUCTOR(l_commonStrings))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83287 end
             local l_fos: integer = FileOutputStream__new_1(l_path)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83287 end
             local l_bitmap: integer = jm_getBitmap_0((jm_getImage_0(jgetf_openGLBitmap(TrueTypeFontUtil__uget_fontImage(this)))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N83287 end
             jm_compress_3__hUIO(l_bitmap, jgetf_PNG(Bitmap__sget_CompressFormat()), 100, l_fos)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N83287 end
         end
+        ::jtr_N83287::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -92,7 +92,7 @@ function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: integer, p_gl: integer, p_filename: integer, p_cellSize: integer, p_basicColor: integer): integer
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this: integer, p_gl: integer, p_filename: integer, p_cellSize: integer, p_basicColor: integer): integer
     local l_gl: integer = p_gl
     local l_filename: integer = p_filename
     local l_cellSize: integer = p_cellSize
@@ -128,12 +128,12 @@ function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: integer, p_gl: integ
             local l_y: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N84472: boolean = true
+                local jfirst_N84893: boolean = true
                 while true do
-                    if not jfirst_N84472 then
+                    if not jfirst_N84893 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N84472 = false
+                    jfirst_N84893 = false
                     if not jt(jb(l_index < TrueTypeFontUtil__uget_size(this))) then break end
                     do
                 jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index))
@@ -176,7 +176,7 @@ function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: integer, p_gl: integ
                 jm_drawText_6__hUIIDDO(l_canvas, TrueTypeFontUtil__uget_characterArray(this), 0, 1, jd2f(jd(jf(jd2f(jl2d(l_x))) - jf(jd(3.0)))), jd2f(jd(jf(jd2f(jl2d(l_y))) - jf(jd(6.0)))), l_paint)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N84472::
+                ::jcl_N84893::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -208,12 +208,12 @@ function TrueTypeFontUtil__m_getFontWidths_2__pSI(this: integer, p_filename: int
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N86100: boolean = true
+            local jfirst_N86521: boolean = true
             while true do
-                if not jfirst_N86100 then
+                if not jfirst_N86521 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N86100 = false
+                jfirst_N86521 = false
                 if not jt(jb(l_index < TrueTypeFontUtil__uget_size(this))) then break end
                 do
             jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index))
@@ -274,7 +274,7 @@ function TrueTypeFontUtil__m_getFontWidths_2__pSI(this: integer, p_filename: int
                 end
             end
                 end
-            ::jcl_N86100::
+            ::jcl_N86521::
             end
         end
         if jexc ~= 0 then do return 0 end end

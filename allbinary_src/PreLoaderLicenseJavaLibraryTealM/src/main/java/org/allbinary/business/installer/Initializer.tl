@@ -88,12 +88,12 @@ function Initializer__init_1(this: integer, p_map: integer): integer
         local l_size: integer = jr_alen(l_keyArray)
         do
             local l_index: integer = 0
-            local jfirst_N72888: boolean = true
+            local jfirst_N72920: boolean = true
             while true do
-                if not jfirst_N72888 then
+                if not jfirst_N72920 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72888 = false
+                jfirst_N72920 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_key: integer = jr_aget(l_keyArray, l_index)
@@ -115,7 +115,7 @@ function Initializer__init_1(this: integer, p_map: integer): integer
             jm_putF_3__hSOS(Initializer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("getFormData()"))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72888::
+            ::jcl_N72920::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -146,83 +146,83 @@ function Initializer__new_b_1(p_initHashMap: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Initializer__m_getFormData_1__pO(this: integer, p_hashMap: integer): integer
+function Initializer__m_getFormData_1__pO__xHashMap(this: integer, p_hashMap: integer): integer
     local l_hashMap: integer = p_hashMap
-        while true do
+        do
             local l_initializerData: integer = InitializerData__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_userJdbcDriver(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMERJDBCDRIVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_userName(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMERNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_userUserName(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMERUSERNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_userPassword(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMERPASSWORD(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_userSchema(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMERSCHEMA(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_userServer(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMERSERVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_userPort(this, jm_get_1__hS(l_hashMap, jgetf_CUSTOMERPORT(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_historyJdbcDriver(this, jm_get_1__hS(l_hashMap, jgetf_HISTORYJDBCDRIVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_historyName(this, jm_get_1__hS(l_hashMap, jgetf_HISTORYNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_historyUserName(this, jm_get_1__hS(l_hashMap, jgetf_HISTORYUSERNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_historyPassword(this, jm_get_1__hS(l_hashMap, jgetf_HISTORYPASSWORD(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_historySchema(this, jm_get_1__hS(l_hashMap, jgetf_HISTORYSCHEMA(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_historyServer(this, jm_get_1__hS(l_hashMap, jgetf_HISTORYSERVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_historyPort(this, jm_get_1__hS(l_hashMap, jgetf_HISTORYPORT(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_logJdbcDriver(this, jm_get_1__hS(l_hashMap, jgetf_LOGJDBCDRIVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_logName(this, jm_get_1__hS(l_hashMap, jgetf_LOGNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_logUserName(this, jm_get_1__hS(l_hashMap, jgetf_LOGUSERNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_logPassword(this, jm_get_1__hS(l_hashMap, jgetf_LOGPASSWORD(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_logSchema(this, jm_get_1__hS(l_hashMap, jgetf_LOGSCHEMA(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_logServer(this, jm_get_1__hS(l_hashMap, jgetf_LOGSERVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_logPort(this, jm_get_1__hS(l_hashMap, jgetf_LOGPORT(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_inventoryJdbcDriver(this, jm_get_1__hS(l_hashMap, jgetf_INVENTORYJDBCDRIVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_inventoryName(this, jm_get_1__hS(l_hashMap, jgetf_INVENTORYNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_inventoryUserName(this, jm_get_1__hS(l_hashMap, jgetf_INVENTORYUSERNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_inventoryPassword(this, jm_get_1__hS(l_hashMap, jgetf_INVENTORYPASSWORD(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_inventorySchema(this, jm_get_1__hS(l_hashMap, jgetf_INVENTORYSCHEMA(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_inventoryServer(this, jm_get_1__hS(l_hashMap, jgetf_INVENTORYSERVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_inventoryPort(this, jm_get_1__hS(l_hashMap, jgetf_INVENTORYPORT(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_staticPagesJdbcDriver(this, jm_get_1__hS(l_hashMap, jgetf_STATICPAGESJDBCDRIVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_staticPagesName(this, jm_get_1__hS(l_hashMap, jgetf_STATICPAGESNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_staticPagesUserName(this, jm_get_1__hS(l_hashMap, jgetf_STATICPAGESUSERNAME(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_staticPagesPassword(this, jm_get_1__hS(l_hashMap, jgetf_STATICPAGESPASSWORD(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_staticPagesSchema(this, jm_get_1__hS(l_hashMap, jgetf_STATICPAGESSCHEMA(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_staticPagesServer(this, jm_get_1__hS(l_hashMap, jgetf_STATICPAGESSERVER(l_initializerData)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73558 end
             Initializer__uset_staticPagesPort(this, jm_get_1__hS(l_hashMap, jgetf_STATICPAGESPORT(l_initializerData)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N73558 end
         end
+        ::jtr_N73558::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -234,12 +234,12 @@ function Initializer__m_getFormData_1__pO(this: integer, p_hashMap: integer): in
 end
 function Initializer__m_isJdbcDriverValid_1__pS(this: integer, p_jdbcDriverClassPathString: integer): integer
     local l_jdbcDriverClassPathString: integer = p_jdbcDriverClassPathString
-        while true do
+        do
             jm_newInstance_0(Class__s_forName_1__hS(l_jdbcDriverClassPathString))
-            if jexc ~= 0 then do break end end
-            do return 1 end
-            break
+            if jexc ~= 0 then goto jtr_N76078 end
+            do local jreturn: integer = 1 if jexc ~= 0 then goto jtr_N76078 end do return jreturn end end
         end
+        ::jtr_N76078::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -364,7 +364,7 @@ function Initializer__m_getInvalidInfo_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         if jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_userJdbcDriver(this)))) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_userJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_userJdbcDriver(this)))
             if jexc ~= 0 then do return 0 end end
         end
         local l_stringValidationUtil: integer = StringValidationUtil__s_getInstance_0()
@@ -383,7 +383,7 @@ function Initializer__m_getInvalidInfo_0(this: integer): integer
         end
         if jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_historyJdbcDriver(this)))) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_historyJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_historyJdbcDriver(this)))
             if jexc ~= 0 then do return 0 end end
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_historyName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) then
@@ -400,7 +400,7 @@ function Initializer__m_getInvalidInfo_0(this: integer): integer
         end
         if jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_logJdbcDriver(this)))) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_logJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_logJdbcDriver(this)))
             if jexc ~= 0 then do return 0 end end
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_logName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) then
@@ -417,7 +417,7 @@ function Initializer__m_getInvalidInfo_0(this: integer): integer
         end
         if jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_inventoryJdbcDriver(this)))) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_inventoryJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_inventoryJdbcDriver(this)))
             if jexc ~= 0 then do return 0 end end
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_inventoryName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) then
@@ -434,7 +434,7 @@ function Initializer__m_getInvalidInfo_0(this: integer): integer
         end
         if jt(jnot(jm_isJdbcDriverValid_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this)))) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this)))
             if jexc ~= 0 then do return 0 end end
         end
         if jt(jnot(jm_isValidRequired_3__hSII(l_stringValidationUtil, Initializer__uget_staticPagesName(this), Initializer__sget_MIN(), Initializer__sget_MAXDB()))) then
@@ -450,7 +450,7 @@ function Initializer__m_getInvalidInfo_0(this: integer): integer
             if jexc ~= 0 then do return 0 end end
         end
         if jt(jnot(l_isJdbcDriversValid)) then
-            jm_append_1(l_stringBuffer, jr_strOf(Initializer__u_getJdbcDriverSolutionInfo_0(this)))
+            jm_append_1__hO__xString(l_stringBuffer, Initializer__u_getJdbcDriverSolutionInfo_0(this))
             if jexc ~= 0 then do return 0 end end
         end
         do return jm_toString_0(l_stringBuffer) end

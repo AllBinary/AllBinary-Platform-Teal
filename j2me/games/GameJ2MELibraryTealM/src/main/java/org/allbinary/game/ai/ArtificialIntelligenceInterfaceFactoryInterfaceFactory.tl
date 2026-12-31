@@ -61,7 +61,7 @@ function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0
         do return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON() end
     return 0
 end
-function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(this: integer, p_hashtable: integer): integer
+function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable(this: integer, p_hashtable: integer): integer
     local l_hashtable: integer = p_hashtable
         local l_typeInteger: integer = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_ID())
         if jexc ~= 0 then do return 0 end end
@@ -72,7 +72,7 @@ function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFr
         do return l_artificialIntelligenceInterfaceFactoryInterface end
     return 0
 end
-function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(this: integer, p_artificialIntelligenceInterfaceFactoryInterface: integer): integer
+function ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface(this: integer, p_artificialIntelligenceInterfaceFactoryInterface: integer): integer
     local l_artificialIntelligenceInterfaceFactoryInterface: integer = p_artificialIntelligenceInterfaceFactoryInterface
         jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
         if jexc ~= 0 then do return 0 end end

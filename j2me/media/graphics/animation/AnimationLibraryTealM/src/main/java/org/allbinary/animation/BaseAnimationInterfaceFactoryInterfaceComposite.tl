@@ -50,12 +50,12 @@ function BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInt
         do return BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this) end
     return 0
 end
-function BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA(this: integer, p_basicAnimationInterfaceFactoryInterfaceArray: integer): integer
+function BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA(this: integer, p_basicAnimationInterfaceFactoryInterfaceArray: integer): integer
     local l_basicAnimationInterfaceFactoryInterfaceArray: integer = p_basicAnimationInterfaceFactoryInterfaceArray
         BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray)
     return 0
 end
-function BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

@@ -56,7 +56,7 @@ function NotificationUtil__s_getInstance_0(): integer
         do return NotificationUtil__sget_SINGLETON() end
     return 0
 end
-function NotificationUtil__m_notify_3__pOSS(this: integer, p_command: integer, p_resource: integer, p_message: integer): integer
+function NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this: integer, p_command: integer, p_resource: integer, p_message: integer): integer
     local l_command: integer = p_command
     local l_resource: integer = p_resource
     local l_message: integer = p_message

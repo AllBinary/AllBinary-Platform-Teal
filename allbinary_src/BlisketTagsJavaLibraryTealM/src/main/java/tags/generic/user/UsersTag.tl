@@ -45,25 +45,25 @@ function UsersTag__m_setRole_1__pS(this: integer, p_value: integer): integer
     return 0
 end
 function UsersTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             jm_setName_1__hS(this, jr_str("Generic Users View"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67542 end
             jm_setObjectFile_1__hS(this, jr_str("views.generic.user.UsersValidationView"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67542 end
             if jt(jb(jm_getCommand_0(this) ~= 0)) then
                 jm_put_2__hSS(jm_getPropertiesHashMap_0(this), UserRoleData__sget_NAME(), UsersTag__uget_role(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N67542 end
                 if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0)) then
                 else
                     jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jr_strOf(jm_getCommand_0(this)))))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67542 end
                 end
-                do return StoreValidationTransformTag__m_doStartTag_0(this) end
+                do local jreturn: integer = StoreValidationTransformTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N67542 end do return jreturn end end
             end
             jthrow(Exception__new_1(jr_str("Command Null")))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67542 end
         end
+        ::jtr_N67542::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -57,7 +57,7 @@ function SecondaryThreadPool__new_3(p_poolName: integer, p_numThreads: integer, 
     if jexc ~= 0 then return 0 end
     return this
 end
-function SecondaryThreadPool__m_runTask_1__pO(this: integer, p_task: integer): integer
+function SecondaryThreadPool__m_runTask_1__pO__xRunnable(this: integer, p_task: integer): integer
     local l_task: integer = p_task
         jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_ADD_TASK(SecondaryThreadPool__uget_threadPoolStrings(this)))
         if jexc ~= 0 then do return 0 end end
@@ -65,13 +65,13 @@ function SecondaryThreadPool__m_runTask_1__pO(this: integer, p_task: integer): i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SecondaryThreadPool__m_startTask_1__pO(this: integer, p_task: integer): integer
+function SecondaryThreadPool__m_startTask_1__pO__xRunnable(this: integer, p_task: integer): integer
     local l_task: integer = p_task
         jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(SecondaryThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(SecondaryThreadPool__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SecondaryThreadPool__m_completedTask_1__pO(this: integer, p_task: integer): integer
+function SecondaryThreadPool__m_completedTask_1__pO__xRunnable(this: integer, p_task: integer): integer
     local l_task: integer = p_task
         jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(SecondaryThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(SecondaryThreadPool__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end

@@ -46,7 +46,7 @@ function HtmlTags__m_get_1__pI(this: integer, p_index: integer): integer
         do return jm_get_1__hI(HtmlTags__uget_htmlTagVector(this), l_index) end
     return 0
 end
-function HtmlTags__m_add_1__pO(this: integer, p_htmlTag: integer): integer
+function HtmlTags__m_add_1__pO__xHtmlTag(this: integer, p_htmlTag: integer): integer
     local l_htmlTag: integer = p_htmlTag
         jm_add_1__hO__xHtmlTag(HtmlTags__uget_htmlTagVector(this), l_htmlTag)
         if jexc ~= 0 then do return 0 end end

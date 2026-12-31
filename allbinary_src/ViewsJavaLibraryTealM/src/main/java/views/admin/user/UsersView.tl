@@ -42,21 +42,21 @@ function UsersView__new_1(p_transformInfoInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UsersView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function UsersView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_usersNode: integer = jm_createElement_1__hS(l_document, UsersData__sget_NAME())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73324 end
             local l_size: integer = jm_size_0(UsersView__uget_userVector(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73324 end
             do
                 local l_index: integer = 0
-                local jfirst_N73486: boolean = true
+                local jfirst_N73436: boolean = true
                 while true do
-                    if not jfirst_N73486 then
+                    if not jfirst_N73436 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N73486 = false
+                    jfirst_N73436 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_userInterface: integer = jm_get_1__hI(UsersView__uget_userVector(this), l_index)
@@ -71,13 +71,13 @@ function UsersView__m_toXmlNode_1__pO(this: integer, p_document: integer): integ
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N73486::
+                ::jcl_N73436::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_usersNode end
-            break
+            if jexc ~= 0 then goto jtr_N73324 end
+            do local jreturn: integer = l_usersNode if jexc ~= 0 then goto jtr_N73324 end do return jreturn end end
         end
+        ::jtr_N73324::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -96,12 +96,12 @@ function UsersView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function UsersView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpContextView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N74033 end
+            do local jreturn: integer = HttpContextView__m_view_0(this) if jexc ~= 0 then goto jtr_N74033 end do return jreturn end end
         end
+        ::jtr_N74033::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

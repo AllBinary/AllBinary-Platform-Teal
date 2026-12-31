@@ -48,7 +48,7 @@ function LayerManagerEvent__m_getLayerInterface_0(this: integer): integer
         do return LayerManagerEvent__uget_layerInterface(this) end
     return 0
 end
-function LayerManagerEvent__m_setLayerInterface_1__pO(this: integer, p_layerInterface: integer): integer
+function LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         LayerManagerEvent__uset_layerInterface(this, l_layerInterface)
     return 0

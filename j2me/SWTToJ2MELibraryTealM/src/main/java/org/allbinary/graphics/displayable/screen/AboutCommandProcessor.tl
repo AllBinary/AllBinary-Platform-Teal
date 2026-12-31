@@ -53,7 +53,7 @@ function AboutCommandProcessor__s_getInstance_0(): integer
         do return AboutCommandProcessor__sget_instance() end
     return 0
 end
-function AboutCommandProcessor__m_process_3__pOOO(this: integer, p_midletCommandListener: integer, p_command: integer, p_canvas: integer): integer
+function AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this: integer, p_midletCommandListener: integer, p_command: integer, p_canvas: integer): integer
     local l_midletCommandListener: integer = p_midletCommandListener
     local l_command: integer = p_command
     local l_canvas: integer = p_canvas

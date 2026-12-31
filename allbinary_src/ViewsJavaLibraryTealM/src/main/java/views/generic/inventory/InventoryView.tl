@@ -42,31 +42,31 @@ function InventoryView__new_1(p_transformInfoInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InventoryView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function InventoryView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(InventoryView__uget_logUtil(this), jr_str("Starting"), this, jr_str("toXmlNode"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76682 end
             end
             local l_inventoryEntityInterface: integer = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76682 end
             local l_inventoryNode: integer = jm_createElement_1__hS(l_document, InventoryData__sget_INVENTORY())
-            if jexc ~= 0 then do break end end
-            local l_itemVector: integer = jm_getItems_1__hU(l_inventoryEntityInterface, StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))))
-            if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76682 end
+            local l_itemVector: integer = jm_getItems_1__hU__xStoreFront(l_inventoryEntityInterface, StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))))
+            if jexc ~= 0 then goto jtr_N76682 end
+            jm_appendChild_1__hU__xNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))))
+            if jexc ~= 0 then goto jtr_N76682 end
             local l_size: integer = jm_size_0(l_itemVector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76682 end
             do
                 local l_index: integer = 0
-                local jfirst_N75994: boolean = true
+                local jfirst_N77137: boolean = true
                 while true do
-                    if not jfirst_N75994 then
+                    if not jfirst_N77137 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N75994 = false
+                    jfirst_N77137 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_itemInterface: integer = jm_get_1__hI(l_itemVector, l_index)
@@ -81,13 +81,13 @@ function InventoryView__m_toXmlNode_1__pO(this: integer, p_document: integer): i
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N75994::
+                ::jcl_N77137::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_inventoryNode end
-            break
+            if jexc ~= 0 then goto jtr_N76682 end
+            do local jreturn: integer = l_inventoryNode if jexc ~= 0 then goto jtr_N76682 end do return jreturn end end
         end
+        ::jtr_N76682::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -107,12 +107,12 @@ function InventoryView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function InventoryView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N77763 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N77763 end do return jreturn end end
         end
+        ::jtr_N77763::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

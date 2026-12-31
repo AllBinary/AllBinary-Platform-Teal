@@ -15,6 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.graphics
 -- jclass ResizableListenerHandler extends Object
+-- jfield ResizableListenerHandler lockObject
 global ResizableListenerHandler__sinit: integer = 0
 global ResizableListenerHandler__sv_instance: integer = 0
 function ResizableListenerHandler__sget_instance(): integer
@@ -34,6 +35,8 @@ function ResizableListenerHandler__clinit(): integer
     return 0
 end
 function ResizableListenerHandler__initFields(this: integer): integer
+    ResizableListenerHandler__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     return 0
 end
 function ResizableListenerHandler__init_0(this: integer): integer
@@ -53,7 +56,7 @@ function ResizableListenerHandler__s_getInstance_0(): integer
         do return ResizableListenerHandler__sget_instance() end
     return 0
 end
-function ResizableListenerHandler__m_setListener_1__pO(this: integer, p_resizableListenerInterface: integer): integer
+function ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(this: integer, p_resizableListenerInterface: integer): integer
     local l_resizableListenerInterface: integer = p_resizableListenerInterface
     return 0
 end
@@ -63,6 +66,8 @@ function ResizableListenerHandler__m_fire_1__pZ(this: integer, p_isFullScreen: i
 end
 function ResizableListenerHandler__m_fireEvent_1__pZ(this: integer, p_value: integer): integer
     local l_value: integer = p_value
+        do
+        end
     return 0
 end
 

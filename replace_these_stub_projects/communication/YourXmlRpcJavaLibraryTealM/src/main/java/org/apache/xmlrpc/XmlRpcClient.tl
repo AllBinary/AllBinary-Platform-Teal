@@ -37,13 +37,13 @@ function XmlRpcClient__m_setBasicAuthentication_2__pSS(this: integer, p_user: in
     local l_password: integer = p_password
     return 0
 end
-function XmlRpcClient__m_execute_2__pSO(this: integer, p_method: integer, p_params: integer): integer
+function XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList(this: integer, p_method: integer, p_params: integer): integer
     local l_method: integer = p_method
     local l_params: integer = p_params
         do return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()) end
     return 0
 end
-function XmlRpcClient__m_executeWithCrypt_3__pSOO(this: integer, p_method: integer, p_params: integer, p_cryptInterface: integer): integer
+function XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface(this: integer, p_method: integer, p_params: integer, p_cryptInterface: integer): integer
     local l_method: integer = p_method
     local l_params: integer = p_params
     local l_cryptInterface: integer = p_cryptInterface

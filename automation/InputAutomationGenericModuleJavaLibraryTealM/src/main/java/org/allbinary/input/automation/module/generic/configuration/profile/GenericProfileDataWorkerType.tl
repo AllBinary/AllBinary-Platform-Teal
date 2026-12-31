@@ -108,7 +108,7 @@ function GenericProfileDataWorkerType__m_setName_1__pS(this: integer, p_name: in
         GenericProfileDataWorkerType__uset_name(this, l_name)
     return 0
 end
-function GenericProfileDataWorkerType__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this))
         if jexc ~= 0 then do return 0 end end

@@ -73,16 +73,16 @@ function LazyImageRotationAnimation__new_5(p_layoutIndex: integer, p_instanceId:
     return this
 end
 function LazyImageRotationAnimation__m_setRealAnimation_0(this: integer): integer
-        while true do
+        do
             local l_animation: integer = LazyImageRotationAnimation__uget_animation(this)
             jm_setInitialScale_1__hO(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_scaleProperties(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77271 end
             LazyImageRotationAnimation__uset_animation(this, jm_getInstance_1__hI(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_instanceId(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77271 end
             jm_setState_1__hO__xIndexedAnimation(LazyImageRotationAnimation__uget_animation(this), l_animation)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N77271 end
         end
+        ::jtr_N77271::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -103,7 +103,7 @@ function LazyImageRotationAnimation__m_getAnimationBehavior_0(this: integer): in
         do return jm_getAnimationBehavior_0(LazyImageRotationAnimation__uget_animation(this)) end
     return 0
 end
-function LazyImageRotationAnimation__m_set_1__pO(this: integer, p_gl: integer): integer
+function LazyImageRotationAnimation__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         jm_set_1__hO__xGL(LazyImageRotationAnimation__uget_animation(this), l_gl)
         if jexc ~= 0 then do return 0 end end
@@ -170,7 +170,7 @@ function LazyImageRotationAnimation__m_previousRotationZ_0(this: integer): integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LazyImageRotationAnimation__m_changeBasicColor_1__pO(this: integer, p_basicColor: integer): integer
+function LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         jm_changeBasicColor_1__hO__xBasicColor(LazyImageRotationAnimation__uget_animation(this), l_basicColor)
         if jexc ~= 0 then do return 0 end end
@@ -241,9 +241,9 @@ function LazyImageRotationAnimation__m_isLastFrame_0(this: integer): integer
         do return jm_isLastFrame_0(LazyImageRotationAnimation__uget_animation(this)) end
     return 0
 end
-function LazyImageRotationAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function LazyImageRotationAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
-        jm_setSequence_1__hA(LazyImageRotationAnimation__uget_animation(this), l_sequence)
+        jm_setSequence_1__hA__xintA(LazyImageRotationAnimation__uget_animation(this), l_sequence)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -255,15 +255,15 @@ function LazyImageRotationAnimation__m_getWidth_0(this: integer): integer
         do return jm_getWidth_0(LazyImageRotationAnimation__uget_animation(this)) end
     return 0
 end
-function LazyImageRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
-        while true do
+        do
             jm_paintXY_3__hOII__xGraphics_int_int(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N80270 end
         end
+        ::jtr_N80270::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -273,16 +273,16 @@ function LazyImageRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
     local l_z: integer = p_z
-        while true do
+        do
             jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y, l_z)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N80540 end
         end
+        ::jtr_N80540::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -297,7 +297,7 @@ function LazyImageRotationAnimation__m_toString_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_image: integer = jm_getImage_0(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this))
         if jexc ~= 0 then do return 0 end end
-        do return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), ji(jm_getWidth_0(l_image))), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image))) end
+        do return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getWidth_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image))) end
     return 0
 end
 -- jclass ActualRotationAnimation extends RotationAnimation
@@ -342,16 +342,16 @@ function ActualRotationAnimation__m_getFrame_0(this: integer): integer
                 do return ActualRotationAnimation__uget_index(this) end
     return 0
 end
-function ActualRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
-                while true do
+                do
                     jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), ActualRotationAnimation__uget_jouter(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N76322 end
                     jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this)))
-                    break
                 end
+                ::jtr_N76322::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0
@@ -363,17 +363,17 @@ function ActualRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics: i
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ActualRotationAnimation__m_paintThreedXYZ_4__pOIII(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
     local l_z: integer = p_z
-                while true do
+                do
                     jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), ActualRotationAnimation__uget_jouter(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N76675 end
                     jsetf_animation(ActualRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(ActualRotationAnimation__uget_lazyImageRotationAnimation(this)))
-                    break
                 end
+                ::jtr_N76675::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0

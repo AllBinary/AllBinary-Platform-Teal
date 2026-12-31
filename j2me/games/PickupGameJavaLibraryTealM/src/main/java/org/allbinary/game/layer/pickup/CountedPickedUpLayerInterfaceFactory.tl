@@ -59,7 +59,7 @@ function CountedPickedUpLayerInterfaceFactory__new_3(p_pickeUpLayerType: integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: integer, p_hashtable: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(this: integer, p_hashtable: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_hashtable: integer = p_hashtable
     local l_x: integer = p_x
     local l_y: integer = p_y

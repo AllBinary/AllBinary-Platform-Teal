@@ -37,19 +37,19 @@ function VelocityBehaviorBase__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function VelocityBehaviorBase__m_reduce_3__pOII(this: integer, p_velocityProperties: integer, p_nominator: integer, p_denominator: integer): integer
+function VelocityBehaviorBase__m_reduce_3__pOII__xBasicVelocityProperties_int_int(this: integer, p_velocityProperties: integer, p_nominator: integer, p_denominator: integer): integer
     local l_velocityProperties: integer = p_velocityProperties
     local l_nominator: integer = p_nominator
     local l_denominator: integer = p_denominator
     return 0
 end
-function VelocityBehaviorBase__m_reduceX_3__pOII(this: integer, p_velocityProperties: integer, p_nominator: integer, p_denominator: integer): integer
+function VelocityBehaviorBase__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(this: integer, p_velocityProperties: integer, p_nominator: integer, p_denominator: integer): integer
     local l_velocityProperties: integer = p_velocityProperties
     local l_nominator: integer = p_nominator
     local l_denominator: integer = p_denominator
     return 0
 end
-function VelocityBehaviorBase__m_reduceY_3__pOII(this: integer, p_velocityProperties: integer, p_nominator: integer, p_denominator: integer): integer
+function VelocityBehaviorBase__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(this: integer, p_velocityProperties: integer, p_nominator: integer, p_denominator: integer): integer
     local l_velocityProperties: integer = p_velocityProperties
     local l_nominator: integer = p_nominator
     local l_denominator: integer = p_denominator

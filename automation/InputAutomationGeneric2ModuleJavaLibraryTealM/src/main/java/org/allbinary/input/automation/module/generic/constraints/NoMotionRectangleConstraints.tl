@@ -46,7 +46,7 @@ function NoMotionRectangleConstraints__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoMotionRectangleConstraints__m_isValid_3__pOOO(this: integer, p_frame: integer, p_bufferedImage: integer, p_rectangle: integer): integer
+function NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle(this: integer, p_frame: integer, p_bufferedImage: integer, p_rectangle: integer): integer
     local l_frame: integer = p_frame
     local l_bufferedImage: integer = p_bufferedImage
     local l_rectangle: integer = p_rectangle

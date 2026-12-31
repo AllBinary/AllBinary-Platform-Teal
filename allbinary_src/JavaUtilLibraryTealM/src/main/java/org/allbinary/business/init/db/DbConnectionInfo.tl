@@ -50,17 +50,17 @@ function DbConnectionInfo__m_updateUrl_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getHost_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getHost_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jm_getName_0(this))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getUserNameKey_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getUserNameKey_0(this))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getUserName_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getUserName_0(this))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getPasswordKey_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getPasswordKey_0(this))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getPassword_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getPassword_0(this))
         if jexc ~= 0 then do return 0 end end
         DbConnectionInfo__uset_url(this, jm_toString_0(l_stringBuffer))
         if jexc ~= 0 then do return 0 end end
@@ -89,16 +89,16 @@ end
 function DbConnectionInfo__m_updateHost_0(this: integer): integer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getSchema_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getSchema_0(this))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, DbConnectionInfo__uget_SCHEMA_SEP(this))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getServer_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getServer_0(this))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jb(jm_getPort_0(this) ~= 0)) and jt(jb(jm_length_0(jm_getPort_0(this)) > 1)))) then
             jm_append_1__hS(l_stringBuffer, jgetf_COLON(CommonSeps__s_getInstance_0()))
             if jexc ~= 0 then do return 0 end end
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getPort_0(this)))
+            jm_append_1__hO(l_stringBuffer, jm_getPort_0(this))
             if jexc ~= 0 then do return 0 end end
         end
         jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()))

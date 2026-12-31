@@ -47,7 +47,7 @@ function EndGameInfo__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function EndGameInfo__m_update_2__pOO(this: integer, p_gameInfo: integer, p_myCanvas: integer): integer
+function EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas(this: integer, p_gameInfo: integer, p_myCanvas: integer): integer
     local l_gameInfo: integer = p_gameInfo
     local l_myCanvas: integer = p_myCanvas
         jm_setGameOverStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER(this))

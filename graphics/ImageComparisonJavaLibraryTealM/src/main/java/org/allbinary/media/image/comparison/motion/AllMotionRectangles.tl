@@ -52,7 +52,7 @@ function AllMotionRectangles__new_1(p_imageComparisonResult: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllMotionRectangles__m_createMotionRectangles_1__pO(this: integer, p_imageComparisonInfo: integer): integer
+function AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult(this: integer, p_imageComparisonInfo: integer): integer
     local l_imageComparisonInfo: integer = p_imageComparisonInfo
         local l_vector: integer = jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)
         if jexc ~= 0 then do return 0 end end
@@ -60,12 +60,12 @@ function AllMotionRectangles__m_createMotionRectangles_1__pO(this: integer, p_im
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N67928: boolean = true
+            local jfirst_N67955: boolean = true
             while true do
-                if not jfirst_N67928 then
+                if not jfirst_N67955 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67928 = false
+                jfirst_N67955 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_pixelDelta: integer = jm_get_1__hI(l_vector, l_index)
@@ -73,13 +73,13 @@ function AllMotionRectangles__m_createMotionRectangles_1__pO(this: integer, p_im
             jm_addPixelDeltaToAMotionRectangle_1__hO__xPixelDelta(this, l_pixelDelta)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67928::
+            ::jcl_N67955::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO(this: integer, p_pixelDelta: integer): integer
+function AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta(this: integer, p_pixelDelta: integer): integer
     local l_pixelDelta: integer = p_pixelDelta
         local l_vector: integer = jm_getVector_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -87,12 +87,12 @@ function AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO(thi
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N68245: boolean = true
+            local jfirst_N68272: boolean = true
             while true do
-                if not jfirst_N68245 then
+                if not jfirst_N68272 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68245 = false
+                jfirst_N68272 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_motionRectangle: integer = jm_get_1__hI(l_vector, l_index)
@@ -115,14 +115,14 @@ function AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO(thi
                 do return 1 end
             end
                 end
-            ::jcl_N68245::
+            ::jcl_N68272::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return 0 end
     return 0
 end
-function AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO(this: integer, p_pixelDelta: integer): integer
+function AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta(this: integer, p_pixelDelta: integer): integer
     local l_pixelDelta: integer = p_pixelDelta
         if jt(jnot(AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta(this, l_pixelDelta))) then
             local l_newRectangle: integer = Rectangle__new_4(jm_getX_0(jm_getPoint_0(l_pixelDelta)), jm_getY_0(jm_getPoint_0(l_pixelDelta)), 1, 1)
@@ -136,7 +136,7 @@ function AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO(this: inte
         end
     return 0
 end
-function AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO(this: integer, p_motionRectangle: integer, p_pixelDelta: integer): integer
+function AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta(this: integer, p_motionRectangle: integer, p_pixelDelta: integer): integer
     local l_motionRectangle: integer = p_motionRectangle
     local l_pixelDelta: integer = p_pixelDelta
         local l_isPixelLeftOfTheRectangle: integer = 0
@@ -153,7 +153,7 @@ function AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO(thi
         do return 0 end
     return 0
 end
-function AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO(this: integer, p_motionRectangle: integer, p_pixelDelta: integer): integer
+function AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta(this: integer, p_motionRectangle: integer, p_pixelDelta: integer): integer
     local l_motionRectangle: integer = p_motionRectangle
     local l_pixelDelta: integer = p_pixelDelta
         local l_maxX: integer = ji(jgetf_x(jm_getRectangle_0(l_motionRectangle)) + jgetf_width(jm_getRectangle_0(l_motionRectangle)))

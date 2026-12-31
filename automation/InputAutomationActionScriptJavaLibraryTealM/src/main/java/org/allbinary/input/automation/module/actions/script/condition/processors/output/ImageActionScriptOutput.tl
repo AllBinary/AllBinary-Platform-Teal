@@ -57,12 +57,12 @@ function ImageActionScriptOutput__init_1(this: integer, p_node: integer): intege
             if jexc ~= 0 then do return 0 end end
             do
                 local l_index: integer = 0
-                local jfirst_N70459: boolean = true
+                local jfirst_N71779: boolean = true
                 while true do
-                    if not jfirst_N70459 then
+                    if not jfirst_N71779 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70459 = false
+                    jfirst_N71779 = false
                     if not jt(jb(l_index < jm_getLength_0(l_nodeList))) then break end
                     do
                 local l_childNode: integer = jm_item_1__hI(l_nodeList, l_index)
@@ -85,7 +85,7 @@ function ImageActionScriptOutput__init_1(this: integer, p_node: integer): intege
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70459::
+                ::jcl_N71779::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -141,7 +141,7 @@ function ImageActionScriptOutput__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function ImageActionScriptOutput__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ImageActionScriptOutput__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = BasicProfileActionScriptOutput__m_toXmlNode_1__hO__xDocument(this, l_document)
         if jexc ~= 0 then do return 0 end end
@@ -154,7 +154,7 @@ function ImageActionScriptOutput__m_toXmlNode_1__pO(this: integer, p_document: i
         do return l_node end
     return 0
 end
-function ImageActionScriptOutput__m_process_1__pO(this: integer, p_frame: integer): integer
+function ImageActionScriptOutput__m_process_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         ImageActionScriptOutputProcessor__s_process_2__hOO(this, l_frame)
         if jexc ~= 0 then do return 0 end end
@@ -210,7 +210,7 @@ function ImageActionScriptOutput__m_getImageTypes_0(this: integer): integer
         do return ImageActionScriptOutput__uget_imageTypes(this) end
     return 0
 end
-function ImageActionScriptOutput__m_setImageTypes_1__pO(this: integer, p_imageTypes: integer): integer
+function ImageActionScriptOutput__m_setImageTypes_1__pO__xImageTypes(this: integer, p_imageTypes: integer): integer
     local l_imageTypes: integer = p_imageTypes
         ImageActionScriptOutput__uset_imageTypes(this, l_imageTypes)
     return 0

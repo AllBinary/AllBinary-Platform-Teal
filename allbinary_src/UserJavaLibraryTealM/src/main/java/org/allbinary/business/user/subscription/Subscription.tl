@@ -39,7 +39,7 @@ function Subscription__new_0(): integer
     return this
 end
 function Subscription__m_isSubscribed_0(this: integer): integer
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 

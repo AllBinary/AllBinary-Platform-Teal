@@ -172,7 +172,7 @@ function UnitLayer__new_25(p_remoteInfo: integer, p_parentLayer: integer, p_adva
     if jexc ~= 0 then return 0 end
     return this
 end
-function UnitLayer__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -180,7 +180,7 @@ function UnitLayer__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBin
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_updateWaypointBehavior_1__pO(this: integer, p_geographicMapInterface: integer): integer
+function UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this: integer, p_geographicMapInterface: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
         local l_hashtable: integer = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
@@ -204,7 +204,7 @@ function UnitLayer__m_updateWaypointBehavior_1__pO(this: integer, p_geographicMa
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_construct_1__pO(this: integer, p_rtsPlayerLayerInterface: integer): integer
+function UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this: integer, p_rtsPlayerLayerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
         AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
         if jexc ~= 0 then do return 0 end end
@@ -264,22 +264,22 @@ function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this: integer)
             end
             do
                 local l_index: integer = ji(l_lastColumn - 1)
-                local jfirst_N105285: boolean = true
+                local jfirst_N106362: boolean = true
                 while true do
-                    if not jfirst_N105285 then
+                    if not jfirst_N106362 then
                         l_index = ji(l_index - 1)
                     end
-                    jfirst_N105285 = false
+                    jfirst_N106362 = false
                     if not jt(jb(l_index >= l_firstColumn)) then break end
                     do
                 do
                     local l_index2: integer = ji(l_lastRow - 1)
-                    local jfirst_N105293: boolean = true
+                    local jfirst_N106370: boolean = true
                     while true do
-                        if not jfirst_N105293 then
+                        if not jfirst_N106370 then
                             l_index2 = ji(l_index2 - 1)
                         end
-                        jfirst_N105293 = false
+                        jfirst_N106370 = false
                         if not jt(jb(l_index2 >= l_firstRow)) then break end
                         do
                     local l_geographicMapCellPosition: integer = jm_getAt_2__hII(l_geographicMapCellPositionFactory, l_index, l_index2)
@@ -289,12 +289,12 @@ function UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this: integer)
                         if jexc ~= 0 then do break end end
                     end
                         end
-                    ::jcl_N105293::
+                    ::jcl_N106370::
                     end
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N105285::
+                ::jcl_N106362::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -339,7 +339,7 @@ function UnitLayer__m_setSelected_1__pZ(this: integer, p_selected: integer): int
         end
     return 0
 end
-function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this: integer, p_pathsList: integer): integer
+function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this: integer, p_pathsList: integer): integer
     local l_pathsList: integer = p_pathsList
         jm_setClosestGeographicMapCellHistory_2__hOO(UnitLayer__uget_rtsLogHelper(this), this, l_pathsList)
         if jexc ~= 0 then do return 0 end end
@@ -348,12 +348,12 @@ function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this: integer, p_
         local l_currentDistance: integer = Integer__sget_MAX_VALUE()
         do
             local l_index: integer = ji(jm_size_0(l_pathsList) - 1)
-            local jfirst_N106319: boolean = true
+            local jfirst_N107396: boolean = true
             while true do
-                if not jfirst_N106319 then
+                if not jfirst_N107396 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N106319 = false
+                jfirst_N107396 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_geographicMapCellPositionBasicArrayList: integer = jm_get_1__hI(l_pathsList, l_index)
@@ -367,7 +367,7 @@ function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this: integer, p_
                 l_closestIndex = l_index
             end
                 end
-            ::jcl_N106319::
+            ::jcl_N107396::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -381,26 +381,26 @@ function UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this: integer, p_
         end
     return 0
 end
-function UnitLayer__m_init_2__pOO(this: integer, p_geographicMapCellHistory: integer, p_geographicMapCellPositionBasicArrayList: integer): integer
+function UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this: integer, p_geographicMapCellHistory: integer, p_geographicMapCellPositionBasicArrayList: integer): integer
     local l_geographicMapCellHistory: integer = p_geographicMapCellHistory
     local l_geographicMapCellPositionBasicArrayList: integer = p_geographicMapCellPositionBasicArrayList
         jm_trackAll_1__hO__xBasicArrayList(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_onMovement_1__pO(this: integer, p_trackingEvent: integer): integer
+function UnitLayer__m_onMovement_1__pO__xTrackingEvent(this: integer, p_trackingEvent: integer): integer
     local l_trackingEvent: integer = p_trackingEvent
-        while true do
+        do
             local l_layerInterface: integer = jm_getLayerInterface_0(l_trackingEvent)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N108193 end
             if jt(jb(jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) ~= jr_aget(jm_getGroupInterface_0(this), 0))) then
                 jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N108193 end
                 jm_onMovementFound_1__hO(l_layerInterface, jm_getTrackingEvent_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N108193 end
             end
-            break
         end
+        ::jtr_N108193::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -410,7 +410,7 @@ function UnitLayer__m_onMovement_1__pO(this: integer, p_trackingEvent: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_onMovementFound_1__pO(this: integer, p_trackingEvent: integer): integer
+function UnitLayer__m_onMovementFound_1__pO__xTrackingEvent(this: integer, p_trackingEvent: integer): integer
     local l_trackingEvent: integer = p_trackingEvent
         local l_layerInterface: integer = jm_getLayerInterface_0(l_trackingEvent)
         if jexc ~= 0 then do return 0 end end
@@ -438,7 +438,7 @@ function UnitLayer__m_initRangeHack_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_processBuiltTick_1__pO(this: integer, p_allBinaryLayerManager: integer): integer
+function UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(this: integer, p_allBinaryLayerManager: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
         if jt(jnot(jm_isAlive_0(jm_getHealthInterface_0(this)))) then
             if jt(jm_isReadyForExplosion_0(this)) then
@@ -458,7 +458,7 @@ function UnitLayer__m_processBuiltTick_1__pO(this: integer, p_allBinaryLayerMana
             else
                 jm_setAnimationInterface_1__hU(this, UnitLayer__uget_destroyAnimationInterface(this))
                 if jexc ~= 0 then do return 0 end end
-                jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
+                jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
                 jm_onSmallShakeEvent_0(UnitLayer__uget_shakeListener(this))
                 if jexc ~= 0 then do return 0 end end
@@ -477,7 +477,7 @@ function UnitLayer__m_processBuiltTick_1__pO(this: integer, p_allBinaryLayerMana
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_teleportTo_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_point: integer = jm_getMidPoint_0(l_geographicMapCellPosition)
         if jexc ~= 0 then do return 0 end end
@@ -499,7 +499,7 @@ function UnitLayer__m_getCurrentGeographicMapCellPosition_0(this: integer): inte
         do return l_geographicMapCellPosition end
     return 0
 end
-function UnitLayer__m_fire_2__pOO(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
+function UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_layerManager: integer, p_gameKeyEvent: integer): integer
     local l_layerManager: integer = p_layerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
         if jt(jm_isTimeTNT_0(UnitLayer__uget_fireTimeHelper(this))) then
@@ -564,7 +564,7 @@ function UnitLayer__m_initInputProcessors_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_processInput_1__pO(this: integer, p_layerManager: integer): integer
+function UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
         local l_list: integer = jm_getGameKeyEventList_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -572,12 +572,12 @@ function UnitLayer__m_processInput_1__pO(this: integer, p_layerManager: integer)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N110784: boolean = true
+            local jfirst_N111861: boolean = true
             while true do
-                if not jfirst_N110784 then
+                if not jfirst_N111861 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N110784 = false
+                jfirst_N111861 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_anyType: integer = jm_get_1__hI(l_list, l_index)
@@ -587,7 +587,7 @@ function UnitLayer__m_processInput_1__pO(this: integer, p_layerManager: integer)
             jm_processEvent_2__hOU(jr_aget(UnitLayer__uget_inputProcessorArray(this), l_key), l_layerManager, GameKeyEvent__sget_NONE())
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N110784::
+            ::jcl_N111861::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -599,13 +599,13 @@ function UnitLayer__m_processInput_1__pO(this: integer, p_layerManager: integer)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_accelerate_1__pO(this: integer, p_accelerate: integer): integer
+function UnitLayer__m_accelerate_1__pO__xBasicDecimal(this: integer, p_accelerate: integer): integer
     local l_accelerate: integer = p_accelerate
         jm_addVelocityi_3__hLII(jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getUnscaled_0(l_accelerate), jm_getAngle_0(jm_getAngleInfoP_0(UnitLayer__uget_rotationAnimationInterfaceP(this))), 90)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_fireAll_1__pO(this: integer, p_layerManager: integer): integer
+function UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
         local l_angleInfo: integer = jm_getAngleInfoP_0(UnitLayer__uget_rotationAnimationInterfaceP(this))
         if jexc ~= 0 then do return 0 end end
@@ -668,7 +668,7 @@ end
 function UnitLayer__m_turnTo_3__pIII(this: integer, p_dx: integer, p_dy: integer, p_targetAngle: integer): integer
     local l_dx: integer = p_dx
     local l_dy: integer = p_dy
-    local l_targetAngle: integer = p_targetAngle
+    local l_targetAngle: integer = p_targetAngle p_targetAngle = 0
         local l_waypointBehaviorBase: integer = UnitLayer__uget_waypointBehaviorBase(this)
         local l_nextUnvisitedPathGeographicMapCellPosition: integer = jm_getNextUnvisitedPathGeographicMapCellPosition_0(l_waypointBehaviorBase)
         if jexc ~= 0 then do return 0 end end
@@ -801,12 +801,12 @@ function UnitLayer__m_trackToDXYTargetAngle_3__pIII(this: integer, p_dx: integer
         if jt(jb(jm_size_0(l_list) > 0)) then
             do
                 local l_index: integer = ji(jm_size_0(l_list) - 1)
-                local jfirst_N115749: boolean = true
+                local jfirst_N116826: boolean = true
                 while true do
-                    if not jfirst_N115749 then
+                    if not jfirst_N116826 then
                         l_index = ji(l_index - 1)
                     end
-                    jfirst_N115749 = false
+                    jfirst_N116826 = false
                     if not jt(jb(l_index >= 0)) then break end
                     do
                 local l_steeringVisitor: integer = jm_get_1__hI(l_list, l_index)
@@ -818,7 +818,7 @@ function UnitLayer__m_trackToDXYTargetAngle_3__pIII(this: integer, p_dx: integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N115749::
+                ::jcl_N116826::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -857,60 +857,60 @@ function UnitLayer__m_fireOrMove_0(this: integer): integer
     return 0
 end
 function UnitLayer__m_move_0(this: integer): integer
-        while true do
+        do
             local l_velocityProperties: integer = jm_getVelocityProperties_0(jm_getVehicleProperties_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N117830 end
             local l_velocityXScaled: integer = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N117830 end
             local l_velocityYScaled: integer = jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N117830 end
             jm_move_0(jm_getUnitWaypointBehavior_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N117830 end
             if jt(jb(jt(jb(l_velocityXScaled ~= 0)) or jt(jb(l_velocityYScaled ~= 0)))) then
                 jm_setMoving_1__hZ(jm_getUnitWaypointBehavior_0(this), 1)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N117830 end
                 local l_geographicMapCompositeInterface: integer = UnitLayer__uget_allBinaryGameLayerManagerP(this)
                 local l_geographicMapInterface: integer = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N117830 end
                 jm_getAllDXY_5__hOOIIU(UnitLayer__uget_layerPartialCellPositionsUtil(this), l_geographicMapInterface, this, ji(l_velocityXScaled), ji(l_velocityYScaled), UnitLayer__s_getPartialpositionlist_0())
-                if jexc ~= 0 then do break end end
-                local l_cellPosition: integer = jm_getCellPositionWithDrop_1__hU(DropCellPositionHistory__s_getInstance_0(), UnitLayer__s_getPartialpositionlist_0())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N117830 end
+                local l_cellPosition: integer = jm_getCellPositionWithDrop_1__hU__xBasicArrayList(DropCellPositionHistory__s_getInstance_0(), UnitLayer__s_getPartialpositionlist_0())
+                if jexc ~= 0 then goto jtr_N117830 end
                 if jt(jb(l_cellPosition == jgetf_NONE(UnitLayer__uget_cellPositionFactory(this)))) then
                     local l_tiledLayer: integer = jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N117830 end
                     local l_tiledLayerUtil: integer = TiledLayerUtil__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N117830 end
                     local l_x: integer = ji(UnitLayer__uget_x(this) + ji(l_velocityXScaled))
                     local l_y: integer = ji(UnitLayer__uget_y(this) + ji(l_velocityYScaled))
                     l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N117830 end
                     l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N117830 end
                     jm_setPosition_3__hIIU(this, l_x, l_y, UnitLayer__uget_z(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N117830 end
                 else
                     local l_allbinaryLayer: integer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_cellPosition)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N117830 end
                     jm_setMovingFromStopped_1__hZ(jm_getUnitWaypointBehavior_0(this), 0)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N117830 end
                     jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N117830 end
                 end
             end
             if jt(jm_isMoving_0(jm_getUnitWaypointBehavior_0(this))) then
                 jm_fireEvent_1__hO(TrackingEventHandler__s_getInstance_0(), jm_getTrackingEvent_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N117830 end
             else
                 jm_setMovingFromStopped_1__hZ(jm_getUnitWaypointBehavior_0(this), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N117830 end
             end
             if jt(jb(jt(jm_isMovingFromStopped_0(jm_getUnitWaypointBehavior_0(this))) and jt(jm_isVisible_0(this)))) then
                 jm_add_1__hO(SecondaryPlayerQueueFactory__s_getInstance_0(), UnitLayer__uget_moveSoundInterface(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N117830 end
             end
-            break
         end
+        ::jtr_N117830::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -929,7 +929,7 @@ function UnitLayer__m_allStop_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UnitLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function UnitLayer__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         if jt(jm_isVisible_0(this)) then
             AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics)
@@ -959,7 +959,7 @@ function UnitLayer__m_paint_1__pO(this: integer, p_graphics: integer): integer
         end
     return 0
 end
-function UnitLayer__m_onBuildingEvent_1__pO(this: integer, p_event: integer): integer
+function UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent(this: integer, p_event: integer): integer
     local l_event: integer = p_event
         local l_buildingLayer: integer = jm_getRtsLayer_0(l_event)
         if jexc ~= 0 then do return 0 end end
@@ -1006,7 +1006,7 @@ function UnitLayer__m_setDestroyed_1__pZ(this: integer, p_destroyed: integer): i
                 local l_damage: integer = jm_getMaxHealth_0(jm_getHealthInterface_0(this))
                 if jexc ~= 0 then do return 0 end end
                 if jt(jb(l_damage > 10)) then
-                    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
                     if jexc ~= 0 then do return 0 end end
                     if jt(jb(l_damage < 100)) then
                         jm_onSmallShakeEvent_0(UnitLayer__uget_shakeListener(this))
@@ -1054,7 +1054,7 @@ function UnitLayer__m_addLoad_1__pI(this: integer, p_resource: integer): integer
         UnitLayer__uset_resourceLoad(this, ji(UnitLayer__uget_resourceLoad(this) + l_resource))
     return 0
 end
-function UnitLayer__m_handleCost_1__pO(this: integer, p_ownerLayer: integer): integer
+function UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this: integer, p_ownerLayer: integer): integer
     local l_ownerLayer: integer = p_ownerLayer
         if jt(jb(jm_getLoad_0(this) > 0)) then
             jm_setValue_1__hI(UnitLayer__uget_CAPITAL_EVENT(this), jm_getLoad_0(this))

@@ -104,12 +104,12 @@ function CategoryHierarchy__m_setLevel_1__pI(this: integer, p_level: integer): i
         CategoryHierarchy__uset_level(this, l_level)
     return 0
 end
-function CategoryHierarchy__m_setParent_1__pO(this: integer, p_categoryInterface: integer): integer
+function CategoryHierarchy__m_setParent_1__pO__xCategoryInterface(this: integer, p_categoryInterface: integer): integer
     local l_categoryInterface: integer = p_categoryInterface
         CategoryHierarchy__uset_parentCategoryInterface(this, l_categoryInterface)
     return 0
 end
-function CategoryHierarchy__m_setRoot_1__pO(this: integer, p_categoryInterface: integer): integer
+function CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface(this: integer, p_categoryInterface: integer): integer
     local l_categoryInterface: integer = p_categoryInterface
         CategoryHierarchy__uset_rootCategoryInterface(this, l_categoryInterface)
     return 0

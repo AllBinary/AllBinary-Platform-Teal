@@ -48,15 +48,15 @@ function HtmlLengthInput__new_5(p_before: integer, p_type: integer, p_name: inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function HtmlLengthInput__m_setMaxLength_1__pO(this: integer, p_length: integer): integer
+function HtmlLengthInput__m_setMaxLength_1__pO__xInteger(this: integer, p_length: integer): integer
     local l_length: integer = p_length
         HtmlLengthInput__uset_length(this, jr_newString1(jm_toString_0(l_length)))
         if jexc ~= 0 then do return 0 end end
-        HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), jr_alen(this))
+        HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_length(this))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HtmlLengthInput__m_setSize_1__pO(this: integer, p_size: integer): integer
+function HtmlLengthInput__m_setSize_1__pO__xInteger(this: integer, p_size: integer): integer
     local l_size: integer = p_size
         HtmlLengthInput__uset_size(this, jr_newString1(jm_toString_0(l_size)))
         if jexc ~= 0 then do return 0 end end

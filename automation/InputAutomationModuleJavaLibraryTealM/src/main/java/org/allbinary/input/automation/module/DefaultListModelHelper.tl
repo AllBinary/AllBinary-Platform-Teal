@@ -50,12 +50,12 @@ function DefaultListModelHelper__m_initDefaultModelList_0(this: integer): intege
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N67593: boolean = true
+            local jfirst_N67615: boolean = true
             while true do
-                if not jfirst_N67593 then
+                if not jfirst_N67615 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67593 = false
+                jfirst_N67615 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_moduleName: integer = jm_get_1__hI(DefaultListModelHelper__uget_vector(this), l_index)
@@ -63,7 +63,7 @@ function DefaultListModelHelper__m_initDefaultModelList_0(this: integer): intege
             jm_addElement_1__hS(DefaultListModelHelper__uget_defaultListModel(this), l_moduleName)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67593::
+            ::jcl_N67615::
             end
         end
         if jexc ~= 0 then do return 0 end end

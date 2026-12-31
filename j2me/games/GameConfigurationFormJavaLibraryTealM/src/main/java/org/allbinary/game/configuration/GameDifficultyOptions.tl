@@ -76,7 +76,7 @@ function GameDifficultyOptions__m_save_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameDifficultyOptions__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function GameDifficultyOptions__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         local l_gameCommandsFactory: integer = GameCommandsFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -97,7 +97,7 @@ function GameDifficultyOptions__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameDifficultyOptions__m_add_3__pOSI(this: integer, p_list: integer, p_name: integer, p_option: integer): integer
+function GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int(this: integer, p_list: integer, p_name: integer, p_option: integer): integer
     local l_list: integer = p_list
     local l_name: integer = p_name
     local l_option: integer = p_option
@@ -111,7 +111,7 @@ function GameDifficultyOptions__m_add_3__pOSI(this: integer, p_list: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: integer, p_list: integer, p_name: integer, p_option: integer): integer
+function GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this: integer, p_list: integer, p_name: integer, p_option: integer): integer
     local l_list: integer = p_list
     local l_name: integer = p_name
     local l_option: integer = p_option
@@ -124,12 +124,12 @@ function GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: integer, p_list: 
         local l_anyType: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N80069: boolean = true
+            local jfirst_N80228: boolean = true
             while true do
-                if not jfirst_N80069 then
+                if not jfirst_N80228 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N80069 = false
+                jfirst_N80228 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
@@ -139,7 +139,7 @@ function GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this: integer, p_list: 
             jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N80069::
+            ::jcl_N80228::
             end
         end
         if jexc ~= 0 then do return 0 end end

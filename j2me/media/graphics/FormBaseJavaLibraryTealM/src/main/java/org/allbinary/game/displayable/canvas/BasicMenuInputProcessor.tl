@@ -47,17 +47,17 @@ function BasicMenuInputProcessor__new_3(p_gameKeyEventList: integer, p_playerInp
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: integer, p_motionGestureEvent: integer): integer
+function BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_motionGestureEvent: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
         jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO(this: integer, p_motionGestureEvent: integer): integer
+function BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this: integer, p_motionGestureEvent: integer): integer
     local l_motionGestureEvent: integer = p_motionGestureEvent
     return 0
 end
-function BasicMenuInputProcessor__m_setCanvas_1__pO(this: integer, p_canvas: integer): integer
+function BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas(this: integer, p_canvas: integer): integer
     local l_canvas: integer = p_canvas
         BasicMenuInputProcessor__uset_canvas(this, l_canvas)
     return 0

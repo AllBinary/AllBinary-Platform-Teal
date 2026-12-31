@@ -55,7 +55,7 @@ function VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI(this: inte
         do return VectorRotationAnimation__new_3(VectorRotationAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this))) end
     return 0
 end
-function VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         VectorRotationAnimationInterfaceFactory__uset_basicColor(this, l_basicColor)
     return 0
@@ -64,7 +64,7 @@ function VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0(this: integ
         do return VectorRotationAnimationInterfaceFactory__uget_basicColor(this) end
     return 0
 end
-function VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
     return 0
 end

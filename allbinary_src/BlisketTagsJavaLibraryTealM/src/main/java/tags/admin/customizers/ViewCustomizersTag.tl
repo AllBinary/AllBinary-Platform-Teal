@@ -39,14 +39,14 @@ function ViewCustomizersTag__new_0(): integer
     return this
 end
 function ViewCustomizersTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             jm_setName_1__hS(this, jr_str("Add Validation Customizers View"))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67019 end
             jm_setObjectFile_1__hS(this, jr_str("views.admin.customizers.CustomizersValidationView"))
-            if jexc ~= 0 then do break end end
-            do return StoreValidationTransformTag__m_doStartTag_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N67019 end
+            do local jreturn: integer = StoreValidationTransformTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N67019 end do return jreturn end end
         end
+        ::jtr_N67019::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

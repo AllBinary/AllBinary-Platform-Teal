@@ -46,9 +46,9 @@ end
 function DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         if jt(jm_isDirectory_0(l_file)) then
-            do return 1 end
+            do return Boolean__sget_TRUE() end
         end
-        do return 0 end
+        do return Boolean__sget_FALSE() end
     return 0
 end
 

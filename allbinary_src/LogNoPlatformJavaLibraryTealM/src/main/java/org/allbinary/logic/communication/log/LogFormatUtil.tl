@@ -54,7 +54,7 @@ function LogFormatUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LogFormatUtil__m_get_4__pSSSO(this: integer, p_className: integer, p_functionName: integer, p_specialMessage: integer, p_exception: integer): integer
+function LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this: integer, p_className: integer, p_functionName: integer, p_specialMessage: integer, p_exception: integer): integer
     local l_className: integer = p_className
     local l_functionName: integer = p_functionName
     local l_specialMessage: integer = p_specialMessage
@@ -71,7 +71,7 @@ function LogFormatUtil__m_getS_3__pSSS(this: integer, p_className: integer, p_fu
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function LogFormatUtil__m_getO_1__pO(this: integer, p_exception: integer): integer
+function LogFormatUtil__m_getO_1__pO__xAny(this: integer, p_exception: integer): integer
     local l_exception: integer = p_exception
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

@@ -54,11 +54,11 @@ function ImageCache__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageCache__m_addListener_1__pO(this: integer, p_renderer: integer): integer
+function ImageCache__m_addListener_1__pO__xAny(this: integer, p_renderer: integer): integer
     local l_renderer: integer = p_renderer
     return 0
 end
-function ImageCache__m_getIndex_1__pO(this: integer, p_key: integer): integer
+function ImageCache__m_getIndex_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         local l_gdResources: integer = GDResources__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -66,19 +66,19 @@ function ImageCache__m_getIndex_1__pO(this: integer, p_key: integer): integer
         local l_size: integer = jr_alen(l_resourceStringArray)
         do
             local l_index: integer = 0
-            local jfirst_N75331: boolean = true
+            local jfirst_N75602: boolean = true
             while true do
-                if not jfirst_N75331 then
+                if not jfirst_N75602 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N75331 = false
+                jfirst_N75602 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jr_aget(l_resourceStringArray, l_index) == l_key)) then
                 do return l_index end
             end
                 end
-            ::jcl_N75331::
+            ::jcl_N75602::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -122,7 +122,7 @@ function ImageCache__m_get_3__pSII(this: integer, p_caller: integer, p_width: in
         do return l_image end
     return 0
 end
-function ImageCache__m_getWithKey_1__pO(this: integer, p_key: integer): integer
+function ImageCache__m_getWithKey_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         local l_image: integer = jm_getImage_1__hO__xAny(this, l_key)
         if jexc ~= 0 then do return 0 end end
@@ -135,11 +135,11 @@ function ImageCache__m_getWithKey_1__pO(this: integer, p_key: integer): integer
                 jthrow(RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Image resource is not available for key: ")), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key)))))
                 if jexc ~= 0 then do return 0 end end
             end
-            while true do
+            do
                 l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_resourceInputStream)
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N77049 end
             end
+            ::jtr_N77049::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_e: integer = jexc
                 jexc = 0

@@ -62,12 +62,12 @@ function NoHardware__m_toString_0(this: integer): integer
         do return jr_str("No Hardware") end
     return 0
 end
-function NoHardware__m_compareTo_1__pO(this: integer, p_hardwareInterface: integer): integer
+function NoHardware__m_compareTo_1__pO__xHardwareInterface(this: integer, p_hardwareInterface: integer): integer
     local l_hardwareInterface: integer = p_hardwareInterface
         do return 1 end
     return 0
 end
-function NoHardware__m_difference_1__pO(this: integer, p_hardwareInterface: integer): integer
+function NoHardware__m_difference_1__pO__xHardwareInterface(this: integer, p_hardwareInterface: integer): integer
     local l_hardwareInterface: integer = p_hardwareInterface
         do return jgetf_NULL_TABLE(StdUtil__s_getInstance_0()) end
     return 0

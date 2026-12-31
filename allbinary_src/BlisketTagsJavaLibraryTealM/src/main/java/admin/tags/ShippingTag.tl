@@ -52,18 +52,18 @@ function ShippingTag__m_setStoreName_1__pS(this: integer, p_value: integer): int
     return 0
 end
 function ShippingTag__m_setShippingType_0(this: integer): integer
-        while true do
+        do
             local l_anyType: integer = jm_getInstance_2__hOU(ShippingHelperFactory__new_0(), ShippingTag__uget_propertiesHashMap(this), ShippingTag__uget_pageContext(this))
-            if jexc ~= 0 then do break end end
-            local l_addressHelperClass: integer = jr_classNameOf(l_anyType)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71249 end
+            local l_addressHelperClass: integer = Object__m_getClass_0(l_anyType)
+            if jexc ~= 0 then goto jtr_N71249 end
             local l_method: integer = jm_getMethod_2__hSN(l_addressHelperClass, jr_str("setShippingType"), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71249 end
             local l_result: integer = jm_invoke_2__hON(l_method, l_anyType, 0)
-            if jexc ~= 0 then do break end end
-            do return l_result end
-            break
+            if jexc ~= 0 then goto jtr_N71249 end
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N71249 end do return jreturn end end
         end
+        ::jtr_N71249::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -83,20 +83,20 @@ function ShippingTag__m_setShippingType_0(this: integer): integer
     return 0
 end
 function ShippingTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jb(ShippingTag__uget_command(this) ~= 0)) then
                 ShippingTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71786 end
                 jm_put_2__hSS(ShippingTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), ShippingTag__uget_storeName(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71786 end
                 if jt(jb(jm_compareTo_1__hS(ShippingTag__uget_command(this), GLOBALS2__sget_SETSHIPPINGTYPE()) == 0)) then
                     jm_setShippingType_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N71786 end
                 end
             end
-            do return ShippingTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = ShippingTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N71786 end do return jreturn end end
         end
+        ::jtr_N71786::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

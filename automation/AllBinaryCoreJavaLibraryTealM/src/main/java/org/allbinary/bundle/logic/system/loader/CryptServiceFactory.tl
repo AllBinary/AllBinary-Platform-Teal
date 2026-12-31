@@ -45,7 +45,7 @@ function CryptServiceFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function CryptServiceFactory__m_getService_2__pOO(this: integer, p_bundle: integer, p_registration: integer): integer
+function CryptServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(this: integer, p_bundle: integer, p_registration: integer): integer
     local l_bundle: integer = p_bundle
     local l_registration: integer = p_registration
         jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this), jgetf_START(CryptServiceFactory__uget_commonStrings(this)), this, jr_str("getService"))
@@ -53,7 +53,7 @@ function CryptServiceFactory__m_getService_2__pOO(this: integer, p_bundle: integ
         do return CryptServiceFactory__uget_cryptService(this) end
     return 0
 end
-function CryptServiceFactory__m_ungetService_3__pOOO(this: integer, p_bundle: integer, p_registration: integer, p_service: integer): integer
+function CryptServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(this: integer, p_bundle: integer, p_registration: integer, p_service: integer): integer
     local l_bundle: integer = p_bundle
     local l_registration: integer = p_registration
     local l_service: integer = p_service

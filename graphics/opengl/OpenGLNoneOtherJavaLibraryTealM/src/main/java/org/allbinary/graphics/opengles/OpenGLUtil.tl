@@ -39,7 +39,7 @@ function OpenGLUtil__s_getInstance_0(): integer
         do return OpenGLUtil__sget_instance() end
     return 0
 end
-function OpenGLUtil__m_addImage_1__pO(this: integer, p_image: integer): integer
+function OpenGLUtil__m_addImage_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         do return l_image end
     return 0
@@ -47,7 +47,7 @@ end
 function OpenGLUtil__m_clear_0(this: integer): integer
     return 0
 end
-function OpenGLUtil__m_addRunnable_1__pO(this: integer, p_runnable: integer): integer
+function OpenGLUtil__m_addRunnable_1__pO__xRunnable(this: integer, p_runnable: integer): integer
     local l_runnable: integer = p_runnable
     return 0
 end

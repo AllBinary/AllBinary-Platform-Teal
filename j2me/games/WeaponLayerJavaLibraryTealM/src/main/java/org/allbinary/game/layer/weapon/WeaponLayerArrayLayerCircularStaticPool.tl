@@ -67,12 +67,12 @@ end
 function WeaponLayerArrayLayerCircularStaticPool__m_init_0(this: integer): integer
         do
             local l_index: integer = 0
-            local jfirst_N72117: boolean = true
+            local jfirst_N72143: boolean = true
             while true do
-                if not jfirst_N72117 then
+                if not jfirst_N72143 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72117 = false
+                jfirst_N72143 = false
                 if not jt(jb(l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) then break end
                 do
             jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(1))
@@ -82,7 +82,7 @@ function WeaponLayerArrayLayerCircularStaticPool__m_init_0(this: integer): integ
             jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(3))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72117::
+            ::jcl_N72143::
             end
         end
         if jexc ~= 0 then do return 0 end end

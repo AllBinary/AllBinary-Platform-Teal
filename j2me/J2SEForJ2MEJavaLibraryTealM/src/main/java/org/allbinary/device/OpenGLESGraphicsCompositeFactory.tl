@@ -56,7 +56,7 @@ function OpenGLESGraphicsCompositeFactory__s_getInstance_0(): integer
         do return OpenGLESGraphicsCompositeFactory__sget_instance() end
     return 0
 end
-function OpenGLESGraphicsCompositeFactory__m_set_1__pO(this: integer, p_openGLESGraphicsFactory: integer): integer
+function OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(this: integer, p_openGLESGraphicsFactory: integer): integer
     local l_openGLESGraphicsFactory: integer = p_openGLESGraphicsFactory
         OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory)
     return 0

@@ -45,10 +45,10 @@ function TransformInfoEntityFactory__s_getInstance_3__pOOO(p_transformInfoObject
     local l_transformInfoFactoryInterface: integer = p_transformInfoFactoryInterface
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        while true do
-            do return TransformInfoEntity__new_3(l_transformInfoObjectConfigGeneratorFactoryInterface, l_transformInfoObjectConfigAndManipulatorFactoryInterface, l_transformInfoFactoryInterface) end
-            break
+        do
+            do local jreturn: integer = TransformInfoEntity__new_3(l_transformInfoObjectConfigGeneratorFactoryInterface, l_transformInfoObjectConfigAndManipulatorFactoryInterface, l_transformInfoFactoryInterface) if jexc ~= 0 then goto jtr_N71656 end do return jreturn end end
         end
+        ::jtr_N71656::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -16,6 +16,16 @@
 -- jpackage org.allbinary.logic.system.loader
 -- jclass WebappClassLoaderInfo extends Object
 global WebappClassLoaderInfo__sinit: integer = 0
+global WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT: integer = 0
+function WebappClassLoaderInfo__sget_CLASS_LOCK_OBJECT(): integer
+    WebappClassLoaderInfo__clinit()
+    return WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT
+end
+function WebappClassLoaderInfo__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    WebappClassLoaderInfo__clinit()
+    WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global WebappClassLoaderInfo__sv_classLoader: integer = 0
 function WebappClassLoaderInfo__sget_classLoader(): integer
     WebappClassLoaderInfo__clinit()
@@ -30,6 +40,7 @@ function WebappClassLoaderInfo__clinit(): integer
     if WebappClassLoaderInfo__sinit ~= 0 then return 0 end
     WebappClassLoaderInfo__sinit = 1
     Object__clinit()
+    WebappClassLoaderInfo__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     WebappClassLoaderInfo__sv_classLoader = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
 end
@@ -52,12 +63,16 @@ end
 function WebappClassLoaderInfo__s_setLoader_1__pO(p_classLoader: integer): integer
     WebappClassLoaderInfo__clinit()
     local l_classLoader: integer = p_classLoader
-        WebappClassLoaderInfo__sset_classLoader(l_classLoader)
+        do
+            WebappClassLoaderInfo__sset_classLoader(l_classLoader)
+        end
     return 0
 end
 function WebappClassLoaderInfo__s_getLoader_0(): integer
     WebappClassLoaderInfo__clinit()
-        do return WebappClassLoaderInfo__sget_classLoader() end
+        do
+            do return WebappClassLoaderInfo__sget_classLoader() end
+        end
     return 0
 end
 

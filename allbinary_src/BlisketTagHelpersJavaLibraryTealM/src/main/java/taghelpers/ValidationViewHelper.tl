@@ -50,14 +50,14 @@ function ValidationViewHelper__new_2(p_hashMap: integer, p_pageContext: integer)
     return this
 end
 function ValidationViewHelper__m_isValid_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ValidationViewHelper__uget_logUtil(this), jr_str("Started"), this, jgetf_IS_VALID(ValidationViewHelper__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N70759 end
             end
-            do return jm_isValid_0(ValidationViewHelper__uget_viewInterface(this)) end
-            break
+            do local jreturn: integer = jm_isValid_0(ValidationViewHelper__uget_viewInterface(this)) if jexc ~= 0 then goto jtr_N70759 end do return jreturn end end
         end
+        ::jtr_N70759::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -65,16 +65,16 @@ function ValidationViewHelper__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(ValidationViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ValidationViewHelper__uget_commonStrings(this)), this, jgetf_IS_VALID(ValidationViewHelper__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function ValidationViewHelper__m_validationInfo_0(this: integer): integer
-        while true do
-            do return jm_validationInfo_0(ValidationViewHelper__uget_viewInterface(this)) end
-            break
+        do
+            do local jreturn: integer = jm_validationInfo_0(ValidationViewHelper__uget_viewInterface(this)) if jexc ~= 0 then goto jtr_N71129 end do return jreturn end end
         end
+        ::jtr_N71129::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -88,10 +88,10 @@ function ValidationViewHelper__m_validationInfo_0(this: integer): integer
     return 0
 end
 function ValidationViewHelper__m_toValidationInfoDoc_0(this: integer): integer
-        while true do
-            do return jm_toValidationInfoDoc_0(ValidationViewHelper__uget_viewInterface(this)) end
-            break
+        do
+            do local jreturn: integer = jm_toValidationInfoDoc_0(ValidationViewHelper__uget_viewInterface(this)) if jexc ~= 0 then goto jtr_N71358 end do return jreturn end end
         end
+        ::jtr_N71358::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -104,12 +104,12 @@ function ValidationViewHelper__m_toValidationInfoDoc_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ValidationViewHelper__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function ValidationViewHelper__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
-            do return jm_toValidationInfoNode_1__hO__xDocument(ValidationViewHelper__uget_viewInterface(this), l_document) end
-            break
+        do
+            do local jreturn: integer = jm_toValidationInfoNode_1__hO__xDocument(ValidationViewHelper__uget_viewInterface(this), l_document) if jexc ~= 0 then goto jtr_N71586 end do return jreturn end end
         end
+        ::jtr_N71586::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

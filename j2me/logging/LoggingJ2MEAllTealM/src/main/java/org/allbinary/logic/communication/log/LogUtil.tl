@@ -80,7 +80,7 @@ function LogUtil__m_putF_3__pSOS__xString_Any_String(this: integer, p_specialMes
         local l_className: integer = jgetf_EMPTY(CommonStrings__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jr_strOf(Object__m_getClass_0(l_anyType)) ~= 0)) then
-            l_className = jr_newString1(jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_strOf(Object__m_getClass_0(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
+            l_className = jr_newString1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_strOf(Object__m_getClass_0(l_anyType))), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))))
             if jexc ~= 0 then do return 0 end end
         end
         local l_message: integer = jm_getS_3__hSSS(LogUtil__uget_logFormatUtil(this), l_className, l_functionName, l_specialMessage)

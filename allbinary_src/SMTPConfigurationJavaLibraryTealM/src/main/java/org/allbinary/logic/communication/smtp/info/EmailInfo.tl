@@ -74,7 +74,7 @@ function EmailInfo__new_3(p_basicEmailInfo: integer, p_htmlAttachment: integer, 
     if jexc ~= 0 then return 0 end
     return this
 end
-function EmailInfo__m_init_3__pOSS(this: integer, p_basicEmailInfo: integer, p_htmlAttachment: integer, p_contentBase: integer): integer
+function EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String(this: integer, p_basicEmailInfo: integer, p_htmlAttachment: integer, p_contentBase: integer): integer
     local l_basicEmailInfo: integer = p_basicEmailInfo
     local l_htmlAttachment: integer = p_htmlAttachment
     local l_contentBase: integer = p_contentBase

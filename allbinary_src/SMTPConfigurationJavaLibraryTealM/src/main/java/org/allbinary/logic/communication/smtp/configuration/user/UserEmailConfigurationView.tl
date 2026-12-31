@@ -77,7 +77,7 @@ function UserEmailConfigurationView__m_getEmailConfigurationInterface_0(this: in
         do return UserEmailConfigurationView__uget_userEmailConfigurationInterface(this) end
     return 0
 end
-function UserEmailConfigurationView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function UserEmailConfigurationView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_emailConfigurationMapping: integer = UserEmailConfigurationMapping__new_1(UserEmailConfigurationView__uget_userEmailConfigurationInterface(this))
         if jexc ~= 0 then do return 0 end end

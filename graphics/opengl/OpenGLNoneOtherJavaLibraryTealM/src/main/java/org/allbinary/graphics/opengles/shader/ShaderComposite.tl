@@ -83,7 +83,7 @@ function ShaderComposite__new_8(p_requiresOpenGLVersion: integer, p_shaderArray:
     if jexc ~= 0 then return 0 end
     return this
 end
-function ShaderComposite__m_init_1__pO(this: integer, p_gl: integer): integer
+function ShaderComposite__m_init_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         ShaderComposite__uset_programHandle(this, jm_init_3__hOAU(ShaderComposite__uget_shaderInitializer(this), l_gl, ShaderComposite__uget_shaderArray(this), jm_getArrayInstance_0(StringUtil__s_getInstance_0())))
         if jexc ~= 0 then do return 0 end end

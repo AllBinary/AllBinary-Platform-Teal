@@ -52,20 +52,20 @@ function InputRobotFactory__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     InputRobotFactory__initFields(this)
-        while true do
+        do
             local l_graphenv: integer = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70355 end
             local l_screens: integer = jm_getScreenDevices_0(l_graphenv)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70355 end
             local l_inputRobotInterface: integer = 0
             do
                 local l_i: integer = 0
-                local jfirst_N70404: boolean = true
+                local jfirst_N70495: boolean = true
                 while true do
-                    if not jfirst_N70404 then
+                    if not jfirst_N70495 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N70404 = false
+                    jfirst_N70495 = false
                     if not jt(jb(l_i < jr_alen(l_screens))) then break end
                     do
                 l_inputRobotInterface = InputRobot__new_1(jr_aget(l_screens, l_i))
@@ -75,14 +75,14 @@ function InputRobotFactory__init_0(this: integer): integer
                 jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this), jm_getName_0(l_inputRobotInterface), l_inputRobotInterface)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N70404::
+                ::jcl_N70495::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N70355 end
             jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Number Of Robots: "), jr_strOfLong(jm_size_0(InputRobotFactory__uget_hashtable(this)))), this, jr_str("getRobots"))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N70355 end
         end
+        ::jtr_N70355::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -99,12 +99,12 @@ function InputRobotFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InputRobotFactory__m_addListener_1__pO(this: integer, p_helpSetListenerInterface: integer): integer
+function InputRobotFactory__m_addListener_1__pO__xHelpSetListener(this: integer, p_helpSetListenerInterface: integer): integer
     local l_helpSetListenerInterface: integer = p_helpSetListenerInterface
         InputRobotFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface)
     return 0
 end
-function InputRobotFactory__m_add_1__pO(this: integer, p_inputRobotInterface: integer): integer
+function InputRobotFactory__m_add_1__pO__xInputRobotInterface(this: integer, p_inputRobotInterface: integer): integer
     local l_inputRobotInterface: integer = p_inputRobotInterface
         jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Adding InputRobotInterface: "), jm_getName_0(l_inputRobotInterface)), this, jr_str("add"))
         if jexc ~= 0 then do return 0 end end
@@ -140,12 +140,12 @@ function InputRobotFactory__m_loadLibraries_0(this: integer): integer
         local l_size: integer = jr_alen(l_nameArray)
         do
             local l_index: integer = 0
-            local jfirst_N71653: boolean = true
+            local jfirst_N71744: boolean = true
             while true do
-                if not jfirst_N71653 then
+                if not jfirst_N71744 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71653 = false
+                jfirst_N71744 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_inputRobotInterface: integer = jm_get_1__hO__xString(InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray, l_index))
@@ -153,7 +153,7 @@ function InputRobotFactory__m_loadLibraries_0(this: integer): integer
             InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(l_inputRobotInterface)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71653::
+            ::jcl_N71744::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -173,7 +173,7 @@ function InputRobotFactory__s_loadLibraries_1__pO(p_collection: integer): intege
             InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(jm_next_0(l_iterator))
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N72015::
+            ::jcl_N72106::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
@@ -183,7 +183,7 @@ function InputRobotFactory__s_loadLibrary_1__pO(p_inputRobotInterface: integer):
     local l_inputRobotInterface: integer = p_inputRobotInterface
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
-        if jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface)) then
+        if jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_classObject(jcid_SecuredNativeLibraryInterface), l_inputRobotInterface)) then
             jm_putF_3__hSSS(l_logUtil, jr_concat(jr_str("Loading Library: "), jm_getName_0(l_inputRobotInterface)), jr_str("InputRobotFactory"), jr_str("loadLibraries"))
             if jexc ~= 0 then do return 0 end end
             local l_securedNativeLibraryInterface: integer = l_inputRobotInterface
@@ -203,17 +203,17 @@ function InputRobotFactory__m_unloadLibraries_0(this: integer): integer
         local l_size: integer = jr_alen(l_inputRobotArray)
         do
             local l_index: integer = 0
-            local jfirst_N72668: boolean = true
+            local jfirst_N72759: boolean = true
             while true do
-                if not jfirst_N72668 then
+                if not jfirst_N72759 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72668 = false
+                jfirst_N72759 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_inputRobotInterface = jm_get_1__hO__xString(this, jr_aget(l_inputRobotArray, l_index))
             if jexc ~= 0 then do break end end
-            if jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str("SecuredNativeLibraryInterface"), l_inputRobotInterface)) then
+            if jt(InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_classObject(jcid_SecuredNativeLibraryInterface), l_inputRobotInterface)) then
                 jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str("Unloading Library: "), jm_getName_0(l_inputRobotInterface)), this, jr_str("unloadLibraries"))
                 if jexc ~= 0 then do break end end
                 local l_securedNativeLibraryInterface: integer = l_inputRobotInterface
@@ -221,7 +221,7 @@ function InputRobotFactory__m_unloadLibraries_0(this: integer): integer
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N72668::
+            ::jcl_N72759::
             end
         end
         if jexc ~= 0 then do return 0 end end

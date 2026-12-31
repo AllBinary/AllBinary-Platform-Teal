@@ -43,18 +43,18 @@ function LastKeyAIVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function LastKeyAIVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function LastKeyAIVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
-        while true do
+        do
             local l_basicAI: integer = l_anyType
             local l_key: integer = jm_getLastKey_0(l_basicAI)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68935 end
             if jt(jb(l_key ~= (-1))) then
                 jm_processKeyAI_1__hI(l_basicAI, l_key)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68935 end
             end
-            break
         end
+        ::jtr_N68935::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

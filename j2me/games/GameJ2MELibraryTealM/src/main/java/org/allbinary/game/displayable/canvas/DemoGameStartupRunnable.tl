@@ -55,19 +55,19 @@ function DemoGameStartupRunnable__new_1(p_demoCanvas: integer): integer
     return this
 end
 function DemoGameStartupRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_setRunning_1__hZ(this, 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82085 end
             jm_stopGameDemo_0(DemoGameStartupRunnable__uget_demoCanvas(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82085 end
             jm_create_0(DemoGameStartupRunnable__uget_demoCanvas(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82085 end
             jm_start_0(DemoGameStartupRunnable__uget_demoCanvas(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82085 end
             jm_setRunning_1__hZ(this, 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N82085 end
         end
+        ::jtr_N82085::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

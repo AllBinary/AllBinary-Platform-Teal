@@ -45,20 +45,20 @@ function UpdateValidationUserView__new_1(p_transformInfoInterface: integer): int
     return this
 end
 function UpdateValidationUserView__m_isValid_0(this: integer): integer
-        while true do
+        do
             if jt(jb(jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(UpdateValidationUserView__uget_user(this))) == 0)) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(UpdateValidationUserView__uget_logUtil(this), jr_str("User does not exist"), this, jgetf_IS_VALID(UpdateValidationUserView__uget_commonStrings(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N72661 end
                 end
-                do return 0 end
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N72661 end do return jreturn end end
             end
-            if jt(jb(jm_isValid_0(UpdateValidationUserView__uget_user(this)) == 0)) then
-                do return 0 end
+            if jt(jb(jm_isValid_0(UpdateValidationUserView__uget_user(this)) == Boolean__sget_FALSE())) then
+                do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N72661 end do return jreturn end end
             end
-            do return 1 end
-            break
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N72661 end do return jreturn end end
         end
+        ::jtr_N72661::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -66,30 +66,30 @@ function UpdateValidationUserView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(UpdateValidationUserView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(UpdateValidationUserView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function UpdateValidationUserView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N73165 end
             if jt(jb(jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(UpdateValidationUserView__uget_user(this))) == 0)) then
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                     jm_putF_3__hSOS(UpdateValidationUserView__uget_logUtil(this), jr_str("User does not exist"), this, jr_str("validationInfo()"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73165 end
                 end
                 jm_append_1__hS(l_stringBuffer, jr_str("Unable to update user that does not exist.<br />"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73165 end
             end
-            if jt(jb(jm_isValid_0(UpdateValidationUserView__uget_user(this)) == 0)) then
+            if jt(jb(jm_isValid_0(UpdateValidationUserView__uget_user(this)) == Boolean__sget_FALSE())) then
                 jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(UpdateValidationUserView__uget_user(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73165 end
             end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N73165 end do return jreturn end end
         end
+        ::jtr_N73165::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -106,7 +106,7 @@ function UpdateValidationUserView__m_toValidationInfoDoc_0(this: integer): integ
         do return 0 end
     return 0
 end
-function UpdateValidationUserView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function UpdateValidationUserView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

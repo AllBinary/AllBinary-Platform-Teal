@@ -66,12 +66,12 @@ function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this: integer): inte
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71593: boolean = true
+            local jfirst_N71685: boolean = true
             while true do
-                if not jfirst_N71593 then
+                if not jfirst_N71685 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71593 = false
+                jfirst_N71685 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_terrainEvent: integer = jm_removeAt_1__hI(l_list, l_index)
@@ -90,7 +90,7 @@ function TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this: integer): inte
                 end
             end
                 end
-            ::jcl_N71593::
+            ::jcl_N71685::
             end
         end
         if jexc ~= 0 then do return 0 end end

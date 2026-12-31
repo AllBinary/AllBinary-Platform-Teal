@@ -59,7 +59,7 @@ function ExceptionUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ExceptionUtil__m_getStackTrace_1__pO(this: integer, p_e: integer): integer
+function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this: integer, p_e: integer): integer
     local l_e: integer = p_e
         if jt(1) then
         end

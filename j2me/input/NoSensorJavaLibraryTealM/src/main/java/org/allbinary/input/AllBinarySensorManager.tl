@@ -60,13 +60,13 @@ function AllBinarySensorManager__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     AllBinarySensorManager__initFields(this)
-        while true do
+        do
             GyroSensorFactory__s_init_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68871 end
             AccelerometerSensorFactory__s_init_0()
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68871 end
         end
+        ::jtr_N68871::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

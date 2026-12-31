@@ -58,10 +58,10 @@ function CustomItemsEntityFactory__new_0(): integer
     return this
 end
 function CustomItemsEntityFactory__m_getCustomItemsEntityInstance_0(this: integer): integer
-        while true do
-            do return CustomItemsEntity__new_0() end
-            break
+        do
+            do local jreturn: integer = CustomItemsEntity__new_0() if jexc ~= 0 then goto jtr_N71379 end do return jreturn end end
         end
+        ::jtr_N71379::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

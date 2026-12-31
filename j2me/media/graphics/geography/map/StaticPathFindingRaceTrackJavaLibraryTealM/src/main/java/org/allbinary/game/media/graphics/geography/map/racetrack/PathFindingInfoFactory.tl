@@ -54,7 +54,7 @@ function PathFindingInfoFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: integer, p_geographicMapInterface: integer, p_graphArray: integer): integer
+function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(this: integer, p_geographicMapInterface: integer, p_graphArray: integer): integer
     local l_geographicMapInterface: integer = p_geographicMapInterface
     local l_graphArray: integer = p_graphArray
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
@@ -65,7 +65,7 @@ function PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: integ
         if jexc ~= 0 then do return 0 end end
         jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
+        jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
         if jexc ~= 0 then do return 0 end end
         do return l_pathFindingInfo end
     return 0

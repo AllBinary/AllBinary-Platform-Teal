@@ -52,7 +52,7 @@ function BufferedImageFrameCacheable__m_getBufferedImage_0(this: integer): integ
         do return BufferedImageFrameCacheable__uget_bufferedImage(this) end
     return 0
 end
-function BufferedImageFrameCacheable__m_setBufferedImage_1__pO(this: integer, p_bufferedImage: integer): integer
+function BufferedImageFrameCacheable__m_setBufferedImage_1__pO__xBufferedImage(this: integer, p_bufferedImage: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
         BufferedImageFrameCacheable__uset_bufferedImage(this, l_bufferedImage)
     return 0
@@ -61,7 +61,7 @@ function BufferedImageFrameCacheable__m_getFrame_0(this: integer): integer
         do return BufferedImageFrameCacheable__uget_frame(this) end
     return 0
 end
-function BufferedImageFrameCacheable__m_setFrame_1__pO(this: integer, p_frame: integer): integer
+function BufferedImageFrameCacheable__m_setFrame_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         BufferedImageFrameCacheable__uset_frame(this, l_frame)
     return 0
@@ -69,7 +69,7 @@ end
 function BufferedImageFrameCacheable__m_toString_0(this: integer): integer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
-        jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(this)))
+        jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(this)))
         if jexc ~= 0 then do return 0 end end
         jm_append_1__hS(l_stringBuffer, jr_str(" Frame: "))
         if jexc ~= 0 then do return 0 end end

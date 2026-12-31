@@ -68,7 +68,7 @@ function GameConfigurationSingleton__m_getOptionsBasicArrayList_0(this: integer)
         do return GameConfigurationSingleton__uget_list(this) end
     return 0
 end
-function GameConfigurationSingleton__m_add_1__pO(this: integer, p_gameConfiguration: integer): integer
+function GameConfigurationSingleton__m_add_1__pO__xGameConfiguration(this: integer, p_gameConfiguration: integer): integer
     local l_gameConfiguration: integer = p_gameConfiguration
         jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration)
         if jexc ~= 0 then do return 0 end end

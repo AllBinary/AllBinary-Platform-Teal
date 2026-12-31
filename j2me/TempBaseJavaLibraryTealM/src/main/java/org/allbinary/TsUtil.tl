@@ -63,12 +63,12 @@ function TsUtil__m_intBitsToFloat_1__pI(this: integer, p_bits: integer): integer
         do return Float__s_intBitsToFloat_1__hI(l_bits) end
     return 0
 end
-function TsUtil__m_hashCode_1__pO(this: integer, p_anyType: integer): integer
+function TsUtil__m_hashCode_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         do return jm_hashCode_0(l_anyType) end
     return 0
 end
-function TsUtil__m_waitFor_2__pOL(this: integer, p_any: integer, p_timeoutMillis: integer): integer
+function TsUtil__m_waitFor_2__pOL__xAny_long(this: integer, p_any: integer, p_timeoutMillis: integer): integer
     local l_any: integer = p_any
     local l_timeoutMillis: integer = p_timeoutMillis
         local l_anyType: integer = l_any

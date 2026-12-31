@@ -71,29 +71,29 @@ function BooleanFileVisitor__m_visit_1__pO__xAbFile(this: integer, p_file: integ
             l_nextFileFilterString = jm_get_1__hI(l_list, l_index)
             if jexc ~= 0 then do break end end
             if jt(jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this, l_file, l_nextFileFilterString))) then
-                do return 1 end
+                do return Boolean__sget_TRUE() end
             end
                 end
             ::jcl_N68408::
             end
         end
         if jexc ~= 0 then do return 0 end end
-        do return 0 end
+        do return Boolean__sget_FALSE() end
     return 0
 end
 function BooleanFileVisitor__m_getFilterStringBasicArrayList_0(this: integer): integer
         do return BooleanFileVisitor__uget_filterStringBasicArrayList(this) end
     return 0
 end
-function BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO(this: integer, p_filterStringBasicArrayList: integer): integer
+function BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList(this: integer, p_filterStringBasicArrayList: integer): integer
     local l_filterStringBasicArrayList: integer = p_filterStringBasicArrayList
         BooleanFileVisitor__uset_filterStringBasicArrayList(this, l_filterStringBasicArrayList)
     return 0
 end
-function BooleanFileVisitor__m_visit_2__pOS(this: integer, p_file: integer, p_fileNameString: integer): integer
+function BooleanFileVisitor__m_visit_2__pOS__xAbFile_String(this: integer, p_file: integer, p_fileNameString: integer): integer
     local l_file: integer = p_file
     local l_fileNameString: integer = p_fileNameString
-        do return 0 end
+        do return Boolean__sget_FALSE() end
     return 0
 end
 

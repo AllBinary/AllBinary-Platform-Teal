@@ -48,7 +48,7 @@ function NotificationBuilder__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NotificationBuilder__m_build_5__pOOSOO(this: integer, p_context: integer, p_command: integer, p_message: integer, p_integer: integer, p_pendingIntent: integer): integer
+function NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent(this: integer, p_context: integer, p_command: integer, p_message: integer, p_integer: integer, p_pendingIntent: integer): integer
     local l_context: integer = p_context
     local l_command: integer = p_command
     local l_message: integer = p_message

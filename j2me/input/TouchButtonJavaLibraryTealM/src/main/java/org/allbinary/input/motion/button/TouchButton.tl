@@ -87,24 +87,24 @@ function TouchButton__m_paint_1__pO__xGraphics(this: integer, p_graphics: intege
     return 0
 end
 function TouchButton__m_updateRectangle_0(this: integer): integer
-        while true do
+        do
             local l_pointFactory: integer = PointFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71545 end
             local l_x: integer = ji(jm_getWidth_0(TouchButton__uget_rawRectangle(this)) * jm_getColumn_0(TouchButton__uget_cellPositionP(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71545 end
             local l_y: integer = ji(jm_getHeight_0(TouchButton__uget_rawRectangle(this)) * jm_getRow_0(TouchButton__uget_cellPositionP(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71545 end
             TouchButton__uset_rectangleP(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, ji(l_x + TouchButton__uget_xBorder(this)), ji(l_y + TouchButton__uget_yBorder(this))), jm_getWidth_0(TouchButton__uget_rawRectangle(this)), jm_getHeight_0(TouchButton__uget_rawRectangle(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71545 end
             local l_point: integer = jm_getPoint_0(TouchButton__uget_rectangleP(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71545 end
             TouchButton__uset_animationX(this, jm_getX_0(l_point))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71545 end
             TouchButton__uset_animationY(this, jm_getY_0(l_point))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71545 end
             TouchButton__uset_hintAnimationY(this, ji(TouchButton__uget_animationY(this) - 32))
-            break
         end
+        ::jtr_N71545::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

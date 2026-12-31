@@ -67,7 +67,7 @@ function Points30kPickedUpLayerInterfaceFactory__s_getInstance_0(): integer
         do return Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface() end
     return 0
 end
-function Points30kPickedUpLayerInterfaceFactory__m_process_1__pO(this: integer, p_sourceLayerInterface: integer): integer
+function Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(this: integer, p_sourceLayerInterface: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
         jm_visit_1__hO__xAllBinaryLayer(Points30kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
         if jexc ~= 0 then do return 0 end end

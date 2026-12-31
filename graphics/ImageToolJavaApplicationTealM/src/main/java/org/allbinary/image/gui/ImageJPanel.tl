@@ -53,7 +53,7 @@ function ImageJPanel__new_1(p_bufferedImage: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageJPanel__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function ImageJPanel__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         if jt(jnot(ImageJPanel__uget_isDrawn(this))) then
             jm_putF_3__hSOS(ImageJPanel__uget_logUtil(this), jgetf_START(ImageJPanel__uget_commonStrings(this)), this, jgetf_PAINT(ImageJPanel__uget_canvasStrings(this)))

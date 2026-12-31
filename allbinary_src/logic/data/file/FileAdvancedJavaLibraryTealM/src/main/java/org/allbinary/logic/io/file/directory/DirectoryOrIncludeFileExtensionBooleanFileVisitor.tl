@@ -57,15 +57,15 @@ function DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_2(p_filterString
     if jexc ~= 0 then return 0 end
     return this
 end
-function DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO(this: integer, p_file: integer): integer
+function DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         if jt(jm_isDirectory_0(l_file)) then
-            do return 1 end
+            do return Boolean__sget_TRUE() end
         end
         if jt(jb(jt(jb(DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this) == 0)) or jt(jb(jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this)) >= 0)))) then
             do return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file) end
         else
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
     return 0
 end

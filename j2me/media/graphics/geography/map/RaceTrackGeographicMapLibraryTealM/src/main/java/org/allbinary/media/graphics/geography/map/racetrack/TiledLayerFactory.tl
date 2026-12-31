@@ -37,14 +37,14 @@ function TiledLayerFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TiledLayerFactory__m_getInstance_1__pO(this: integer, p_raceTrackData: integer): integer
+function TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData(this: integer, p_raceTrackData: integer): integer
     local l_raceTrackData: integer = p_raceTrackData
         local l_mapArray: integer = jm_getMapArray_0(l_raceTrackData)
         if jexc ~= 0 then do return 0 end end
         do return TiledLayer__new_5(jr_alen(jr_aget(l_mapArray, 0)), jr_alen(l_mapArray), jm_getTileSetImage_0(l_raceTrackData), jm_getCellWidth_0(l_raceTrackData), jm_getCellHeight_0(l_raceTrackData)) end
     return 0
 end
-function TiledLayerFactory__m_getMiniInstance_1__pO(this: integer, p_raceTrackData: integer): integer
+function TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(this: integer, p_raceTrackData: integer): integer
     local l_raceTrackData: integer = p_raceTrackData
         local l_mapArray: integer = jm_getMapArray_0(l_raceTrackData)
         if jexc ~= 0 then do return 0 end end

@@ -109,7 +109,7 @@ function ColorAtActionScriptConditionJPanel__m_getColorAtXJTextField_0(this: int
         do return ColorAtActionScriptConditionJPanel__uget_colorAtXJTextField(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO(this: integer, p_colorAtXJTextField: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO__xJTextField(this: integer, p_colorAtXJTextField: integer): integer
     local l_colorAtXJTextField: integer = p_colorAtXJTextField
         ColorAtActionScriptConditionJPanel__uset_colorAtXJTextField(this, l_colorAtXJTextField)
     return 0
@@ -118,7 +118,7 @@ function ColorAtActionScriptConditionJPanel__m_getColorAtYJTextField_0(this: int
         do return ColorAtActionScriptConditionJPanel__uget_colorAtYJTextField(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO(this: integer, p_colorAtYJTextField: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO__xJTextField(this: integer, p_colorAtYJTextField: integer): integer
     local l_colorAtYJTextField: integer = p_colorAtYJTextField
         ColorAtActionScriptConditionJPanel__uset_colorAtYJTextField(this, l_colorAtYJTextField)
     return 0
@@ -127,7 +127,7 @@ function ColorAtActionScriptConditionJPanel__m_getMaxBlueJTextField_0(this: inte
         do return ColorAtActionScriptConditionJPanel__uget_maxBlueJTextField(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO(this: integer, p_maxBlueJTextField: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO__xJTextField(this: integer, p_maxBlueJTextField: integer): integer
     local l_maxBlueJTextField: integer = p_maxBlueJTextField
         ColorAtActionScriptConditionJPanel__uset_maxBlueJTextField(this, l_maxBlueJTextField)
     return 0
@@ -136,7 +136,7 @@ function ColorAtActionScriptConditionJPanel__m_getMaxGreenJTextField_0(this: int
         do return ColorAtActionScriptConditionJPanel__uget_maxGreenJTextField(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO(this: integer, p_maxGreenJTextField: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO__xJTextField(this: integer, p_maxGreenJTextField: integer): integer
     local l_maxGreenJTextField: integer = p_maxGreenJTextField
         ColorAtActionScriptConditionJPanel__uset_maxGreenJTextField(this, l_maxGreenJTextField)
     return 0
@@ -145,7 +145,7 @@ function ColorAtActionScriptConditionJPanel__m_getMaxRedJTextField_0(this: integ
         do return ColorAtActionScriptConditionJPanel__uget_maxRedJTextField(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO(this: integer, p_maxRedJTextField: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO__xJTextField(this: integer, p_maxRedJTextField: integer): integer
     local l_maxRedJTextField: integer = p_maxRedJTextField
         ColorAtActionScriptConditionJPanel__uset_maxRedJTextField(this, l_maxRedJTextField)
     return 0
@@ -154,7 +154,7 @@ function ColorAtActionScriptConditionJPanel__m_getMinBlueJTextField_0(this: inte
         do return ColorAtActionScriptConditionJPanel__uget_minBlueJTextField(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO(this: integer, p_minBlueJTextField: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO__xJTextField(this: integer, p_minBlueJTextField: integer): integer
     local l_minBlueJTextField: integer = p_minBlueJTextField
         ColorAtActionScriptConditionJPanel__uset_minBlueJTextField(this, l_minBlueJTextField)
     return 0
@@ -163,7 +163,7 @@ function ColorAtActionScriptConditionJPanel__m_getMinGreenJTextField_0(this: int
         do return ColorAtActionScriptConditionJPanel__uget_minGreenJTextField(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO(this: integer, p_minGreenJTextField: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO__xJTextField(this: integer, p_minGreenJTextField: integer): integer
     local l_minGreenJTextField: integer = p_minGreenJTextField
         ColorAtActionScriptConditionJPanel__uset_minGreenJTextField(this, l_minGreenJTextField)
     return 0
@@ -172,7 +172,7 @@ function ColorAtActionScriptConditionJPanel__m_getMinRedJTextField_0(this: integ
         do return ColorAtActionScriptConditionJPanel__uget_minRedJTextField(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO(this: integer, p_minRedJTextField: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO__xJTextField(this: integer, p_minRedJTextField: integer): integer
     local l_minRedJTextField: integer = p_minRedJTextField
         ColorAtActionScriptConditionJPanel__uset_minRedJTextField(this, l_minRedJTextField)
     return 0
@@ -181,7 +181,7 @@ function ColorAtActionScriptConditionJPanel__m_getYJLabel_0(this: integer): inte
         do return ColorAtActionScriptConditionJPanel__uget_yJLabel(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO(this: integer, p_yJLabel: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO__xJLabel(this: integer, p_yJLabel: integer): integer
     local l_yJLabel: integer = p_yJLabel
         ColorAtActionScriptConditionJPanel__uset_yJLabel(this, l_yJLabel)
     return 0
@@ -190,7 +190,7 @@ function ColorAtActionScriptConditionJPanel__m_getColorAtActionJDialog_0(this: i
         do return ColorAtActionScriptConditionJPanel__uget_colorAtActionJDialog(this) end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO(this: integer, p_colorAtActionJDialog: integer): integer
+function ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO__xJDialog(this: integer, p_colorAtActionJDialog: integer): integer
     local l_colorAtActionJDialog: integer = p_colorAtActionJDialog
         ColorAtActionScriptConditionJPanel__uset_colorAtActionJDialog(this, l_colorAtActionJDialog)
     return 0
@@ -292,7 +292,7 @@ function ColorAtActionScriptConditionJPanel__m_initComponents_0(this: integer): 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_update_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -300,7 +300,7 @@ function ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO(th
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setVisible_1__hZ(jm_getColorAtActionJDialog_0(this), 1)
         if jexc ~= 0 then do return 0 end end
@@ -324,9 +324,9 @@ function ColorAtActionScriptConditionJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU(this, l_evt)
+                ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -348,9 +348,9 @@ function ColorAtActionScriptConditionJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU(this, l_evt)
+                ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

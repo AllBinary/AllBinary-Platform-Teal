@@ -69,12 +69,12 @@ function ImageCopyUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageCopyUtil__m_createImageForRotation_1__pO(this: integer, p_originalImage: integer): integer
+function ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this: integer, p_originalImage: integer): integer
     local l_originalImage: integer = p_originalImage
         do return jm_createImage_1__hO__xImage(this, l_originalImage) end
     return 0
 end
-function ImageCopyUtil__m_createImage_1__pO(this: integer, p_originalImage: integer): integer
+function ImageCopyUtil__m_createImage_1__pO__xImage(this: integer, p_originalImage: integer): integer
     local l_originalImage: integer = p_originalImage
         if jt(jnot(jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))))) then
             jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0())
@@ -93,7 +93,7 @@ function ImageCopyUtil__m_createImage_1__pO(this: integer, p_originalImage: inte
         end
     return 0
 end
-function ImageCopyUtil__m_createImageScale_3__pODZ(this: integer, p_originalImage: integer, p_canvasScale: integer, p_resize: integer): integer
+function ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this: integer, p_originalImage: integer, p_canvasScale: integer, p_resize: integer): integer
     local l_originalImage: integer = p_originalImage
     local l_canvasScale: integer = p_canvasScale
     local l_resize: integer = p_resize

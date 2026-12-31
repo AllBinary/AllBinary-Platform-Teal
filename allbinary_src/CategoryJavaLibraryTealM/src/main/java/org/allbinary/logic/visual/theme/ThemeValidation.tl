@@ -150,7 +150,7 @@ function ThemeValidation__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ThemeValidation__m_init_1__pO(this: integer, p_storeThemeCategoryInterface: integer): integer
+function ThemeValidation__m_init_1__pO__xStoreThemeCategoryInterface(this: integer, p_storeThemeCategoryInterface: integer): integer
     local l_storeThemeCategoryInterface: integer = p_storeThemeCategoryInterface
         ThemeValidation__uset_fileAbPath(this, AbPath__new_2(jr_concat(jm_toString_0(jm_getRootFilePath_0(l_storeThemeCategoryInterface)), jm_toString_0(ThemeValidation__uget_categoryAbPath(this))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
         if jexc ~= 0 then do return 0 end end
@@ -193,28 +193,28 @@ function ThemeValidation__m_getCssStyleValidation_0(this: integer): integer
     return 0
 end
 function ThemeValidation__m_isValid_0(this: integer): integer
-        while true do
-            local l_isValid: integer = 1
+        do
+            local l_isValid: integer = Boolean__sget_TRUE()
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jgetf_START(ThemeValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77768 end
             end
             if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(ThemeValidation__uget_categoryAbPath(this)), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()))) then
-                l_isValid = 0
+                l_isValid = Boolean__sget_FALSE()
             end
             if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), ThemeValidation__uget_themeName(this), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()))) then
-                l_isValid = 0
+                l_isValid = Boolean__sget_FALSE()
             end
             if jt(jnot(jm_booleanValue_0(jm_isValid_0(jm_getCssStyleValidation_0(this))))) then
-                l_isValid = 0
+                l_isValid = Boolean__sget_FALSE()
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jr_concat(jr_str("End: "), jr_strOf(l_isValid)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77768 end
             end
-            do return l_isValid end
-            break
+            do local jreturn: integer = l_isValid if jexc ~= 0 then goto jtr_N77768 end do return jreturn end end
         end
+        ::jtr_N77768::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -222,20 +222,20 @@ function ThemeValidation__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(ThemeValidation__uget_logUtil(this), jr_str("Failed to validate form"), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function ThemeValidation__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78615 end
             jm_append_1__hS(l_stringBuffer, jr_str("Theme Validation Error"))
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            if jexc ~= 0 then goto jtr_N78615 end
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N78615 end do return jreturn end end
         end
+        ::jtr_N78615::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -252,7 +252,7 @@ function ThemeValidation__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function ThemeValidation__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function ThemeValidation__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0
@@ -291,7 +291,7 @@ function ThemeValidation__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function ThemeValidation__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ThemeValidation__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(this))
         if jexc ~= 0 then do return 0 end end

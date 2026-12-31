@@ -41,7 +41,7 @@ function ImageComparisonSearch__init_3(this: integer, p_bufferedImage: integer, 
     ImageComparisonSearch__initFields(this)
         ImageComparisonSearch__uset_nonMatchingPixelVector(this, BasicArrayListD__new_0())
         if jexc ~= 0 then do return 0 end end
-        jm_setBufferedImages_1__hA(this, jr_newArray(2))
+        jm_setBufferedImages_1__hA__xBufferedImageA(this, jr_newArray(2))
         if jexc ~= 0 then do return 0 end end
         jr_aset(jm_getBufferedImages_0(this), 0, l_bufferedImage)
         if jexc ~= 0 then do return 0 end end
@@ -95,7 +95,7 @@ function ImageComparisonSearch__m_getMatchingPercent_0(this: integer): integer
         do return ImageComparisonSearch__uget_matchingPercent(this) end
     return 0
 end
-function ImageComparisonSearch__m_add_1__pO(this: integer, p_pixel: integer): integer
+function ImageComparisonSearch__m_add_1__pO__xPixelDelta(this: integer, p_pixel: integer): integer
     local l_pixel: integer = p_pixel
         jm_add_1__hO__xPixelDelta(ImageComparisonSearch__uget_nonMatchingPixelVector(this), l_pixel)
         if jexc ~= 0 then do return 0 end end
@@ -113,7 +113,7 @@ function ImageComparisonSearch__m_getBufferedImages_0(this: integer): integer
         do return ImageComparisonSearch__uget_bufferedImages(this) end
     return 0
 end
-function ImageComparisonSearch__m_setBufferedImages_1__pA(this: integer, p_bufferedImages: integer): integer
+function ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA(this: integer, p_bufferedImages: integer): integer
     local l_bufferedImages: integer = p_bufferedImages
         ImageComparisonSearch__uset_bufferedImages(this, l_bufferedImages)
     return 0

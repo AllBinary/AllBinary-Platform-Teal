@@ -56,7 +56,7 @@ function HashtableUtil__s_getInstance_0(): integer
         do return HashtableUtil__sget_instance() end
     return 0
 end
-function HashtableUtil__m_putAll_2__pOO(this: integer, p_fromHashtable: integer, p_hashtable: integer): integer
+function HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable(this: integer, p_fromHashtable: integer, p_hashtable: integer): integer
     local l_fromHashtable: integer = p_fromHashtable
     local l_hashtable: integer = p_hashtable
         local l_enumeration: integer = jm_keys_0(l_fromHashtable)
@@ -75,12 +75,12 @@ function HashtableUtil__m_putAll_2__pOO(this: integer, p_fromHashtable: integer,
                 if jexc ~= 0 then do break end end
             end
             end
-            ::jcl_N67298::
+            ::jcl_N67341::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function HashtableUtil__m_getKeysAsArray_1__pO(this: integer, p_hashtable: integer): integer
+function HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(this: integer, p_hashtable: integer): integer
     local l_hashtable: integer = p_hashtable
         local l_objectArray: integer = jr_newArray(jm_size_0(l_hashtable))
         if jexc ~= 0 then do return 0 end end
@@ -92,13 +92,13 @@ function HashtableUtil__m_getKeysAsArray_1__pO(this: integer, p_hashtable: integ
             jr_aset(l_objectArray, (function(): integer local jold: integer = l_index l_index = ji(jold + 1) return jold end)(), jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N67768::
+            ::jcl_N67811::
         end
         if jexc ~= 0 then do return 0 end end
         do return l_objectArray end
     return 0
 end
-function HashtableUtil__m_getKeysAsList_1__pO(this: integer, p_hashtable: integer): integer
+function HashtableUtil__m_getKeysAsList_1__pO__xABHashtable(this: integer, p_hashtable: integer): integer
     local l_hashtable: integer = p_hashtable
         local l_list: integer = BasicArrayListS__new_1(jm_size_0(l_hashtable))
         if jexc ~= 0 then do return 0 end end
@@ -109,7 +109,7 @@ function HashtableUtil__m_getKeysAsList_1__pO(this: integer, p_hashtable: intege
             jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
             if jexc ~= 0 then do break end end
             end
-            ::jcl_N68085::
+            ::jcl_N68128::
         end
         if jexc ~= 0 then do return 0 end end
         do return l_list end

@@ -48,7 +48,7 @@ function PlatformBitmapBaseFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function PlatformBitmapBaseFactory__m_createBitmap_1__pO(this: integer, p_image: integer): integer
+function PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

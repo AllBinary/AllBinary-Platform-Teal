@@ -86,9 +86,9 @@ function RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCe
         local l_raceTrackGeographicMapCellType: integer = 0
         do
             local l_index: integer = jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this))
-            local jfirst_N75470: boolean = true
+            local jfirst_N75578: boolean = true
             while true do
-                jfirst_N75470 = false
+                jfirst_N75578 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             l_geographicMapCellPosition = jr_aget(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this), l_index)
@@ -100,14 +100,14 @@ function RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCe
                 do break end
             end
                 end
-            ::jcl_N75470::
+            ::jcl_N75578::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_nonRoadGeographicMapCellPosition end
     return 0
 end
-function RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
+function RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this: integer, p_allBinaryGameLayerManager: integer, p_geographicMapInterface: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
     local l_geographicMapInterface: integer = p_geographicMapInterface
         jm_put_2__hUO(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), AllBinaryGameLayerManager__sget_ID(), l_allBinaryGameLayerManager)
@@ -116,7 +116,7 @@ function RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this: integer, p_allBinaryLayerManager: integer, p_index: integer): integer
+function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this: integer, p_allBinaryLayerManager: integer, p_index: integer): integer
     local l_allBinaryLayerManager: integer = p_allBinaryLayerManager
     local l_index: integer = p_index
         local l_geographicMapCellPosition: integer = jm_get_1__hI(RaceTrackAdjacentDropCellPositionGenerator__uget_list(this), l_index)
@@ -159,9 +159,9 @@ function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this: integer
             local l_geographicMapCellType: integer = 0
             do
                 local l_index2: integer = jm_size_0(l_list)
-                local jfirst_N77226: boolean = true
+                local jfirst_N77334: boolean = true
                 while true do
-                    jfirst_N77226 = false
+                    jfirst_N77334 = false
                     if not jt(jb((function(): integer l_index2 = ji(l_index2 - 1) return l_index2 end)() >= 0)) then break end
                     do
                 l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this), jm_get_1__hI(l_list, l_index2))
@@ -170,13 +170,13 @@ function RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this: integer
                     do return 0 end
                 end
                     end
-                ::jcl_N77226::
+                ::jcl_N77334::
                 end
             end
             if jexc ~= 0 then do return 0 end end
             jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer(l_dropCellPositionHistory, l_list, l_layerInterface)
             if jexc ~= 0 then do return 0 end end
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface))
+            jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             if jexc ~= 0 then do return 0 end end
         end
     return 0

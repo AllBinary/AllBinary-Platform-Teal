@@ -54,37 +54,37 @@ function ImageJ2MEScaleUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: integer, p_images: integer, p_width: integer, p_height: integer): integer
+function ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(this: integer, p_images: integer, p_width: integer, p_height: integer): integer
     local l_images: integer = p_images
     local l_width: integer = p_width
     local l_height: integer = p_height
         do
             local l_index: integer = 0
-            local jfirst_N71834: boolean = true
+            local jfirst_N71907: boolean = true
             while true do
-                if not jfirst_N71834 then
+                if not jfirst_N71907 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71834 = false
+                jfirst_N71907 = false
                 if not jt(jb(l_index < jr_alen(l_images))) then break end
                 do
             local l_image: integer = jr_aget(l_images, l_index)
             if jexc ~= 0 then do break end end
-            jr_aset(l_images, l_index, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jd2f(jd(jf(jd2f(jl2d(l_width))) / jf(jd(2.0)))), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jl2d(l_height)), jd2f(jl2d(jm_getHeight_0(l_image))), 0))
+            jr_aset(l_images, l_index, jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jd2f(jd(jf(jd2f(jl2d(l_width))) / jf(jd(2.0)))), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jl2d(l_height)), jd2f(jl2d(jm_getHeight_0(l_image))), 0))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71834::
+            ::jcl_N71907::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_images end
     return 0
 end
-function ImageJ2MEScaleUtil__m_scale_3__pOII(this: integer, p_image: integer, p_width: integer, p_height: integer): integer
+function ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(this: integer, p_image: integer, p_width: integer, p_height: integer): integer
     local l_image: integer = p_image
     local l_width: integer = p_width
     local l_height: integer = p_height
-        do return jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_width)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jl2d(l_height)), jd2f(jl2d(jm_getHeight_0(l_image))), 0) end
+        do return jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jd2f(jl2d(l_width)), jd2f(jl2d(jm_getWidth_0(l_image))), jd2f(jl2d(l_height)), jd2f(jl2d(jm_getHeight_0(l_image))), 0) end
     return 0
 end
 

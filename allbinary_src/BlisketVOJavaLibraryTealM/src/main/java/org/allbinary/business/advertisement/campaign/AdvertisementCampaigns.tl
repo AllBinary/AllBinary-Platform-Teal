@@ -41,7 +41,7 @@ function AdvertisementCampaigns__new_1(p_vector: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AdvertisementCampaigns__m_add_1__pO(this: integer, p_advertisementInterface: integer): integer
+function AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface(this: integer, p_advertisementInterface: integer): integer
     local l_advertisementInterface: integer = p_advertisementInterface
         jm_add_1__hO__xAdvertisementInterface(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface)
         if jexc ~= 0 then do return 0 end end
@@ -60,7 +60,7 @@ function AdvertisementCampaigns__m_isEnabled_0(this: integer): integer
         do return 1 end
     return 0
 end
-function AdvertisementCampaigns__m_search_1__pO(this: integer, p_advertisementSearchInterface: integer): integer
+function AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface(this: integer, p_advertisementSearchInterface: integer): integer
     local l_advertisementSearchInterface: integer = p_advertisementSearchInterface
         do return 0 end
     return 0

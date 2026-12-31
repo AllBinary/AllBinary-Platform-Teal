@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.logic.io
 -- jclass AbFileInputStream extends InputStream
--- jfield AbFileInputStream fileInputStream
+-- jfield AbFileInputStream lockObject fileInputStream
 global AbFileInputStream__sinit: integer = 0
 function AbFileInputStream__clinit(): integer
     if AbFileInputStream__sinit ~= 0 then return 0 end
@@ -24,6 +24,8 @@ function AbFileInputStream__clinit(): integer
     return 0
 end
 function AbFileInputStream__initFields(this: integer): integer
+    AbFileInputStream__uset_lockObject(this, Object__new_0())
+    if jexc ~= 0 then return 0 end
     return 0
 end
 function AbFileInputStream__init_1(this: integer, p_fileInputStream: integer): integer
@@ -52,8 +54,10 @@ function AbFileInputStream__m_markSupported_0(this: integer): integer
     return 0
 end
 function AbFileInputStream__m_reset_0(this: integer): integer
-        jm_reset_0(AbFileInputStream__uget_fileInputStream(this))
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_reset_0(AbFileInputStream__uget_fileInputStream(this))
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function AbFileInputStream__m_available_0(this: integer): integer
@@ -73,16 +77,16 @@ function AbFileInputStream__m_read_0(this: integer): integer
         do return jm_read_0(AbFileInputStream__uget_fileInputStream(this)) end
     return 0
 end
-function AbFileInputStream__m_read_1__pA(this: integer, p_b: integer): integer
+function AbFileInputStream__m_read_1__pA__xbyteA(this: integer, p_b: integer): integer
     local l_b: integer = p_b
-        do return jm_read_1__hA(AbFileInputStream__uget_fileInputStream(this), l_b) end
+        do return jm_read_1__hA__xbyteA(AbFileInputStream__uget_fileInputStream(this), l_b) end
     return 0
 end
-function AbFileInputStream__m_read_3__pAII(this: integer, p_buffer: integer, p_offset: integer, p_count: integer): integer
+function AbFileInputStream__m_read_3__pAII__xbyteA_int_int(this: integer, p_buffer: integer, p_offset: integer, p_count: integer): integer
     local l_buffer: integer = p_buffer
     local l_offset: integer = p_offset
     local l_count: integer = p_count
-        do return jm_read_3__hAII(AbFileInputStream__uget_fileInputStream(this), l_buffer, l_offset, l_count) end
+        do return jm_read_3__hAII__xbyteA_int_int(AbFileInputStream__uget_fileInputStream(this), l_buffer, l_offset, l_count) end
     return 0
 end
 function AbFileInputStream__m_skip_1__pL(this: integer, p_n: integer): integer

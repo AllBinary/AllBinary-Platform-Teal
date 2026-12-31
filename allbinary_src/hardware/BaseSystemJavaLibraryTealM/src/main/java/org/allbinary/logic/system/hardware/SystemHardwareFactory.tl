@@ -61,17 +61,17 @@ function SystemHardwareFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SystemHardwareFactory__m_getInstance_1__pO(this: integer, p_operatingSystemInterface: integer): integer
+function SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(this: integer, p_operatingSystemInterface: integer): integer
     local l_operatingSystemInterface: integer = p_operatingSystemInterface
-        while true do
+        do
             if jt(jb(SystemHardwareFactory__uget_hardwareInterface(this) == NoHardware__s_getInstance_0())) then
                 SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N68500 end
             end
             jm_putF_3__hSOS(SystemHardwareFactory__uget_logUtil(this), jr_str("Found Hardware"), this, jgetf_CONSTRUCTOR(SystemHardwareFactory__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68500 end
         end
+        ::jtr_N68500::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

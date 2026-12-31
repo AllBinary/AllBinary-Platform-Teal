@@ -155,25 +155,25 @@ function BasicOptionItemsRequestHelper__m_getHashMap_0(this: integer): integer
     return 0
 end
 function BasicOptionItemsRequestHelper__m_insert_0(this: integer): integer
-        while true do
+        do
             local l_calendar: integer = Calendar__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74939 end
             local l_time: integer = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74939 end
             local l_values: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74939 end
             jm_add_1__hS(l_values, BasicOptionItemsRequestHelper__uget_id(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74939 end
             local l_size: integer = jm_size_0(BasicOptionItemsRequestHelper__uget_optionValue(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74939 end
             do
                 local l_index: integer = 0
-                local jfirst_N75182: boolean = true
+                local jfirst_N75214: boolean = true
                 while true do
-                    if not jfirst_N75182 then
+                    if not jfirst_N75214 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N75182 = false
+                    jfirst_N75214 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 jm_add_1__hU(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionValue(this), l_index))
@@ -181,24 +181,24 @@ function BasicOptionItemsRequestHelper__m_insert_0(this: integer): integer
                 jm_add_1__hU(l_values, jm_get_1__hI(BasicOptionItemsRequestHelper__uget_optionItem(this), l_index))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N75182::
+                ::jcl_N75214::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74939 end
             jm_add_1__hS(l_values, l_time)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74939 end
             jm_add_1__hS(l_values, l_time)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74939 end
             jm_insert_1__hO__xBasicArrayList(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74939 end
             local l_success: integer = jr_concat(jr_concat(jr_str("Successfully inserted "), BasicOptionItemsRequestHelper__uget_id(this)), jr_str(" into items table"))
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BasicOptionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74939 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N74939 end do return jreturn end end
         end
+        ::jtr_N74939::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -213,17 +213,17 @@ function BasicOptionItemsRequestHelper__m_insert_0(this: integer): integer
     return 0
 end
 function BasicOptionItemsRequestHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             jm_delete_1__hS(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), BasicOptionItemsRequestHelper__uget_id(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75935 end
             local l_success: integer = jr_str("Successfully deleted")
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BasicOptionItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75935 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N75935 end do return jreturn end end
         end
+        ::jtr_N75935::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -238,19 +238,19 @@ function BasicOptionItemsRequestHelper__m_delete_0(this: integer): integer
     return 0
 end
 function BasicOptionItemsRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Update Pricing Successful")
             local l_values: integer = jm_getHashMap_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76368 end
             jm_update_1__hO__xHashMap(jm_getBasicOptionItemsEntityInstance_0(BasicOptionItemsEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76368 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BasicOptionItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BasicOptionItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76368 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N76368 end do return jreturn end end
         end
+        ::jtr_N76368::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

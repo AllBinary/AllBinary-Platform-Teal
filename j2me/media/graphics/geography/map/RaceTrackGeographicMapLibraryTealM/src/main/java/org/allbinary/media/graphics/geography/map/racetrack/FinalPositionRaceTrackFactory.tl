@@ -16,6 +16,16 @@
 -- jpackage org.allbinary.media.graphics.geography.map.racetrack
 -- jclass FinalPositionRaceTrackFactory extends Object
 global FinalPositionRaceTrackFactory__sinit: integer = 0
+global FinalPositionRaceTrackFactory__sv_CLASS_LOCK_OBJECT: integer = 0
+function FinalPositionRaceTrackFactory__sget_CLASS_LOCK_OBJECT(): integer
+    FinalPositionRaceTrackFactory__clinit()
+    return FinalPositionRaceTrackFactory__sv_CLASS_LOCK_OBJECT
+end
+function FinalPositionRaceTrackFactory__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    FinalPositionRaceTrackFactory__clinit()
+    FinalPositionRaceTrackFactory__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global FinalPositionRaceTrackFactory__sv_FIRST_POSITION: integer = 0
 function FinalPositionRaceTrackFactory__sget_FIRST_POSITION(): integer
     FinalPositionRaceTrackFactory__clinit()
@@ -40,6 +50,7 @@ function FinalPositionRaceTrackFactory__clinit(): integer
     if FinalPositionRaceTrackFactory__sinit ~= 0 then return 0 end
     FinalPositionRaceTrackFactory__sinit = 1
     Object__clinit()
+    FinalPositionRaceTrackFactory__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     FinalPositionRaceTrackFactory__sv_FIRST_POSITION = 1
     FinalPositionRaceTrackFactory__sv_index = FinalPositionRaceTrackFactory__sget_FIRST_POSITION()
     return 0
@@ -62,12 +73,16 @@ function FinalPositionRaceTrackFactory__new_0(): integer
 end
 function FinalPositionRaceTrackFactory__s_getInstance_0(): integer
     FinalPositionRaceTrackFactory__clinit()
-        do return ji(FinalPositionRaceTrackFactory__sset_index(ji(FinalPositionRaceTrackFactory__sget_index() + 1)) - 1) end
+        do
+            do return ji(FinalPositionRaceTrackFactory__sset_index(ji(FinalPositionRaceTrackFactory__sget_index() + 1)) - 1) end
+        end
     return 0
 end
 function FinalPositionRaceTrackFactory__s_reset_0(): integer
     FinalPositionRaceTrackFactory__clinit()
-        FinalPositionRaceTrackFactory__sset_index(FinalPositionRaceTrackFactory__sget_FIRST_POSITION())
+        do
+            FinalPositionRaceTrackFactory__sset_index(FinalPositionRaceTrackFactory__sget_FIRST_POSITION())
+        end
     return 0
 end
 

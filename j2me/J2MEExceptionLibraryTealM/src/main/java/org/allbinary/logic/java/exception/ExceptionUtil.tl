@@ -59,15 +59,18 @@ function ExceptionUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ExceptionUtil__m_getStackTrace_1__pO(this: integer, p_e: integer): integer
+function ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this: integer, p_e: integer): integer
     local l_e: integer = p_e
-        local l_bs: integer = ByteArrayOutputStream__new_0()
-        if jexc ~= 0 then do return 0 end end
-        jm_printStackTrace_0(l_e)
-        if jexc ~= 0 then do return 0 end end
-        local l_output: integer = jm_toString_0(l_bs)
-        if jexc ~= 0 then do return 0 end end
-        do return jr_newString1(l_output) end
+        if jt(jb(l_e ~= 0)) then
+            local l_bs: integer = ByteArrayOutputStream__new_0()
+            if jexc ~= 0 then do return 0 end end
+            jm_printStackTrace_0(l_e)
+            if jexc ~= 0 then do return 0 end end
+            local l_output: integer = jm_toString_0(l_bs)
+            if jexc ~= 0 then do return 0 end end
+            do return jr_newString1(l_output) end
+        end
+        do return ExceptionUtil__uget_NONE(this) end
     return 0
 end
 

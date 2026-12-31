@@ -54,7 +54,7 @@ function NullRTSGameLayerPositionFinder__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this: integer, p_geographicMapCellPosition: integer): integer
+function NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(this: integer, p_geographicMapCellPosition: integer): integer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_layerInterface: integer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
         if jexc ~= 0 then do return 0 end end

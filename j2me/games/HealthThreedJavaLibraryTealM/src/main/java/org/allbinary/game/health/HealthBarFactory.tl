@@ -37,7 +37,7 @@ function HealthBarFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function HealthBarFactory__m_getInstance_4__pOOII(this: integer, p_layerInterface: integer, p_healthInterface: integer, p_location: integer, p_direction: integer): integer
+function HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int(this: integer, p_layerInterface: integer, p_healthInterface: integer, p_location: integer, p_direction: integer): integer
     local l_layerInterface: integer = p_layerInterface
     local l_healthInterface: integer = p_healthInterface
     local l_location: integer = p_location

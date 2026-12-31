@@ -46,12 +46,12 @@ function ViewSwapper__new_2(p_activity: integer, p_rootViewId: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ViewSwapper__m_setMainViews_1__pA(this: integer, p_viewArray: integer): integer
+function ViewSwapper__m_setMainViews_1__pA__xViewA(this: integer, p_viewArray: integer): integer
     local l_viewArray: integer = p_viewArray
         ViewSwapper__uset_mainViewArray(this, l_viewArray)
     return 0
 end
-function ViewSwapper__m_setTopViewArray_1__pA(this: integer, p_topViewArray: integer): integer
+function ViewSwapper__m_setTopViewArray_1__pA__xViewA(this: integer, p_topViewArray: integer): integer
     local l_topViewArray: integer = p_topViewArray
         ViewSwapper__uset_topViewArray(this, l_topViewArray)
     return 0

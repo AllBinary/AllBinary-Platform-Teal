@@ -55,22 +55,22 @@ function PaymentGatewayView__m_toHashMap_0(this: integer): integer
         do return l_hashMap end
     return 0
 end
-function PaymentGatewayView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function PaymentGatewayView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(PaymentGatewayView__uget_logUtil(this), jgetf_START(PaymentGatewayView__uget_commonStrings(this)), this, jr_str("toXmlNode"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N72189 end
             end
             local l_hashMap: integer = jm_toHashMap_0(PaymentGatewayMapping__new_1(PaymentGatewayView__uget_paymentGatewayInterface(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72189 end
             jm_putAll_1__hO(l_hashMap, jm_toHashMap_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72189 end
             local l_paymentGatewayNode: integer = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
-            if jexc ~= 0 then do break end end
-            do return l_paymentGatewayNode end
-            break
+            if jexc ~= 0 then goto jtr_N72189 end
+            do local jreturn: integer = l_paymentGatewayNode if jexc ~= 0 then goto jtr_N72189 end do return jreturn end end
         end
+        ::jtr_N72189::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

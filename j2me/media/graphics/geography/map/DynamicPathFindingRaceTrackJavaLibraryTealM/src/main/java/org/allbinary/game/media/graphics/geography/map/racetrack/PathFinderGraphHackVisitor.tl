@@ -45,7 +45,7 @@ function PathFinderGraphHackVisitor__new_4(p_geographicMapInterface: integer, p_
     if jexc ~= 0 then return 0 end
     return this
 end
-function PathFinderGraphHackVisitor__m_visit_3__pOOO(this: integer, p_graph: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer): integer
+function PathFinderGraphHackVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList(this: integer, p_graph: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer): integer
     local l_graph: integer = p_graph
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
@@ -57,7 +57,7 @@ function PathFinderGraphHackVisitor__m_visit_3__pOOO(this: integer, p_graph: int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphHackVisitor__m_fixStart_2__pOO(this: integer, p_graph: integer, p_startPathFindingNodeList: integer): integer
+function PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayList(this: integer, p_graph: integer, p_startPathFindingNodeList: integer): integer
     local l_graph: integer = p_graph
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
         local l_geographicMapCellPositionFactory: integer = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this))
@@ -66,12 +66,12 @@ function PathFinderGraphHackVisitor__m_fixStart_2__pOO(this: integer, p_graph: i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jm_size_0(l_startPathFindingNodeList) - 1)
-            local jfirst_N71733: boolean = true
+            local jfirst_N72954: boolean = true
             while true do
-                if not jfirst_N71733 then
+                if not jfirst_N72954 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N71733 = false
+                jfirst_N72954 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_startPathFindingNode: integer = jm_get_1__hI(l_startPathFindingNodeList, l_index)
@@ -89,13 +89,13 @@ function PathFinderGraphHackVisitor__m_fixStart_2__pOO(this: integer, p_graph: i
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N71733::
+            ::jcl_N72954::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(this: integer, p_graph: integer, p_endPathFindingNodeList: integer): integer
+function PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList(this: integer, p_graph: integer, p_endPathFindingNodeList: integer): integer
     local l_graph: integer = p_graph
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
         local l_geographicMapCellPositionFactory: integer = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this))
@@ -104,12 +104,12 @@ function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(this: integer, p_graph: int
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jm_size_0(l_endPathFindingNodeList) - 1)
-            local jfirst_N72390: boolean = true
+            local jfirst_N73611: boolean = true
             while true do
-                if not jfirst_N72390 then
+                if not jfirst_N73611 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N72390 = false
+                jfirst_N73611 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_endPathFindingNode: integer = jm_get_1__hI(l_endPathFindingNodeList, l_index)
@@ -129,13 +129,13 @@ function PathFinderGraphHackVisitor__m_fixEnd_2__pOO(this: integer, p_graph: int
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N72390::
+            ::jcl_N73611::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(this: integer, p_graph: integer): integer
+function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xSimpleWeightedGraph(this: integer, p_graph: integer): integer
     local l_graph: integer = p_graph
         local l_geographicMapCellPositionFactory: integer = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this))
         if jexc ~= 0 then do return 0 end end
@@ -144,12 +144,12 @@ function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(this: integer, p_g
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(l_CellPositionArray) - 1)
-            local jfirst_N73138: boolean = true
+            local jfirst_N74359: boolean = true
             while true do
-                if not jfirst_N73138 then
+                if not jfirst_N74359 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N73138 = false
+                jfirst_N74359 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_overPassGeographicMapCellPosition: integer = jr_aget(l_CellPositionArray, l_index)
@@ -173,24 +173,24 @@ function PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO(this: integer, p_g
             jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition(l_graph, l_overPassGeographicMapCellPosition, l_leftUnderPassGeographicMapCellPosition)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N73138::
+            ::jcl_N74359::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphHackVisitor__m_fixPath_3__pOOO(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_pathList: integer): integer
+function PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this: integer, p_startPathFindingNodeList: integer, p_endPathFindingNodeList: integer, p_pathList: integer): integer
     local l_startPathFindingNodeList: integer = p_startPathFindingNodeList
     local l_endPathFindingNodeList: integer = p_endPathFindingNodeList
     local l_pathList: integer = p_pathList
         do
             local l_index: integer = ji(jm_size_0(l_startPathFindingNodeList) - 1)
-            local jfirst_N73882: boolean = true
+            local jfirst_N75103: boolean = true
             while true do
-                if not jfirst_N73882 then
+                if not jfirst_N75103 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N73882 = false
+                jfirst_N75103 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_endPathFindingNode: integer = jm_get_1__hI(l_endPathFindingNodeList, l_index)
@@ -206,7 +206,7 @@ function PathFinderGraphHackVisitor__m_fixPath_3__pOOO(this: integer, p_startPat
                 end
             end
                 end
-            ::jcl_N73882::
+            ::jcl_N75103::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -214,7 +214,7 @@ function PathFinderGraphHackVisitor__m_fixPath_3__pOOO(this: integer, p_startPat
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(this: integer, p_pathList: integer): integer
+function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList(this: integer, p_pathList: integer): integer
     local l_pathList: integer = p_pathList
         local l_geographicMapCellPositionFactory: integer = jm_getGeographicMapCellPositionFactory_0(PathFinderGraphHackVisitor__uget_geographicMapInterface(this))
         if jexc ~= 0 then do return 0 end end
@@ -223,12 +223,12 @@ function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(this: integer, 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jr_alen(l_CellPositionArray) - 1)
-            local jfirst_N74583: boolean = true
+            local jfirst_N75804: boolean = true
             while true do
-                if not jfirst_N74583 then
+                if not jfirst_N75804 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N74583 = false
+                jfirst_N75804 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_overPassGeographicMapCellPosition: integer = jr_aget(l_CellPositionArray, l_index)
@@ -242,13 +242,13 @@ function PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO(this: integer, 
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N74583::
+            ::jcl_N75804::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathFinderGraphHackVisitor__m_isValid_1__pO(this: integer, p_graphPath: integer): integer
+function PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath(this: integer, p_graphPath: integer): integer
     local l_graphPath: integer = p_graphPath
         if jt(jb(jt(jb(jt(jb(jm_size_0(jm_getEdgeList_0(l_graphPath)) > PathFinderGraphHackVisitor__uget_edgeMinimum(this))) and jt(jb(jm_getWeight_0(l_graphPath) < PathFinderGraphHackVisitor__uget_maxPathWeight(this))))) and jt(jb(jm_getWeight_0(l_graphPath) > PathFinderGraphHackVisitor__uget_minPathWeight(this))))) then
             do return 1 end

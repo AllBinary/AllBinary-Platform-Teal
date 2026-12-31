@@ -33,7 +33,7 @@ function ABTextItem__m_keyPressed_1__pI(this: integer, p_keyCode: integer): inte
     local l_keyCode: integer = p_keyCode
     return 0
 end
-function ABTextItem__m_paintUnselected_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -55,7 +55,7 @@ function ABTextItem__m_getLabel_0(this: integer): integer
         do return CustomCustomItem__m_getLabel_0(this) end
     return 0
 end
-function ABTextItem__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function ABTextItem__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

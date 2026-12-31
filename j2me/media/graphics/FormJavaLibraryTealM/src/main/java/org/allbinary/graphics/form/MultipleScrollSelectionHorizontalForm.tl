@@ -106,7 +106,7 @@ function MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGr
     local l_graphics: integer = p_graphics
     local l_index: integer = p_index
     local l_item: integer = p_item
-    local l_dx: integer = p_dx
+    local l_dx: integer = p_dx p_dx = 0
     local l_dy: integer = p_dy
         local l_dx2: integer = ji(jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_dx, l_dy) + MultipleScrollSelectionHorizontalForm__uget_border(this))
         if jexc ~= 0 then do return 0 end end
@@ -135,28 +135,28 @@ function MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(this: integer)
 end
 function MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
-        while true do
+        do
             jm_process_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this), l_graphics)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77304 end
             local l_start: integer = jm_getStartIndex_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77304 end
             local l_size: integer = jm_size_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77304 end
             local l_dx: integer = MultipleScrollSelectionHorizontalForm__uget_x(this)
             local l_dy: integer = MultipleScrollSelectionHorizontalForm__uget_y(this)
             jm_paint_1__hO__xGraphics(MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this), l_graphics)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77304 end
             jm_drawString_4__hUUUI(l_graphics, jm_getTitle_0(this), MultipleScrollSelectionHorizontalForm__uget_x(this), ji(MultipleScrollSelectionHorizontalForm__uget_y(this) - MultipleScrollSelectionHorizontalForm__uget_fontHeight(this)), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77304 end
             local l_item: integer = 0
             do
                 local l_index: integer = l_start
-                local jfirst_N79549: boolean = true
+                local jfirst_N77640: boolean = true
                 while true do
-                    if not jfirst_N79549 then
+                    if not jfirst_N77640 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N79549 = false
+                    jfirst_N77640 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_item = jm_get_1__hI(this, l_index)
@@ -172,12 +172,12 @@ function MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this: i
                 l_dx = jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this), l_graphics, l_index, l_item, l_dx, l_dy)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N79549::
+                ::jcl_N77640::
                 end
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N77304 end
         end
+        ::jtr_N77304::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

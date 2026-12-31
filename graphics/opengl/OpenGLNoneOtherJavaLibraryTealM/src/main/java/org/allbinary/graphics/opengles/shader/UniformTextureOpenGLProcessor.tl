@@ -40,7 +40,7 @@ function UniformTextureOpenGLProcessor__new_2(p_shaderComposite: integer, p_hand
     if jexc ~= 0 then return 0 end
     return this
 end
-function UniformTextureOpenGLProcessor__m_process_3__pOOI(this: integer, p_gl: integer, p_unused: integer, p_index: integer): integer
+function UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int(this: integer, p_gl: integer, p_unused: integer, p_index: integer): integer
     local l_gl: integer = p_gl
     local l_unused: integer = p_unused
     local l_index: integer = p_index

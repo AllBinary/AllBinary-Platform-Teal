@@ -43,16 +43,16 @@ function EditGenericBodyValidationView__new_1(p_transformInfoInterface: integer)
     return this
 end
 function EditGenericBodyValidationView__m_isValid_0(this: integer): integer
-        while true do
+        do
             local l_document: integer = jm_getViewDataForComponentsInObjectConfig_1__hO(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71559 end
             EditGenericBodyValidationView__uset_body(this, GenericBodyValidation__new_1(l_document))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71559 end
             local l_isValid: integer = jm_isValid_0(EditGenericBodyValidationView__uget_body(this))
-            if jexc ~= 0 then do break end end
-            do return l_isValid end
-            break
+            if jexc ~= 0 then goto jtr_N71559 end
+            do local jreturn: integer = l_isValid if jexc ~= 0 then goto jtr_N71559 end do return jreturn end end
         end
+        ::jtr_N71559::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -60,20 +60,20 @@ function EditGenericBodyValidationView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(EditGenericBodyValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(EditGenericBodyValidationView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function EditGenericBodyValidationView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71939 end
             jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(EditGenericBodyValidationView__uget_body(this)))
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            if jexc ~= 0 then goto jtr_N71939 end
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N71939 end do return jreturn end end
         end
+        ::jtr_N71939::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -90,7 +90,7 @@ function EditGenericBodyValidationView__m_toValidationInfoDoc_0(this: integer): 
         do return 0 end
     return 0
 end
-function EditGenericBodyValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function EditGenericBodyValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

@@ -78,7 +78,7 @@ function Waypoint2SelectedLogHelper__s_getInstance_0(): integer
         do return Waypoint2SelectedLogHelper__sget_instanceC() end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_initRange_3__pOII(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_closeRange: integer, p_sensorRange: integer): integer
+function Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_closeRange: integer, p_sensorRange: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_closeRange: integer = p_closeRange
     local l_sensorRange: integer = p_sensorRange
@@ -98,7 +98,7 @@ function Waypoint2SelectedLogHelper__m_initRange_3__pOII(this: integer, p_associ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_layerInterface: integer, p_anotherTargetDistance: integer, p_isShorterThanCurrentTargetDistance: integer, p_isCurrentTargetDestroyed: integer): integer
+function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_layerInterface: integer, p_anotherTargetDistance: integer, p_isShorterThanCurrentTargetDistance: integer, p_isCurrentTargetDestroyed: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_waypointBehaviorBase: integer = p_waypointBehaviorBase
     local l_layerInterface: integer = p_layerInterface
@@ -131,7 +131,7 @@ function Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ(this: in
         end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_layerInterface: integer, p_anotherTargetDistance: integer): integer
+function Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_layerInterface: integer, p_anotherTargetDistance: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_waypointBehaviorBase: integer = p_waypointBehaviorBase
     local l_layerInterface: integer = p_layerInterface
@@ -156,7 +156,7 @@ function Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI(this: integer, 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_layerInterface: integer, p_anotherTargetDistance: integer): integer
+function Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_layerInterface: integer, p_anotherTargetDistance: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_waypointBehaviorBase: integer = p_waypointBehaviorBase
     local l_layerInterface: integer = p_layerInterface
@@ -181,7 +181,7 @@ function Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI(this
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_layerInterface: integer, p_anotherTargetDistance: integer): integer
+function Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_layerInterface: integer, p_anotherTargetDistance: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_waypointBehaviorBase: integer = p_waypointBehaviorBase
     local l_layerInterface: integer = p_layerInterface
@@ -210,13 +210,13 @@ function Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI(this: integer, p_assoc
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_setTargetPath_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jr_str("Target Destroyed"), this, jr_str("selected: setTargetPath"))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer): integer
+function Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_waypointBehaviorBase: integer = p_waypointBehaviorBase
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -235,7 +235,7 @@ function Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO(this: i
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_targetLayer: integer, p_size: integer): integer
+function Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer, p_targetLayer: integer, p_size: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_waypointBehaviorBase: integer = p_waypointBehaviorBase
     local l_targetLayer: integer = p_targetLayer
@@ -268,7 +268,7 @@ function Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI(this: integer, p
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer): integer
+function Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_waypointBehaviorBase: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_waypointBehaviorBase: integer = p_waypointBehaviorBase
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -291,7 +291,7 @@ function Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO(this: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_geographicMapCellPosition: integer): integer
+function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_geographicMapCellPosition: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_geographicMapCellPosition: integer = p_geographicMapCellPosition
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -306,26 +306,26 @@ function Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO(this: 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_reason: integer): integer
+function Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_reason: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_reason: integer = p_reason
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), l_reason)), this, jr_str("turnTo"))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_wander_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_getName_0(l_associatedAdvancedRTSGameLayer), this, jr_str("wander"))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" Target Destroyed"))), this, jr_str("selected: processTargeting"))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_processTargeting_3__pOII(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_dx: integer, p_dy: integer): integer
+function Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_dx: integer, p_dy: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_dx: integer = p_dx
     local l_dy: integer = p_dy
@@ -349,7 +349,7 @@ function Waypoint2SelectedLogHelper__m_processTargeting_3__pOII(this: integer, p
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_dx: integer, p_dy: integer): integer
+function Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_dx: integer, p_dy: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_dx: integer = p_dx
     local l_dy: integer = p_dy
@@ -373,7 +373,7 @@ function Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII(this:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_unitWaypointBehavior2: integer, p_waypointLayer: integer, p_reason: integer): integer
+function Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_unitWaypointBehavior2: integer, p_waypointLayer: integer, p_reason: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_unitWaypointBehavior2: integer = p_unitWaypointBehavior2
     local l_waypointLayer: integer = p_waypointLayer
@@ -398,7 +398,7 @@ function Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS(this: integer, p_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_unitWaypointBehavior2: integer, p_list: integer): integer
+function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_unitWaypointBehavior2: integer, p_list: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_unitWaypointBehavior2: integer = p_unitWaypointBehavior2
     local l_list: integer = p_list
@@ -418,19 +418,19 @@ function Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO(this: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" Clearing removed waypoint"))), this, jr_str("selected: removeWaypoint"))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_clearTarget_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" Cleared Target"))), this, jr_str("selected: clearTarget"))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_advancedRTSGameLayer: integer): integer
+function Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer, p_advancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
     local l_advancedRTSGameLayer: integer = p_advancedRTSGameLayer
         local l_stringBuffer: integer = StringMaker__new_0()
@@ -451,7 +451,7 @@ function Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO(this: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
+function Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface(this: integer, p_associatedAdvancedRTSGameLayer: integer): integer
     local l_associatedAdvancedRTSGameLayer: integer = p_associatedAdvancedRTSGameLayer
         jm_putF_3__hSOS(Waypoint2SelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_str(" - target moved so retargeting"))), this, jr_str("turnTo"))
         if jexc ~= 0 then do return 0 end end

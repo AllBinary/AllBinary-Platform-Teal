@@ -59,7 +59,7 @@ function ImagesRatioUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImagesRatioUtil__m_isEqual_2__pAI(this: integer, p_bufferedImageArray: integer, p_totalImages: integer): integer
+function ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int(this: integer, p_bufferedImageArray: integer, p_totalImages: integer): integer
     local l_bufferedImageArray: integer = p_bufferedImageArray
     local l_totalImages: integer = p_totalImages
         local l_end: integer = l_totalImages
@@ -89,7 +89,7 @@ function ImagesRatioUtil__m_isEqual_2__pAI(this: integer, p_bufferedImageArray: 
         do return 1 end
     return 0
 end
-function ImagesRatioUtil__m_getAverage_2__pAI(this: integer, p_bufferedImageArray: integer, p_totalImages: integer): integer
+function ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int(this: integer, p_bufferedImageArray: integer, p_totalImages: integer): integer
     local l_bufferedImageArray: integer = p_bufferedImageArray
     local l_totalImages: integer = p_totalImages
         local l_ratio: integer = jd(0.0)
@@ -117,7 +117,7 @@ function ImagesRatioUtil__m_getAverage_2__pAI(this: integer, p_bufferedImageArra
         do return (jd(jf(l_ratio) / jf(jl2d(l_end)))) end
     return 0
 end
-function ImagesRatioUtil__m_fudge_2__pOD(this: integer, p_bufferedImage: integer, p_ratio: integer): integer
+function ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double(this: integer, p_bufferedImage: integer, p_ratio: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_ratio: integer = p_ratio
         local l_imageRatio: integer = (jd(jf(jl2d(jm_getWidth_0(l_bufferedImage))) / jf(jl2d(jm_getHeight_0(l_bufferedImage)))))
@@ -206,7 +206,7 @@ function ImagesRatioUtil__m_fudge_2__pOD(this: integer, p_bufferedImage: integer
         do return l_newBufferedImage end
     return 0
 end
-function ImagesRatioUtil__m_fudge_3__pAID(this: integer, p_bufferedImageArray: integer, p_totalImages: integer, p_ratio: integer): integer
+function ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double(this: integer, p_bufferedImageArray: integer, p_totalImages: integer, p_ratio: integer): integer
     local l_bufferedImageArray: integer = p_bufferedImageArray
     local l_totalImages: integer = p_totalImages
     local l_ratio: integer = p_ratio

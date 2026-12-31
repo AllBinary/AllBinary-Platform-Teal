@@ -43,7 +43,7 @@ function ItemView__new_2(p_itemInterface: integer, p_vector: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ItemView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ItemView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_hashMap: integer = jm_toHashMap_0(ItemView__uget_itemInterface(this))
         if jexc ~= 0 then do return 0 end end
@@ -62,12 +62,12 @@ function ItemView__m_toXmlNode_1__pO(this: integer, p_document: integer): intege
         local l_size: integer = jr_alen(l_nameArray)
         do
             local l_index: integer = 0
-            local jfirst_N69586: boolean = true
+            local jfirst_N70714: boolean = true
             while true do
-                if not jfirst_N69586 then
+                if not jfirst_N70714 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69586 = false
+                jfirst_N70714 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_name: integer = jr_aget(l_nameArray, l_index)
@@ -76,10 +76,10 @@ function ItemView__m_toXmlNode_1__pO(this: integer, p_document: integer): intege
             if jexc ~= 0 then do break end end
             l_value = jm_getNonNull_1__hS(l_stringUtil, l_value)
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69586::
+            ::jcl_N70714::
             end
         end
         if jexc ~= 0 then do return 0 end end

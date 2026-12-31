@@ -65,7 +65,7 @@ function OpenGLVersionValidator__m_isAvailable_1__pS(this: integer, p_glVersionR
         do return 0 end
     return 0
 end
-function OpenGLVersionValidator__m_setShaderComposite_2__pOO(this: integer, p_shaderComposite: integer, p_anyType: integer): integer
+function OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any(this: integer, p_shaderComposite: integer, p_anyType: integer): integer
     local l_shaderComposite: integer = p_shaderComposite
     local l_anyType: integer = p_anyType
     return 0

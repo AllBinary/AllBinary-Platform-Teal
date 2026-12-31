@@ -62,7 +62,7 @@ function TechnologyRTSInterfaceImageItem__new_6(p_label: integer, p_img: integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO(this: integer, p_graphics: integer): integer
+function TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         local l_font: integer = jm_getFont_0(l_graphics)
         if jexc ~= 0 then do return 0 end end
@@ -97,7 +97,7 @@ function TechnologyRTSInterfaceImageItem__m_update_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

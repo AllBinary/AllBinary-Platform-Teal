@@ -54,7 +54,7 @@ end
 function CaptionAnimation__m_nextFrame_0(this: integer): integer
     return 0
 end
-function CaptionAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -64,7 +64,7 @@ function CaptionAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function CaptionAnimation__m_paintThreedXYZ_4__pOIII(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

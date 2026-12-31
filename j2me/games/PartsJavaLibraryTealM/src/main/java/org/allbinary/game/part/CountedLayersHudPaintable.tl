@@ -98,12 +98,12 @@ function CountedLayersHudPaintable__m_paint_1__pO__xGraphics(this: integer, p_gr
         local l_charArray: integer = 0
         do
             local l_index: integer = CountedLayersHudPaintable__uget_startIndex(this)
-            local jfirst_N74799: boolean = true
+            local jfirst_N73236: boolean = true
             while true do
-                if not jfirst_N74799 then
+                if not jfirst_N73236 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74799 = false
+                jfirst_N73236 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_countedLayerInterfaceFactory = jr_aget(CountedLayersHudPaintable__uget_partInterfaceArray(this), l_index)
@@ -129,7 +129,7 @@ function CountedLayersHudPaintable__m_paint_1__pO__xGraphics(this: integer, p_gr
                 l_count = ji(l_count + 1)
             end
                 end
-            ::jcl_N74799::
+            ::jcl_N73236::
             end
         end
         if jexc ~= 0 then do return 0 end end

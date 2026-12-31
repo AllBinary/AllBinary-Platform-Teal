@@ -45,7 +45,7 @@ function NullCompleteMotionGestureReceiver__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this: integer, p_list: integer): integer
+function NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
     return 0
 end

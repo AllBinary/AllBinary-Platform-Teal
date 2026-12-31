@@ -49,7 +49,7 @@ function CompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(this: in
         do return jr_newArray(l_size) end
     return 0
 end
-function CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this: integer, p_animationInterfaceArray: integer): integer
+function CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this: integer, p_animationInterfaceArray: integer): integer
     local l_animationInterfaceArray: integer = p_animationInterfaceArray
         do return CompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(CompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this))) end
     return 0

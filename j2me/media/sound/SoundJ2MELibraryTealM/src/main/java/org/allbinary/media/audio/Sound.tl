@@ -51,7 +51,7 @@ function Sound__m_getPlayerP_0(this: integer): integer
         do return Sound__uget_player(this) end
     return 0
 end
-function Sound__m_setPlayerP_1__pO(this: integer, p_player: integer): integer
+function Sound__m_setPlayerP_1__pO__xPlayer(this: integer, p_player: integer): integer
     local l_player: integer = p_player
         Sound__uset_player(this, l_player)
     return 0
@@ -64,11 +64,11 @@ function Sound__m_getDuration_0(this: integer): integer
     return 0
 end
 function Sound__m_run_0(this: integer): integer
-        while true do
+        do
             jm_start_0(Sound__uget_player(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N70561 end
         end
+        ::jtr_N70561::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

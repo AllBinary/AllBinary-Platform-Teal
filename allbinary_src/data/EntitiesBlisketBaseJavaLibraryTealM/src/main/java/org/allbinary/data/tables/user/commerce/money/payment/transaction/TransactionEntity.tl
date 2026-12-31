@@ -48,21 +48,21 @@ end
 function TransactionEntity__m_remove_2__pSS(this: integer, p_userName: integer, p_orderNumber: integer): integer
     local l_userName: integer = p_userName
     local l_orderNumber: integer = p_orderNumber
-        while true do
+        do
             local l_whereHashMap: integer = jm_createHashMap_0(StdUtil__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75148 end
             jm_put_2__hSO__xString_String(l_whereHashMap, OrderData__sget_ID(), l_orderNumber)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75148 end
             jm_put_2__hSS(l_whereHashMap, UserData__sget_USERNAME(), l_userName)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75148 end
             AbSqlBean__m_deleteWhere_1__hO__xHashMap(this, l_whereHashMap)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75148 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(TransactionEntity__uget_logUtil(this), jgetf_SUCCESS(TransactionEntity__uget_commonStrings(this)), this, jr_str("remove"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75148 end
             end
-            break
         end
+        ::jtr_N75148::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -74,35 +74,35 @@ function TransactionEntity__m_remove_2__pSS(this: integer, p_userName: integer, 
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TransactionEntity__m_add_3__pSSO(this: integer, p_userName: integer, p_orderNumber: integer, p_paymentTransactionInterface: integer): integer
+function TransactionEntity__m_add_3__pSSO__xString_String_PaymentTransactionInterface(this: integer, p_userName: integer, p_orderNumber: integer, p_paymentTransactionInterface: integer): integer
     local l_userName: integer = p_userName
     local l_orderNumber: integer = p_orderNumber
     local l_paymentTransactionInterface: integer = p_paymentTransactionInterface
-        while true do
+        do
             local l_values: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75671 end
             jm_add_1__hS(l_values, l_orderNumber)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75671 end
             jm_add_1__hS(l_values, l_userName)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75671 end
             jm_addAllList_1__hU(l_values, jm_toVector_0(l_paymentTransactionInterface))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75671 end
             local l_calendar: integer = Calendar__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75671 end
             local l_time: integer = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75671 end
             jm_add_1__hS(l_values, l_time)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75671 end
             jm_add_1__hS(l_values, l_time)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75671 end
             AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N75671 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(TransactionEntity__uget_logUtil(this), jgetf_SUCCESS(TransactionEntity__uget_commonStrings(this)), this, jr_str("add"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N75671 end
             end
-            break
         end
+        ::jtr_N75671::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

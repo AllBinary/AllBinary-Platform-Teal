@@ -58,7 +58,7 @@ function ThreadUtil__s_getInstance_0(): integer
         do return ThreadUtil__sget_instance() end
     return 0
 end
-function ThreadUtil__m_isRunning_1__pO(this: integer, p_thread: integer): integer
+function ThreadUtil__m_isRunning_1__pO__xThread(this: integer, p_thread: integer): integer
     local l_thread: integer = p_thread
         if jt(jb(jt(jb(l_thread ~= 0)) and jt(jm_isAlive_0(l_thread)))) then
             do return 1 end
@@ -67,7 +67,7 @@ function ThreadUtil__m_isRunning_1__pO(this: integer, p_thread: integer): intege
         end
     return 0
 end
-function ThreadUtil__m_join_1__pO(this: integer, p_thread: integer): integer
+function ThreadUtil__m_join_1__pO__xThread(this: integer, p_thread: integer): integer
     local l_thread: integer = p_thread
         if jt(jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread)) then
             jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str("Waiting for Thread To Join/End"), this, ThreadUtil__uget_JOIN(this))

@@ -26,12 +26,12 @@ function CryptFileReader__new_2(p_decryptedExtension: integer, p_encryptedExtens
     if jexc ~= 0 then return 0 end
     return this
 end
-function CryptFileReader__m_get_1__pO(this: integer, p_fileAbPath: integer): integer
+function CryptFileReader__m_get_1__pO__xAbPath(this: integer, p_fileAbPath: integer): integer
     local l_fileAbPath: integer = p_fileAbPath
         do return 0 end
     return 0
 end
-function CryptFileReader__m_getInputStream_1__pO(this: integer, p_fileAbPath: integer): integer
+function CryptFileReader__m_getInputStream_1__pO__xAbPath(this: integer, p_fileAbPath: integer): integer
     local l_fileAbPath: integer = p_fileAbPath
         do return 0 end
     return 0

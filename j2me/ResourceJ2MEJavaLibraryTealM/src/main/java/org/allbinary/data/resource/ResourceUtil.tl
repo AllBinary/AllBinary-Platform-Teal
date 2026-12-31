@@ -66,7 +66,7 @@ function ResourceUtil__m_setLoadingPaths_2__pSS(this: integer, p_path: integer, 
 end
 function ResourceUtil__m_getResourceAsStream_1__pS(this: integer, p_resource: integer): integer
     local l_resource: integer = p_resource
-        local l_inputStream: integer = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resource)
+        local l_inputStream: integer = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resource)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_inputStream == 0)) then
             l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2)
@@ -81,25 +81,25 @@ function ResourceUtil__m_getResourceAsStream_1__pS(this: integer, p_resource: in
                     if jexc ~= 0 then do return 0 end end
                     local l_resourcePath: integer = jm_substring_1__hI(l_resource, ji(l_index + 1))
                     if jexc ~= 0 then do return 0 end end
-                    l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                    l_inputStream = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
                     if jexc ~= 0 then do return 0 end end
                     if jt(jb(l_inputStream == 0)) then
                         l_resourcePath = jm_substring_1__hI(l_resource, l_index)
                         if jexc ~= 0 then do return 0 end end
-                        l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                        l_inputStream = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
                         if jexc ~= 0 then do return 0 end end
                         if jt(jb(l_inputStream == 0)) then
                             local l_RES: integer = jr_str("res")
                             l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), jm_substring_1__hI(l_resource, l_index)))
                             if jexc ~= 0 then do return 0 end end
-                            l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                            l_inputStream = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
                             if jexc ~= 0 then do return 0 end end
                             if jt(jb(l_inputStream == 0)) then
                                 jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
                                 if jexc ~= 0 then do return 0 end end
                                 l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_str("/")), l_RES), jm_substring_1__hI(l_resource, l_index)))
                                 if jexc ~= 0 then do return 0 end end
-                                l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                                l_inputStream = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
                                 if jexc ~= 0 then do return 0 end end
                                 local l_COLON: integer = jgetf_COLON(CommonSeps__s_getInstance_0())
                                 if jexc ~= 0 then do return 0 end end
@@ -108,14 +108,14 @@ function ResourceUtil__m_getResourceAsStream_1__pS(this: integer, p_resource: in
                                     if jexc ~= 0 then do return 0 end end
                                     l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, l_index)))
                                     if jexc ~= 0 then do return 0 end end
-                                    l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                                    l_inputStream = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
                                     if jexc ~= 0 then do return 0 end end
                                     if jt(jb(l_inputStream == 0)) then
                                         jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
                                         if jexc ~= 0 then do return 0 end end
                                         l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RES), l_COLON), jm_substring_1__hI(l_resource, ji(l_index + 1))))
                                         if jexc ~= 0 then do return 0 end end
-                                        l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                                        l_inputStream = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
                                         if jexc ~= 0 then do return 0 end end
                                         if jt(jb(l_inputStream == 0)) then
                                             local l_RESOURCE_STRING: integer = jr_str("resource")
@@ -123,14 +123,14 @@ function ResourceUtil__m_getResourceAsStream_1__pS(this: integer, p_resource: in
                                             if jexc ~= 0 then do return 0 end end
                                             l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, l_index)))
                                             if jexc ~= 0 then do return 0 end end
-                                            l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                                            l_inputStream = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
                                             if jexc ~= 0 then do return 0 end end
                                             if jt(jb(l_inputStream == 0)) then
                                                 jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
                                                 if jexc ~= 0 then do return 0 end end
                                                 l_resourcePath = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_RESOURCE_STRING), l_COLON), jm_substring_1__hI(l_resource, ji(l_index + 1))))
                                                 if jexc ~= 0 then do return 0 end end
-                                                l_inputStream = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+                                                l_inputStream = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
                                                 if jexc ~= 0 then do return 0 end end
                                                 if jt(jb(l_inputStream == 0)) then
                                                     jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
@@ -160,7 +160,7 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: integer, p_reso
         if jexc ~= 0 then do return 0 end end
         local l_resourcePath: integer = jm_substring_1__hI(l_resource, ji(l_index + l_startIndex))
         if jexc ~= 0 then do return 0 end end
-        local l_inputStream: integer = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath)
+        local l_inputStream: integer = jm_getResourceAsStream_1__hS(Object__m_getClass_0(l_resource), l_resourcePath)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_inputStream ~= 0)) then
             do return l_inputStream end
@@ -168,7 +168,7 @@ function ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: integer, p_reso
         do return l_inputStream end
     return 0
 end
-function ResourceUtil__m_addResource_2__pSO(this: integer, p_resource: integer, p_value: integer): integer
+function ResourceUtil__m_addResource_2__pSO__xString_Integer(this: integer, p_resource: integer, p_value: integer): integer
     local l_resource: integer = p_resource
     local l_value: integer = p_value
     return 0

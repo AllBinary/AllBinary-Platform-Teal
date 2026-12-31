@@ -48,19 +48,19 @@ function CommandRunnable__new_2(p_commandFormInputProcessor: integer, p_command:
     return this
 end
 function CommandRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(CommandRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78395 end
             local l_canvas: integer = jm_getCanvas_0(CommandRunnable__uget_commandFormInputProcessor(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78395 end
             local l_commandListener: integer = jm_getCustomCommandListener_0(l_canvas)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78395 end
             jm_commandAction_2__hOO(l_commandListener, CommandRunnable__uget_command(this), l_canvas)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78395 end
             jm_putF_3__hSOS(CommandRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N78395 end
         end
+        ::jtr_N78395::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

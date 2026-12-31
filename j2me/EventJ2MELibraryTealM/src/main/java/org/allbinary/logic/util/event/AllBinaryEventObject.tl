@@ -56,7 +56,7 @@ function AllBinaryEventObject__m_getSource_0(this: integer): integer
         do return AllBinaryEventObject__uget_source(this) end
     return 0
 end
-function AllBinaryEventObject__m_setSource_1__pO(this: integer, p_source: integer): integer
+function AllBinaryEventObject__m_setSource_1__pO__xAny(this: integer, p_source: integer): integer
     local l_source: integer = p_source
         AllBinaryEventObject__uset_source(this, l_source)
     return 0

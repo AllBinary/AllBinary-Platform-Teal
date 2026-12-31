@@ -44,27 +44,27 @@ function UpdateTaxValidationView__m_isValid_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_storeFrontInterface: integer = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getTransformInfoInterface_0(this)))
         if jexc ~= 0 then do return 0 end end
-        if jt(jb(jm_isValid_2__hUO(jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), UpdateTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface), UpdateTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0)) then
-            do return 0 end
+        if jt(jb(jm_isValid_2__hUO(jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), UpdateTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface), UpdateTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == Boolean__sget_FALSE())) then
+            do return Boolean__sget_FALSE() end
         end
         local l_billingAddressesEntity: integer = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)))
         if jexc ~= 0 then do return 0 end end
         local l_streetAddressList: integer = jm_get_0(l_billingAddressesEntity)
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_streetAddressList == 0)) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         local l_count: integer = 0
         local l_size: integer = jm_size_0(l_streetAddressList)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N74074: boolean = true
+            local jfirst_N75212: boolean = true
             while true do
-                if not jfirst_N74074 then
+                if not jfirst_N75212 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N74074 = false
+                jfirst_N75212 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_aStreetAddress: integer = jm_get_1__hI(l_streetAddressList, l_index)
@@ -73,14 +73,14 @@ function UpdateTaxValidationView__m_isValid_0(this: integer): integer
                 l_count = ji(l_count + 1)
             end
                 end
-            ::jcl_N74074::
+            ::jcl_N75212::
             end
         end
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_count ~= 1)) then
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function UpdateTaxValidationView__m_validationInfo_0(this: integer): integer
@@ -91,7 +91,7 @@ function UpdateTaxValidationView__m_toValidationInfoDoc_0(this: integer): intege
         do return 0 end
     return 0
 end
-function UpdateTaxValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function UpdateTaxValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

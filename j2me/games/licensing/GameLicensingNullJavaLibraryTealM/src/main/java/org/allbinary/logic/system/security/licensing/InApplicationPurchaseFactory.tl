@@ -54,12 +54,12 @@ function InApplicationPurchaseFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function InApplicationPurchaseFactory__m_init_2__pOO(this: integer, p_anyType: integer, p_stateObject: integer): integer
+function InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any(this: integer, p_anyType: integer, p_stateObject: integer): integer
     local l_anyType: integer = p_anyType
     local l_stateObject: integer = p_stateObject
     return 0
 end
-function InApplicationPurchaseFactory__m_onCreate_2__pOO(this: integer, p_anyType: integer, p_stateObject: integer): integer
+function InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any(this: integer, p_anyType: integer, p_stateObject: integer): integer
     local l_anyType: integer = p_anyType
     local l_stateObject: integer = p_stateObject
     return 0
@@ -67,13 +67,13 @@ end
 function InApplicationPurchaseFactory__m_onStart_0(this: integer): integer
     return 0
 end
-function InApplicationPurchaseFactory__m_onResult_3__pIIO(this: integer, p_requestCode: integer, p_resultCode: integer, p_data: integer): integer
+function InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any(this: integer, p_requestCode: integer, p_resultCode: integer, p_data: integer): integer
     local l_requestCode: integer = p_requestCode
     local l_resultCode: integer = p_resultCode
     local l_data: integer = p_data
     return 0
 end
-function InApplicationPurchaseFactory__m_onSaveState_1__pO(this: integer, p_anyType: integer): integer
+function InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
     return 0
 end
@@ -83,16 +83,16 @@ end
 function InApplicationPurchaseFactory__m_onDestroy_0(this: integer): integer
     return 0
 end
-function InApplicationPurchaseFactory__m_purchase_1__pO(this: integer, p_lockableFeature: integer): integer
+function InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature(this: integer, p_lockableFeature: integer): integer
     local l_lockableFeature: integer = p_lockableFeature
     return 0
 end
-function InApplicationPurchaseFactory__m_isPurchased_1__pO(this: integer, p_lockableFeature: integer): integer
+function InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature(this: integer, p_lockableFeature: integer): integer
     local l_lockableFeature: integer = p_lockableFeature
         do return 0 end
     return 0
 end
-function InApplicationPurchaseFactory__m_add_1__pO(this: integer, p_lockableFeature: integer): integer
+function InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature(this: integer, p_lockableFeature: integer): integer
     local l_lockableFeature: integer = p_lockableFeature
     return 0
 end

@@ -50,12 +50,12 @@ function WorkFlowsView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function WorkFlowsView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N72515 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N72515 end do return jreturn end end
         end
+        ::jtr_N72515::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -69,33 +69,33 @@ function WorkFlowsView__m_view_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function WorkFlowsView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function WorkFlowsView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_node: integer = jm_createElement_1__hS(l_document, jgetf_WORKFLOWS(WorkFlowData__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72762 end
             local l_size: integer = jm_size_0(WorkFlowsView__uget_workFlowsVector(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N72762 end
             do
                 local l_index: integer = 0
-                local jfirst_N71751: boolean = true
+                local jfirst_N72889: boolean = true
                 while true do
-                    if not jfirst_N71751 then
+                    if not jfirst_N72889 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N71751 = false
+                    jfirst_N72889 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_workFlowInterface: integer = jm_get_1__hI(WorkFlowsView__uget_workFlowsVector(this), l_index)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71751::
+                ::jcl_N72889::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_node end
-            break
+            if jexc ~= 0 then goto jtr_N72762 end
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N72762 end do return jreturn end end
         end
+        ::jtr_N72762::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

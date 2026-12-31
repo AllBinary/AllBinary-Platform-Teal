@@ -41,20 +41,20 @@ function EndLevelNoBuildingSelectedTouchButtonsBuilder__new_0(): integer
     return this
 end
 function EndLevelNoBuildingSelectedTouchButtonsBuilder__m_getList_0(this: integer): integer
-        while true do
+        do
             jm_putF_3__hSOS(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_logUtil(this), jgetf_START(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(EndLevelNoBuildingSelectedTouchButtonsBuilder__uget_commonStrings(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67952 end
             local l_list: integer = BasicArrayListD__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67952 end
             jm_addAllList_1__hU(l_list, jm_getList_0(BasicTouchButtonsBuilder__new_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67952 end
             jm_addAllList_1__hU(l_list, jm_getList_0(BuildingScrollTouchButtonsBuilder__new_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67952 end
             jm_addList_1__hO__xBasicArrayList(this, l_list)
-            if jexc ~= 0 then do break end end
-            do return l_list end
-            break
+            if jexc ~= 0 then goto jtr_N67952 end
+            do local jreturn: integer = l_list if jexc ~= 0 then goto jtr_N67952 end do return jreturn end end
         end
+        ::jtr_N67952::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

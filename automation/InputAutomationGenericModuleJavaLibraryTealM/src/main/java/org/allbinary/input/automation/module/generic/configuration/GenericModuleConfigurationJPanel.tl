@@ -222,23 +222,23 @@ function GenericModuleConfigurationJPanel__m_initComponents_0(this: integer): in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             if jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this))) then
                 jm_putF_3__hSOS(GenericModuleConfigurationJPanel__uget_logUtil(this), jr_str("Selected"), this, jr_str("savedCaptureJRadioButtonActionPerformed"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77844 end
                 jm_add_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_SAVED_CAPTURE())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77844 end
                 jm_remove_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_SCREEN_CAPTURE())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77844 end
                 jm_setSelected_1__hZ(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77844 end
                 jm_save_0(jm_getGenericProfiles_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77844 end
             end
-            break
         end
+        ::jtr_N77844::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -248,23 +248,23 @@ function GenericModuleConfigurationJPanel__m_savedCaptureJRadioButtonActionPerfo
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             if jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_screenCaptureJRadioButton(this))) then
                 jm_putF_3__hSOS(GenericModuleConfigurationJPanel__uget_logUtil(this), jr_str("Selected"), this, jr_str("screenCaptureJRadioButtonActionPerformed"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78217 end
                 jm_add_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_SCREEN_CAPTURE())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78217 end
                 jm_remove_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_SAVED_CAPTURE())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78217 end
                 jm_setSelected_1__hZ(GenericModuleConfigurationJPanel__uget_savedCaptureJRadioButton(this), 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78217 end
                 jm_save_0(jm_getGenericProfiles_0(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78217 end
             end
-            break
         end
+        ::jtr_N78217::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -274,20 +274,20 @@ function GenericModuleConfigurationJPanel__m_screenCaptureJRadioButtonActionPerf
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel__m_captureMotionAnalysisJCheckBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             if jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_captureMotionAnalysisJCheckBox(this))) then
                 jm_add_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_MOTION())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78590 end
             else
                 jm_remove_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_MOTION())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78590 end
             end
             jm_save_0(jm_getGenericProfiles_0(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N78590 end
         end
+        ::jtr_N78590::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -297,20 +297,20 @@ function GenericModuleConfigurationJPanel__m_captureMotionAnalysisJCheckBoxActio
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_captureComparisonJCheckBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel__m_captureComparisonJCheckBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             if jt(jm_isSelected_0(GenericModuleConfigurationJPanel__uget_captureComparisonJCheckBox(this))) then
                 jm_add_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_COMPARISON())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78903 end
             else
                 jm_remove_1__hU(jm_getSelectedGenericProfile_0(this), GenericProfileDataWorkerType__sget_COMPARISON())
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N78903 end
             end
             jm_save_0(jm_getGenericProfiles_0(this))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N78903 end
         end
+        ::jtr_N78903::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -381,12 +381,12 @@ function GenericModuleConfigurationJPanel__m_updateProfileOptions_0(this: intege
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N80495: boolean = true
+            local jfirst_N80597: boolean = true
             while true do
-                if not jfirst_N80495 then
+                if not jfirst_N80597 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N80495 = false
+                jfirst_N80597 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_genericProfileDataWorkerType: integer = jm_get_1__hI(l_vector, l_index)
@@ -415,7 +415,7 @@ function GenericModuleConfigurationJPanel__m_updateProfileOptions_0(this: intege
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N80495::
+            ::jcl_N80597::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -433,7 +433,7 @@ function GenericModuleConfigurationJPanel__m_getBlankGenericProfileActionsJPanel
         do return GenericModuleConfigurationJPanel__uget_blankGenericProfileActionsJPanel(this) end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_setBlankGenericProfileActionsJPanel_1__pO(this: integer, p_blankGenericProfileActionsJPanel: integer): integer
+function GenericModuleConfigurationJPanel__m_setBlankGenericProfileActionsJPanel_1__pO__xJPanel(this: integer, p_blankGenericProfileActionsJPanel: integer): integer
     local l_blankGenericProfileActionsJPanel: integer = p_blankGenericProfileActionsJPanel
         GenericModuleConfigurationJPanel__uset_blankGenericProfileActionsJPanel(this, l_blankGenericProfileActionsJPanel)
     return 0
@@ -442,7 +442,7 @@ function GenericModuleConfigurationJPanel__m_getGenericProfiles_0(this: integer)
         do return GenericModuleConfigurationJPanel__uget_genericProfiles(this) end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_setGenericProfiles_1__pO(this: integer, p_genericProfiles: integer): integer
+function GenericModuleConfigurationJPanel__m_setGenericProfiles_1__pO__xGenericProfiles(this: integer, p_genericProfiles: integer): integer
     local l_genericProfiles: integer = p_genericProfiles
         GenericModuleConfigurationJPanel__uset_genericProfiles(this, l_genericProfiles)
     return 0
@@ -451,20 +451,20 @@ function GenericModuleConfigurationJPanel__m_getSelectedGenericProfile_0(this: i
         do return GenericModuleConfigurationJPanel__uget_selectedGenericProfile(this) end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_setSelectedGenericProfile_1__pO(this: integer, p_selectedGenericProfile: integer): integer
+function GenericModuleConfigurationJPanel__m_setSelectedGenericProfile_1__pO__xGenericProfile(this: integer, p_selectedGenericProfile: integer): integer
     local l_selectedGenericProfile: integer = p_selectedGenericProfile
         GenericModuleConfigurationJPanel__uset_selectedGenericProfile(this, l_selectedGenericProfile)
     return 0
 end
-function GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1__pO__xListSelectionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             local l_profileNameString: integer = jm_getSelectedValue_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81822 end
             jm_updateProfileUI_1__hS(this, l_profileNameString)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N81822 end
         end
+        ::jtr_N81822::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -474,19 +474,19 @@ function GenericModuleConfigurationJPanel__m_genericProfilesJListValueChanged_1_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             local l_anyType: integer = jm_getSelectedValues_0(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82071 end
             do
                 local l_index: integer = 0
-                local jfirst_N82028: boolean = true
+                local jfirst_N82130: boolean = true
                 while true do
-                    if not jfirst_N82028 then
+                    if not jfirst_N82130 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N82028 = false
+                    jfirst_N82130 = false
                     if not jt(jb(l_index < jr_alen(l_anyType))) then break end
                     do
                 local l_nextSelectedValueString: integer = jr_aget(l_anyType, l_index)
@@ -494,14 +494,14 @@ function GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed
                 jm_remove_1__hS(jm_getGenericProfiles_0(this), l_nextSelectedValueString)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N82028::
+                ::jcl_N82130::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82071 end
             jm_selectFirstElement_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N82071 end
         end
+        ::jtr_N82071::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -511,23 +511,23 @@ function GenericModuleConfigurationJPanel__m_deleteProfileJButtonActionPerformed
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_okNewProfileJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel__m_okNewProfileJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             local l_newProfileName: integer = jm_getText_0(GenericModuleConfigurationJPanel__uget_newProfileNameJTextField(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82481 end
             jm_add_1__hS(jm_getGenericProfiles_0(this), l_newProfileName)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82481 end
             jm_setModel_1__hU(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this), jm_getListModel_0(jm_getDefaultListModelHelper_0(jm_getGenericProfiles_0(this))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82481 end
             jm_setSelectedValue_2__hSZ(GenericModuleConfigurationJPanel__uget_genericProfilesJList(this), l_newProfileName, 1)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82481 end
             jm_setVisible_1__hZ(GenericModuleConfigurationJPanel__uget_newProfileJDialog(this), 0)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N82481 end
             jm_updateProfileUI_1__hS(this, l_newProfileName)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N82481 end
         end
+        ::jtr_N82481::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -537,7 +537,7 @@ function GenericModuleConfigurationJPanel__m_okNewProfileJButtonActionPerformed_
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GenericModuleConfigurationJPanel__m_newProfileJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel__m_newProfileJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setVisible_1__hZ(GenericModuleConfigurationJPanel__uget_newProfileJDialog(this), 1)
         if jexc ~= 0 then do return 0 end end
@@ -561,9 +561,9 @@ function GenericModuleConfigurationJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericModuleConfigurationJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericModuleConfigurationJPanel_1__u_okNewProfileJButtonActionPerformed_1__hU(this, l_evt)
+                GenericModuleConfigurationJPanel_1__u_okNewProfileJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -585,9 +585,9 @@ function GenericModuleConfigurationJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericModuleConfigurationJPanel_2__m_valueChanged_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel_2__m_valueChanged_1__pO__xListSelectionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericModuleConfigurationJPanel_2__u_genericProfilesJListValueChanged_1__hU(this, l_evt)
+                GenericModuleConfigurationJPanel_2__u_genericProfilesJListValueChanged_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -609,9 +609,9 @@ function GenericModuleConfigurationJPanel_3__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericModuleConfigurationJPanel_3__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel_3__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericModuleConfigurationJPanel_3__u_newProfileJButtonActionPerformed_1__hU(this, l_evt)
+                GenericModuleConfigurationJPanel_3__u_newProfileJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -633,9 +633,9 @@ function GenericModuleConfigurationJPanel_4__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericModuleConfigurationJPanel_4__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel_4__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericModuleConfigurationJPanel_4__u_deleteProfileJButtonActionPerformed_1__hU(this, l_evt)
+                GenericModuleConfigurationJPanel_4__u_deleteProfileJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -657,9 +657,9 @@ function GenericModuleConfigurationJPanel_5__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericModuleConfigurationJPanel_5__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel_5__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericModuleConfigurationJPanel_5__u_screenCaptureJRadioButtonActionPerformed_1__hU(this, l_evt)
+                GenericModuleConfigurationJPanel_5__u_screenCaptureJRadioButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -681,9 +681,9 @@ function GenericModuleConfigurationJPanel_6__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericModuleConfigurationJPanel_6__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel_6__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericModuleConfigurationJPanel_6__u_savedCaptureJRadioButtonActionPerformed_1__hU(this, l_evt)
+                GenericModuleConfigurationJPanel_6__u_savedCaptureJRadioButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -705,9 +705,9 @@ function GenericModuleConfigurationJPanel_7__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericModuleConfigurationJPanel_7__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel_7__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericModuleConfigurationJPanel_7__u_captureMotionAnalysisJCheckBoxActionPerformed_1__hU(this, l_evt)
+                GenericModuleConfigurationJPanel_7__u_captureMotionAnalysisJCheckBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -729,9 +729,9 @@ function GenericModuleConfigurationJPanel_8__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GenericModuleConfigurationJPanel_8__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function GenericModuleConfigurationJPanel_8__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                GenericModuleConfigurationJPanel_8__u_captureComparisonJCheckBoxActionPerformed_1__hU(this, l_evt)
+                GenericModuleConfigurationJPanel_8__u_captureComparisonJCheckBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

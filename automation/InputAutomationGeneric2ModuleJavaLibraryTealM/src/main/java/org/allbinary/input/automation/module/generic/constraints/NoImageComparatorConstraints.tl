@@ -40,14 +40,14 @@ function NoImageComparatorConstraints__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NoImageComparatorConstraints__m_isColorAllowed_3__pIOO(this: integer, p_frame: integer, p_point: integer, p_color: integer): integer
+function NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(this: integer, p_frame: integer, p_point: integer, p_color: integer): integer
     local l_frame: integer = p_frame
     local l_point: integer = p_point
     local l_color: integer = p_color
         do return 1 end
     return 0
 end
-function NoImageComparatorConstraints__m_isImageValid_1__pO(this: integer, p_bufferedImage: integer): integer
+function NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(this: integer, p_bufferedImage: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
         do return 1 end
     return 0

@@ -43,11 +43,11 @@ function GameAdStateBase__new_1(p_adConfiguration: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameAdStateBase__m_initViewArray_1__pA(this: integer, p_viewArray: integer): integer
+function GameAdStateBase__m_initViewArray_1__pA__xAnyA(this: integer, p_viewArray: integer): integer
     local l_viewArray: integer = p_viewArray
     return 0
 end
-function GameAdStateBase__m_onStart_1__pO(this: integer, p_anyType: integer): integer
+function GameAdStateBase__m_onStart_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         jm_init_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -71,13 +71,13 @@ end
 function GameAdStateBase__m_hide_0(this: integer): integer
     return 0
 end
-function GameAdStateBase__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GameAdStateBase__m_processAdState_2__pOO(this: integer, p_gameState: integer, p_gameType: integer): integer
+function GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType(this: integer, p_gameState: integer, p_gameType: integer): integer
     local l_gameState: integer = p_gameState
     local l_gameType: integer = p_gameType
     return 0

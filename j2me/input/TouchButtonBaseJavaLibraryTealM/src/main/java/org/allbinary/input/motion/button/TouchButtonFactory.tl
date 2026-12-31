@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage org.allbinary.input.motion.button
 -- jclass TouchButtonFactory extends Object
--- jfield TouchButtonFactory LIST list savedList saved
+-- jfield TouchButtonFactory lockObject LIST list savedList saved
 global TouchButtonFactory__sinit: integer = 0
 global TouchButtonFactory__sv_SINGLETON: integer = 0
 function TouchButtonFactory__sget_SINGLETON(): integer
@@ -35,6 +35,8 @@ function TouchButtonFactory__clinit(): integer
     return 0
 end
 function TouchButtonFactory__initFields(this: integer): integer
+    TouchButtonFactory__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     TouchButtonFactory__uset_LIST(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
     if jexc ~= 0 then return 0 end
     TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this))
@@ -69,30 +71,32 @@ function TouchButtonFactory__m_defaultList_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TouchButtonFactory__m_toggle_2__pZO(this: integer, p_save: integer, p_list: integer): integer
+function TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList(this: integer, p_save: integer, p_list: integer): integer
     local l_save: integer = p_save
     local l_list: integer = p_list
-        if jt(jb(l_list ~= jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))) then
-            TouchButtonFactory__uset_savedList(this, l_list)
-            if jt(jnot(TouchButtonFactory__uget_saved(this))) then
-                TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this))
-            end
-        else
-            if jt(l_save) then
+        do
+            if jt(jb(l_list ~= jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))) then
+                TouchButtonFactory__uset_savedList(this, l_list)
                 if jt(jnot(TouchButtonFactory__uget_saved(this))) then
-                    TouchButtonFactory__uset_saved(this, 1)
-                    TouchButtonFactory__uset_savedList(this, TouchButtonFactory__uget_list(this))
-                    TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this))
-                else
+                    TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this))
                 end
             else
-                TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this))
-                TouchButtonFactory__uset_saved(this, 0)
+                if jt(l_save) then
+                    if jt(jnot(TouchButtonFactory__uget_saved(this))) then
+                        TouchButtonFactory__uset_saved(this, 1)
+                        TouchButtonFactory__uset_savedList(this, TouchButtonFactory__uget_list(this))
+                        TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this))
+                    else
+                    end
+                else
+                    TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this))
+                    TouchButtonFactory__uset_saved(this, 0)
+                end
             end
         end
     return 0
 end
-function TouchButtonFactory__m_setList_1__pO(this: integer, p_list: integer): integer
+function TouchButtonFactory__m_setList_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         if jt(jb(l_list == 0)) then
             jthrow(Exception__new_1(jr_str("Null List")))

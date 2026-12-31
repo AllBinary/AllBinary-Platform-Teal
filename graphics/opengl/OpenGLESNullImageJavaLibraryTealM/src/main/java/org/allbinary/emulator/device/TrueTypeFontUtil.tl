@@ -69,7 +69,7 @@ function TrueTypeFontUtil__m_getCellSize_1__pI(this: integer, p_cellSize: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this: integer, p_filename: integer, p_fontSize: integer, p_cellSize: integer, p_basicColor: integer): integer
+function TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor(this: integer, p_filename: integer, p_fontSize: integer, p_cellSize: integer, p_basicColor: integer): integer
     local l_filename: integer = p_filename
     local l_fontSize: integer = p_fontSize
     local l_cellSize: integer = p_cellSize
@@ -81,7 +81,7 @@ end
 function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: integer): integer
     return 0
 end
-function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: integer, p_gl: integer, p_filename: integer, p_cellSize: integer, p_basicColor: integer): integer
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this: integer, p_gl: integer, p_filename: integer, p_cellSize: integer, p_basicColor: integer): integer
     local l_gl: integer = p_gl
     local l_filename: integer = p_filename
     local l_cellSize: integer = p_cellSize

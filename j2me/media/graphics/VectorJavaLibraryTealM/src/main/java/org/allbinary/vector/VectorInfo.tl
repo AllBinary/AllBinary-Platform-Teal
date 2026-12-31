@@ -69,7 +69,7 @@ function VectorInfo__m_getPoints_0(this: integer): integer
         do return VectorInfo__uget_points(this) end
     return 0
 end
-function VectorInfo__m_setPoints_1__pA(this: integer, p_points: integer): integer
+function VectorInfo__m_setPoints_1__pA__xintAA(this: integer, p_points: integer): integer
     local l_points: integer = p_points
         VectorInfo__uset_points(this, l_points)
     return 0

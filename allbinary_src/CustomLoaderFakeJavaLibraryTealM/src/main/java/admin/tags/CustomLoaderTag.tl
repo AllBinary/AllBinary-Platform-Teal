@@ -52,15 +52,15 @@ function CustomLoaderTag__m_setWebappPath_1__pS(this: integer, p_value: integer)
     return 0
 end
 function CustomLoaderTag__m_setCustomLoaderWebappPath_0(this: integer): integer
-        while true do
+        do
             local l_urlGlobals: integer = AppUrlGlobals__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69201 end
             jm_setWebappPath_1__hS(l_urlGlobals, CustomLoaderTag__uget_webappPath(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69201 end
             URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N69201 end
         end
+        ::jtr_N69201::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -73,20 +73,20 @@ function CustomLoaderTag__m_setCustomLoaderWebappPath_0(this: integer): integer
     return 0
 end
 function CustomLoaderTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(CustomLoaderTag__uget_logUtil(this), jgetf_START(CustomLoaderTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(CustomLoaderTag__uget_tagStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N69505 end
             end
             if jt(jb(CustomLoaderTag__uget_command(this) ~= 0)) then
                 if jt(jb(jm_compareTo_1__hS(CustomLoaderTag__uget_command(this), GLOBALS2__sget_SET()) == 0)) then
                     jm_setCustomLoaderWebappPath_0(this)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N69505 end
                 end
             end
-            do return CustomLoaderTag__uget_SKIP_BODY(this) end
-            break
+            do local jreturn: integer = CustomLoaderTag__uget_SKIP_BODY(this) if jexc ~= 0 then goto jtr_N69505 end do return jreturn end end
         end
+        ::jtr_N69505::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

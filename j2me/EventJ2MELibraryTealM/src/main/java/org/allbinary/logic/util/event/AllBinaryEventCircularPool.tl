@@ -43,7 +43,7 @@ function AllBinaryEventCircularPool__new_1(p_max: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this: integer, p_allBinaryEventObjectFactoryInterface: integer): integer
+function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface(this: integer, p_allBinaryEventObjectFactoryInterface: integer): integer
     local l_allBinaryEventObjectFactoryInterface: integer = p_allBinaryEventObjectFactoryInterface
         jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0)
         if jexc ~= 0 then do return 0 end end
@@ -51,18 +51,18 @@ function AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N66453: boolean = true
+            local jfirst_N66458: boolean = true
             while true do
-                if not jfirst_N66453 then
+                if not jfirst_N66458 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N66453 = false
+                jfirst_N66458 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(AllBinaryEventCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryEventObjectFactoryInterface))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N66453::
+            ::jcl_N66458::
             end
         end
         if jexc ~= 0 then do return 0 end end

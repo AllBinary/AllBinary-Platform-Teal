@@ -58,7 +58,7 @@ function ShaderUpdater__s_getInstance_0(): integer
         do return ShaderUpdater__sget_instance() end
     return 0
 end
-function ShaderUpdater__m_onSurfaceCreated_2__pOO(this: integer, p_gl: integer, p_eglConfig: integer): integer
+function ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this: integer, p_gl: integer, p_eglConfig: integer): integer
     local l_gl: integer = p_gl
     local l_eglConfig: integer = p_eglConfig
     return 0

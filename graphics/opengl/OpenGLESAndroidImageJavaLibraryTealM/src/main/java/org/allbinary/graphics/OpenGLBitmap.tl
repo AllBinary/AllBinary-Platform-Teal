@@ -27,7 +27,7 @@ function OpenGLBitmap__new_1(p_bitmap: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function OpenGLBitmap__m_getPixels_7__pAIIIIII(this: integer, p_pixels: integer, p_offset: integer, p_stride: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer): integer
+function OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: integer, p_pixels: integer, p_offset: integer, p_stride: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer): integer
     local l_pixels: integer = p_pixels
     local l_offset: integer = p_offset
     local l_stride: integer = p_stride
@@ -35,11 +35,11 @@ function OpenGLBitmap__m_getPixels_7__pAIIIIII(this: integer, p_pixels: integer,
     local l_y: integer = p_y
     local l_width: integer = p_width
     local l_height: integer = p_height
-        jm_getPixels_7__hAIIIIII(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height)
+        jm_getPixels_7__hAIIIIII__xintA_int_int_int_int_int_int(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function OpenGLBitmap__m_setPixels_7__pAIIIIII(this: integer, p_pixels: integer, p_offset: integer, p_stride: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer): integer
+function OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this: integer, p_pixels: integer, p_offset: integer, p_stride: integer, p_x: integer, p_y: integer, p_width: integer, p_height: integer): integer
     local l_pixels: integer = p_pixels
     local l_offset: integer = p_offset
     local l_stride: integer = p_stride
@@ -47,7 +47,7 @@ function OpenGLBitmap__m_setPixels_7__pAIIIIII(this: integer, p_pixels: integer,
     local l_y: integer = p_y
     local l_width: integer = p_width
     local l_height: integer = p_height
-        jm_setPixels_7__hAIIIIII(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height)
+        jm_setPixels_7__hAIIIIII__xintA_int_int_int_int_int_int(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height)
         if jexc ~= 0 then do return 0 end end
     return 0
 end

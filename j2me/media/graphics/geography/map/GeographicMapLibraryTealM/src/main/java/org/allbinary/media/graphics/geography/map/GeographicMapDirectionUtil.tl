@@ -61,7 +61,7 @@ function GeographicMapDirectionUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this: integer, p_fromGeographicMapCellPosition: integer, p_toGeographicMapCellPosition: integer): integer
+function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_fromGeographicMapCellPosition: integer, p_toGeographicMapCellPosition: integer): integer
     local l_fromGeographicMapCellPosition: integer = p_fromGeographicMapCellPosition
     local l_toGeographicMapCellPosition: integer = p_toGeographicMapCellPosition
         local l_fromColumn: integer = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -91,7 +91,7 @@ function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCel
         do return jgetf_NOT_BORDERED_WITH(l_directionFactory) end
     return 0
 end
-function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this: integer, p_fromGeographicMapCellPosition: integer, p_toGeographicMapCellPosition: integer): integer
+function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_fromGeographicMapCellPosition: integer, p_toGeographicMapCellPosition: integer): integer
     local l_fromGeographicMapCellPosition: integer = p_fromGeographicMapCellPosition
     local l_toGeographicMapCellPosition: integer = p_toGeographicMapCellPosition
         local l_fromColumn: integer = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -137,7 +137,7 @@ function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjace
         do return jgetf_NOT_BORDERED_WITH(l_directionFactory) end
     return 0
 end
-function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(this: integer, p_fromGeographicMapCellPosition: integer, p_toGeographicMapCellPosition: integer): integer
+function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_fromGeographicMapCellPosition: integer, p_toGeographicMapCellPosition: integer): integer
     local l_fromGeographicMapCellPosition: integer = p_fromGeographicMapCellPosition
     local l_toGeographicMapCellPosition: integer = p_toGeographicMapCellPosition
         local l_fromColumn: integer = jm_getColumn_0(l_fromGeographicMapCellPosition)
@@ -169,7 +169,7 @@ function GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPositio
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO(this: integer, p_fromGeographicMapCellPosition: integer, p_toGeographicMapCellPosition: integer): integer
+function GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this: integer, p_fromGeographicMapCellPosition: integer, p_toGeographicMapCellPosition: integer): integer
     local l_fromGeographicMapCellPosition: integer = p_fromGeographicMapCellPosition
     local l_toGeographicMapCellPosition: integer = p_toGeographicMapCellPosition
         local l_fromColumn: integer = jm_getColumn_0(l_fromGeographicMapCellPosition)

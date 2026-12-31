@@ -49,7 +49,7 @@ function GameInputMapping__new_2(p_name: integer, p_gameKey: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameInputMapping__m_setGameKey_1__pO(this: integer, p_gameKey: integer): integer
+function GameInputMapping__m_setGameKey_1__pO__xGameKey(this: integer, p_gameKey: integer): integer
     local l_gameKey: integer = p_gameKey
         GameInputMapping__uset_gameKey(this, l_gameKey)
     return 0

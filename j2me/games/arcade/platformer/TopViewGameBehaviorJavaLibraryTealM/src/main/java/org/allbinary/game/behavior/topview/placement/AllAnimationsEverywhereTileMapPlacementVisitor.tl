@@ -37,7 +37,7 @@ function AllAnimationsEverywhereTileMapPlacementVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this: integer, p_lastMap: integer, p_mapData: integer): integer
+function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this: integer, p_lastMap: integer, p_mapData: integer): integer
     local l_lastMap: integer = p_lastMap
     local l_mapData: integer = p_mapData
         local l_size: integer = jr_alen(l_mapData)
@@ -45,22 +45,22 @@ function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this: in
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N67621: boolean = true
+            local jfirst_N67648: boolean = true
             while true do
-                if not jfirst_N67621 then
+                if not jfirst_N67648 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N67621 = false
+                jfirst_N67648 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             do
                 local l_index2: integer = 0
-                local jfirst_N67629: boolean = true
+                local jfirst_N67656: boolean = true
                 while true do
-                    if not jfirst_N67629 then
+                    if not jfirst_N67656 then
                         l_index2 = ji(l_index2 + 7)
                     end
-                    jfirst_N67629 = false
+                    jfirst_N67656 = false
                     if not jt(jb(l_index2 < l_size2)) then break end
                     do
                 jr_aset(jr_aget(l_mapData, l_index), l_index2, 1)
@@ -78,12 +78,12 @@ function AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this: in
                 jr_aset(jr_aget(l_mapData, l_index), ji(l_index2 + 6), 97)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N67629::
+                ::jcl_N67656::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67621::
+            ::jcl_N67648::
             end
         end
         if jexc ~= 0 then do return 0 end end

@@ -51,41 +51,41 @@ function InsertCustomizerValidationView__new_1(p_transformInfoInterface: integer
     return this
 end
 function InsertCustomizerValidationView__m_isValid_0(this: integer): integer
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(InsertCustomizerValidationView__uget_logUtil(this), jr_str("Started Validation"), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74152 end
             end
-            local l_isValid: integer = 1
+            local l_isValid: integer = Boolean__sget_TRUE()
             if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), InsertCustomizerValidationView__uget_viewName(this))) then
-                l_isValid = 0
+                l_isValid = Boolean__sget_FALSE()
             else
                 local l_objectConfig: integer = NoTemplateTransformInfoObjectConfig__new_2(jm_getTransformInfoInterface_0(this), jm_toXmlDoc_0(jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(this))))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74152 end
                 local l_componentVector: integer = jm_getGroupTransforms_0(l_objectConfig)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74152 end
                 local l_size: integer = jm_size_0(l_componentVector)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74152 end
                 if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) then
                     local l_stringBuffer: integer = StringMaker__new_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74152 end
                     jm_append_1__hS(l_stringBuffer, jr_str("Pointing "))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74152 end
                     jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_componentVector))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74152 end
                     jm_append_1__hS(l_stringBuffer, jr_str(" Components"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74152 end
                     jm_putF_3__hSOS(InsertCustomizerValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74152 end
                 end
                 do
                     local l_index: integer = 0
-                    local jfirst_N73667: boolean = true
+                    local jfirst_N74805: boolean = true
                     while true do
-                        if not jfirst_N73667 then
+                        if not jfirst_N74805 then
                             l_index = ji(l_index + 1)
                         end
-                        jfirst_N73667 = false
+                        jfirst_N74805 = false
                         if not jt(jb(l_index < l_size)) then break end
                         do
                     local l_transformInfo: integer = jm_get_1__hI(l_componentVector, l_index)
@@ -176,14 +176,14 @@ function InsertCustomizerValidationView__m_isValid_0(this: integer): integer
                     jm_update_1__hO__xHashMap(TransformInfoEntityBuilder__s_getInstance_0(), l_updatedTransformInfoHashMap)
                     if jexc ~= 0 then do break end end
                         end
-                    ::jcl_N73667::
+                    ::jcl_N74805::
                     end
                 end
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74152 end
             end
-            do return l_isValid end
-            break
+            do local jreturn: integer = l_isValid if jexc ~= 0 then goto jtr_N74152 end do return jreturn end end
         end
+        ::jtr_N74152::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -191,20 +191,20 @@ function InsertCustomizerValidationView__m_isValid_0(this: integer): integer
                 jm_put_4__hSOSU(InsertCustomizerValidationView__uget_logUtil(this), jr_str("Failed to validate"), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function InsertCustomizerValidationView__m_validationInfo_0(this: integer): integer
-        while true do
+        do
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77216 end
             jm_append_1__hS(l_stringBuffer, jr_str("Error: Template Name Is Empty."))
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            if jexc ~= 0 then goto jtr_N77216 end
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N77216 end do return jreturn end end
         end
+        ::jtr_N77216::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -221,7 +221,7 @@ function InsertCustomizerValidationView__m_toValidationInfoDoc_0(this: integer):
         do return 0 end
     return 0
 end
-function InsertCustomizerValidationView__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function InsertCustomizerValidationView__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

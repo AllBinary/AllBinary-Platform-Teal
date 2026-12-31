@@ -43,7 +43,7 @@ function UserEmailEventListenerModule__new_1(p_userInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UserEmailEventListenerModule__m_onEmailSendFailure_1__pO(this: integer, p_emailEvent: integer): integer
+function UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent(this: integer, p_emailEvent: integer): integer
     local l_emailEvent: integer = p_emailEvent
         local l_to: integer = jm_getSecondaryEmail_0(UserEmailEventListenerModule__uget_userInterface(this))
         if jexc ~= 0 then do return 0 end end
@@ -53,7 +53,7 @@ function UserEmailEventListenerModule__m_onEmailSendFailure_1__pO(this: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function UserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this: integer, p_emailEvent: integer): integer
+function UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent(this: integer, p_emailEvent: integer): integer
     local l_emailEvent: integer = p_emailEvent
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
             jm_putF_3__hSOS(UserEmailEventListenerModule__uget_logUtil(this), jr_concat(jr_str("Add Email To Que For Sending: "), jm_toString_0(l_emailEvent)), this, jr_str("onEmailSendRequest"))

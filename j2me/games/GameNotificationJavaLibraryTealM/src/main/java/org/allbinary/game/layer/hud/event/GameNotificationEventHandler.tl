@@ -53,17 +53,19 @@ function GameNotificationEventHandler__new_0(): integer
     return this
 end
 function GameNotificationEventHandler__m_removeAllListeners_0(this: integer): integer
-        local l_eventListenerInterface: integer = NullEventListener__sget_NULL_EVENT_LISTENER()
-        local l_list: integer = GameNotificationEventHandler__uget_eventListenerInterfaceList(this)
-        if jt(jb(jm_size_0(l_list) > 0)) then
-            l_eventListenerInterface = jr_aget(jgetf_objectArray(l_list), 0)
+        do
+            local l_eventListenerInterface: integer = NullEventListener__sget_NULL_EVENT_LISTENER()
+            local l_list: integer = GameNotificationEventHandler__uget_eventListenerInterfaceList(this)
+            if jt(jb(jm_size_0(l_list) > 0)) then
+                l_eventListenerInterface = jr_aget(jgetf_objectArray(l_list), 0)
+                if jexc ~= 0 then do return 0 end end
+            end
+            BasicEventHandler__m_removeAllListeners_0(this)
             if jexc ~= 0 then do return 0 end end
-        end
-        BasicEventHandler__m_removeAllListeners_0(this)
-        if jexc ~= 0 then do return 0 end end
-        if jt(jb(l_eventListenerInterface ~= NullEventListener__sget_NULL_EVENT_LISTENER())) then
-            jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
-            if jexc ~= 0 then do return 0 end end
+            if jt(jb(l_eventListenerInterface ~= NullEventListener__sget_NULL_EVENT_LISTENER())) then
+                jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
+                if jexc ~= 0 then do return 0 end end
+            end
         end
     return 0
 end
@@ -72,7 +74,7 @@ function GameNotificationEventHandler__s_getInstance_0(): integer
         do return GameNotificationEventHandler__sget_instance() end
     return 0
 end
-function GameNotificationEventHandler__m_process_2__pOO(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
+function GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: integer, p_eventObject: integer, p_eventListenerInterface: integer): integer
     local l_eventObject: integer = p_eventObject
     local l_eventListenerInterface: integer = p_eventListenerInterface
         if jt(jnot(GameNotificationEventHandler__uget_enabled(this))) then

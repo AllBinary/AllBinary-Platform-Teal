@@ -64,7 +64,7 @@ function AllBinaryHTMLImageRotationAnimation__new_5(p_originalImage: integer, p_
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO(this: integer, p_image: integer): integer
+function AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         local l_htmlImage: integer = l_image
         local l_canvasImage: integer = jm_getImage_0(l_htmlImage)
@@ -76,7 +76,7 @@ function AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO(this: int
         do return l_canvasSurface end
     return 0
 end
-function AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         local l_changed: integer = 0
         if jt(jb(jt(jb(jm_getBasicColorP_0(this) == 0)) or jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) ~= jm_intValue_0(l_basicColor))))) then
@@ -155,7 +155,7 @@ function AllBinaryHTMLImageRotationAnimation__m_swap_0(this: integer): integer
         end
     return 0
 end
-function AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

@@ -53,7 +53,7 @@ function ItemPaintableFactory__s_getInstance_0(): integer
         do return ItemPaintableFactory__sget_instance() end
     return 0
 end
-function ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this: integer, p_paintableForm: integer): integer
+function ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this: integer, p_paintableForm: integer): integer
     local l_paintableForm: integer = p_paintableForm
         do return ItemPaintableFactory__sget_instance() end
     return 0

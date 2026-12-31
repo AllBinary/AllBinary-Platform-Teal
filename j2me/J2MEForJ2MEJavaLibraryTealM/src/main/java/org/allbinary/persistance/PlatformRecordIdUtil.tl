@@ -56,7 +56,7 @@ function PlatformRecordIdUtil__s_getInstance_0(): integer
         do return PlatformRecordIdUtil__sget_instance() end
     return 0
 end
-function PlatformRecordIdUtil__m_getRecordId_2__pOS(this: integer, p_abeClientInformation: integer, p_baseRecordId: integer): integer
+function PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String(this: integer, p_abeClientInformation: integer, p_baseRecordId: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_baseRecordId: integer = p_baseRecordId
         do return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toShortString_0(l_abeClientInformation)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), PlatformRecordIdUtil__uget_PLATFORM_SHORT_NAME(this)), l_baseRecordId)) end

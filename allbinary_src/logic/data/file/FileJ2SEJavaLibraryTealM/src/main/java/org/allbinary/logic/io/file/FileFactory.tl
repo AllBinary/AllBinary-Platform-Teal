@@ -58,7 +58,7 @@ function FileFactory__m_getInstance_1__pS(this: integer, p_filePath: integer): i
         do return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath) end
     return 0
 end
-function FileFactory__m_getInstance_2__pOS(this: integer, p_file: integer, p_childFilePath: integer): integer
+function FileFactory__m_getInstance_2__pOS__xAbFile_String(this: integer, p_file: integer, p_childFilePath: integer): integer
     local l_file: integer = p_file
     local l_childFilePath: integer = p_childFilePath
         do return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath) end

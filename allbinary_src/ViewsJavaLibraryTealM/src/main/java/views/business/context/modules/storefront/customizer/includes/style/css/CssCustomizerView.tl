@@ -48,12 +48,12 @@ function CssCustomizerView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function CssCustomizerView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N69906 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N69906 end do return jreturn end end
         end
+        ::jtr_N69906::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

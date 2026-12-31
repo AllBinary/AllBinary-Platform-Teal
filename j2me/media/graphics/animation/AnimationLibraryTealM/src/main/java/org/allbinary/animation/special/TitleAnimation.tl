@@ -100,7 +100,7 @@ function TitleAnimation__m_isComplete_0(this: integer): integer
         end
     return 0
 end
-function TitleAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function TitleAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -120,18 +120,18 @@ function TitleAnimation__m_setFrame_1__pI(this: integer, p_frame: integer): inte
     local l_frame: integer = p_frame
         do
             local l_index: integer = 0
-            local jfirst_N71363: boolean = true
+            local jfirst_N71441: boolean = true
             while true do
-                if not jfirst_N71363 then
+                if not jfirst_N71441 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71363 = false
+                jfirst_N71441 = false
                 if not jt(jb(l_index < TitleAnimation__uget_sizeP(this))) then break end
                 do
             jm_setFrame_1__hI(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_frame)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71363::
+            ::jcl_N71441::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -154,24 +154,24 @@ end
 function TitleAnimation__m_previousFrame_0(this: integer): integer
         do
             local l_index: integer = 0
-            local jfirst_N71755: boolean = true
+            local jfirst_N71833: boolean = true
             while true do
-                if not jfirst_N71755 then
+                if not jfirst_N71833 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71755 = false
+                jfirst_N71833 = false
                 if not jt(jb(l_index < TitleAnimation__uget_sizeP(this))) then break end
                 do
             jm_previousFrame_0(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71755::
+            ::jcl_N71833::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TitleAnimation__m_paintFrameXY_4__pOIII(this: integer, p_graphics: integer, p_frame: integer, p_x: integer, p_y: integer): integer
+function TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_frame: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_frame: integer = p_frame
     local l_x: integer = p_x
@@ -182,7 +182,7 @@ function TitleAnimation__m_paintFrameXY_4__pOIII(this: integer, p_graphics: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TitleAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_ax: integer, p_ay: integer): integer
+function TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_ax: integer, p_ay: integer): integer
     local l_graphics: integer = p_graphics
     local l_ax: integer = p_ax
     local l_ay: integer = p_ay
@@ -195,12 +195,12 @@ function TitleAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p
         local l_deltaY: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N72338: boolean = true
+            local jfirst_N72416: boolean = true
             while true do
-                if not jfirst_N72338 then
+                if not jfirst_N72416 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72338 = false
+                jfirst_N72416 = false
                 if not jt(jb(l_index < TitleAnimation__uget_sizeP(this))) then break end
                 do
             l_deltaX = ji(jr_aget(TitleAnimation__uget_dxArray(this), l_index) + l_x)
@@ -214,7 +214,7 @@ function TitleAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p
             jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(TitleAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_deltaX, l_deltaY)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72338::
+            ::jcl_N72416::
             end
         end
         if jexc ~= 0 then do return 0 end end

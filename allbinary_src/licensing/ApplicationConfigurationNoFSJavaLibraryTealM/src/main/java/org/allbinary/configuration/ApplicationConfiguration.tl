@@ -44,11 +44,11 @@ function ApplicationConfiguration__init_0(this: integer): integer
     Object__init_0(this)
     if jexc ~= 0 then return 0 end
     ApplicationConfiguration__initFields(this)
-        while true do
+        do
             jm_read_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68722 end
         end
+        ::jtr_N68722::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -81,7 +81,7 @@ end
 function ApplicationConfiguration__m_write_0(this: integer): integer
     return 0
 end
-function ApplicationConfiguration__m_update_1__pO(this: integer, p_gameFeature: integer): integer
+function ApplicationConfiguration__m_update_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         if jt(jb(l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))) then
             local l_features: integer = Features__s_getInstance_0()

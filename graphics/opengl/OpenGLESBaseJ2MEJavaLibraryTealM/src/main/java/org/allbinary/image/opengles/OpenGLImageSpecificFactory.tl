@@ -58,7 +58,7 @@ function OpenGLImageSpecificFactory__s_getInstance_0(): integer
         do return OpenGLImageSpecificFactory__sget_instance() end
     return 0
 end
-function OpenGLImageSpecificFactory__m_setImageFactory_1__pO(this: integer, p_imageFactory: integer): integer
+function OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory(this: integer, p_imageFactory: integer): integer
     local l_imageFactory: integer = p_imageFactory
         OpenGLImageSpecificFactory__uset_imageFactory(this, l_imageFactory)
         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str("Selected Image Factory: ")), jm_toString_1__hO(StringUtil__s_getInstance_0(), OpenGLImageSpecificFactory__uget_imageFactory(this)))), this, jr_str("setImageFactory"))

@@ -39,7 +39,7 @@ function StoreThemeCategoryPathView__new_1(p_categoryInterface: integer): intege
     if jexc ~= 0 then return 0 end
     return this
 end
-function StoreThemeCategoryPathView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function StoreThemeCategoryPathView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document)
         if jexc ~= 0 then do return 0 end end
@@ -50,12 +50,12 @@ function StoreThemeCategoryPathView__m_toXmlNode_1__pO(this: integer, p_document
         local l_size: integer = jr_alen(l_themeArray)
         do
             local l_i: integer = 0
-            local jfirst_N68781: boolean = true
+            local jfirst_N69909: boolean = true
             while true do
-                if not jfirst_N68781 then
+                if not jfirst_N69909 then
                     l_i = ji(l_i + 1)
                 end
-                jfirst_N68781 = false
+                jfirst_N69909 = false
                 if not jt(jb(l_i < l_size)) then break end
                 do
             local l_themeValidation: integer = jr_aget(l_themeArray, l_i)
@@ -65,7 +65,7 @@ function StoreThemeCategoryPathView__m_toXmlNode_1__pO(this: integer, p_document
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68781::
+            ::jcl_N69909::
             end
         end
         if jexc ~= 0 then do return 0 end end

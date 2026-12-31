@@ -50,12 +50,12 @@ function ConsolidateMotionRectangles__init_1(this: integer, p_motionRectangles: 
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69119: boolean = true
+            local jfirst_N69168: boolean = true
             while true do
-                if not jfirst_N69119 then
+                if not jfirst_N69168 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69119 = false
+                jfirst_N69168 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_motionRectangle: integer = jm_get_1__hI(l_vector, l_index)
@@ -63,7 +63,7 @@ function ConsolidateMotionRectangles__init_1(this: integer, p_motionRectangles: 
             jm_add_1__hU(l_vector, jm_clone_0(l_motionRectangle))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69119::
+            ::jcl_N69168::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -89,24 +89,24 @@ function ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this: inte
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69561: boolean = true
+            local jfirst_N69610: boolean = true
             while true do
-                if not jfirst_N69561 then
+                if not jfirst_N69610 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69561 = false
+                jfirst_N69610 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_motionRectangle: integer = jm_get_1__hI(l_vector, l_index)
             if jexc ~= 0 then do break end end
             do
                 local l_i: integer = ji(l_index + 1)
-                local jfirst_N69635: boolean = true
+                local jfirst_N69684: boolean = true
                 while true do
-                    if not jfirst_N69635 then
+                    if not jfirst_N69684 then
                         l_i = ji(l_i + 1)
                     end
-                    jfirst_N69635 = false
+                    jfirst_N69684 = false
                     if not jt(jb(l_i < jm_size_0(l_vector))) then break end
                     do
                 local l_motionRectangle2: integer = jm_get_1__hI(l_vector, l_i)
@@ -124,12 +124,12 @@ function ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this: inte
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N69635::
+                ::jcl_N69684::
                 end
             end
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69561::
+            ::jcl_N69610::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -137,7 +137,7 @@ function ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ConsolidateMotionRectangles__m_remove_1__pO(this: integer, p_removeVector: integer): integer
+function ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList(this: integer, p_removeVector: integer): integer
     local l_removeVector: integer = p_removeVector
         local l_vector: integer = jm_getVector_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -145,18 +145,18 @@ function ConsolidateMotionRectangles__m_remove_1__pO(this: integer, p_removeVect
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N70515: boolean = true
+            local jfirst_N70564: boolean = true
             while true do
-                if not jfirst_N70515 then
+                if not jfirst_N70564 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70515 = false
+                jfirst_N70564 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_remove_1__hU(l_vector, jm_get_1__hI(l_removeVector, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70515::
+            ::jcl_N70564::
             end
         end
         if jexc ~= 0 then do return 0 end end

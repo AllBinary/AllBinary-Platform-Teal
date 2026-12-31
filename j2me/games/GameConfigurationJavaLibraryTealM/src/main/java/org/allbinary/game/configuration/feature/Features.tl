@@ -69,7 +69,7 @@ function Features__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function Features__m_addDefault_1__pO(this: integer, p_gameFeature: integer): integer
+function Features__m_addDefault_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         jm_add_1__hO__xFeature(this, l_gameFeature)
         if jexc ~= 0 then do return 0 end end
@@ -79,7 +79,7 @@ function Features__m_addDefault_1__pO(this: integer, p_gameFeature: integer): in
         end
     return 0
 end
-function Features__m_add_1__pO(this: integer, p_gameFeature: integer): integer
+function Features__m_add_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         if jt(jnot(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature))) then
             jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jgetf_ADD(Features__uget_commonStrings(this)))
@@ -91,7 +91,7 @@ function Features__m_add_1__pO(this: integer, p_gameFeature: integer): integer
         end
     return 0
 end
-function Features__m_removeDefault_1__pO(this: integer, p_gameFeature: integer): integer
+function Features__m_removeDefault_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         jm_putF_3__hSOS(Features__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature))), this, jr_str("removeDefault"))
         if jexc ~= 0 then do return 0 end end
@@ -101,7 +101,7 @@ function Features__m_removeDefault_1__pO(this: integer, p_gameFeature: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Features__m_remove_1__pO(this: integer, p_gameFeature: integer): integer
+function Features__m_remove_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         if jt(jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature)) then
             jm_putF_3__hSOS(Features__uget_logUtil(this), jgetf_START(Features__uget_commonStrings(this)), this, jgetf_REMOVE(Features__uget_commonStrings(this)))
@@ -114,52 +114,52 @@ function Features__m_remove_1__pO(this: integer, p_gameFeature: integer): intege
     return 0
 end
 function Features__m_init_0(this: integer): integer
-        while true do
+        do
             local l_gameFeatureFactory: integer = GameFeatureFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             local l_inputFeatureFactory: integer = InputFeatureFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             local l_sensorFeatureFactory: integer = SensorFeatureFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             local l_touchFeatureFactory: integer = TouchFeatureFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_MULTI_KEY_PRESS(l_inputFeatureFactory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_REMOVE_DUPLICATE_KEY_PRESSES(l_inputFeatureFactory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_SCREEN_SHAKE(l_gameFeatureFactory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_POST_IMAGE_LOADING_MODIFICATION(l_gameFeatureFactory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             local l_operatingSystemInterface: integer = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             if jt(jm_isOverScan_0(l_operatingSystemInterface)) then
                 jm_addDefault_1__hU(this, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71031 end
                 jm_addDefault_1__hU(this, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71031 end
             else
                 jm_addDefault_1__hU(this, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71031 end
                 jm_addDefault_1__hU(this, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71031 end
             end
             jm_addDefault_1__hU(this, jgetf_TOUCH_ENABLED(l_touchFeatureFactory))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71031 end
             jm_addDefault_1__hU(this, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71031 end
         end
+        ::jtr_N71031::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -169,17 +169,17 @@ function Features__m_init_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function Features__m_isDefault_1__pO(this: integer, p_gameFeature: integer): integer
+function Features__m_isDefault_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         do return jm_contains_1__hO__xFeature(Features__uget_defaultList(this), l_gameFeature) end
     return 0
 end
-function Features__m_isFeature_1__pO(this: integer, p_gameFeature: integer): integer
+function Features__m_isFeature_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         do return jm_contains_1__hO__xFeature(Features__uget_list(this), l_gameFeature) end
     return 0
 end
-function Features__m_toggle_1__pO(this: integer, p_gameFeature: integer): integer
+function Features__m_toggle_1__pO__xFeature(this: integer, p_gameFeature: integer): integer
     local l_gameFeature: integer = p_gameFeature
         if jt(jm_isFeature_1__hO__xFeature(this, l_gameFeature)) then
             jm_remove_1__hO__xFeature(this, l_gameFeature)

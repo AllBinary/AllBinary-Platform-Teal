@@ -15,7 +15,7 @@
 -- Generated Code Do Not Modify
 -- jpackage admin.taghelpers
 -- jclass StoreFrontsRequestHelper extends ModifyTable
--- jfield StoreFrontsRequestHelper logUtil abeClientInformation pageContext request weblisketSession storeName modifyingStoreFrontInterface portion
+-- jfield StoreFrontsRequestHelper lockObject logUtil abeClientInformation pageContext request weblisketSession storeName modifyingStoreFrontInterface portion
 global StoreFrontsRequestHelper__sinit: integer = 0
 function StoreFrontsRequestHelper__clinit(): integer
     if StoreFrontsRequestHelper__sinit ~= 0 then return 0 end
@@ -24,6 +24,8 @@ function StoreFrontsRequestHelper__clinit(): integer
     return 0
 end
 function StoreFrontsRequestHelper__initFields(this: integer): integer
+    StoreFrontsRequestHelper__uset_lockObject(this, SynchObject__new_0())
+    if jexc ~= 0 then return 0 end
     StoreFrontsRequestHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
     if jexc ~= 0 then return 0 end
     StoreFrontsRequestHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0())
@@ -62,19 +64,19 @@ function StoreFrontsRequestHelper__m_getFormData_0(this: integer): integer
     return 0
 end
 function StoreFrontsRequestHelper__m_update_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Updated Successfully")
             local l_hashMapData: integer = jm_toHashMap_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74062 end
             jm_update_1__hO__xHashMap(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_hashMapData)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74062 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str("update()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74062 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N74062 end do return jreturn end end
         end
+        ::jtr_N74062::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -142,80 +144,84 @@ function StoreFrontsRequestHelper__m_sendStoreCreatedEmails_0(this: integer): in
     return 0
 end
 function StoreFrontsRequestHelper__m_install_0(this: integer): integer
-        while true do
-            local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
-            jm_append_1__hS(l_stringBuffer, jr_str("Intall StoreFront Successfully: "))
-            if jexc ~= 0 then do break end end
-            jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))))
-            if jexc ~= 0 then do break end end
-            jm_append_1__hS(l_stringBuffer, jr_str(" of "))
-            if jexc ~= 0 then do break end end
-            jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))
-            if jexc ~= 0 then do break end end
-            local l_success: integer = jm_toString_0(l_stringBuffer)
-            if jexc ~= 0 then do break end end
-            jm_install_2__hII(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this), jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))), jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))
-            if jexc ~= 0 then do break end end
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
-                jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str("install()"))
-                if jexc ~= 0 then do break end end
+        do
+            do
+                local l_stringBuffer: integer = StringMaker__new_0()
+                if jexc ~= 0 then goto jtr_N75722 end
+                jm_append_1__hS(l_stringBuffer, jr_str("Intall StoreFront Successfully: "))
+                if jexc ~= 0 then goto jtr_N75722 end
+                jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))))
+                if jexc ~= 0 then goto jtr_N75722 end
+                jm_append_1__hS(l_stringBuffer, jr_str(" of "))
+                if jexc ~= 0 then goto jtr_N75722 end
+                jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))
+                if jexc ~= 0 then goto jtr_N75722 end
+                local l_success: integer = jm_toString_0(l_stringBuffer)
+                if jexc ~= 0 then goto jtr_N75722 end
+                jm_install_2__hII(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this), jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))), jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))
+                if jexc ~= 0 then goto jtr_N75722 end
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
+                    jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str("install()"))
+                    if jexc ~= 0 then goto jtr_N75722 end
+                end
+                do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N75722 end do return jreturn end end
             end
-            do return l_success end
-            break
-        end
-        if jexc ~= 0 and (jr_catch(jcid_Exception)) then
-            local l_e: integer = jexc
-            jexc = 0
-            local l_error: integer = jr_str("Failed to Install storefront")
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) then
-                jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str("install()"), l_e)
-                if jexc ~= 0 then do return 0 end end
+            ::jtr_N75722::
+            if jexc ~= 0 and (jr_catch(jcid_Exception)) then
+                local l_e: integer = jexc
+                jexc = 0
+                local l_error: integer = jr_str("Failed to Install storefront")
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+                    jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str("install()"), l_e)
+                    if jexc ~= 0 then do return 0 end end
+                end
+                do return l_error end
             end
-            do return l_error end
+            if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function StoreFrontsRequestHelper__m_insert_0(this: integer): integer
-        while true do
-            local l_success: integer = jr_str("Added Successfully")
-            local l_values: integer = jm_toVector_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this))
-            if jexc ~= 0 then do break end end
-            jm_insert_1__hO__xBasicArrayList(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_values)
-            if jexc ~= 0 then do break end end
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
-                jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"))
-                if jexc ~= 0 then do break end end
+        do
+            do
+                local l_success: integer = jr_str("Added Successfully")
+                local l_values: integer = jm_toVector_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this))
+                if jexc ~= 0 then goto jtr_N76412 end
+                jm_insert_1__hO__xBasicArrayList(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_values)
+                if jexc ~= 0 then goto jtr_N76412 end
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
+                    jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str("insert()"))
+                    if jexc ~= 0 then goto jtr_N76412 end
+                end
+                do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N76412 end do return jreturn end end
             end
-            do return l_success end
-            break
-        end
-        if jexc ~= 0 and (jr_catch(jcid_Exception)) then
-            local l_e: integer = jexc
-            jexc = 0
-            local l_error: integer = jr_str("Failed to add storefront")
-            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) then
-                jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str("insert()"), l_e)
-                if jexc ~= 0 then do return 0 end end
+            ::jtr_N76412::
+            if jexc ~= 0 and (jr_catch(jcid_Exception)) then
+                local l_e: integer = jexc
+                jexc = 0
+                local l_error: integer = jr_str("Failed to add storefront")
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) then
+                    jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str("insert()"), l_e)
+                    if jexc ~= 0 then do return 0 end end
+                end
+                do return l_error end
             end
-            do return l_error end
+            if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 function StoreFrontsRequestHelper__m_delete_0(this: integer): integer
-        while true do
+        do
             local l_success: integer = jr_str("Delete Successfully")
             jm_delete_1__hS(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), StoreFrontsRequestHelper__uget_storeName(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76902 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str("delete()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76902 end
             end
-            do return l_success end
-            break
+            do local jreturn: integer = l_success if jexc ~= 0 then goto jtr_N76902 end do return jreturn end end
         end
+        ::jtr_N76902::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

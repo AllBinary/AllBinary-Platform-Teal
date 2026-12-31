@@ -103,7 +103,7 @@ function ResizeImageJPanel__m_getImageProcessorInput_0(this: integer): integer
         do return ResizeImageJPanel__uget_imageProcessorInput(this) end
     return 0
 end
-function ResizeImageJPanel__m_setImageProcessorInput_1__pO(this: integer, p_imageProcessorInput: integer): integer
+function ResizeImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput(this: integer, p_imageProcessorInput: integer): integer
     local l_imageProcessorInput: integer = p_imageProcessorInput
         ResizeImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput)
     return 0
@@ -169,25 +169,25 @@ function ResizeImageJPanel__m_initComponents_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_process_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_update_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_updateFor16Above_0(this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_updateFor16Below_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -214,43 +214,43 @@ end
 function ResizeImageJPanel_1__m_run_0(this: integer): integer
                 local l_logUtil: integer = LogUtil__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     local l_imageUtil: integer = ImageUtil__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73288 end
                     local l_percent: integer = Integer__s_valueOf_1__hO__xString(jm_getSelectedItem_0(ResizeImageJPanel_1__uget_jComboBox1(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73288 end
                     local l_percentAsFloat: integer = Float__s_parseFloat_1__hU(jm_getText_0(ResizeImageJPanel_1__uget_floatPercentJTextField(this)))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73288 end
                     local l_imageProcessorInput: integer = jm_getImageProcessorInput_0(ResizeImageJPanel_1__uget_jouter(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73288 end
                     local l_files: integer = jm_getFiles_0(l_imageProcessorInput)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73288 end
                     local l_generatedBufferedImageArray: integer = 0
                     if jt(jb(jm_intValue_0(l_percentAsFloat) ~= (-1))) then
                         l_generatedBufferedImageArray = jm_createBufferedImage2_3__hUOZ(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percentAsFloat, 1)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N73288 end
                     elseif jt(jb(jm_intValue_0(l_percent) ~= (-1))) then
                         l_generatedBufferedImageArray = jm_createBufferedImageForResize_3__hUOZ(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_percent, 1)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N73288 end
                     else
                         local l_width: integer = Integer__s_valueOf_1__hO__xString(jm_getText_0(ResizeImageJPanel_1__uget_jTextField1(this)))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N73288 end
                         local l_height: integer = Integer__s_valueOf_1__hO__xString(jm_getText_0(ResizeImageJPanel_1__uget_jTextField2(this)))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N73288 end
                         l_generatedBufferedImageArray = jm_createBufferedImage3_4__hUOOZ(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_width, l_height, 1)
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N73288 end
                     end
                     local l_araster: integer = jm_getAlphaRaster_0(jr_aget(l_generatedBufferedImageArray, 0))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73288 end
                     if jt(jb(l_araster == 0)) then
                         jr_println(jr_str("No Alpha Channel In Result"))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N73288 end
                     else
                         jr_println(jr_str("Found Alpha Channel In Result"))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N73288 end
                     end
                     local l_imagePersistanceUtil: integer = ImagePersistanceUtil__s_getInstance_0()
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73288 end
                     do
                         local l_index: integer = 0
                         local jfirst_N74331: boolean = true
@@ -267,11 +267,11 @@ function ResizeImageJPanel_1__m_run_0(this: integer): integer
                         ::jcl_N74331::
                         end
                     end
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N73288 end
                     jm_repaint_0(jm_getParent_0(ResizeImageJPanel_1__uget_jouter(this)))
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N73288 end
                 end
+                ::jtr_N73288::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0
@@ -302,13 +302,13 @@ end
 function ResizeImageJPanel_2__m_run_0(this: integer): integer
                 local l_logUtil: integer = LogUtil__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     local l_imageProcessorInput: integer = jm_getImageProcessorInput_0(ResizeImageJPanel_2__uget_jouter(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74761 end
                     local l_size: integer = jr_alen(jm_getBufferedImageArray_0(l_imageProcessorInput))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74761 end
                     local l_bufferedImageArray: integer = jm_getBufferedImageArray_0(l_imageProcessorInput)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74761 end
                     local l_bufferedImage: integer = 0
                     do
                         local l_index: integer = 0
@@ -330,11 +330,11 @@ function ResizeImageJPanel_2__m_run_0(this: integer): integer
                         ::jcl_N74955::
                         end
                     end
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N74761 end
                     jm_repaint_0(jm_getParent_0(ResizeImageJPanel_2__uget_jouter(this)))
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N74761 end
                 end
+                ::jtr_N74761::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0
@@ -365,13 +365,13 @@ end
 function ResizeImageJPanel_3__m_run_0(this: integer): integer
                 local l_logUtil: integer = LogUtil__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     local l_imageProcessorInput: integer = jm_getImageProcessorInput_0(ResizeImageJPanel_3__uget_jouter(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75460 end
                     local l_size: integer = jr_alen(jm_getBufferedImageArray_0(l_imageProcessorInput))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75460 end
                     local l_bufferedImageArray: integer = jm_getBufferedImageArray_0(l_imageProcessorInput)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75460 end
                     local l_bufferedImage: integer = 0
                     do
                         local l_index: integer = 0
@@ -393,11 +393,11 @@ function ResizeImageJPanel_3__m_run_0(this: integer): integer
                         ::jcl_N75654::
                         end
                     end
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N75460 end
                     jm_repaint_0(jm_getParent_0(ResizeImageJPanel_3__uget_jouter(this)))
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N75460 end
                 end
+                ::jtr_N75460::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0
@@ -428,13 +428,13 @@ end
 function ResizeImageJPanel_4__m_run_0(this: integer): integer
                 local l_logUtil: integer = LogUtil__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     local l_imageProcessorInput: integer = jm_getImageProcessorInput_0(ResizeImageJPanel_4__uget_jouter(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N76195 end
                     local l_size: integer = jr_alen(jm_getBufferedImageArray_0(l_imageProcessorInput))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N76195 end
                     local l_bufferedImageArray: integer = jm_getBufferedImageArray_0(l_imageProcessorInput)
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N76195 end
                     local l_bufferedImage: integer = 0
                     do
                         local l_index: integer = 0
@@ -456,11 +456,11 @@ function ResizeImageJPanel_4__m_run_0(this: integer): integer
                         ::jcl_N76389::
                         end
                     end
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N76195 end
                     jm_repaint_0(jm_getParent_0(ResizeImageJPanel_4__uget_jouter(this)))
-                    if jexc ~= 0 then do break end end
-                    break
+                    if jexc ~= 0 then goto jtr_N76195 end
                 end
+                ::jtr_N76195::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_e: integer = jexc
                     jexc = 0
@@ -488,9 +488,9 @@ function ResizeImageJPanel_5__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ResizeImageJPanel_5__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ResizeImageJPanel_5__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU(this, l_evt)
+                ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -512,9 +512,9 @@ function ResizeImageJPanel_6__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ResizeImageJPanel_6__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ResizeImageJPanel_6__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU(this, l_evt)
+                ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -536,9 +536,9 @@ function ResizeImageJPanel_7__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ResizeImageJPanel_7__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ResizeImageJPanel_7__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU(this, l_evt)
+                ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -560,9 +560,9 @@ function ResizeImageJPanel_8__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ResizeImageJPanel_8__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function ResizeImageJPanel_8__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU(this, l_evt)
+                ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

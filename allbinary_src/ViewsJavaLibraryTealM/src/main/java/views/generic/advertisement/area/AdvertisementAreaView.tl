@@ -44,16 +44,16 @@ function AdvertisementAreaView__new_1(p_transformInfoInterface: integer): intege
     if jexc ~= 0 then return 0 end
     return this
 end
-function AdvertisementAreaView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function AdvertisementAreaView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             local l_advertisementAreasEntityInterface: integer = AdvertisementAreasEntityFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71602 end
             local l_advertisementAreaInterface: integer = jm_get_2__hSS(l_advertisementAreasEntityInterface, jm_getStoreName_0(jm_getTransformInfoInterface_0(this)), AdvertisementAreaView__uget_advertisementAreaName(this))
-            if jexc ~= 0 then do break end end
-            do return 0 end
-            break
+            if jexc ~= 0 then goto jtr_N71602 end
+            do local jreturn: integer = 0 if jexc ~= 0 then goto jtr_N71602 end do return jreturn end end
         end
+        ::jtr_N71602::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -73,12 +73,12 @@ function AdvertisementAreaView__m_addDomNodeInterfaces_0(this: integer): integer
     return 0
 end
 function AdvertisementAreaView__m_view_0(this: integer): integer
-        while true do
+        do
             jm_addDomNodeInterfaces_0(this)
-            if jexc ~= 0 then do break end end
-            do return HttpStoreComponentView__m_view_0(this) end
-            break
+            if jexc ~= 0 then goto jtr_N72031 end
+            do local jreturn: integer = HttpStoreComponentView__m_view_0(this) if jexc ~= 0 then goto jtr_N72031 end do return jreturn end end
         end
+        ::jtr_N72031::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

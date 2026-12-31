@@ -56,53 +56,53 @@ function OrderHelper__new_2(p_propertiesHashMap: integer, p_pageContext: integer
     return this
 end
 function OrderHelper__m_setPaymentGateway_0(this: integer): integer
-        while true do
-            local l_paymentGatewayBoolean: integer = 0
+        do
+            local l_paymentGatewayBoolean: integer = Boolean__sget_FALSE()
             local l_orderInterface: integer = jm_getOrder_0(OrderHelper__uget_weblisketSession(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76026 end
             local l_requestPaymentGateway: integer = jm_getParameter_1__hS(OrderHelper__uget_request(this), jm_toString_0(PaymentGatewayData__sget_NAME()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76026 end
             if jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestPaymentGateway))) then
                 jm_setPaymentMethod_1__hS(OrderHelper__uget_weblisketSession(this), l_requestPaymentGateway)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 jm_setPaymentMethod_1__hS(l_orderInterface, l_requestPaymentGateway)
-                if jexc ~= 0 then do break end end
-                l_paymentGatewayBoolean = 1
+                if jexc ~= 0 then goto jtr_N76026 end
+                l_paymentGatewayBoolean = Boolean__sget_TRUE()
             end
             local l_paymentGatewayEntityInterface: integer = PaymentGatewayEntityFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76026 end
             local l_paymentTypeVector: integer = jm_findPaymentTypeVectorByStore_1__hS(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N76026 end
             if jt(jb(jm_size_0(l_paymentTypeVector) == 1)) then
                 local l_paymentType: integer = jm_get_1__hI(l_paymentTypeVector, 0)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 local l_paymentGatewayInterface: integer = jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType(l_paymentGatewayEntityInterface, jm_getStoreName_0(OrderHelper__uget_weblisketSession(this)), l_paymentType)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 local l_paymentGateway: integer = jm_getName_0(l_paymentGatewayInterface)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 jm_setPaymentMethod_1__hS(OrderHelper__uget_weblisketSession(this), l_paymentGateway)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 jm_setPaymentMethod_1__hS(l_orderInterface, l_paymentGateway)
-                if jexc ~= 0 then do break end end
-                l_paymentGatewayBoolean = 1
+                if jexc ~= 0 then goto jtr_N76026 end
+                l_paymentGatewayBoolean = Boolean__sget_TRUE()
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 local l_stringBuffer: integer = StringMaker__new_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 jm_append_1__hS(l_stringBuffer, jr_str("Successfully set PaymentGateway Order: "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 jm_append_1__hS(l_stringBuffer, jm_getId_0(l_orderInterface))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 jm_append_1__hS(l_stringBuffer, jr_str(" to: "))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 jm_append_1__hS(l_stringBuffer, jm_getPaymentMethod_0(l_orderInterface))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
                 jm_putF_3__hSOS(OrderHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("setPaymentGateway()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N76026 end
             end
-            do return l_paymentGatewayBoolean end
-            break
+            do local jreturn: integer = l_paymentGatewayBoolean if jexc ~= 0 then goto jtr_N76026 end do return jreturn end end
         end
+        ::jtr_N76026::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -111,19 +111,19 @@ function OrderHelper__m_setPaymentGateway_0(this: integer): integer
                 if jexc ~= 0 then do return 0 end end
                 jm_append_1__hS(l_stringBuffer, jr_str("Failed to set PaymentGateway for Order: "))
                 if jexc ~= 0 then do return 0 end end
-                while true do
+                do
                     local l_orderInterface: integer = jm_getOrder_0(OrderHelper__uget_weblisketSession(this))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N77240 end
                     if jt(jb(l_orderInterface ~= 0)) then
                         jm_append_1__hS(l_stringBuffer, jm_getId_0(l_orderInterface))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N77240 end
                         jm_append_1__hS(l_stringBuffer, jr_str(" to: "))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N77240 end
                         jm_append_1__hS(l_stringBuffer, jm_getPaymentMethod_0(l_orderInterface))
-                        if jexc ~= 0 then do break end end
+                        if jexc ~= 0 then goto jtr_N77240 end
                     end
-                    break
                 end
+                ::jtr_N77240::
                 if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                     local l_ex: integer = jexc
                     jexc = 0
@@ -134,26 +134,26 @@ function OrderHelper__m_setPaymentGateway_0(this: integer): integer
                 jm_put_4__hSOSU(OrderHelper__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str("setPaymentGateway()"), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function OrderHelper__m_process_0(this: integer): integer
-        while true do
+        do
             local l_order: integer = jm_getOrder_0(OrderHelper__uget_weblisketSession(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77619 end
             jm_setStoreName_1__hS(l_order, jm_getName_0(OrderHelper__uget_storeFrontInterface(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77619 end
             local l_result: integer = jm_process_2__hSO__xString_Order(OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(OrderHelper__uget_weblisketSession(this)), l_order)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N77619 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(OrderHelper__uget_logUtil(this), jr_concat(jr_str("Successfully Processed Order: "), l_result), this, jr_str("processOrder()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N77619 end
             end
-            do return l_result end
-            break
+            do local jreturn: integer = l_result if jexc ~= 0 then goto jtr_N77619 end do return jreturn end end
         end
+        ::jtr_N77619::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -161,11 +161,11 @@ function OrderHelper__m_process_0(this: integer): integer
             if jexc ~= 0 then do return 0 end end
             jm_append_1__hS(l_stringBuffer, jr_str("Failed to Process Order: "))
             if jexc ~= 0 then do return 0 end end
-            while true do
+            do
                 jm_append_1__hS(l_stringBuffer, jm_getId_0(jm_getOrder_0(OrderHelper__uget_weblisketSession(this))))
-                if jexc ~= 0 then do break end end
-                break
+                if jexc ~= 0 then goto jtr_N78021 end
             end
+            ::jtr_N78021::
             if jexc ~= 0 and (jr_catch(jcid_Exception)) then
                 local l_ex: integer = jexc
                 jexc = 0

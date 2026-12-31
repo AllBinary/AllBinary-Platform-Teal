@@ -59,7 +59,7 @@ function CustomTextBoxIndexedAnimationFactory__m_getInstance_1__pI(this: integer
         do return CustomTextBoxIndexedAnimation__new_1(l_customTextBox) end
     return 0
 end
-function CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO(this: integer, p_scaleProperties: integer): integer
+function CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties(this: integer, p_scaleProperties: integer): integer
     local l_scaleProperties: integer = p_scaleProperties
         local l_fontSize: integer = jgetf_scaleHeight(CustomTextBoxIndexedAnimationFactory__uget_scaleProperties(this))
         CustomTextBoxIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties)

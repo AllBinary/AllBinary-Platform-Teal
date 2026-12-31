@@ -102,7 +102,7 @@ function CategoryProperties__m_getValue_0(this: integer): integer
         do return CategoryProperties__uget_category(this) end
     return 0
 end
-function CategoryProperties__m_getPath_1__pO(this: integer, p_categoryHierarchyInterface: integer): integer
+function CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(this: integer, p_categoryHierarchyInterface: integer): integer
     local l_categoryHierarchyInterface: integer = p_categoryHierarchyInterface
         local l_abPathData: integer = AbPathData__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -139,30 +139,30 @@ function CategoryProperties__m_getPath_1__pO(this: integer, p_categoryHierarchyI
                     if jexc ~= 0 then do break end end
                 end
                 end
-                ::jcl_N71806::
+                ::jcl_N73144::
             end
             if jexc ~= 0 then do return 0 end end
         end
         jm_delete_2__hII(l_pathStringBuffer, 0, jm_length_0(l_pathStringBuffer))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jr_strOf(jm_getValue_0(this)))
+        jm_append_1__hO(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jm_getValue_0(this))
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jm_size_0(l_list)
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N72457: boolean = true
+            local jfirst_N73795: boolean = true
             while true do
-                if not jfirst_N72457 then
+                if not jfirst_N73795 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N72457 = false
+                jfirst_N73795 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
-            jm_append_1(l_pathStringBuffer, jr_strOf(jm_get_1__hI(l_list, l_index)))
+            jm_append_1__hO__xString(l_pathStringBuffer, jm_get_1__hI(l_list, l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72457::
+            ::jcl_N73795::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -190,9 +190,9 @@ function CategoryProperties__m_setValue_1__pS(this: integer, p_value: integer): 
     return 0
 end
 function CategoryProperties__m_isValid_0(this: integer): integer
-        local l_returnBoolean: integer = 0
+        local l_returnBoolean: integer = Boolean__sget_FALSE()
         if jt(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), CategoryProperties__uget_category(this), 1, AbSqlData__sget_MAXSTRING())) then
-            l_returnBoolean = 1
+            l_returnBoolean = Boolean__sget_TRUE()
         end
         do return l_returnBoolean end
     return 0
@@ -217,7 +217,7 @@ function CategoryProperties__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function CategoryProperties__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function CategoryProperties__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

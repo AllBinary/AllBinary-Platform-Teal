@@ -53,24 +53,24 @@ function OpenGLESImageProcessor__s_getInstance_0(): integer
         do return OpenGLESImageProcessor__sget_instance() end
     return 0
 end
-function OpenGLESImageProcessor__m_translate_3__pODD(this: integer, p_gl: integer, p_translateX: integer, p_translateY: integer): integer
+function OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float(this: integer, p_gl: integer, p_translateX: integer, p_translateY: integer): integer
     local l_gl: integer = p_gl
     local l_translateX: integer = p_translateX
     local l_translateY: integer = p_translateY
     return 0
 end
-function OpenGLESImageProcessor__m_rotate_2__pOD(this: integer, p_gl: integer, p_angle: integer): integer
+function OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float(this: integer, p_gl: integer, p_angle: integer): integer
     local l_gl: integer = p_gl
     local l_angle: integer = p_angle
     return 0
 end
-function OpenGLESImageProcessor__m_scale_3__pODD(this: integer, p_gl: integer, p_scaleX: integer, p_scaleY: integer): integer
+function OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float(this: integer, p_gl: integer, p_scaleX: integer, p_scaleY: integer): integer
     local l_gl: integer = p_gl
     local l_scaleX: integer = p_scaleX
     local l_scaleY: integer = p_scaleY
     return 0
 end
-function OpenGLESImageProcessor__m_colorMask_5__pODDDD(this: integer, p_gl: integer, p_red: integer, p_green: integer, p_blue: integer, p_alpha: integer): integer
+function OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(this: integer, p_gl: integer, p_red: integer, p_green: integer, p_blue: integer, p_alpha: integer): integer
     local l_gl: integer = p_gl
     local l_red: integer = p_red
     local l_green: integer = p_green

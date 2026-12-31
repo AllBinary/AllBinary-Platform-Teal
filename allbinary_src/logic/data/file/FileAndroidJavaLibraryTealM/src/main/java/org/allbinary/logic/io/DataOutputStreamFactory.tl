@@ -53,7 +53,7 @@ function DataOutputStreamFactory__s_getInstance_0(): integer
         do return DataOutputStreamFactory__sget_instance() end
     return 0
 end
-function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this: integer, p_file: integer): integer
+function DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         local l_idFileOutputStream: integer = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
         if jexc ~= 0 then do return 0 end end

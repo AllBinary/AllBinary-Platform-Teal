@@ -67,7 +67,7 @@ function ImageSwtRotationUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageSwtRotationUtil__m_getRotatedImage_2__pOI(this: integer, p_bufferedImage: integer, p_totalAngle: integer): integer
+function ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int(this: integer, p_bufferedImage: integer, p_totalAngle: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_totalAngle: integer = p_totalAngle
         if jt(jnot(jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this))))) then
@@ -78,7 +78,7 @@ function ImageSwtRotationUtil__m_getRotatedImage_2__pOI(this: integer, p_buffere
         do return l_bufferedImage end
     return 0
 end
-function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(this: integer, p_bufferedImage: integer, p_newBufferedImage: integer, p_gc: integer, p_angle: integer): integer
+function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float(this: integer, p_bufferedImage: integer, p_newBufferedImage: integer, p_gc: integer, p_angle: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_newBufferedImage: integer = p_newBufferedImage
     local l_gc: integer = p_gc
@@ -91,7 +91,7 @@ function ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD(this: integer, p_buff
         do return l_bufferedImage end
     return 0
 end
-function ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this: integer, p_originalSwtImage: integer, p_newSwtImage: integer, p_gc: integer, p_totalAngle: integer): integer
+function ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this: integer, p_originalSwtImage: integer, p_newSwtImage: integer, p_gc: integer, p_totalAngle: integer): integer
     local l_originalSwtImage: integer = p_originalSwtImage
     local l_newSwtImage: integer = p_newSwtImage
     local l_gc: integer = p_gc
@@ -99,7 +99,7 @@ function ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this: integer, p_originalS
         do return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle) end
     return 0
 end
-function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this: integer, p_bufferedImage: integer, p_newSwtImage: integer, p_gc: integer, p_totalAngle: integer): integer
+function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this: integer, p_bufferedImage: integer, p_newSwtImage: integer, p_gc: integer, p_totalAngle: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_newSwtImage: integer = p_newSwtImage
     local l_gc: integer = p_gc
@@ -107,7 +107,7 @@ function ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this: integer, p_bu
         do return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle) end
     return 0
 end
-function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: integer, p_bufferedImage: integer, p_numberOfFrames: integer, p_totalAngle: integer): integer
+function ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int(this: integer, p_bufferedImage: integer, p_numberOfFrames: integer, p_totalAngle: integer): integer
     local l_bufferedImage: integer = p_bufferedImage
     local l_numberOfFrames: integer = p_numberOfFrames
     local l_totalAngle: integer = p_totalAngle
@@ -117,26 +117,26 @@ function ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: integer, p_buffe
         local l_size: integer = jr_alen(l_bufferedImageArray)
         do
             local l_index: integer = 0
-            local jfirst_N76621: boolean = true
+            local jfirst_N76833: boolean = true
             while true do
-                if not jfirst_N76621 then
+                if not jfirst_N76833 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N76621 = false
+                jfirst_N76833 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_angle = ji((jidiv(l_totalAngle, l_size)) * l_index)
             jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N76621::
+            ::jcl_N76833::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do return l_bufferedImageArray end
     return 0
 end
-function ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: integer, p_bufferedImageArray: integer): integer
+function ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(this: integer, p_bufferedImageArray: integer): integer
     local l_bufferedImageArray: integer = p_bufferedImageArray
         local l_columns: integer = 9
         local l_rows: integer = 0
@@ -165,12 +165,12 @@ function ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: integer, p_buffer
         local l_nextBufferedImage: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N77611: boolean = true
+            local jfirst_N77823: boolean = true
             while true do
-                if not jfirst_N77611 then
+                if not jfirst_N77823 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77611 = false
+                jfirst_N77823 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jt(jb(jidiv(l_index, 9) ~= 0)) and jt(jb(jirem(l_index, 9) == 0)))) then
@@ -185,7 +185,7 @@ function ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: integer, p_buffer
             if jexc ~= 0 then do break end end
             l_columnIndex = ji(l_columnIndex + 1)
                 end
-            ::jcl_N77611::
+            ::jcl_N77823::
             end
         end
         if jexc ~= 0 then do return 0 end end

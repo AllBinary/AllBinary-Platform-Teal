@@ -82,7 +82,7 @@ function NullShaderComposite_1__new_9(p_jouter: integer, a1: integer, a2: intege
     if jexc ~= 0 then return 0 end
     return this
 end
-function NullShaderComposite_1__m_init_1__pO(this: integer, p_gl: integer): integer
+function NullShaderComposite_1__m_init_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
     return 0
 end

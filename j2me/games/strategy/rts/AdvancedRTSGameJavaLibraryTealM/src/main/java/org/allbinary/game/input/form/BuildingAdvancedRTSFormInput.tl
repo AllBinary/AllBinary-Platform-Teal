@@ -46,7 +46,7 @@ function BuildingAdvancedRTSFormInput__new_2(p_groupInterface: integer, p_isUnit
     if jexc ~= 0 then return 0 end
     return this
 end
-function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -65,7 +65,7 @@ function BuildingAdvancedRTSFormInput__m_isPositionBlocked_0(this: integer): int
         end
     return 0
 end
-function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this: integer, p_rtsPlayerLayerInterface: integer, p_layerInterface: integer): integer
+function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer(this: integer, p_rtsPlayerLayerInterface: integer, p_layerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerInterface: integer = p_layerInterface
         local l_advancedRTSPlayerLayerInterface: integer = l_rtsPlayerLayerInterface
@@ -74,7 +74,7 @@ function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this: intege
         local l_totalHouses: integer = jm_size_0(jm_getHouseList_0(l_advancedPlayerOwnedRTSLayers))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(jt(jb(l_totalHouses < 1)) and jt(jb(jm_indexOf_1__hS(jm_getName_0(l_layerInterface), jr_str(" House")) < 0)))) then
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingAdvancedRTSFormInput__uget_atLeastOneHouseGameNotificationEvent(this))
@@ -85,7 +85,7 @@ function BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this: intege
         do return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface) end
     return 0
 end
-function BuildingAdvancedRTSFormInput__m_add_3__pOOO(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer): integer
+function BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
     local l_layerInterface: integer = p_layerInterface

@@ -71,7 +71,7 @@ function VisibleCellPositionsSingleton__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function VisibleCellPositionsSingleton__m_init_1__pO(this: integer, p_simpleTiledLayer: integer): integer
+function VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer(this: integer, p_simpleTiledLayer: integer): integer
     local l_simpleTiledLayer: integer = p_simpleTiledLayer
         VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this, VisibleCellPositionsSingleton__uget_ALL_VISIBLE_TILEDLAYER(this))
         VisibleCellPositionsSingleton__uset_currentIndex(this, 0)
@@ -89,33 +89,33 @@ function VisibleCellPositionsSingleton__m_init_1__pO(this: integer, p_simpleTile
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VisibleCellPositionsSingleton__m_onEvent_1__pO(this: integer, p_eventObject: integer): integer
+function VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject(this: integer, p_eventObject: integer): integer
     local l_eventObject: integer = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO(this: integer, p_event: integer): integer
+function VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent(this: integer, p_event: integer): integer
     local l_event: integer = p_event
         VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this, VisibleCellPositionsSingleton__uget_simpleTiledLayer(this))
     return 0
 end
-function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO(this: integer, p_scrollMapEvent: integer): integer
+function VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent(this: integer, p_scrollMapEvent: integer): integer
     local l_scrollMapEvent: integer = p_scrollMapEvent
         jm_move_2__hII(this, jm_getDx_0(l_scrollMapEvent), jm_getDy_0(l_scrollMapEvent))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(this: integer, p_list: integer): integer
+function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)
-            local jfirst_N71092: boolean = true
+            local jfirst_N71113: boolean = true
             while true do
-                if not jfirst_N71092 then
+                if not jfirst_N71113 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N71092 = false
+                jfirst_N71113 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_cellPosition: integer = jm_get_1__hI(l_list, l_index)
@@ -123,22 +123,22 @@ function VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO(this:
             jr_aset(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji(jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) + 1))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71092::
+            ::jcl_N71113::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO(this: integer, p_list: integer): integer
+function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)
-            local jfirst_N71354: boolean = true
+            local jfirst_N71375: boolean = true
             while true do
-                if not jfirst_N71354 then
+                if not jfirst_N71375 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N71354 = false
+                jfirst_N71375 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_cellPosition: integer = jm_get_1__hI(l_list, l_index)
@@ -146,7 +146,7 @@ function VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO(th
             jr_aset(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji(jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) - 1))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71354::
+            ::jcl_N71375::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -159,33 +159,33 @@ function VisibleCellPositionsSingleton__m_update_0(this: integer): integer
             VisibleCellPositionsSingleton__uset_visibleCellPositions(this, l_temp)
             do
                 local l_index: integer = ji(jr_alen(VisibleCellPositionsSingleton__uget_visibleCellPositions(this)) - 1)
-                local jfirst_N71754: boolean = true
+                local jfirst_N71775: boolean = true
                 while true do
-                    if not jfirst_N71754 then
+                    if not jfirst_N71775 then
                         l_index = ji(l_index - 1)
                     end
-                    jfirst_N71754 = false
+                    jfirst_N71775 = false
                     if not jt(jb(l_index >= 0)) then break end
                     do
                 do
                     local l_index2: integer = ji(jr_alen(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), 0)) - 1)
-                    local jfirst_N71762: boolean = true
+                    local jfirst_N71783: boolean = true
                     while true do
-                        if not jfirst_N71762 then
+                        if not jfirst_N71783 then
                             l_index2 = ji(l_index2 - 1)
                         end
-                        jfirst_N71762 = false
+                        jfirst_N71783 = false
                         if not jt(jb(l_index2 >= 0)) then break end
                         do
                     jr_aset(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), l_index), l_index2, jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_stationaryVisibleCellPositions(this), l_index), l_index2))
                     if jexc ~= 0 then do break end end
                         end
-                    ::jcl_N71762::
+                    ::jcl_N71783::
                     end
                 end
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N71754::
+                ::jcl_N71775::
                 end
             end
             if jexc ~= 0 then do return 0 end end
@@ -204,16 +204,16 @@ function VisibleCellPositionsSingleton__m_shouldProcess_0(this: integer): intege
         end
     return 0
 end
-function VisibleCellPositionsSingleton__m_addCellPositions_1__pO(this: integer, p_list: integer): integer
+function VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList(this: integer, p_list: integer): integer
     local l_list: integer = p_list
         do
             local l_index: integer = ji(jm_size_0(l_list) - 1)
-            local jfirst_N72216: boolean = true
+            local jfirst_N72237: boolean = true
             while true do
-                if not jfirst_N72216 then
+                if not jfirst_N72237 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N72216 = false
+                jfirst_N72237 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_cellPosition: integer = jm_get_1__hI(l_list, l_index)
@@ -221,13 +221,13 @@ function VisibleCellPositionsSingleton__m_addCellPositions_1__pO(this: integer, 
             jr_aset(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition), ji(jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) + 1))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N72216::
+            ::jcl_N72237::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VisibleCellPositionsSingleton__m_isVisible_1__pO(this: integer, p_cellPosition: integer): integer
+function VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition(this: integer, p_cellPosition: integer): integer
     local l_cellPosition: integer = p_cellPosition
         if jt(jb(jr_aget(jr_aget(VisibleCellPositionsSingleton__uget_visibleCellPositions(this), jm_getRow_0(l_cellPosition)), jm_getColumn_0(l_cellPosition)) > 0)) then
             do return 1 end
@@ -243,13 +243,13 @@ function VisibleCellPositionsSingleton__m_move_2__pII(this: integer, p_dx: integ
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VisibleCellPositionsSingleton__m_paint_1__pO(this: integer, p_graphics: integer): integer
+function VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics(this: integer, p_graphics: integer): integer
     local l_graphics: integer = p_graphics
         jm_paint_2__hOA(VisibleCellPositionsSingleton__uget_paintSimpleTiledLayer(this), l_graphics, VisibleCellPositionsSingleton__uget_currentlyVisibleCellPositions(this))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO(this: integer, p_simpleTiledLayer: integer): integer
+function VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer(this: integer, p_simpleTiledLayer: integer): integer
     local l_simpleTiledLayer: integer = p_simpleTiledLayer
         VisibleCellPositionsSingleton__uset_simpleTiledLayer(this, l_simpleTiledLayer)
     return 0

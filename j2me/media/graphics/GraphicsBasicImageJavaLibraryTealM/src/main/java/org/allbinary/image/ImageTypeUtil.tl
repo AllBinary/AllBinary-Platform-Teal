@@ -65,7 +65,7 @@ function ImageTypeUtil__new_0(): integer
     return this
 end
 function ImageTypeUtil__m_isSupported_1__pS(this: integer, p_mediaFileType: integer): integer
-    local l_mediaFileType: integer = p_mediaFileType
+    local l_mediaFileType: integer = p_mediaFileType p_mediaFileType = 0
         l_mediaFileType = jm_toLowerCase_0(l_mediaFileType)
         if jexc ~= 0 then do return 0 end end
         do

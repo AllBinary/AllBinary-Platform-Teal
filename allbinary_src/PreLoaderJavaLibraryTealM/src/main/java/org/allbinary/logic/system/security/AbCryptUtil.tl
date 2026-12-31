@@ -57,20 +57,22 @@ function AbCryptUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AbCryptUtil__m_decrypt_2__pOS(this: integer, p_inputStream: integer, p_key: integer): integer
+function AbCryptUtil__m_decrypt_2__pOS__xInputStream_String(this: integer, p_inputStream: integer, p_key: integer): integer
     local l_inputStream: integer = p_inputStream
     local l_key: integer = p_key
         local l_outputStream: integer = 0
-        while true do
+        do local jgo_N68465: string = "" local jret_N68465: integer = 0
+        do
             l_outputStream = jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68465 end
             local l_abCrypt: integer = AbCrypt__new_1(jgetf_DESEDE(KeySpecFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68465 end
             jm_init_1__hS(l_abCrypt, l_key)
-            if jexc ~= 0 then do break end end
-            do return jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream)) end
-            break
+            if jexc ~= 0 then goto jtr_N68465 end
+            do local jreturn: integer = jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream)) if jexc ~= 0 then goto jtr_N68465 end do jret_N68465 = jreturn jgo_N68465 = "r" goto jtr_N68465 end end
         end
+        ::jtr_N68465::
+        ::jfin_N68465::
         do
             local jsave_N68465: integer = jexc
             jexc = 0
@@ -79,6 +81,8 @@ function AbCryptUtil__m_decrypt_2__pOS(this: integer, p_inputStream: integer, p_
             jm_close_1__hO__xInputStream(AbCryptUtil__uget_streamUtil(this), l_inputStream)
             if jexc ~= 0 then do return 0 end end
             if jexc == 0 then jexc = jsave_N68465 end
+        end
+        if jexc == 0 and jgo_N68465 == "r" then do return jret_N68465 end end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

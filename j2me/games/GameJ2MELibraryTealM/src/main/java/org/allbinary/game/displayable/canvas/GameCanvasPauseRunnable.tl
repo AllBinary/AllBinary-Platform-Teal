@@ -47,17 +47,17 @@ function GameCanvasPauseRunnable__m_run_0(this: integer): integer
     return 0
 end
 function GameCanvasPauseRunnable__m_processLoopSleep_0(this: integer): integer
-        while true do
+        do
             local l_features: integer = Features__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81980 end
             local l_isOpenGL: integer = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N81980 end
             if jt(l_isOpenGL) then
                 jm_processSleep_0(GameCanvasPauseRunnable__uget_allBinaryGameCanvas(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N81980 end
             end
-            break
         end
+        ::jtr_N81980::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

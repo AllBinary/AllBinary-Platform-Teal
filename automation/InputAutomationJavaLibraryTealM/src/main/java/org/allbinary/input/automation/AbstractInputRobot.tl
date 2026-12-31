@@ -48,7 +48,7 @@ function AbstractInputRobot__m_getHelpSet_0(this: integer): integer
         do return AbstractInputRobot__uget_helpSet(this) end
     return 0
 end
-function AbstractInputRobot__m_mouseMove_1__pO(this: integer, p_point: integer): integer
+function AbstractInputRobot__m_mouseMove_1__pO__xPoint(this: integer, p_point: integer): integer
     local l_point: integer = p_point
         jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point))
         if jexc ~= 0 then do return 0 end end
@@ -56,7 +56,7 @@ function AbstractInputRobot__m_mouseMove_1__pO(this: integer, p_point: integer):
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(this: integer, p_rectangle: integer, p_x: integer, p_y: integer): integer
+function AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(this: integer, p_rectangle: integer, p_x: integer, p_y: integer): integer
     local l_rectangle: integer = p_rectangle
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -68,20 +68,20 @@ function AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(this: integer, p_rectan
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbstractInputRobot__m_mouseMoveToTarget_1__pO(this: integer, p_rectangle: integer): integer
+function AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle(this: integer, p_rectangle: integer): integer
     local l_rectangle: integer = p_rectangle
         jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this, l_rectangle, 0, 0)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbstractInputRobot__m_mouseMove_2__pOO(this: integer, p_x: integer, p_y: integer): integer
+function AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer(this: integer, p_x: integer, p_y: integer): integer
     local l_x: integer = p_x
     local l_y: integer = p_y
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AbstractInputRobot__m_setHelpSet_1__pO(this: integer, p_helpSet: integer): integer
+function AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet(this: integer, p_helpSet: integer): integer
     local l_helpSet: integer = p_helpSet
         AbstractInputRobot__uset_helpSet(this, l_helpSet)
     return 0

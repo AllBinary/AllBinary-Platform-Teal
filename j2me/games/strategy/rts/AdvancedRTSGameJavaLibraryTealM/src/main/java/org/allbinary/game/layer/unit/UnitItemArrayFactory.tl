@@ -56,7 +56,7 @@ function UnitItemArrayFactory__new_1(p_resources: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UnitItemArrayFactory__m_createFlagItem_2__pOO(this: integer, p_flagResources: integer, p_layerInterfaceFactoryInterface: integer): integer
+function UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface(this: integer, p_flagResources: integer, p_layerInterfaceFactoryInterface: integer): integer
     local l_flagResources: integer = p_flagResources
     local l_layerInterfaceFactoryInterface: integer = p_layerInterfaceFactoryInterface
         local l_name: integer = jgetf_NAME(l_flagResources)
@@ -69,7 +69,7 @@ function UnitItemArrayFactory__m_createFlagItem_2__pOO(this: integer, p_flagReso
         do return jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, l_flagResources, l_name, l_layerInterfaceFactoryInterface) end
     return 0
 end
-function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this: integer, p_flagResources: integer, p_name: integer, p_layerInterfaceFactoryInterface: integer): integer
+function UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this: integer, p_flagResources: integer, p_name: integer, p_layerInterfaceFactoryInterface: integer): integer
     local l_flagResources: integer = p_flagResources
     local l_name: integer = p_name
     local l_layerInterfaceFactoryInterface: integer = p_layerInterfaceFactoryInterface
@@ -90,23 +90,23 @@ function UnitItemArrayFactory__m_getResources_0(this: integer): integer
         do return UnitItemArrayFactory__uget_resources(this) end
     return 0
 end
-function UnitItemArrayFactory__m_indexOf_1__pO(this: integer, p_basicGameResources: integer): integer
+function UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources(this: integer, p_basicGameResources: integer): integer
     local l_basicGameResources: integer = p_basicGameResources
         do
             local l_index: integer = ji(jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1)
-            local jfirst_N78920: boolean = true
+            local jfirst_N79102: boolean = true
             while true do
-                if not jfirst_N78920 then
+                if not jfirst_N79102 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N78920 = false
+                jfirst_N79102 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             if jt(jb(jr_aget(UnitItemArrayFactory__uget_resources(this), l_index) == l_basicGameResources)) then
                 do return l_index end
             end
                 end
-            ::jcl_N78920::
+            ::jcl_N79102::
             end
         end
         if jexc ~= 0 then do return 0 end end

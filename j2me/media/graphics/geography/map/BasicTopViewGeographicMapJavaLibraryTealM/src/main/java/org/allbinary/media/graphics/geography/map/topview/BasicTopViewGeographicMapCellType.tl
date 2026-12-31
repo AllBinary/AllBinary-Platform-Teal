@@ -55,12 +55,12 @@ function BasicTopViewGeographicMapCellType__init_3(this: integer, p_name: intege
         local l_type: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N68323: boolean = true
+            local jfirst_N68335: boolean = true
             while true do
-                if not jfirst_N68323 then
+                if not jfirst_N68335 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68323 = false
+                jfirst_N68335 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_typeAsInteger = (jm_get_1__hI(l_types, l_index))
@@ -75,7 +75,7 @@ function BasicTopViewGeographicMapCellType__init_3(this: integer, p_name: intege
             jr_aset(l_typeArray, l_index, l_type)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68323::
+            ::jcl_N68335::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -91,7 +91,7 @@ function BasicTopViewGeographicMapCellType__new_3(p_name: integer, p_types: inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicTopViewGeographicMapCellType__m_isType_1__pO(this: integer, p_type: integer): integer
+function BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(this: integer, p_type: integer): integer
     local l_type: integer = p_type
         do return jm_hasType_1__hI(this, jm_getType_0(l_type)) end
     return 0
@@ -101,19 +101,19 @@ function BasicTopViewGeographicMapCellType__m_hasType_1__pI(this: integer, p_typ
         local l_size: integer = jr_alen(BasicTopViewGeographicMapCellType__uget_types(this))
         do
             local l_index: integer = 0
-            local jfirst_N68949: boolean = true
+            local jfirst_N68961: boolean = true
             while true do
-                if not jfirst_N68949 then
+                if not jfirst_N68961 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68949 = false
+                jfirst_N68961 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             if jt(jb(jr_aget(BasicTopViewGeographicMapCellType__uget_types(this), l_index) == l_type)) then
                 do return 1 end
             end
                 end
-            ::jcl_N68949::
+            ::jcl_N68961::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -130,18 +130,18 @@ function BasicTopViewGeographicMapCellType__m_toString_0(this: integer): integer
         local l_size: integer = jr_alen(BasicTopViewGeographicMapCellType__uget_types(this))
         do
             local l_index: integer = 0
-            local jfirst_N69276: boolean = true
+            local jfirst_N69288: boolean = true
             while true do
-                if not jfirst_N69276 then
+                if not jfirst_N69288 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69276 = false
+                jfirst_N69288 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, jr_aget(BasicTopViewGeographicMapCellType__uget_types(this), l_index)), jgetf_COMMA(CommonSeps__s_getInstance_0()))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69276::
+            ::jcl_N69288::
             end
         end
         if jexc ~= 0 then do return 0 end end

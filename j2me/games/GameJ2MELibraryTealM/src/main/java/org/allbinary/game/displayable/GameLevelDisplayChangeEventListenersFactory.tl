@@ -56,7 +56,7 @@ function GameLevelDisplayChangeEventListenersFactory__s_getInstance_0(): integer
         do return GameLevelDisplayChangeEventListenersFactory__sget_instance() end
     return 0
 end
-function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(this: integer, p_displayChangeEventListener: integer): integer
+function GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener(this: integer, p_displayChangeEventListener: integer): integer
     local l_displayChangeEventListener: integer = p_displayChangeEventListener
         jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
         if jexc ~= 0 then do return 0 end end
@@ -70,9 +70,9 @@ function GameLevelDisplayChangeEventListenersFactory__m_clear_0(this: integer): 
         local l_displayChangeEventListener: integer = 0
         do
             local l_index: integer = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this))
-            local jfirst_N67390: boolean = true
+            local jfirst_N67395: boolean = true
             while true do
-                jfirst_N67390 = false
+                jfirst_N67395 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             l_displayChangeEventListener = jr_aget(jgetf_objectArray(GameLevelDisplayChangeEventListenersFactory__uget_list(this)), l_index)
@@ -80,7 +80,7 @@ function GameLevelDisplayChangeEventListenersFactory__m_clear_0(this: integer): 
             jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N67390::
+            ::jcl_N67395::
             end
         end
         if jexc ~= 0 then do return 0 end end

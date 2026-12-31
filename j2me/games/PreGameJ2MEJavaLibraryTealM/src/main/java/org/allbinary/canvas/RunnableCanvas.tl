@@ -93,7 +93,7 @@ function RunnableCanvas__new_3(p_commandListener: integer, p_childNameList: inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function RunnableCanvas__m_initCommands_1__pO(this: integer, p_cmdListener: integer): integer
+function RunnableCanvas__m_initCommands_1__pO__xCommandListener(this: integer, p_cmdListener: integer): integer
     local l_cmdListener: integer = p_cmdListener
         jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(RunnableCanvas__uget_commonStrings(this)), this, jr_str("initCommands"))
         if jexc ~= 0 then do return 0 end end
@@ -107,7 +107,7 @@ function RunnableCanvas__m_isMainCanvas_0(this: integer): integer
         end
     return 0
 end
-function RunnableCanvas__m_setThread_1__pO(this: integer, p_thread: integer): integer
+function RunnableCanvas__m_setThread_1__pO__xThread(this: integer, p_thread: integer): integer
     local l_thread: integer = p_thread
         RunnableCanvas__uset_thread(this, l_thread)
     return 0
@@ -118,7 +118,7 @@ function RunnableCanvas__m_setRunning_1__pZ(this: integer, p_running: integer): 
         if jt(jnot(RunnableCanvas__uget_running(this))) then
             RunnableCanvas__uset_thread(this, NullThread__sget_NULL_THREAD())
             do
-                jm_notifyObject_1__hO(RunnableCanvas__uget_threadObjectUtil(this), this)
+                jm_notifyObject_1__hU(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this))
                 if jexc ~= 0 then do return 0 end end
             end
         end
@@ -127,26 +127,28 @@ function RunnableCanvas__m_setRunning_1__pZ(this: integer, p_running: integer): 
     return 0
 end
 function RunnableCanvas__m_isRunning_0(this: integer): integer
-        if jt(jb(RunnableCanvas__uget_thread(this) == RunnableCanvas__uget_currentThread(this))) then
-            do return RunnableCanvas__uget_running(this) end
-        else
-            local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do return 0 end end
-            jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_THREAD(this))
-            if jexc ~= 0 then do return 0 end end
-            if jt(jb(RunnableCanvas__uget_thread(this) ~= 0)) then
-                jm_append_1__hS(l_stringBuffer, jm_toString_0(RunnableCanvas__uget_thread(this)))
+        do
+            if jt(jb(RunnableCanvas__uget_thread(this) == RunnableCanvas__uget_currentThread(this))) then
+                do return RunnableCanvas__uget_running(this) end
+            else
+                local l_stringBuffer: integer = StringMaker__new_0()
                 if jexc ~= 0 then do return 0 end end
-            end
-            jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_NOT_EQUAL(this))
-            if jexc ~= 0 then do return 0 end end
-            if jt(jb(RunnableCanvas__uget_currentThread(this) ~= 0)) then
-                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), RunnableCanvas__uget_currentThread(this)))
+                jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_THREAD(this))
                 if jexc ~= 0 then do return 0 end end
+                if jt(jb(RunnableCanvas__uget_thread(this) ~= 0)) then
+                    jm_append_1__hS(l_stringBuffer, jm_toString_0(RunnableCanvas__uget_thread(this)))
+                    if jexc ~= 0 then do return 0 end end
+                end
+                jm_append_1__hS(l_stringBuffer, RunnableCanvas__uget_NOT_EQUAL(this))
+                if jexc ~= 0 then do return 0 end end
+                if jt(jb(RunnableCanvas__uget_currentThread(this) ~= 0)) then
+                    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), RunnableCanvas__uget_currentThread(this)))
+                    if jexc ~= 0 then do return 0 end end
+                end
+                jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, RunnableCanvas__uget_IS_RUNNING(this))
+                if jexc ~= 0 then do return 0 end end
+                do return 0 end
             end
-            jm_putF_3__hSOS(RunnableCanvas__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, RunnableCanvas__uget_IS_RUNNING(this))
-            if jexc ~= 0 then do return 0 end end
-            do return 0 end
         end
     return 0
 end
@@ -176,11 +178,11 @@ function RunnableCanvas__m_setCurrentThreadFake_0(this: integer): integer
     return 0
 end
 function RunnableCanvas__m_showNotify_0(this: integer): integer
-        while true do
+        do
             jm_stopWaiting_0(this)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N80375 end
         end
+        ::jtr_N80375::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -193,7 +195,7 @@ end
 function RunnableCanvas__m_stopWaiting_0(this: integer): integer
         RunnableCanvas__uset_notified(this, 1)
         do
-            jm_notifyObject_1__hO(RunnableCanvas__uget_threadObjectUtil(this), this)
+            jm_notifyObject_1__hU(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this))
             if jexc ~= 0 then do return 0 end end
         end
         jm_repaint_0(this)
@@ -202,13 +204,15 @@ function RunnableCanvas__m_stopWaiting_0(this: integer): integer
 end
 function RunnableCanvas__m_waitOnNotify_1__pL(this: integer, p_wait: integer): integer
     local l_wait: integer = p_wait
-        if jt(jnot(RunnableCanvas__uget_notified(this))) then
-            if jt(jb(l_wait > 0)) then
-                jm_waitObjectFor_2__hOL(RunnableCanvas__uget_threadObjectUtil(this), this, l_wait)
-                if jexc ~= 0 then do return 0 end end
-            else
-                jm_waitObject_1__hO(RunnableCanvas__uget_threadObjectUtil(this), this)
-                if jexc ~= 0 then do return 0 end end
+        do
+            if jt(jnot(RunnableCanvas__uget_notified(this))) then
+                if jt(jb(l_wait > 0)) then
+                    jm_waitObjectFor_2__hUL(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this), l_wait)
+                    if jexc ~= 0 then do return 0 end end
+                else
+                    jm_waitObject_1__hU(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this))
+                    if jexc ~= 0 then do return 0 end end
+                end
             end
         end
     return 0
@@ -253,7 +257,7 @@ function RunnableCanvas__m_processLoopSleep_0(this: integer): integer
                         do return 0 end
                     end
                     end
-                    ::jcl_N81362::
+                    ::jcl_N81486::
                 end
                 if jexc ~= 0 then do return 0 end end
             end

@@ -67,7 +67,7 @@ function LifePickedUpLayerInterfaceFactory__s_getInstance_0(): integer
         do return LifePickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface() end
     return 0
 end
-function LifePickedUpLayerInterfaceFactory__m_process_1__pO(this: integer, p_sourceLayerInterface: integer): integer
+function LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(this: integer, p_sourceLayerInterface: integer): integer
     local l_sourceLayerInterface: integer = p_sourceLayerInterface
         jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)
         if jexc ~= 0 then do return 0 end end

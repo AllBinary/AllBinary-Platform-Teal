@@ -44,12 +44,12 @@ function TitleProgressBarPortionSetProgressRunnable__new_2(p_midletActivity: int
     return this
 end
 function TitleProgressBarPortionSetProgressRunnable__m_run_0(this: integer): integer
-        while true do
+        do
             local l_progressCanvas: integer = TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this)
             jm_onSetProgress_2__hIS(TitleProgressBarPortionSetProgressRunnable__uget_midletActivity(this), jr_d2i((jd2f(jd(jf(jm_getValue_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this))) + jf(jd2f(jd(jf(jm_getMaxValue_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this))) / jf(jd2f(jl2d(jm_getPortion_0(l_progressCanvas))))))))))), jm_getText_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this)))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N80580 end
         end
+        ::jtr_N80580::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

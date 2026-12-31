@@ -42,7 +42,7 @@ function GenericValidator__m_toValidationInfoDoc_0(this: integer): integer
         do return 0 end
     return 0
 end
-function GenericValidator__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function GenericValidator__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

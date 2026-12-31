@@ -69,7 +69,7 @@ function ContextConfigurationView__m_getContextConfigurationInterface_0(this: in
         do return ContextConfigurationView__uget_contextConfigurationInterface(this) end
     return 0
 end
-function ContextConfigurationView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function ContextConfigurationView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = jm_createElement_1__hS(l_document, jgetf_NAME(ContextConfigurationData__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end

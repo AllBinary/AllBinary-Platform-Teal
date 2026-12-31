@@ -72,23 +72,23 @@ function BasketRequestHelper__m_getFormData_0(this: integer): integer
     return 0
 end
 function BasketRequestHelper__m_addItemToBasket_0(this: integer): integer
-        while true do
+        do
             if jt(jb(jt(jb(BasketRequestHelper__uget_id(this) ~= 0)) and jt(jb(BasketRequestHelper__uget_num(this) ~= 0)))) then
                 local l_basket: integer = jm_getBasket_0(jm_getOrder_0(BasketRequestHelper__uget_weblisketSession(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73018 end
                 if jt(jb(jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), BasketRequestHelper__uget_id(this)) == 0)) then
-                    do return 0 end
+                    do local jreturn: integer = Boolean__sget_FALSE() if jexc ~= 0 then goto jtr_N73018 end do return jreturn end end
                 end
                 jm_addItem_2__hSS(l_basket, BasketRequestHelper__uget_id(this), BasketRequestHelper__uget_num(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73018 end
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BasketRequestHelper__uget_logUtil(this), jr_str("Successfully added item to Basket"), this, jr_str("addItemToBasket()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73018 end
             end
-            do return 1 end
-            break
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N73018 end do return jreturn end end
         end
+        ::jtr_N73018::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -96,26 +96,26 @@ function BasketRequestHelper__m_addItemToBasket_0(this: integer): integer
                 jm_put_4__hSOSU(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str("addItemToBasket()"), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function BasketRequestHelper__m_removeItemFromBasket_0(this: integer): integer
-        while true do
+        do
             if jt(jb(BasketRequestHelper__uget_id(this) ~= 0)) then
                 local l_basket: integer = jm_getBasket_0(jm_getOrder_0(BasketRequestHelper__uget_weblisketSession(this)))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73586 end
                 jm_removeItem_1__hS(l_basket, BasketRequestHelper__uget_id(this))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73586 end
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BasketRequestHelper__uget_logUtil(this), jr_str("Successfully removed item from Basket"), this, jr_str("removeItemFromBasket()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N73586 end
             end
-            do return 1 end
-            break
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N73586 end do return jreturn end end
         end
+        ::jtr_N73586::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -123,26 +123,26 @@ function BasketRequestHelper__m_removeItemFromBasket_0(this: integer): integer
                 jm_put_4__hSOSU(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str("removeItemFromBasket()"), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
 function BasketRequestHelper__m_adjustBasket_0(this: integer): integer
-        while true do
+        do
             local l_basket: integer = jm_getBasket_0(jm_getOrder_0(BasketRequestHelper__uget_weblisketSession(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74037 end
             if jt(jb(jt(jb(BasketRequestHelper__uget_id(this) ~= 0)) and jt(jb(BasketRequestHelper__uget_num(this) ~= 0)))) then
                 jm_adjustItem_2__hSS(l_basket, BasketRequestHelper__uget_id(this), BasketRequestHelper__uget_num(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N74037 end
             end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(BasketRequestHelper__uget_logUtil(this), jr_str("Successfull Adjusted Basket"), this, jr_str("adjustBasket()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N74037 end
             end
-            do return 1 end
-            break
+            do local jreturn: integer = Boolean__sget_TRUE() if jexc ~= 0 then goto jtr_N74037 end do return jreturn end end
         end
+        ::jtr_N74037::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -150,7 +150,7 @@ function BasketRequestHelper__m_adjustBasket_0(this: integer): integer
                 jm_put_4__hSOSU(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str("adjustBasket()"), l_e)
                 if jexc ~= 0 then do return 0 end end
             end
-            do return 0 end
+            do return Boolean__sget_FALSE() end
         end
         if jexc ~= 0 then do return 0 end end
     return 0

@@ -38,7 +38,7 @@ function TextItemVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TextItemVisitor__m_visit_1__pO(this: integer, p_anyType: integer): integer
+function TextItemVisitor__m_visit_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
         local l_value: integer = l_anyType
         if jt(jb(jm_length_0(l_value) < 2)) then

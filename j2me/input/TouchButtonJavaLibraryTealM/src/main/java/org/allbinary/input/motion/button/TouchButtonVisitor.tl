@@ -37,7 +37,7 @@ function TouchButtonVisitor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TouchButtonVisitor__m_process_2__pOS(this: integer, p_touchButtonInput: integer, p_string: integer): integer
+function TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(this: integer, p_touchButtonInput: integer, p_string: integer): integer
     local l_touchButtonInput: integer = p_touchButtonInput
     local l_string: integer = p_string
     return 0

@@ -37,11 +37,11 @@ function SingleSensorGameUpdateProcessor__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SingleSensorGameUpdateProcessor__m_process_1__pO(this: integer, p_anyType: integer): integer
+function SingleSensorGameUpdateProcessor__m_process_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
     return 0
 end
-function SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO(this: integer, p_anyType: integer): integer
+function SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this: integer, p_anyType: integer): integer
     local l_anyType: integer = p_anyType
     return 0
 end

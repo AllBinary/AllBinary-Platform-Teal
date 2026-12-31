@@ -56,7 +56,7 @@ function ScreenListenerHandler__s_getInstance_0(): integer
         do return ScreenListenerHandler__sget_instance() end
     return 0
 end
-function ScreenListenerHandler__m_setListener_1__pO(this: integer, p_screenListenerInterface: integer): integer
+function ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface(this: integer, p_screenListenerInterface: integer): integer
     local l_screenListenerInterface: integer = p_screenListenerInterface
         ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface)
     return 0

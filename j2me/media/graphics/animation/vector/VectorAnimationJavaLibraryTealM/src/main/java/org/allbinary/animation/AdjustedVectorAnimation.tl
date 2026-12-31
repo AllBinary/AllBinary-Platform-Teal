@@ -46,7 +46,7 @@ function AdjustedVectorAnimation__new_5(p_currentPoints: integer, p_basicColor: 
     if jexc ~= 0 then return 0 end
     return this
 end
-function AdjustedVectorAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function AdjustedVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y

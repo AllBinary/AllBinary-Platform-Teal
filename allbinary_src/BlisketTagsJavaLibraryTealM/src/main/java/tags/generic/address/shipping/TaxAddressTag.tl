@@ -39,38 +39,38 @@ function TaxAddressTag__new_0(): integer
     return this
 end
 function TaxAddressTag__m_doStartTag_0(this: integer): integer
-        while true do
+        do
             if jt(jb(jm_getCommand_0(this) ~= 0)) then
                 if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0)) then
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67445 end
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.TaxValidationView"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67445 end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0)) then
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67445 end
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.NewValidationView"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67445 end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(TaxAddressTag__uget_commonStrings(this))) == 0)) then
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67445 end
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.AddTaxValidationView"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67445 end
                 elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(TaxAddressTag__uget_commonStrings(this))) == 0)) then
                     jm_setName_1__hS(this, jr_str("Basic Shipping Address View"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67445 end
                     jm_setObjectFile_1__hS(this, jr_str("views.generic.address.shipping.UpdateTaxValidationView"))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67445 end
                 else
                     jthrow(Exception__new_1(jr_concat(jr_str("No Such View Command: "), jr_strOf(jm_getCommand_0(this)))))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N67445 end
                 end
-                do return StoreValidationTransformTag__m_doStartTag_0(this) end
+                do local jreturn: integer = StoreValidationTransformTag__m_doStartTag_0(this) if jexc ~= 0 then goto jtr_N67445 end do return jreturn end end
             end
             jthrow(Exception__new_1(jr_str("Command Null")))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67445 end
         end
+        ::jtr_N67445::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0

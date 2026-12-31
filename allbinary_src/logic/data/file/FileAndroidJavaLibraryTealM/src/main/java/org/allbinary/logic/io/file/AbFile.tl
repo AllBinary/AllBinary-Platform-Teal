@@ -177,7 +177,7 @@ function AbFile__m_list_0(this: integer): integer
         do return jm_list_0(AbFile__uget_file(this)) end
     return 0
 end
-function AbFile__m_listWithFilter_1__pO(this: integer, p_filter: integer): integer
+function AbFile__m_listWithFilter_1__pO__xFilenameFilter(this: integer, p_filter: integer): integer
     local l_filter: integer = p_filter
         do return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter) end
     return 0
@@ -186,12 +186,12 @@ function AbFile__m_listFiles_0(this: integer): integer
         do return jm_listFiles_0(AbFile__uget_file(this)) end
     return 0
 end
-function AbFile__m_listFilesFileNameFilter_1__pO(this: integer, p_filter: integer): integer
+function AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(this: integer, p_filter: integer): integer
     local l_filter: integer = p_filter
         do return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter) end
     return 0
 end
-function AbFile__m_listFilesFileFilter_1__pO(this: integer, p_filter: integer): integer
+function AbFile__m_listFilesFileFilter_1__pO__xFileFilter(this: integer, p_filter: integer): integer
     local l_filter: integer = p_filter
         do return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter) end
     return 0
@@ -204,7 +204,7 @@ function AbFile__m_mkdirs_0(this: integer): integer
         do return jm_mkdirs_0(AbFile__uget_file(this)) end
     return 0
 end
-function AbFile__m_renameTo_1__pO(this: integer, p_dest: integer): integer
+function AbFile__m_renameTo_1__pO__xAbFile(this: integer, p_dest: integer): integer
     local l_dest: integer = p_dest
         do return jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest)) end
     return 0
@@ -218,12 +218,12 @@ function AbFile__m_setReadOnly_0(this: integer): integer
         do return jm_setReadOnly_0(AbFile__uget_file(this)) end
     return 0
 end
-function AbFile__m_compareTo_1__pO(this: integer, p_pathname: integer): integer
+function AbFile__m_compareTo_1__pO__xFile(this: integer, p_pathname: integer): integer
     local l_pathname: integer = p_pathname
         do return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname) end
     return 0
 end
-function AbFile__m_equals_1__pO(this: integer, p_obj: integer): integer
+function AbFile__m_equals_1__pO__xAny(this: integer, p_obj: integer): integer
     local l_obj: integer = p_obj
         do return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj) end
     return 0

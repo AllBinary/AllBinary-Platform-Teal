@@ -82,7 +82,7 @@ function BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this: int
         jm_updateMeasurement_2__hOS__xGraphics_String(BasicPopupMenuPaintable__uget_drawStringUtil(this), l_graphics, BasicPopupMenuPaintable__uget_label(this))
         if jexc ~= 0 then do return 0 end end
         local l_BORDER: integer = 0
-        if jt(jb(jt(J2MEUtil__s_isHTML_0()) or jt(l_isOpenGL))) then
+        if jt(jb(jt(jb(jt(J2MEUtil__s_isHTML_0()) or jt(l_isOpenGL))) or jt(jm_isFontLoaded_0(MyFontProcessor__s_getInstance_0())))) then
             l_BORDER = jidiv(MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font), 2)
             if jexc ~= 0 then do return 0 end end
         elseif jt(jb(jt(jb(jt(AndroidUtil__s_isAndroid_0()) or jt(J2MEUtil__s_isJ2SE_0()))) or jt(SWTUtil__sget_isSWT()))) then
@@ -108,6 +108,12 @@ function BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this: int
         end
         BasicPopupMenuPaintable__uset_offset(this, ji((jishr(BasicPopupMenuPaintable__uget_heightOffset(this), 1)) + ((jt(jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0())) and 4 or 0))))
         if jexc ~= 0 then do return 0 end end
+        if jt(jnot(TextAnimation__s_isFontTextureOffset_0())) then
+            BasicPopupMenuPaintable__uset_BORDER(this, jishr(jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this)), 1))
+            if jexc ~= 0 then do return 0 end end
+            BasicPopupMenuPaintable__uset_offset(this, jishr((ji(jm_getHeight_0(BasicPopupMenuPaintable__uget_rectangle(this)) - (ji(jm_getHeight_0(l_font) * jm_length_0(BasicPopupMenuPaintable__uget_label(this)))))), 1))
+            if jexc ~= 0 then do return 0 end end
+        end
         BasicPopupMenuPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
     return 0

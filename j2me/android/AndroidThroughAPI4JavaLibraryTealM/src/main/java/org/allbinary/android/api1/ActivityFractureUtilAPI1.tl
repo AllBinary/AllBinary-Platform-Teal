@@ -53,11 +53,11 @@ function ActivityFractureUtilAPI1__s_getInstance_0(): integer
         do return ActivityFractureUtilAPI1__sget_instance() end
     return 0
 end
-function ActivityFractureUtilAPI1__m_process_1__pO(this: integer, p_activity: integer): integer
+function ActivityFractureUtilAPI1__m_process_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
     return 0
 end
-function ActivityFractureUtilAPI1__m_setFullScreen_1__pO(this: integer, p_activity: integer): integer
+function ActivityFractureUtilAPI1__m_setFullScreen_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
         jm_setFlags_2__hUU(jm_getWindow_0(l_activity), jgetf_FLAG_FULLSCREEN(WindowManager__sget_LayoutParams()), jgetf_FLAG_FULLSCREEN(WindowManager__sget_LayoutParams()))
         if jexc ~= 0 then do return 0 end end

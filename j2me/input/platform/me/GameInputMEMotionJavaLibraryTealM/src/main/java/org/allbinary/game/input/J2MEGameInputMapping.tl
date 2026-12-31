@@ -38,7 +38,7 @@ function J2MEGameInputMapping__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function J2MEGameInputMapping__m_init_1__pO(this: integer, p_abeClientInformation: integer): integer
+function J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(this: integer, p_abeClientInformation: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
         jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this)))
         if jexc ~= 0 then do return 0 end end
@@ -54,7 +54,7 @@ function J2MEGameInputMapping__m_init_1__pO(this: integer, p_abeClientInformatio
         end
     return 0
 end
-function J2MEGameInputMapping__m_isDelete_1__pO(this: integer, p_input: integer): integer
+function J2MEGameInputMapping__m_isDelete_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         if jt(jb(l_input == jgetf_GAME_D(GameKeyFactory__s_getInstance_0()))) then
             do return 1 end
@@ -63,7 +63,7 @@ function J2MEGameInputMapping__m_isDelete_1__pO(this: integer, p_input: integer)
         end
     return 0
 end
-function J2MEGameInputMapping__m_isSystemInput_1__pO(this: integer, p_input: integer): integer
+function J2MEGameInputMapping__m_isSystemInput_1__pO__xInput(this: integer, p_input: integer): integer
     local l_input: integer = p_input
         do return 0 end
     return 0

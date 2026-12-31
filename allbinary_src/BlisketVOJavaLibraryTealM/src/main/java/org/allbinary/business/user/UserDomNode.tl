@@ -41,7 +41,7 @@ function UserDomNode__new_1(p_dataMappingInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function UserDomNode__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function UserDomNode__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_EMPTY_STRING: integer = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end

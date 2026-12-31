@@ -78,7 +78,7 @@ function GameConfiguration__new_4(p_name: integer, p_defaultValue: integer, p_mi
     if jexc ~= 0 then return 0 end
     return this
 end
-function GameConfiguration__m_setValue_1__pO(this: integer, p_value: integer): integer
+function GameConfiguration__m_setValue_1__pO__xInteger(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         if jt(jb(GameConfiguration__uget_value(this) ~= l_value)) then
             local l_oldValue: integer = GameConfiguration__uget_value(this)
@@ -92,7 +92,7 @@ function GameConfiguration__m_getValue_0(this: integer): integer
         do return GameConfiguration__uget_value(this) end
     return 0
 end
-function GameConfiguration__m_setMaxValue_1__pO(this: integer, p_maxValue: integer): integer
+function GameConfiguration__m_setMaxValue_1__pO__xInteger(this: integer, p_maxValue: integer): integer
     local l_maxValue: integer = p_maxValue
         GameConfiguration__uset_maxValue(this, l_maxValue)
     return 0
@@ -101,7 +101,7 @@ function GameConfiguration__m_getMaxValue_0(this: integer): integer
         do return GameConfiguration__uget_maxValue(this) end
     return 0
 end
-function GameConfiguration__m_setMinValue_1__pO(this: integer, p_minValue: integer): integer
+function GameConfiguration__m_setMinValue_1__pO__xInteger(this: integer, p_minValue: integer): integer
     local l_minValue: integer = p_minValue
         GameConfiguration__uset_minValue(this, l_minValue)
     return 0
@@ -119,7 +119,7 @@ function GameConfiguration__m_getName_0(this: integer): integer
         do return GameConfiguration__uget_name(this) end
     return 0
 end
-function GameConfiguration__m_setDefaultValue_1__pO(this: integer, p_defaultValue: integer): integer
+function GameConfiguration__m_setDefaultValue_1__pO__xInteger(this: integer, p_defaultValue: integer): integer
     local l_defaultValue: integer = p_defaultValue
         GameConfiguration__uset_defaultValue(this, l_defaultValue)
     return 0
@@ -163,7 +163,7 @@ function GameConfiguration__m_toString_0(this: integer): integer
         do return jm_toString_0(l_stringBuffer) end
     return 0
 end
-function GameConfiguration__m_setModifiable_1__pO(this: integer, p_modifiable: integer): integer
+function GameConfiguration__m_setModifiable_1__pO__xBoolean(this: integer, p_modifiable: integer): integer
     local l_modifiable: integer = p_modifiable
         GameConfiguration__uset_modifiable(this, l_modifiable)
     return 0

@@ -57,24 +57,24 @@ function SubDirectory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SubDirectory__m_search_2__pOO(this: integer, p_fileFilter: integer, p_file: integer): integer
+function SubDirectory__m_search_2__pOO__xFileFilter_AbFile(this: integer, p_fileFilter: integer, p_file: integer): integer
     local l_fileFilter: integer = p_fileFilter
     local l_file: integer = p_file
         do return jm_search_3__hOOZ__xFileFilter_AbFile_boolean(SubDirectory__uget_directory(this), l_fileFilter, l_file, 1) end
     return 0
 end
-function SubDirectory__m_search_1__pO(this: integer, p_file: integer): integer
+function SubDirectory__m_search_1__pO__xAbFile(this: integer, p_file: integer): integer
     local l_file: integer = p_file
         do return jm_search_2__hOZ__xAbFile_boolean(SubDirectory__uget_directory(this), l_file, 1) end
     return 0
 end
-function SubDirectory__m_search_2__pSO(this: integer, p_searchValue: integer, p_file: integer): integer
+function SubDirectory__m_search_2__pSO__xString_AbFile(this: integer, p_searchValue: integer, p_file: integer): integer
     local l_searchValue: integer = p_searchValue
     local l_file: integer = p_file
         do return jm_search_3__hSOZ__xString_AbFile_boolean(SubDirectory__uget_directory(this), l_searchValue, l_file, 1) end
     return 0
 end
-function SubDirectory__m_search_2__pIO(this: integer, p_level: integer, p_file: integer): integer
+function SubDirectory__m_search_2__pIO__xint_AbFile(this: integer, p_level: integer, p_file: integer): integer
     local l_level: integer = p_level
     local l_file: integer = p_file
         do return jm_search_3__hIOZ__xint_AbFile_boolean(SubDirectory__uget_directory(this), l_level, l_file, 1) end

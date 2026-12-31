@@ -110,7 +110,7 @@ function HighScoresPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics
             end
             l_vectorIndex = ji(l_vectorIndex + 1)
             end
-            ::jcl_N71016::
+            ::jcl_N71928::
         end
         if jexc ~= 0 then do return 0 end end
         l_vectorIndex = 0
@@ -125,7 +125,7 @@ function HighScoresPaintable__m_paint_1__pO__xGraphics(this: integer, p_graphics
             l_index = ji(l_index + 1)
             l_vectorIndex = ji(l_vectorIndex + 1)
             end
-            ::jcl_N71331::
+            ::jcl_N72243::
         end
         if jexc ~= 0 then do return 0 end end
     return 0

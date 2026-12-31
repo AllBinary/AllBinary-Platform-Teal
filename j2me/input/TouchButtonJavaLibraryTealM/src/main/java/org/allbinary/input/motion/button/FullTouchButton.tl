@@ -57,25 +57,25 @@ function FullTouchButton__new_7(p_touchButtonInput: integer, p_animationInterfac
     return this
 end
 function FullTouchButton__m_updateRectangle_0(this: integer): integer
-        while true do
+        do
             local l_pointFactory: integer = PointFactory__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68792 end
             local l_x: integer = ji(jm_getWidth_0(FullTouchButton__uget_rawRectangle(this)) * jm_getColumn_0(FullTouchButton__uget_cellPositionP(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68792 end
             local l_y: integer = ji(jm_getHeight_0(FullTouchButton__uget_rawRectangle(this)) * jm_getRow_0(FullTouchButton__uget_cellPositionP(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68792 end
             FullTouchButton__uset_rectangleP(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), ji(jm_getWidth_0(FullTouchButton__uget_rawRectangle(this)) + (ji(2 * FullTouchButton__uget_xBorder(this)))), ji(jm_getHeight_0(FullTouchButton__uget_rawRectangle(this)) + (ji(2 * FullTouchButton__uget_yBorder(this))))))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68792 end
             local l_point: integer = jm_getPoint_0(FullTouchButton__uget_rectangleP(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68792 end
             FullTouchButton__uset_animationX(this, ji(jm_getX_0(l_point) + FullTouchButton__uget_xBorder(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68792 end
             FullTouchButton__uset_animationY(this, ji(jm_getY_0(l_point) + FullTouchButton__uget_yBorder(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N68792 end
             FullTouchButton__uset_hintAnimationY(this, jishr(ji(FullTouchButton__uget_animationY(this) - jm_getHeight_0(FullTouchButton__uget_rectangleP(this))), 1))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N68792 end
         end
+        ::jtr_N68792::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

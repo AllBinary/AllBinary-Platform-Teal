@@ -48,7 +48,7 @@ function BaseServiceReference__m_getPropertyKeys_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BaseServiceReference__m_compareTo_1__pO(this: integer, p_o: integer): integer
+function BaseServiceReference__m_compareTo_1__pO__xAny(this: integer, p_o: integer): integer
     local l_o: integer = p_o
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end

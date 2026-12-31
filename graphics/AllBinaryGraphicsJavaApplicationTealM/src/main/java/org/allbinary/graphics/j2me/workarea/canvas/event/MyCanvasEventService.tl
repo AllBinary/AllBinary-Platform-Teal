@@ -16,6 +16,16 @@
 -- jpackage org.allbinary.graphics.j2me.workarea.canvas.event
 -- jclass MyCanvasEventService extends Object
 global MyCanvasEventService__sinit: integer = 0
+global MyCanvasEventService__sv_CLASS_LOCK_OBJECT: integer = 0
+function MyCanvasEventService__sget_CLASS_LOCK_OBJECT(): integer
+    MyCanvasEventService__clinit()
+    return MyCanvasEventService__sv_CLASS_LOCK_OBJECT
+end
+function MyCanvasEventService__sset_CLASS_LOCK_OBJECT(v: integer): integer
+    MyCanvasEventService__clinit()
+    MyCanvasEventService__sv_CLASS_LOCK_OBJECT = v
+    return v
+end
 global MyCanvasEventService__sv_listenerList: integer = 0
 function MyCanvasEventService__sget_listenerList(): integer
     MyCanvasEventService__clinit()
@@ -100,6 +110,7 @@ function MyCanvasEventService__clinit(): integer
     if MyCanvasEventService__sinit ~= 0 then return 0 end
     MyCanvasEventService__sinit = 1
     Object__clinit()
+    MyCanvasEventService__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     MyCanvasEventService__sv_listenerList = EventListenerList__new_0()
     MyCanvasEventService__sv_DELETE = jr_str("delete")
     MyCanvasEventService__sv_DUPLICATE = jr_str("duplicate")
@@ -129,61 +140,67 @@ end
 function MyCanvasEventService__s_addListener_1__pO(p_listener: integer): integer
     MyCanvasEventService__clinit()
     local l_listener: integer = p_listener
-        jm_add_2__hOO__xClass_EventListener(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_add_2__hOO__xClass_EventListener(MyCanvasEventService__sget_listenerList(), Object__m_getClass_0(l_listener), l_listener)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function MyCanvasEventService__s_removeListener_1__pO(p_listener: integer): integer
     MyCanvasEventService__clinit()
     local l_listener: integer = p_listener
-        jm_remove_2__hOO__xClass_EventListener(MyCanvasEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
-        if jexc ~= 0 then do return 0 end end
+        do
+            jm_remove_2__hOO__xClass_EventListener(MyCanvasEventService__sget_listenerList(), Object__m_getClass_0(l_listener), l_listener)
+            if jexc ~= 0 then do return 0 end end
+        end
     return 0
 end
 function MyCanvasEventService__s_fire_1__pO(p_evt: integer): integer
     MyCanvasEventService__clinit()
     local l_evt: integer = p_evt
-        local l_listeners: integer = jm_getListenerList_0(MyCanvasEventService__uget_listenerList(0))
-        if jexc ~= 0 then do return 0 end end
         do
-            local l_i: integer = 0
-            local jfirst_N67262: boolean = true
-            while true do
-                if not jfirst_N67262 then
-                    l_i = ji(l_i + 2)
+            local l_listeners: integer = jm_getListenerList_0(MyCanvasEventService__uget_listenerList(0))
+            if jexc ~= 0 then do return 0 end end
+            do
+                local l_i: integer = 0
+                local jfirst_N67404: boolean = true
+                while true do
+                    if not jfirst_N67404 then
+                        l_i = ji(l_i + 2)
+                    end
+                    jfirst_N67404 = false
+                    if not jt(jb(l_i < jr_alen(l_listeners))) then break end
+                    do
+                if jt(jb(jr_aget(l_listeners, l_i) == Object__m_getClass_0(jr_aget(l_listeners, ji(l_i + 1))))) then
+                    if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) == 0)) then
+                        jm_delete_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
+                        if jexc ~= 0 then do break end end
+                    elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) == 0)) then
+                        jm_duplicate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
+                        if jexc ~= 0 then do break end end
+                    elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) == 0)) then
+                        jm_select_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
+                        if jexc ~= 0 then do break end end
+                    elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) == 0)) then
+                        jm_rotate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
+                        if jexc ~= 0 then do break end end
+                    elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) == 0)) then
+                        jm_explode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
+                        if jexc ~= 0 then do break end end
+                    elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) == 0)) then
+                        jm_autoExplode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
+                        if jexc ~= 0 then do break end end
+                    elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) == 0)) then
+                        jm_center_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
+                        if jexc ~= 0 then do break end end
+                    end
                 end
-                jfirst_N67262 = false
-                if not jt(jb(l_i < jr_alen(l_listeners))) then break end
-                do
-            if jt(jb(jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji(l_i + 1))))) then
-                if jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DELETE()) == 0)) then
-                    jm_delete_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
-                    if jexc ~= 0 then do break end end
-                elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_DUPLICATE()) == 0)) then
-                    jm_duplicate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
-                    if jexc ~= 0 then do break end end
-                elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_SELECT()) == 0)) then
-                    jm_select_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
-                    if jexc ~= 0 then do break end end
-                elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_ROTATE()) == 0)) then
-                    jm_rotate_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
-                    if jexc ~= 0 then do break end end
-                elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_EXPLODE()) == 0)) then
-                    jm_explode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
-                    if jexc ~= 0 then do break end end
-                elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_AUTOEXPLODE()) == 0)) then
-                    jm_autoExplode_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
-                    if jexc ~= 0 then do break end end
-                elseif jt(jb(jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyCanvasEventService__sget_CENTER()) == 0)) then
-                    jm_center_1__hO__xMyCanvasEvent((jr_aget(l_listeners, ji(l_i + 1))), l_evt)
-                    if jexc ~= 0 then do break end end
+                    end
+                ::jcl_N67404::
                 end
             end
-                end
-            ::jcl_N67262::
-            end
+            if jexc ~= 0 then do return 0 end end
         end
-        if jexc ~= 0 then do return 0 end end
     return 0
 end
 

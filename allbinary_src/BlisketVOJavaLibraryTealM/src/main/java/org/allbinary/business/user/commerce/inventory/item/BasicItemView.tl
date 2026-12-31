@@ -49,7 +49,7 @@ function BasicItemView__new_2(p_itemInterface: integer, p_vector: integer): inte
     if jexc ~= 0 then return 0 end
     return this
 end
-function BasicItemView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function BasicItemView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) then
             jm_putF_3__hSOS(BasicItemView__uget_logUtil(this), jgetf_START(BasicItemView__uget_commonStrings(this)), this, jr_str("toXmlNode"))
@@ -72,12 +72,12 @@ function BasicItemView__m_toXmlNode_1__pO(this: integer, p_document: integer): i
         local l_size2: integer = jr_alen(l_nameArray)
         do
             local l_index: integer = 0
-            local jfirst_N70931: boolean = true
+            local jfirst_N72064: boolean = true
             while true do
-                if not jfirst_N70931 then
+                if not jfirst_N72064 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N70931 = false
+                jfirst_N72064 = false
                 if not jt(jb(l_index < l_size2)) then break end
                 do
             local l_name: integer = jr_aget(l_nameArray, l_index)
@@ -86,10 +86,10 @@ function BasicItemView__m_toXmlNode_1__pO(this: integer, p_document: integer): i
             if jexc ~= 0 then do break end end
             l_value = jm_getNonNull_1__hS(l_stringUtil, l_value)
             if jexc ~= 0 then do break end end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N70931::
+            ::jcl_N72064::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -101,12 +101,12 @@ function BasicItemView__m_toXmlNode_1__pO(this: integer, p_document: integer): i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N71420: boolean = true
+            local jfirst_N72553: boolean = true
             while true do
-                if not jfirst_N71420 then
+                if not jfirst_N72553 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N71420 = false
+                jfirst_N72553 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_domNodeInterface: integer = jm_get_1__hI(BasicItemView__uget_vector(this), l_index)
@@ -116,7 +116,7 @@ function BasicItemView__m_toXmlNode_1__pO(this: integer, p_document: integer): i
             jm_appendChild_1__hO__xNode(l_node, l_customNode)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N71420::
+            ::jcl_N72553::
             end
         end
         if jexc ~= 0 then do return 0 end end

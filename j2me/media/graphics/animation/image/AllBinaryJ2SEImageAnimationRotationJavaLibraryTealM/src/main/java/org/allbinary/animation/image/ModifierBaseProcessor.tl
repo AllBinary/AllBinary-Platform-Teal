@@ -53,7 +53,7 @@ function ModifierBaseProcessor__s_getInstance_0(): integer
         do return ModifierBaseProcessor__sget_instance() end
     return 0
 end
-function ModifierBaseProcessor__m_updateColor_5__pOOOIO(this: integer, p_imageModifierUtil: integer, p_originalImage: integer, p_imageToShow: integer, p_index: integer, p_basicColor: integer): integer
+function ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(this: integer, p_imageModifierUtil: integer, p_originalImage: integer, p_imageToShow: integer, p_index: integer, p_basicColor: integer): integer
     local l_imageModifierUtil: integer = p_imageModifierUtil
     local l_originalImage: integer = p_originalImage
     local l_imageToShow: integer = p_imageToShow
@@ -61,7 +61,7 @@ function ModifierBaseProcessor__m_updateColor_5__pOOOIO(this: integer, p_imageMo
     local l_basicColor: integer = p_basicColor
     return 0
 end
-function ModifierBaseProcessor__m_updateAlpha_5__pOOOII(this: integer, p_imageModifierUtil: integer, p_originalImage: integer, p_imageToShow: integer, p_index: integer, p_alpha: integer): integer
+function ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int(this: integer, p_imageModifierUtil: integer, p_originalImage: integer, p_imageToShow: integer, p_index: integer, p_alpha: integer): integer
     local l_imageModifierUtil: integer = p_imageModifierUtil
     local l_originalImage: integer = p_originalImage
     local l_imageToShow: integer = p_imageToShow

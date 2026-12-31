@@ -52,7 +52,7 @@ function ComparisonImageInputOutput__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ComparisonImageInputOutput__m_save_1__pO(this: integer, p_frame: integer): integer
+function ComparisonImageInputOutput__m_save_1__pO__xLong(this: integer, p_frame: integer): integer
     local l_frame: integer = p_frame
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -74,7 +74,7 @@ function ComparisonImageInputOutput__m_save_1__pO(this: integer, p_frame: intege
         end
     return 0
 end
-function ComparisonImageInputOutput__m_save_2__pOO(this: integer, p_imageComparisonResult: integer, p_frame: integer): integer
+function ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long(this: integer, p_imageComparisonResult: integer, p_frame: integer): integer
     local l_imageComparisonResult: integer = p_imageComparisonResult
     local l_frame: integer = p_frame
         local l_commonStrings: integer = CommonStrings__s_getInstance_0()

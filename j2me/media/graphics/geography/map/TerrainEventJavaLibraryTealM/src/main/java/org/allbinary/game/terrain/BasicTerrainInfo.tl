@@ -56,7 +56,7 @@ function BasicTerrainInfo__m_getAngle_0(this: integer): integer
         do return BasicTerrainInfo__uget_angle(this) end
     return 0
 end
-function BasicTerrainInfo__m_setAngle_1__pO(this: integer, p_angle: integer): integer
+function BasicTerrainInfo__m_setAngle_1__pO__xAngle(this: integer, p_angle: integer): integer
     local l_angle: integer = p_angle
         BasicTerrainInfo__uset_angle(this, l_angle)
     return 0

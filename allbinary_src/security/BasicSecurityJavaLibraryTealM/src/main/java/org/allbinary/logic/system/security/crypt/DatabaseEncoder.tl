@@ -41,18 +41,18 @@ end
 function DatabaseEncoder__s_encode_1__pA(p_value: integer): integer
     DatabaseEncoder__clinit()
     local l_value: integer = p_value
-        while true do
+        do
             local l_array: integer = l_value
             local l_stringBuffer: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69035 end
             do
                 local l_index: integer = 0
-                local jfirst_N67942: boolean = true
+                local jfirst_N69125: boolean = true
                 while true do
-                    if not jfirst_N67942 then
+                    if not jfirst_N69125 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N67942 = false
+                    jfirst_N69125 = false
                     if not jt(jb(l_index < jr_alen(l_array))) then break end
                     do
                 jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))))
@@ -62,13 +62,13 @@ function DatabaseEncoder__s_encode_1__pA(p_value: integer): integer
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N67942::
+                ::jcl_N69125::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return jm_toString_0(l_stringBuffer) end
-            break
+            if jexc ~= 0 then goto jtr_N69035 end
+            do local jreturn: integer = jm_toString_0(l_stringBuffer) if jexc ~= 0 then goto jtr_N69035 end do return jreturn end end
         end
+        ::jtr_N69035::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -84,24 +84,24 @@ end
 function DatabaseEncoder__s_decode_1__pS(p_value: integer): integer
     DatabaseEncoder__clinit()
     local l_value: integer = p_value
-        while true do
+        do
             local l_tokenizer: integer = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69619 end
             local l_vector: integer = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, l_value, BasicArrayListD__new_0())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69619 end
             local l_size: integer = jm_size_0(l_vector)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69619 end
             local l_decode: integer = jr_newArray(l_size)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69619 end
             local l_byteOfData: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N68725: boolean = true
+                local jfirst_N69908: boolean = true
                 while true do
-                    if not jfirst_N68725 then
+                    if not jfirst_N69908 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N68725 = false
+                    jfirst_N69908 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 l_byteOfData = jr_aget(jgetf_objectArray(l_vector), l_index)
@@ -109,13 +109,13 @@ function DatabaseEncoder__s_decode_1__pS(p_value: integer): integer
                 jr_aset(l_decode, l_index, Byte__s_parseByte_1__hS(l_byteOfData))
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N68725::
+                ::jcl_N69908::
                 end
             end
-            if jexc ~= 0 then do break end end
-            do return l_decode end
-            break
+            if jexc ~= 0 then goto jtr_N69619 end
+            do local jreturn: integer = l_decode if jexc ~= 0 then goto jtr_N69619 end do return jreturn end end
         end
+        ::jtr_N69619::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

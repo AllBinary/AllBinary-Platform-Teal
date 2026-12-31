@@ -40,7 +40,7 @@ function AllBinaryRendererBase3__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryRendererBase3__m_update_1__pO(this: integer, p_gl: integer): integer
+function AllBinaryRendererBase3__m_update_1__pO__xGL10(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         while jt(jb(jm_size_0(AllBinaryRendererBase3__uget_list(this)) > 0)) do
             do
@@ -51,12 +51,12 @@ function AllBinaryRendererBase3__m_update_1__pO(this: integer, p_gl: integer): i
                 if jexc ~= 0 then do break end end
             end
             end
-            ::jcl_N73098::
+            ::jcl_N73171::
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function AllBinaryRendererBase3__m_add_1__pO(this: integer, p_image: integer): integer
+function AllBinaryRendererBase3__m_add_1__pO__xImage(this: integer, p_image: integer): integer
     local l_image: integer = p_image
         jm_add_1__hO__xImage(AllBinaryRendererBase3__uget_list(this), l_image)
         if jexc ~= 0 then do return 0 end end

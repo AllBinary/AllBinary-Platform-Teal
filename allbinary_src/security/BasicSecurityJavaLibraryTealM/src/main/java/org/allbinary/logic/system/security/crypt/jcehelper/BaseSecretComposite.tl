@@ -48,12 +48,12 @@ function BaseSecretComposite__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BaseSecretComposite__m_encrypt_1__pA(this: integer, p_array: integer): integer
+function BaseSecretComposite__m_encrypt_1__pA__xbyteA(this: integer, p_array: integer): integer
     local l_array: integer = p_array
         do return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0()) end
     return 0
 end
-function BaseSecretComposite__m_decrypt_1__pA(this: integer, p_array: integer): integer
+function BaseSecretComposite__m_decrypt_1__pA__xbyteA(this: integer, p_array: integer): integer
     local l_array: integer = p_array
         do return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0()) end
     return 0

@@ -53,7 +53,7 @@ function SWTJOGLProcessor__s_getInstance_0(): integer
         do return SWTJOGLProcessor__sget_instance() end
     return 0
 end
-function SWTJOGLProcessor__m_init_2__pOO(this: integer, p_display: integer, p_comp: integer): integer
+function SWTJOGLProcessor__m_init_2__pOO__xAny_Any(this: integer, p_display: integer, p_comp: integer): integer
     local l_display: integer = p_display
     local l_comp: integer = p_comp
     return 0
@@ -62,7 +62,7 @@ function SWTJOGLProcessor__m_isHolderCreated_0(this: integer): integer
         do return 1 end
     return 0
 end
-function SWTJOGLProcessor__m_setRenderer_1__pO(this: integer, p_renderer: integer): integer
+function SWTJOGLProcessor__m_setRenderer_1__pO__xAny(this: integer, p_renderer: integer): integer
     local l_renderer: integer = p_renderer
     return 0
 end
@@ -76,7 +76,7 @@ end
 function SWTJOGLProcessor__m_onSurfaceCreated_0(this: integer): integer
     return 0
 end
-function SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO(this: integer, p_event: integer): integer
+function SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny(this: integer, p_event: integer): integer
     local l_event: integer = p_event
     return 0
 end
@@ -91,7 +91,7 @@ end
 function SWTJOGLProcessor__m_addListener_0(this: integer): integer
     return 0
 end
-function SWTJOGLProcessor__m_addListeners_1__pO(this: integer, p_midlet: integer): integer
+function SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet(this: integer, p_midlet: integer): integer
     local l_midlet: integer = p_midlet
     return 0
 end
@@ -107,7 +107,7 @@ function SWTJOGLProcessor__m_setCustom_3__pIID(this: integer, p_width: integer, 
     local l_ratio: integer = p_ratio
     return 0
 end
-function SWTJOGLProcessor__m_setRatioProcessor_1__pO(this: integer, p_ratioProcessor: integer): integer
+function SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor(this: integer, p_ratioProcessor: integer): integer
     local l_ratioProcessor: integer = p_ratioProcessor
     return 0
 end
@@ -115,14 +115,14 @@ function SWTJOGLProcessor__m_isPortraitRatioProcessor_0(this: integer): integer
         do return 1 end
     return 0
 end
-function SWTJOGLProcessor__m_charWidth_2__pOC(this: integer, p_font: integer, p_ch: integer): integer
+function SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char(this: integer, p_font: integer, p_ch: integer): integer
     local l_font: integer = p_font
     local l_ch: integer = p_ch
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SWTJOGLProcessor__m_charsWidth_4__pOAII(this: integer, p_font: integer, p_ch: integer, p_offset: integer, p_length: integer): integer
+function SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int(this: integer, p_font: integer, p_ch: integer, p_offset: integer, p_length: integer): integer
     local l_font: integer = p_font
     local l_ch: integer = p_ch
     local l_offset: integer = p_offset
@@ -131,14 +131,14 @@ function SWTJOGLProcessor__m_charsWidth_4__pOAII(this: integer, p_font: integer,
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SWTJOGLProcessor__m_stringWidth_2__pOS(this: integer, p_font: integer, p_str: integer): integer
+function SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String(this: integer, p_font: integer, p_str: integer): integer
     local l_font: integer = p_font
     local l_str: integer = p_str
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SWTJOGLProcessor__m_substringWidth_4__pOSII(this: integer, p_font: integer, p_str: integer, p_offset: integer, p_len: integer): integer
+function SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int(this: integer, p_font: integer, p_str: integer, p_offset: integer, p_len: integer): integer
     local l_font: integer = p_font
     local l_str: integer = p_str
     local l_offset: integer = p_offset

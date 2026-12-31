@@ -67,48 +67,48 @@ function TrueTypeFontUtil__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: integer, p_gl: integer, p_filename: integer, p_cellSize: integer, p_basicColor: integer): integer
+function TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this: integer, p_gl: integer, p_filename: integer, p_cellSize: integer, p_basicColor: integer): integer
     local l_gl: integer = p_gl
     local l_filename: integer = p_filename
     local l_cellSize: integer = p_cellSize
     local l_basicColor: integer = p_basicColor
-        while true do
+        do
             if jt(jb(TrueTypeFontUtil__uget_fontImage(this) == OpenGLESImage__sget_NULL_OPENGL_IMAGE())) then
                 local l_canvasStrings: integer = CanvasStrings__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80254 end
                 local l_openGLCapabilities: integer = OpenGLCapabilities__s_getInstance_0()
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N80254 end
                 if jt(jb(jt(jm_isTextureSizeValid_1__hI(l_openGLCapabilities, 1024)) and jt(jb(TrueTypeFontUtil__uget_scale(this) == 2)))) then
                     local l_FONT_ATLAS_1024: integer = jr_str("/font_1024.png")
                     local l_image: integer = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_1024))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80254 end
                     jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80254 end
                     TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80254 end
                 elseif jt(jm_isTextureSizeValid_1__hI(l_openGLCapabilities, 512)) then
                     local l_FONT_ATLAS_512: integer = jr_str("/font_512.png")
                     local l_image: integer = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80254 end
                     jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80254 end
                     TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80254 end
                 else
                     local l_FONT_ATLAS_512: integer = jr_str("/font_512.png")
                     local l_image: integer = Image__s_createImageFromInputStream_1__hU(jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_FONT_ATLAS_512))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80254 end
                     jm_setName_1__hS(l_image, jgetf_FONT_ATLAS(l_canvasStrings))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80254 end
                     TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image))
-                    if jexc ~= 0 then do break end end
+                    if jexc ~= 0 then goto jtr_N80254 end
                 end
-                do return TrueTypeFontUtil__uget_fontImage(this) end
+                do local jreturn: integer = TrueTypeFontUtil__uget_fontImage(this) if jexc ~= 0 then goto jtr_N80254 end do return jreturn end end
             else
-                do return TrueTypeFontUtil__uget_fontImage(this) end
+                do local jreturn: integer = TrueTypeFontUtil__uget_fontImage(this) if jexc ~= 0 then goto jtr_N80254 end do return jreturn end end
             end
-            break
         end
+        ::jtr_N80254::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -133,41 +133,41 @@ function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
         local l_pixels: integer = jr_newArray(ji(l_width * l_height))
         if jexc ~= 0 then do return 0 end end
-        jm_getRGB_7__hAIIIIII(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height)
+        jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image, l_pixels, 0, l_width, 0, 0, l_width, l_height)
         if jexc ~= 0 then do return 0 end end
         local l_imageData: integer = ImageData__new_4(l_width, l_height, 32, PaletteData__new_3(0xFF0000, 0xFF00, 0xFF))
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N81788: boolean = true
+            local jfirst_N81977: boolean = true
             while true do
-                if not jfirst_N81788 then
+                if not jfirst_N81977 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N81788 = false
+                jfirst_N81977 = false
                 if not jt(jb(l_index < jr_alen(l_pixels))) then break end
                 do
             jr_aset(l_pixels, l_index, (jr_aget(l_pixels, l_index) & 0xFFFFFF))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N81788::
+            ::jcl_N81977::
             end
         end
         if jexc ~= 0 then do return 0 end end
         do
             local l_row: integer = 0
-            local jfirst_N81903: boolean = true
+            local jfirst_N82092: boolean = true
             while true do
-                if not jfirst_N81903 then
+                if not jfirst_N82092 then
                     l_row = ji(l_row + 1)
                 end
-                jfirst_N81903 = false
+                jfirst_N82092 = false
                 if not jt(jb(l_row < l_height)) then break end
                 do
-            jm_setPixels_5__hIIIAI(l_imageData, 0, l_row, l_width, l_pixels, ji(l_row * l_width))
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(l_imageData, 0, l_row, l_width, l_pixels, ji(l_row * l_width))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N81903::
+            ::jcl_N82092::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -179,7 +179,7 @@ function TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this: integer, p_filename: integer, p_cellSize: integer, p_basicColor: integer): integer
+function TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor(this: integer, p_filename: integer, p_cellSize: integer, p_basicColor: integer): integer
     local l_filename: integer = p_filename
     local l_cellSize: integer = p_cellSize
     local l_basicColor: integer = p_basicColor
@@ -202,12 +202,12 @@ function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this: integer, p_filename: in
         local l_y: integer = 0
         do
             local l_index: integer = 0
-            local jfirst_N82923: boolean = true
+            local jfirst_N83112: boolean = true
             while true do
-                if not jfirst_N82923 then
+                if not jfirst_N83112 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N82923 = false
+                jfirst_N83112 = false
                 if not jt(jb(l_index < TrueTypeFontUtil__uget_size(this))) then break end
                 do
             jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index))
@@ -249,7 +249,7 @@ function TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this: integer, p_filename: in
             jm_drawChar_4__hUIII(l_graphics, jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0), l_x, l_y, 0)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N82923::
+            ::jcl_N83112::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -263,12 +263,12 @@ function TrueTypeFontUtil__m_getFontWidths_2__pSI(this: integer, p_filename: int
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N84071: boolean = true
+            local jfirst_N84260: boolean = true
             while true do
-                if not jfirst_N84071 then
+                if not jfirst_N84260 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N84071 = false
+                jfirst_N84260 = false
                 if not jt(jb(l_index < TrueTypeFontUtil__uget_size(this))) then break end
                 do
             jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index))
@@ -311,7 +311,7 @@ function TrueTypeFontUtil__m_getFontWidths_2__pSI(this: integer, p_filename: int
             jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jd2f(jd(jf(jr_aget(TrueTypeFontUtil__uget__characterWidth(this), l_index)) * jf(TrueTypeFontUtil__uget_widthScale(this)))))))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N84071::
+            ::jcl_N84260::
             end
         end
         if jexc ~= 0 then do return 0 end end

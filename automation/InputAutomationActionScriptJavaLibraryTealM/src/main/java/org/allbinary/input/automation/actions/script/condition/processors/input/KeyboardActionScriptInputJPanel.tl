@@ -48,9 +48,9 @@ function KeyboardActionScriptInputJPanel__init_1(this: integer, p_keyActionScrip
         if jexc ~= 0 then do return 0 end end
         jm_setModel_1__hO__xDefaultComboBoxModel(KeyboardActionScriptInputJPanel__uget_inputAutomationTypeJComboBox(this), l_defaultComboBoxModel)
         if jexc ~= 0 then do return 0 end end
-        jm_setModel_1__hU(KeyboardActionScriptInputJPanel__uget_keyNameJComboBox(this), KeyNameDefaultComboBoxModelFactory__s_getInstance_0())
+        jm_setModel_1__hU__xDefaultComboBoxModel(KeyboardActionScriptInputJPanel__uget_keyNameJComboBox(this), KeyNameDefaultComboBoxModelFactory__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
-        jm_setModel_1__hU(KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox(this), KeyCharDefaultComboBoxModelFactory__s_getInstance_0())
+        jm_setModel_1__hU__xDefaultComboBoxModel(KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox(this), KeyCharDefaultComboBoxModelFactory__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         if jt(jm_isNormal_0(KeyboardActionScriptInputJPanel__uget_keyActionScriptInputInterface(this))) then
             jm_setSelected_1__hZ(KeyboardActionScriptInputJPanel__uget_normalJRadioButton(this), 1)
@@ -144,7 +144,7 @@ function KeyboardActionScriptInputJPanel__m_getKeyActionJDialog_0(this: integer)
         do return KeyboardActionScriptInputJPanel__uget_keyActionJDialog(this) end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO(this: integer, p_keyActionJDialog: integer): integer
+function KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO__xJDialog(this: integer, p_keyActionJDialog: integer): integer
     local l_keyActionJDialog: integer = p_keyActionJDialog
         KeyboardActionScriptInputJPanel__uset_keyActionJDialog(this, l_keyActionJDialog)
     return 0
@@ -298,7 +298,7 @@ function KeyboardActionScriptInputJPanel__m_initComponents_0(this: integer): int
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_prependText_1__pO(this: integer, p_integer: integer): integer
+function KeyboardActionScriptInputJPanel__m_prependText_1__pO__xInteger(this: integer, p_integer: integer): integer
     local l_integer: integer = p_integer
         if jt(jb(l_integer ~= 0)) then
             local l_newKey: integer = jr_concat(jr_concat(jr_str("&#"), jm_toString_0(l_integer)), jr_str(";"))
@@ -308,7 +308,7 @@ function KeyboardActionScriptInputJPanel__m_prependText_1__pO(this: integer, p_i
         end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_getSelectedIndex_0(KeyboardActionScriptInputJPanel__uget_keyIntegerJComboBox(this))
         if jexc ~= 0 then do return 0 end end
@@ -316,7 +316,7 @@ function KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         if jt(jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton(this))) then
             jm_setText_1__hS(KeyboardActionScriptInputJPanel__uget_delayJTextField(this), jgetf_ONE(CommonPhoneStrings__s_getInstance_0()))
@@ -326,7 +326,7 @@ function KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_
         end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         if jt(jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton(this))) then
             jm_setText_1__hS(KeyboardActionScriptInputJPanel__uget_delayJTextField(this), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0()))
@@ -336,7 +336,7 @@ function KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerfor
         end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         local l_integer: integer = jm_getSelectedKey_0(this)
         if jexc ~= 0 then do return 0 end end
@@ -346,15 +346,15 @@ function KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__p
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-        while true do
+        do
             jm_update_0(this)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N79694 end
             jm_setVisible_1__hZ(jm_getKeyActionJDialog_0(this), 0)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N79694 end
         end
+        ::jtr_N79694::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -364,13 +364,13 @@ function KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO(this:
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         jm_setVisible_1__hZ(jm_getKeyActionJDialog_0(this), 1)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         if jt(jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_normalJRadioButton(this))) then
             jm_setNormal_0(KeyboardActionScriptInputJPanel__uget_keyActionScriptInputInterface(this))
@@ -382,7 +382,7 @@ function KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1_
         end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         if jt(jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_releaseJRadioButton(this))) then
             jm_setRelease_1__hZ(KeyboardActionScriptInputJPanel__uget_keyActionScriptInputInterface(this), 1)
@@ -396,7 +396,7 @@ function KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1
         end
     return 0
 end
-function KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
         if jt(jm_isSelected_0(KeyboardActionScriptInputJPanel__uget_pressJRadioButton(this))) then
             jm_setPress_1__hZ(KeyboardActionScriptInputJPanel__uget_keyActionScriptInputInterface(this), 1)
@@ -428,9 +428,9 @@ function KeyboardActionScriptInputJPanel_1__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                KeyboardActionScriptInputJPanel_1__u_keyNameJComboBoxActionPerformed_1__hU(this, l_evt)
+                KeyboardActionScriptInputJPanel_1__u_keyNameJComboBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -452,9 +452,9 @@ function KeyboardActionScriptInputJPanel_2__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                KeyboardActionScriptInputJPanel_2__u_pressJRadioButtonActionPerformed_1__hU(this, l_evt)
+                KeyboardActionScriptInputJPanel_2__u_pressJRadioButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -476,9 +476,9 @@ function KeyboardActionScriptInputJPanel_3__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                KeyboardActionScriptInputJPanel_3__u_releaseJRadioButtonActionPerformed_1__hU(this, l_evt)
+                KeyboardActionScriptInputJPanel_3__u_releaseJRadioButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -500,9 +500,9 @@ function KeyboardActionScriptInputJPanel_4__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                KeyboardActionScriptInputJPanel_4__u_normalJRadioButtonActionPerformed_1__hU(this, l_evt)
+                KeyboardActionScriptInputJPanel_4__u_normalJRadioButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -524,9 +524,9 @@ function KeyboardActionScriptInputJPanel_5__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                KeyboardActionScriptInputJPanel_5__u_simultaneousJRadioButtonActionPerformed_1__hU(this, l_evt)
+                KeyboardActionScriptInputJPanel_5__u_simultaneousJRadioButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -548,9 +548,9 @@ function KeyboardActionScriptInputJPanel_6__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                KeyboardActionScriptInputJPanel_6__u_sequenceJRadioButtonActionPerformed_1__hU(this, l_evt)
+                KeyboardActionScriptInputJPanel_6__u_sequenceJRadioButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -572,9 +572,9 @@ function KeyboardActionScriptInputJPanel_7__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                KeyboardActionScriptInputJPanel_7__u_okJButtonActionPerformed_1__hU(this, l_evt)
+                KeyboardActionScriptInputJPanel_7__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -596,9 +596,9 @@ function KeyboardActionScriptInputJPanel_8__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                KeyboardActionScriptInputJPanel_8__u_keyIntegerJComboBoxActionPerformed_1__hU(this, l_evt)
+                KeyboardActionScriptInputJPanel_8__u_keyIntegerJComboBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end
@@ -620,9 +620,9 @@ function KeyboardActionScriptInputJPanel_9__new_1(p_jouter: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO(this: integer, p_evt: integer): integer
+function KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO__xActionEvent(this: integer, p_evt: integer): integer
     local l_evt: integer = p_evt
-                KeyboardActionScriptInputJPanel_9__u_keyActionJButtonActionPerformed_1__hU(this, l_evt)
+                KeyboardActionScriptInputJPanel_9__u_keyActionJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if jexc ~= 0 then do return 0 end end
     return 0
 end

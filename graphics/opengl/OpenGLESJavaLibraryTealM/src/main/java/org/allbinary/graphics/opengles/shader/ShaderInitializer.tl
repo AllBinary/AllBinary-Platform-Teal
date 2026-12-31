@@ -56,7 +56,7 @@ function ShaderInitializer__s_getInstance_0(): integer
         do return ShaderInitializer__sget_instance() end
     return 0
 end
-function ShaderInitializer__m_init_3__pOAA(this: integer, p_gl: integer, p_shader: integer, p_attributeArray: integer): integer
+function ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA(this: integer, p_gl: integer, p_shader: integer, p_attributeArray: integer): integer
     local l_gl: integer = p_gl
     local l_shader: integer = p_shader
     local l_attributeArray: integer = p_attributeArray

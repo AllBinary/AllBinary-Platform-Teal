@@ -41,11 +41,11 @@ function ForcedLogUtil__s_log_2__pSO(p_message: integer, p_anyType: integer): in
     ForcedLogUtil__clinit()
     local l_message: integer = p_message
     local l_anyType: integer = p_anyType
-        while true do
+        do
             jthrow(Exception__new_1(l_message))
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N66467 end
         end
+        ::jtr_N66467::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

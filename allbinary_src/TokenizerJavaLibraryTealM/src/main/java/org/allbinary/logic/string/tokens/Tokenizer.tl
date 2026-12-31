@@ -82,13 +82,13 @@ function Tokenizer__m_getInsideSep_1__pS(this: integer, p_string: integer): inte
                 do break end
             end
             end
-            ::jcl_N68518::
+            ::jcl_N69766::
         end
         if jexc ~= 0 then do return 0 end end
         do return l_tokenList end
     return 0
 end
-function Tokenizer__m_getTokensFromString_2__pSO(this: integer, p_string: integer, p_tokenVector: integer): integer
+function Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(this: integer, p_string: integer, p_tokenVector: integer): integer
     local l_string: integer = p_string
     local l_tokenVector: integer = p_tokenVector
         local l_index: integer = 0
@@ -108,13 +108,13 @@ function Tokenizer__m_getTokensFromString_2__pSO(this: integer, p_string: intege
                 do break end
             end
             end
-            ::jcl_N69062::
+            ::jcl_N70310::
         end
         if jexc ~= 0 then do return 0 end end
         do return l_tokenVector end
     return 0
 end
-function Tokenizer__m_getTokens_1__pO(this: integer, p_stringVector: integer): integer
+function Tokenizer__m_getTokens_1__pO__xBasicArrayList(this: integer, p_stringVector: integer): integer
     local l_stringVector: integer = p_stringVector
         local l_tokenHashtable: integer = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
@@ -125,12 +125,12 @@ function Tokenizer__m_getTokens_1__pO(this: integer, p_stringVector: integer): i
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = 0
-            local jfirst_N69647: boolean = true
+            local jfirst_N70895: boolean = true
             while true do
-                if not jfirst_N69647 then
+                if not jfirst_N70895 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69647 = false
+                jfirst_N70895 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             l_string = jr_aget(jgetf_objectArray(l_stringVector), l_index)
@@ -142,7 +142,7 @@ function Tokenizer__m_getTokens_1__pO(this: integer, p_stringVector: integer): i
                 if jexc ~= 0 then do break end end
             end
                 end
-            ::jcl_N69647::
+            ::jcl_N70895::
             end
         end
         if jexc ~= 0 then do return 0 end end

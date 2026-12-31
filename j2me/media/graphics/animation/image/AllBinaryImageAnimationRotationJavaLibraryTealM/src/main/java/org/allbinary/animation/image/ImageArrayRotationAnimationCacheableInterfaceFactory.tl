@@ -37,7 +37,7 @@ function ImageArrayRotationAnimationCacheableInterfaceFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO(this: integer, p_key: integer): integer
+function ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO__xAny(this: integer, p_key: integer): integer
     local l_key: integer = p_key
         do return ImageArrayRotationAnimationCacheable__new_2(l_key, AnimationBehavior__s_getInstance_0()) end
     return 0

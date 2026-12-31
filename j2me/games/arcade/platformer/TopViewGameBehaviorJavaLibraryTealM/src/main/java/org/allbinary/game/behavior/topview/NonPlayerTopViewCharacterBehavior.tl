@@ -42,7 +42,7 @@ function NonPlayerTopViewCharacterBehavior__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(this: integer, p_layer: integer, p_direction: integer, p_x: integer, p_y: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_geographicMapCellPosition: integer): integer
+function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(this: integer, p_layer: integer, p_direction: integer, p_x: integer, p_y: integer, p_geographicMapInterfaceArray: integer, p_geographicMapCellTypeArray: integer, p_geographicMapCellPosition: integer): integer
     local l_layer: integer = p_layer
     local l_direction: integer = p_direction
     local l_x: integer = p_x
@@ -63,9 +63,9 @@ function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(this: int
                 l_nextTerrainGeographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, ji(jm_getColumn_0(l_geographicMapCellPosition) + 1), jm_getRow_0(l_geographicMapCellPosition))
                 if jexc ~= 0 then do return 0 end end
             end
-            jm_getCellTypeAt_3__hAAO(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition)
+            jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this), l_geographicMapInterfaceArray, l_geographicMapCellTypeArray, l_nextTerrainGeographicMapCellPosition)
             if jexc ~= 0 then do return 0 end end
-            local l_hasSolidBlock: integer = jm_hasSolidBlock_2__hAA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
+            local l_hasSolidBlock: integer = jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this, l_geographicMapInterfaceArray, l_geographicMapCellTypeArray)
             if jexc ~= 0 then do return 0 end end
             if jt(jnot(l_hasSolidBlock)) then
                 local l_terrainEvent: integer = jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), NonPlayerTopViewCharacterBehavior__uget_CLIFF(this))
@@ -76,7 +76,7 @@ function NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO(this: int
         end
     return 0
 end
-function NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(this: integer, p_layer: integer, p_geographicMapInterfaceArray: integer, p_x: integer, p_y: integer): integer
+function NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int(this: integer, p_layer: integer, p_geographicMapInterfaceArray: integer, p_x: integer, p_y: integer): integer
     local l_layer: integer = p_layer
     local l_geographicMapInterfaceArray: integer = p_geographicMapInterfaceArray
     local l_x: integer = p_x

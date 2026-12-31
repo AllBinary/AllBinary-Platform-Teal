@@ -38,15 +38,15 @@ function BufferedImagePoolSingleton__clinit(): integer
         if jexc ~= 0 then do return 0 end end
         local l_STATIC_BLOCK: integer = jr_str("Static Block")
         local l_instance: integer = jr_str("BufferedImagePoolSingleton")
-        while true do
+        do
             jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67867 end
             BufferedImagePoolSingleton__sset_poolInterface(PoolInterfaceFactory__s_getInstance_3__hOUU(BufferedImageCacheableFactory__new_0(), jgetf_VECTOR_POOL(PoolTypeFactory__s_getInstance_0()), jgetf_MAX_TIME_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N67867 end
             jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N67867 end
         end
+        ::jtr_N67867::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

@@ -63,14 +63,14 @@ function PathCacheFactory__m_getSize_0(this: integer): integer
         do return jm_size_0(PathCacheFactory__uget_hashtable(this)) end
     return 0
 end
-function PathCacheFactory__m_add_2__pOO(this: integer, p_pathId: integer, p_list: integer): integer
+function PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList(this: integer, p_pathId: integer, p_list: integer): integer
     local l_pathId: integer = p_pathId
     local l_list: integer = p_list
         jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function PathCacheFactory__m_remove_1__pO(this: integer, p_pathId: integer): integer
+function PathCacheFactory__m_remove_1__pO__xInteger(this: integer, p_pathId: integer): integer
     local l_pathId: integer = p_pathId
         jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId)
         if jexc ~= 0 then do return 0 end end
@@ -85,7 +85,7 @@ function PathCacheFactory__m_removeAll_0(this: integer): integer
         end
     return 0
 end
-function PathCacheFactory__m_getOrCreate_1__pO(this: integer, p_pathIdInteger: integer): integer
+function PathCacheFactory__m_getOrCreate_1__pO__xInteger(this: integer, p_pathIdInteger: integer): integer
     local l_pathIdInteger: integer = p_pathIdInteger
         local l_listCanBeNull: integer = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
         if jexc ~= 0 then do return 0 end end

@@ -49,7 +49,7 @@ function MotionRectanglesResultsEvent__m_getMotionRectangles_0(this: integer): i
         do return MotionRectanglesResultsEvent__uget_motionRectangles(this) end
     return 0
 end
-function MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO(this: integer, p_motionRectangles: integer): integer
+function MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles(this: integer, p_motionRectangles: integer): integer
     local l_motionRectangles: integer = p_motionRectangles
         MotionRectanglesResultsEvent__uset_motionRectangles(this, l_motionRectangles)
     return 0

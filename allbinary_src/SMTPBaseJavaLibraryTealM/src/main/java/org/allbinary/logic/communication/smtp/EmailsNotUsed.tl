@@ -45,25 +45,25 @@ function EmailsNotUsed__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function EmailsNotUsed__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function EmailsNotUsed__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
-        while true do
+        do
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(EmailsNotUsed__uget_logUtil(this), jgetf_START(EmailsNotUsed__uget_commonStrings(this)), this, jr_str("toXmlNode"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71857 end
             end
             local l_node: integer = jm_createElement_1__hS(l_document, EmailData__sget_NAME())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71857 end
             local l_size: integer = jm_size_0(EmailsNotUsed__uget_emailInfoVector(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71857 end
             do
                 local l_index: integer = 0
-                local jfirst_N70765: boolean = true
+                local jfirst_N72090: boolean = true
                 while true do
-                    if not jfirst_N70765 then
+                    if not jfirst_N72090 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N70765 = false
+                    jfirst_N72090 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_email: integer = jm_get_1__hI(EmailsNotUsed__uget_emailInfoVector(this), l_index)
@@ -75,17 +75,17 @@ function EmailsNotUsed__m_toXmlNode_1__pO(this: integer, p_document: integer): i
                     if jexc ~= 0 then do break end end
                 end
                     end
-                ::jcl_N70765::
+                ::jcl_N72090::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71857 end
             if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) then
                 jm_putF_3__hSOS(EmailsNotUsed__uget_logUtil(this), jgetf_END(EmailsNotUsed__uget_commonStrings(this)), this, jr_str("toXmlNode()"))
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N71857 end
             end
-            do return l_node end
-            break
+            do local jreturn: integer = l_node if jexc ~= 0 then goto jtr_N71857 end do return jreturn end end
         end
+        ::jtr_N71857::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

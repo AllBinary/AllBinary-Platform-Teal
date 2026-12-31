@@ -76,7 +76,7 @@ function AllBinaryJ2SEImageRotationAnimation__new_5(p_originalImage: integer, p_
     if jexc ~= 0 then return 0 end
     return this
 end
-function AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         local l_changed: integer = 0
         if jt(jb(jt(jb(jm_getBasicColorP_0(this) == 0)) or jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) ~= jm_intValue_0(l_basicColor))))) then
@@ -92,7 +92,7 @@ function AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO(this: integ
         end
     return 0
 end
-function AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO(this: integer, p_basicColor: integer): integer
+function AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         local l_changed: integer = 0
         if jt(jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) or jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) ~= jm_intValue_0(l_basicColor))))) then
@@ -195,7 +195,7 @@ function AllBinaryJ2SEImageRotationAnimation__m_swap_0(this: integer): integer
         end
     return 0
 end
-function AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -211,36 +211,36 @@ function AllBinaryJ2SEImageRotationAnimation__m_close_0(this: integer): integer
         local l_size2: integer = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this))
         do
             local l_index: integer = 0
-            local jfirst_N77868: boolean = true
+            local jfirst_N77946: boolean = true
             while true do
-                if not jfirst_N77868 then
+                if not jfirst_N77946 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N77868 = false
+                jfirst_N77946 = false
                 if not jt(jb(l_index < l_size2)) then break end
                 do
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N77868::
+            ::jcl_N77946::
             end
         end
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N78037: boolean = true
+            local jfirst_N78115: boolean = true
             while true do
-                if not jfirst_N78037 then
+                if not jfirst_N78115 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78037 = false
+                jfirst_N78115 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78037::
+            ::jcl_N78115::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -258,36 +258,36 @@ function AllBinaryJ2SEImageRotationAnimation__m_finalize_0(this: integer): integ
         local l_size2: integer = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this))
         do
             local l_index: integer = 0
-            local jfirst_N78386: boolean = true
+            local jfirst_N78464: boolean = true
             while true do
-                if not jfirst_N78386 then
+                if not jfirst_N78464 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78386 = false
+                jfirst_N78464 = false
                 if not jt(jb(l_index < l_size2)) then break end
                 do
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78386::
+            ::jcl_N78464::
             end
         end
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this))
         do
             local l_index: integer = 0
-            local jfirst_N78555: boolean = true
+            local jfirst_N78633: boolean = true
             while true do
-                if not jfirst_N78555 then
+                if not jfirst_N78633 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N78555 = false
+                jfirst_N78633 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jm_disposeImage_1__hO(l_disposalUtil, jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N78555::
+            ::jcl_N78633::
             end
         end
         if jexc ~= 0 then do return 0 end end

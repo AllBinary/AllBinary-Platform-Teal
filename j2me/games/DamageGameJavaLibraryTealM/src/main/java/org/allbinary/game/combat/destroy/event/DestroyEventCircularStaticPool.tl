@@ -57,13 +57,13 @@ function DestroyEventCircularStaticPool__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function DestroyEventCircularStaticPool__m_init_1__pO(this: integer, p_combatGameCanvas: integer): integer
+function DestroyEventCircularStaticPool__m_init_1__pO__xAllBinaryGameCanvas(this: integer, p_combatGameCanvas: integer): integer
     local l_combatGameCanvas: integer = p_combatGameCanvas
         jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory(DestroyEventCircularStaticPool__uget_EVENT_POOL(this), DestroyEventFactory__new_1(l_combatGameCanvas))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO(this: integer, p_layerInterface: integer): integer
+function DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO__xAllBinaryLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         local l_destroyedEvent: integer = jm_getNextInstance_0(DestroyEventCircularStaticPool__uget_EVENT_POOL(this))
         if jexc ~= 0 then do return 0 end end

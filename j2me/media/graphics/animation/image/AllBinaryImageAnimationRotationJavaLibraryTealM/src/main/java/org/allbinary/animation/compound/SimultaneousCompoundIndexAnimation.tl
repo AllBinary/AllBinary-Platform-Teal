@@ -46,15 +46,15 @@ function SimultaneousCompoundIndexAnimation__m_setFrame_1__pI(this: integer, p_f
     local l_frameIndex: integer = p_frameIndex
         do
             local l_index: integer = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this))
-            local jfirst_N68148: boolean = true
+            local jfirst_N68226: boolean = true
             while true do
-                jfirst_N68148 = false
+                jfirst_N68226 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_setFrame_1__hI(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_frameIndex)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68148::
+            ::jcl_N68226::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -75,15 +75,15 @@ end
 function SimultaneousCompoundIndexAnimation__m_previousFrame_0(this: integer): integer
         do
             local l_index: integer = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this))
-            local jfirst_N68542: boolean = true
+            local jfirst_N68620: boolean = true
             while true do
-                jfirst_N68542 = false
+                jfirst_N68620 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_previousFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68542::
+            ::jcl_N68620::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -92,21 +92,21 @@ end
 function SimultaneousCompoundIndexAnimation__m_nextFrame_0(this: integer): integer
         do
             local l_index: integer = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this))
-            local jfirst_N68687: boolean = true
+            local jfirst_N68765: boolean = true
             while true do
-                jfirst_N68687 = false
+                jfirst_N68765 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68687::
+            ::jcl_N68765::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SimultaneousCompoundIndexAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function SimultaneousCompoundIndexAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -114,60 +114,60 @@ function SimultaneousCompoundIndexAnimation__m_getSequence_0(this: integer): int
         do return PrimitiveIntUtil__s_getArrayInstance_0() end
     return 0
 end
-function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
         do
             local l_index: integer = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this))
-            local jfirst_N68965: boolean = true
+            local jfirst_N69043: boolean = true
             while true do
-                jfirst_N68965 = false
+                jfirst_N69043 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68965::
+            ::jcl_N69043::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
+function SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer, p_z: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
     local l_z: integer = p_z
         do
             local l_index: integer = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this))
-            local jfirst_N69204: boolean = true
+            local jfirst_N69282: boolean = true
             while true do
-                jfirst_N69204 = false
+                jfirst_N69282 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69204::
+            ::jcl_N69282::
             end
         end
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SimultaneousCompoundIndexAnimation__m_set_1__pO(this: integer, p_gl: integer): integer
+function SimultaneousCompoundIndexAnimation__m_set_1__pO__xGL(this: integer, p_gl: integer): integer
     local l_gl: integer = p_gl
         do
             local l_index: integer = jr_alen(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this))
-            local jfirst_N69471: boolean = true
+            local jfirst_N69549: boolean = true
             while true do
-                jfirst_N69471 = false
+                jfirst_N69549 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             jm_set_1__hO__xGL(jr_aget(SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this), l_index), l_gl)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69471::
+            ::jcl_N69549::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -177,7 +177,7 @@ function SimultaneousCompoundIndexAnimation__m_getAnimationInterfaceArray_0(this
         do return SimultaneousCompoundIndexAnimation__uget_animationInterfaceArray(this) end
     return 0
 end
-function SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA(this: integer, p_animationInterfaceArray: integer): integer
+function SimultaneousCompoundIndexAnimation__m_setAnimationInterfaceArray_1__pA__xIndexedAnimationA(this: integer, p_animationInterfaceArray: integer): integer
     local l_animationInterfaceArray: integer = p_animationInterfaceArray
         SimultaneousCompoundIndexAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray)
     return 0

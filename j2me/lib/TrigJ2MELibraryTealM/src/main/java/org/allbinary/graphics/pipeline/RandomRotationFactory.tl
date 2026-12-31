@@ -58,7 +58,7 @@ function RandomRotationFactory__s_getInstance_0(): integer
         do return RandomRotationFactory__sget_instance() end
     return 0
 end
-function RandomRotationFactory__m_getInstanceList_2__pOI(this: integer, p_vector: integer, p_howMuch: integer): integer
+function RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int(this: integer, p_vector: integer, p_howMuch: integer): integer
     local l_vector: integer = p_vector
     local l_howMuch: integer = p_howMuch
         local l_graphicsPipe: integer = BasicGraphicsPipeline__new_1(l_vector)

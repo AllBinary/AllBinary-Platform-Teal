@@ -60,7 +60,7 @@ function ActivityFractureUtilAPI5__s_getInstance_0(): integer
         do return ActivityFractureUtilAPI5__sget_instance5() end
     return 0
 end
-function ActivityFractureUtilAPI5__m_process_1__pO(this: integer, p_activity: integer): integer
+function ActivityFractureUtilAPI5__m_process_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
         local l_touchScreenFactory: integer = TouchScreenFactory__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
@@ -80,22 +80,22 @@ function ActivityFractureUtilAPI5__m_process_1__pO(this: integer, p_activity: in
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function ActivityFractureUtilAPI5__m_isTouch_1__pO(this: integer, p_activity: integer): integer
+function ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
         do return jm_isFeature_2__hOS__xActivity_String(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN(this)) end
     return 0
 end
-function ActivityFractureUtilAPI5__m_isMultiTouch_1__pO(this: integer, p_activity: integer): integer
+function ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
         do return jm_isFeature_2__hOS__xActivity_String(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH(this)) end
     return 0
 end
-function ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO(this: integer, p_activity: integer): integer
+function ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity(this: integer, p_activity: integer): integer
     local l_activity: integer = p_activity
         do return jm_isFeature_2__hOS__xActivity_String(this, l_activity, ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this)) end
     return 0
 end
-function ActivityFractureUtilAPI5__m_isFeature_2__pOS(this: integer, p_activity: integer, p_property: integer): integer
+function ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String(this: integer, p_activity: integer, p_property: integer): integer
     local l_activity: integer = p_activity
     local l_property: integer = p_property
         do return jm_hasSystemFeature_1__hS(jm_getPackageManager_0(l_activity), l_property) end

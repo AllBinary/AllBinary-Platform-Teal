@@ -41,10 +41,10 @@ end
 function ClassLoaderUtil__s_getName_1__pO(p_anyType: integer): integer
     ClassLoaderUtil__clinit()
     local l_anyType: integer = p_anyType
-        local l_classLoader: integer = jm_getClassLoader_0(jr_classNameOf(l_anyType))
+        local l_classLoader: integer = jm_getClassLoader_0(Object__m_getClass_0(l_anyType))
         if jexc ~= 0 then do return 0 end end
         if jt(jb(l_classLoader ~= 0)) then
-            do return jr_concat(jr_str("ClassLoader: "), jr_strOf(jr_classNameOf(l_classLoader))) end
+            do return jr_concat(jr_str("ClassLoader: "), jr_strOf(Object__m_getClass_0(l_classLoader))) end
         end
         jthrow(Exception__new_1(jr_str("Unable to get ClassLoader")))
         if jexc ~= 0 then do return 0 end end

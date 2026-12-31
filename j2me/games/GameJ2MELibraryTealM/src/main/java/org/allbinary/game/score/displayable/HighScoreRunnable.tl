@@ -47,42 +47,46 @@ function HighScoreRunnable__m_run_0(this: integer): integer
         local l_logUtil: integer = LogUtil__s_getInstance_0()
         if jexc ~= 0 then do return 0 end end
         local l_highScoresCanvas: integer = HighScoreRunnable__uget_highScoresCanvas(this)
-        while true do
+        do
             local l_isHTML: integer = J2MEUtil__s_isHTML_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78989 end
             if jt(jnot(l_isHTML)) then
                 while jt(jnot(jgetf_hasPainted(l_highScoresCanvas))) do
                     do
+                        jr_spin(1)
+                        if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N78892::
+                    ::jcl_N79064::
                 end
                 jsetf_hasPainted(l_highScoresCanvas, 0)
             end
             local l_stringMaker: integer = StringMaker__new_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78989 end
             local l_systemWrapper: integer = ABSystemWrapper__s_getInstance_0()
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78989 end
             local l_currentTimeMillis: integer = jm_currentTimeMillis_0(l_systemWrapper)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78989 end
             jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Request repaint to be sure: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78989 end
             jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78989 end
             if jt(jnot(l_isHTML)) then
                 while jt(jnot(jgetf_hasPainted(l_highScoresCanvas))) do
                     do
+                        jr_spin(1)
+                        if jexc ~= 0 then do break end end
                     end
-                    ::jcl_N79246::
+                    ::jcl_N79418::
                 end
             end
             jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78989 end
             jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str("HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: ")), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N78989 end
             jm_executeUpdate_0(l_highScoresCanvas)
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N78989 end
         end
+        ::jtr_N78989::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0

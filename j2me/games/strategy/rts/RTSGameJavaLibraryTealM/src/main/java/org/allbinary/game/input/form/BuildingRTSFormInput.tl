@@ -66,7 +66,7 @@ function BuildingRTSFormInput__new_2(p_groupInterface: integer, p_isUnitProducer
     if jexc ~= 0 then return 0 end
     return this
 end
-function BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if jexc ~= 0 then do return 0 end end
@@ -93,7 +93,7 @@ function BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: intege
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_itemIndex: integer): integer
+function BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: integer, p_associatedRtsLayer: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_itemIndex: integer): integer
     local l_associatedRtsLayer: integer = p_associatedRtsLayer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
@@ -109,7 +109,7 @@ function BuildingRTSFormInput__m_isPositionBlocked_0(this: integer): integer
         do return jm_isCellPositionWithDrop_1__hU(BuildingRTSFormInput__uget_dropCellPositionHistory(this), jm_getSelectedGeographicCellPosition_0(this)) end
     return 0
 end
-function BuildingRTSFormInput__m_isDemoLocked_1__pO(this: integer, p_item: integer): integer
+function BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem(this: integer, p_item: integer): integer
     local l_item: integer = p_item
         local l_factoryItem: integer = l_item
         local l_layerInterfaceFactoryInterface: integer = jm_getLayerInterfaceFactoryInterface_0(l_factoryItem)
@@ -121,7 +121,7 @@ function BuildingRTSFormInput__m_isDemoLocked_1__pO(this: integer, p_item: integ
         end
     return 0
 end
-function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_itemIndex: integer): integer
+function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_item: integer, p_itemIndex: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
     local l_item: integer = p_item
@@ -138,7 +138,7 @@ function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(this: integer, p_
         local l_geographicMapInterface: integer = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
         if jexc ~= 0 then do return 0 end end
         if jt(jm_isDemoLocked_1__hO__xABCustomItem(this, l_item)) then
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             jm_fireWithColor_1__hU(LockedFeatureNotificationUtil__s_getInstance_0(), jm_getForegroundBasicColor_0(l_geographicMapInterface))
             if jexc ~= 0 then do return 0 end end
@@ -171,7 +171,7 @@ function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(this: integer, p_
                     jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this, l_rtsPlayerLayerInterface, l_layerManager, l_rtsLayer, l_itemIndex)
                     if jexc ~= 0 then do return 0 end end
                 else
-                    jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                     if jexc ~= 0 then do return 0 end end
                     if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                         jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildOnPathGameNotificationEvent(this))
@@ -179,7 +179,7 @@ function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(this: integer, p_
                     end
                 end
             else
-                jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+                jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
                 if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_spotTakenGameNotificationEvent(this))
@@ -187,7 +187,7 @@ function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(this: integer, p_
                 end
             end
         else
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_selectBuildSpotGameNotificationEvent(this))
@@ -196,7 +196,7 @@ function BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI(this: integer, p_
         end
     return 0
 end
-function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer, p_itemIndex: integer): integer
+function BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer, p_itemIndex: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
     local l_layerInterface: integer = p_layerInterface
@@ -212,12 +212,12 @@ function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
         local l_geographicMapCellType: integer = 0
         do
             local l_index: integer = ji(jm_size_0(l_occupyList) - 1)
-            local jfirst_N92558: boolean = true
+            local jfirst_N93365: boolean = true
             while true do
-                if not jfirst_N92558 then
+                if not jfirst_N93365 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N92558 = false
+                jfirst_N93365 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_geographicMapCompositeInterface: integer = l_layerManager
@@ -228,7 +228,7 @@ function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
             local l_raceTrackGeographicMapCellTypeFactory: integer = jm_getGeographicMapCellTypeFactory_0(l_geographicMapInterface)
             if jexc ~= 0 then do break end end
             if jt(jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory, l_geographicMapCellType)) then
-                jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+                jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                 if jexc ~= 0 then do break end end
                 if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_roadCollisionGameNotificationEvent(this))
@@ -237,7 +237,7 @@ function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
                 do return 0 end
             end
                 end
-            ::jcl_N92558::
+            ::jcl_N93365::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -272,7 +272,7 @@ function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
             if jexc ~= 0 then do return 0 end end
             do return 1 end
         else
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_noMoneyGameNotificationEvent(this))
@@ -282,14 +282,14 @@ function BuildingRTSFormInput__m_attemptBuild_4__pOOOI(this: integer, p_rtsPlaye
         end
     return 0
 end
-function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(this: integer, p_rtsPlayerLayerInterface: integer, p_layerInterface: integer): integer
+function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer(this: integer, p_rtsPlayerLayerInterface: integer, p_layerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerInterface: integer = p_layerInterface
         local l_geographicMapCellPositionArea: integer = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
         local l_occupyList: integer = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)
         if jexc ~= 0 then do return 0 end end
         if jt(jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(BuildingRTSFormInput__uget_dropCellPositionHistory(this), l_occupyList)) then
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildingCollisionGameNotificationEvent(this))
@@ -298,7 +298,7 @@ function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(this: integer, p_rts
             do return 0 end
         end
         if jt(jb(jt(BuildingRTSFormInput__uget_isUnitProducer(this)) and jt(jm_anyCellPositionWithDrop_1__hU(BuildingRTSFormInput__uget_dropCellPositionHistory(this), jm_getSurroundingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea))))) then
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if jexc ~= 0 then do return 0 end end
             if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                 jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_structureToCloseCollisionGameNotificationEvent(this))
@@ -307,7 +307,7 @@ function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(this: integer, p_rts
             do return 0 end
         else
             if jt(jm_isSurroundingCellsOffMap_1__hO__xRTSLayer(this, l_layerInterface)) then
-                jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+                jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                 if jexc ~= 0 then do return 0 end end
                 if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
                     jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_mapEdgeGameNotificationEvent(this))
@@ -319,7 +319,7 @@ function BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO(this: integer, p_rts
         do return 1 end
     return 0
 end
-function BuildingRTSFormInput__m_add_3__pOOO(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer): integer
+function BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this: integer, p_rtsPlayerLayerInterface: integer, p_layerManager: integer, p_layerInterface: integer): integer
     local l_rtsPlayerLayerInterface: integer = p_rtsPlayerLayerInterface
     local l_layerManager: integer = p_layerManager
     local l_layerInterface: integer = p_layerInterface
@@ -332,9 +332,9 @@ function BuildingRTSFormInput__m_add_3__pOOO(this: integer, p_rtsPlayerLayerInte
         if jexc ~= 0 then do return 0 end end
         jm_setSelectedRTSLayer_2__hOU(l_rtsPlayerGameInput, l_layerInterface, jm_getSelectedGeographicCellPosition_0(this))
         if jexc ~= 0 then do return 0 end end
-        jm_append_1(l_layerManager, jr_strOf(l_layerInterface))
+        jm_append_1__hO__xRTSLayer(l_layerManager, l_layerInterface)
         if jexc ~= 0 then do return 0 end end
-        jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
+        jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
         if jexc ~= 0 then do return 0 end end
         if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) then
             jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), BuildingRTSFormInput__uget_buildingGameNotificationEvent(this))
@@ -342,7 +342,7 @@ function BuildingRTSFormInput__m_add_3__pOOO(this: integer, p_rtsPlayerLayerInte
         end
     return 0
 end
-function BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO(this: integer, p_layerInterface: integer): integer
+function BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer(this: integer, p_layerInterface: integer): integer
     local l_layerInterface: integer = p_layerInterface
         local l_geographicMapCellPositionArea: integer = jgetf_geographicMapCellPositionAreaBase(l_layerInterface)
         local l_occupyList: integer = jm_getOccupyingGeographicMapCellPositionList_0(l_geographicMapCellPositionArea)

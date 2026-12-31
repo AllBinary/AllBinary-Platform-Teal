@@ -38,7 +38,7 @@ function SimpleWeaponProperties__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function SimpleWeaponProperties__m_set_1__pO(this: integer, p_simpleWeaponProperties: integer): integer
+function SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties(this: integer, p_simpleWeaponProperties: integer): integer
     local l_simpleWeaponProperties: integer = p_simpleWeaponProperties
         jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties))
         if jexc ~= 0 then do return 0 end end

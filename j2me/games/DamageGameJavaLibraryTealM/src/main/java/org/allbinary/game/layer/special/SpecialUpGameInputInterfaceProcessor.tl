@@ -39,7 +39,7 @@ function SpecialUpGameInputInterfaceProcessor__new_1(p_collidableDestroyableDama
     if jexc ~= 0 then return 0 end
     return this
 end
-function SpecialUpGameInputInterfaceProcessor__m_processEvent_2__pOO(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
+function SpecialUpGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: integer, p_allbinaryLayerManager: integer, p_gameKeyEvent: integer): integer
     local l_allbinaryLayerManager: integer = p_allbinaryLayerManager
     local l_gameKeyEvent: integer = p_gameKeyEvent
         jm_up_0(SpecialUpGameInputInterfaceProcessor__uget_specialGameInputInterface(this))

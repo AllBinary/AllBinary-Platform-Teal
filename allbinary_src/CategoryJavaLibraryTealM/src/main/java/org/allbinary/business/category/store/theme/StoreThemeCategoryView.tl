@@ -39,7 +39,7 @@ function StoreThemeCategoryView__new_1(p_categoryInterface: integer): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function StoreThemeCategoryView__m_toXmlNode_1__pO(this: integer, p_document: integer): integer
+function StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         local l_node: integer = CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document)
         if jexc ~= 0 then do return 0 end end
@@ -47,17 +47,17 @@ function StoreThemeCategoryView__m_toXmlNode_1__pO(this: integer, p_document: in
         if jexc ~= 0 then do return 0 end end
         local l_themeValidationArray: integer = jm_toArray_0(jm_getThemes_0(l_storeThemeCategoryInterface))
         if jexc ~= 0 then do return 0 end end
-        Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0())
+        Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator(l_themeValidationArray, ThemeComparator__new_0())
         if jexc ~= 0 then do return 0 end end
         local l_size: integer = jr_alen(l_themeValidationArray)
         do
             local l_index: integer = 0
-            local jfirst_N68743: boolean = true
+            local jfirst_N69871: boolean = true
             while true do
-                if not jfirst_N68743 then
+                if not jfirst_N69871 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N68743 = false
+                jfirst_N69871 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             local l_themeValidation: integer = jr_aget(l_themeValidationArray, l_index)
@@ -65,7 +65,7 @@ function StoreThemeCategoryView__m_toXmlNode_1__pO(this: integer, p_document: in
             jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N68743::
+            ::jcl_N69871::
             end
         end
         if jexc ~= 0 then do return 0 end end

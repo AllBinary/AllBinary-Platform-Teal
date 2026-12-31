@@ -70,7 +70,7 @@ function SelectedRTSLayersPlayerGameInput__new_5(p_towerInfoPaintable: integer, 
     if jexc ~= 0 then return 0 end
     return this
 end
-function SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this: integer, p_allBinaryGameLayerManager: integer): integer
+function SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this: integer, p_allBinaryGameLayerManager: integer): integer
     local l_allBinaryGameLayerManager: integer = p_allBinaryGameLayerManager
         local l_geographicMapCompositeInterface: integer = l_allBinaryGameLayerManager
         local l_geographicMapInterface: integer = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
@@ -83,7 +83,7 @@ function SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this: integer, p_rtsLayer: integer): integer
+function SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer(this: integer, p_rtsLayer: integer): integer
     local l_rtsLayer: integer = p_rtsLayer
         if jt(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)) then
             do return 1 end
@@ -96,12 +96,12 @@ function SelectedRTSLayersPlayerGameInput__m_upgrade_0(this: integer): integer
         local l_anyChanged: integer = 0
         do
             local l_index: integer = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)
-            local jfirst_N90781: boolean = true
+            local jfirst_N90922: boolean = true
             while true do
-                if not jfirst_N90781 then
+                if not jfirst_N90922 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N90781 = false
+                jfirst_N90922 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_rtsLayer: integer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_index)
@@ -113,7 +113,7 @@ function SelectedRTSLayersPlayerGameInput__m_upgrade_0(this: integer): integer
                 if jexc ~= 0 then do break end end
                 if jt(jb(l_upgradeCost <= jm_getTotalMoney_0(l_capital))) then
                     l_anyChanged = 1
-                    jm_add_1__hU(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), UpgradeSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), UpgradeSound__s_getInstance_0())
                     if jexc ~= 0 then do break end end
                     jm_upgrade_0(l_rtsLayer)
                     if jexc ~= 0 then do break end end
@@ -124,7 +124,7 @@ function SelectedRTSLayersPlayerGameInput__m_upgrade_0(this: integer): integer
                         if jexc ~= 0 then do break end end
                     end
                 else
-                    jm_add_1__hU(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), ErrorSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), ErrorSound__s_getInstance_0())
                     if jexc ~= 0 then do break end end
                     if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this)))) then
                         jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), SelectedRTSLayersPlayerGameInput__uget_noMoneyGameNotificationEvent(this))
@@ -133,7 +133,7 @@ function SelectedRTSLayersPlayerGameInput__m_upgrade_0(this: integer): integer
                 end
             end
                 end
-            ::jcl_N90781::
+            ::jcl_N90922::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -149,16 +149,16 @@ function SelectedRTSLayersPlayerGameInput__m_downgrade_0(this: integer): integer
         local l_anyChanged: integer = 0
         do
             local l_index: integer = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this))
-            local jfirst_N91596: boolean = true
+            local jfirst_N91737: boolean = true
             while true do
-                jfirst_N91596 = false
+                jfirst_N91737 = false
                 if not jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) then break end
                 do
             local l_rtsLayer: integer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_index)
             if jexc ~= 0 then do break end end
             if jt(jm_isDowngradeable_0(l_rtsLayer)) then
                 l_anyChanged = 1
-                jm_add_1__hU(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), DowngradeSound__s_getInstance_0())
+                jm_add_1__hU__xSound(SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface(this), DowngradeSound__s_getInstance_0())
                 if jexc ~= 0 then do break end end
                 local l_downgradeCost: integer = jm_getDowngradeCost_0(l_rtsLayer)
                 if jexc ~= 0 then do break end end
@@ -174,7 +174,7 @@ function SelectedRTSLayersPlayerGameInput__m_downgrade_0(this: integer): integer
                 end
             end
                 end
-            ::jcl_N91596::
+            ::jcl_N91737::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -203,20 +203,20 @@ function SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI(this: integer
         end
     return 0
 end
-function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this: integer, p_layerManager: integer): integer
+function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this: integer, p_layerManager: integer): integer
     local l_layerManager: integer = p_layerManager
-        while true do
+        do
             local l_size: integer = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_list(this))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92662 end
             local l_key: integer = 0
             do
                 local l_index: integer = 0
-                local jfirst_N92598: boolean = true
+                local jfirst_N92739: boolean = true
                 while true do
-                    if not jfirst_N92598 then
+                    if not jfirst_N92739 then
                         l_index = ji(l_index + 1)
                     end
-                    jfirst_N92598 = false
+                    jfirst_N92739 = false
                     if not jt(jb(l_index < l_size)) then break end
                     do
                 local l_gameKeyEvent: integer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_list(this), l_index)
@@ -226,19 +226,19 @@ function SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this: integer, p
                 jm_processInputKey_1__hI(this, l_key)
                 if jexc ~= 0 then do break end end
                     end
-                ::jcl_N92598::
+                ::jcl_N92739::
                 end
             end
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N92662 end
             if jt(SelectedRTSLayersPlayerGameInput__uget_isSingleKeyProcessing(this)) then
                 jm_clear_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N92662 end
             else
                 jm_update_0(this)
-                if jexc ~= 0 then do break end end
+                if jexc ~= 0 then goto jtr_N92662 end
             end
-            break
         end
+        ::jtr_N92662::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -252,7 +252,7 @@ function SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0(this: i
         do return SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this) end
     return 0
 end
-function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this: integer, p_selectedLayer: integer): integer
+function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer(this: integer, p_selectedLayer: integer): integer
     local l_selectedLayer: integer = p_selectedLayer
         SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()))
         if jexc ~= 0 then do return 0 end end
@@ -270,7 +270,7 @@ function SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this: int
         SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList(this, SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this))
     return 0
 end
-function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this: integer, p_selectedLayer: integer): integer
+function SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer(this: integer, p_selectedLayer: integer): integer
     local l_selectedLayer: integer = p_selectedLayer
         local l_stringBuffer: integer = StringMaker__new_0()
         if jexc ~= 0 then do return 0 end end
@@ -324,12 +324,12 @@ function SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this: intege
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)
-            local jfirst_N94374: boolean = true
+            local jfirst_N94515: boolean = true
             while true do
-                if not jfirst_N94374 then
+                if not jfirst_N94515 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N94374 = false
+                jfirst_N94515 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_rtsLayer: integer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this), l_index)
@@ -337,7 +337,7 @@ function SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this: intege
             jm_select_0(l_rtsLayer)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N94374::
+            ::jcl_N94515::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -354,12 +354,12 @@ function SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this: inte
         if jexc ~= 0 then do return 0 end end
         do
             local l_index: integer = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) - 1)
-            local jfirst_N94746: boolean = true
+            local jfirst_N94887: boolean = true
             while true do
-                if not jfirst_N94746 then
+                if not jfirst_N94887 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N94746 = false
+                jfirst_N94887 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_rtsLayer: integer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this), l_index)
@@ -367,7 +367,7 @@ function SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this: inte
             jm_deselect_0(l_rtsLayer)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N94746::
+            ::jcl_N94887::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -378,12 +378,12 @@ end
 function SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this: integer): integer
         do
             local l_index: integer = ji(jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) - 1)
-            local jfirst_N94977: boolean = true
+            local jfirst_N95118: boolean = true
             while true do
-                if not jfirst_N94977 then
+                if not jfirst_N95118 then
                     l_index = ji(l_index - 1)
                 end
-                jfirst_N94977 = false
+                jfirst_N95118 = false
                 if not jt(jb(l_index >= 0)) then break end
                 do
             local l_rtsLayer: integer = jm_get_1__hI(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_index)
@@ -391,7 +391,7 @@ function SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this: integer): integ
             jm_deselect_0(l_rtsLayer)
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N94977::
+            ::jcl_N95118::
             end
         end
         if jexc ~= 0 then do return 0 end end

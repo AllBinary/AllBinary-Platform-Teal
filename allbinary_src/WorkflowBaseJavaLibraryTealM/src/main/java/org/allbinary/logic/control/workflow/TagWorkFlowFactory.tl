@@ -57,28 +57,28 @@ function TagWorkFlowFactory__new_0(): integer
     if jexc ~= 0 then return 0 end
     return this
 end
-function TagWorkFlowFactory__m_getInstance_3__pOOO(this: integer, p_abeClientInformation: integer, p_propertiesHashMap: integer, p_pageContext: integer): integer
+function TagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(this: integer, p_abeClientInformation: integer, p_propertiesHashMap: integer, p_pageContext: integer): integer
     local l_abeClientInformation: integer = p_abeClientInformation
     local l_propertiesHashMap: integer = p_propertiesHashMap
     local l_pageContext: integer = p_pageContext
-        while true do
+        do
             local l_workFlowClassName: integer = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME())
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69692 end
             local l_params: integer = jr_newArray(2)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69692 end
             local l_classes: integer = jr_newArray(2)
-            if jexc ~= 0 then do break end end
-            jr_aset(l_classes, 0, jr_classNameOf(l_propertiesHashMap))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69692 end
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_propertiesHashMap))
+            if jexc ~= 0 then goto jtr_N69692 end
             jr_aset(l_classes, 1, jm_getClass_2__hOS__xAbeClientInformationInterface_String(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_str("javax.servlet.jsp.PageContext")))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69692 end
             jr_aset(l_params, 0, l_propertiesHashMap)
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N69692 end
             jr_aset(l_params, 1, l_pageContext)
-            if jexc ~= 0 then do break end end
-            do return jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params) end
-            break
+            if jexc ~= 0 then goto jtr_N69692 end
+            do local jreturn: integer = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params) if jexc ~= 0 then goto jtr_N69692 end do return jreturn end end
         end
+        ::jtr_N69692::
         if jexc ~= 0 and (jr_catch(jcid_LicensingException)) then
             local l_e: integer = jexc
             jexc = 0
@@ -93,7 +93,7 @@ function TagWorkFlowFactory__m_getInstance_3__pOOO(this: integer, p_abeClientInf
                 if jexc ~= 0 then do return 0 end end
                 jm_append_1__hS(l_stringBuffer, jr_str("->"))
                 if jexc ~= 0 then do return 0 end end
-                jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(TagWorkFlowFactory__sget_instance())))
+                jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(TagWorkFlowFactory__sget_instance())))
                 if jexc ~= 0 then do return 0 end end
                 local l_commonStrings: integer = CommonStrings__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end
@@ -116,7 +116,7 @@ function TagWorkFlowFactory__m_getInstance_3__pOOO(this: integer, p_abeClientInf
                 if jexc ~= 0 then do return 0 end end
                 jm_append_1__hS(l_stringBuffer, jr_str("->"))
                 if jexc ~= 0 then do return 0 end end
-                jm_append_1__hS(l_stringBuffer, jr_strOf(jr_classNameOf(TagWorkFlowFactory__sget_instance())))
+                jm_append_1__hS(l_stringBuffer, jr_strOf(Object__m_getClass_0(TagWorkFlowFactory__sget_instance())))
                 if jexc ~= 0 then do return 0 end end
                 local l_commonStrings: integer = CommonStrings__s_getInstance_0()
                 if jexc ~= 0 then do return 0 end end

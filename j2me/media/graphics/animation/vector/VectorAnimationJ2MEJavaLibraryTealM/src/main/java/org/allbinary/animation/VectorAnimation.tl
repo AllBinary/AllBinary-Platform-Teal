@@ -40,12 +40,12 @@ function VectorAnimation__s_createVectorAnimation_3__pAOO(p_currentPoints2: inte
         local l_size: integer = jr_alen(l_currentPoints2)
         do
             local l_index: integer = 0
-            local jfirst_N69151: boolean = true
+            local jfirst_N69167: boolean = true
             while true do
-                if not jfirst_N69151 then
+                if not jfirst_N69167 then
                     l_index = ji(l_index + 1)
                 end
-                jfirst_N69151 = false
+                jfirst_N69167 = false
                 if not jt(jb(l_index < l_size)) then break end
                 do
             jr_aset(jr_aget(jr_aget(l_currentPoints, 0), l_index), 0, jr_aget(jr_aget(l_currentPoints2, l_index), 0))
@@ -53,7 +53,7 @@ function VectorAnimation__s_createVectorAnimation_3__pAOO(p_currentPoints2: inte
             jr_aset(jr_aget(jr_aget(l_currentPoints, 0), l_index), 1, jr_aget(jr_aget(l_currentPoints2, l_index), 1))
             if jexc ~= 0 then do break end end
                 end
-            ::jcl_N69151::
+            ::jcl_N69167::
             end
         end
         if jexc ~= 0 then do return 0 end end
@@ -67,7 +67,7 @@ function VectorAnimation__init_3(this: integer, p_currentPoints: integer, p_basi
         IndexedAnimation__init_1(this, l_animationBehavior)
         if jexc ~= 0 then return 0 end
         VectorAnimation__initFields(this)
-        jm_setPoints_1__hA(this, l_currentPoints)
+        jm_setPoints_1__hA__xintAAA(this, l_currentPoints)
         if jexc ~= 0 then do return 0 end end
         jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if jexc ~= 0 then do return 0 end end
@@ -80,7 +80,7 @@ function VectorAnimation__new_3(p_currentPoints: integer, p_basicColor: integer,
     if jexc ~= 0 then return 0 end
     return this
 end
-function VectorAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: integer): integer
+function VectorAnimation__m_setBasicColorP_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         local l_changed: integer = 0
         if jt(jb(jt(jb(jm_getBasicColorP_0(this) == 0)) or jt(jb(jm_intValue_0(jm_getBasicColorP_0(this)) ~= jm_intValue_0(l_basicColor))))) then
@@ -94,7 +94,7 @@ function VectorAnimation__m_setBasicColorP_1__pO(this: integer, p_basicColor: in
         end
     return 0
 end
-function VectorAnimation__m_changeBasicColor_1__pO(this: integer, p_basicColor: integer): integer
+function VectorAnimation__m_changeBasicColor_1__pO__xBasicColor(this: integer, p_basicColor: integer): integer
     local l_basicColor: integer = p_basicColor
         local l_changed: integer = 0
         if jt(jb(jt(jb(jm_getChangeBasicColor_0(this) == 0)) or jt(jb(jm_intValue_0(jm_getChangeBasicColor_0(this)) ~= jm_intValue_0(l_basicColor))))) then
@@ -143,7 +143,7 @@ function VectorAnimation__m_getSize_0(this: integer): integer
         do return jr_alen(VectorAnimation__uget_currentPoints(this)) end
     return 0
 end
-function VectorAnimation__m_setSequence_1__pA(this: integer, p_sequence: integer): integer
+function VectorAnimation__m_setSequence_1__pA__xintA(this: integer, p_sequence: integer): integer
     local l_sequence: integer = p_sequence
     return 0
 end
@@ -161,17 +161,17 @@ function VectorAnimation__m_previousFrame_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VectorAnimation__m_paintVectors_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
-        while true do
+        do
             local l_nextPointX: integer = 0
             local l_nextPointY: integer = 0
             local l_nextPoint: integer = 0
             local l_point: integer = 0
             local l_currentPointsFrame: integer = jr_aget(VectorAnimation__uget_currentPoints(this), jm_getIndex_0(VectorAnimation__uget_circularIndexUtil(this)))
-            if jexc ~= 0 then do break end end
+            if jexc ~= 0 then goto jtr_N71083 end
             local l_size: integer = jr_alen(l_currentPointsFrame)
             local l_index: integer = ji(l_size - 2)
             while jt(jb((function(): integer l_index = ji(l_index - 1) return l_index end)() >= 0)) do
@@ -191,11 +191,11 @@ function VectorAnimation__m_paintVectors_3__pOII(this: integer, p_graphics: inte
                     l_index = ji(l_index - 1)
                 end
                 end
-                ::jcl_N71349::
+                ::jcl_N71365::
             end
-            if jexc ~= 0 then do break end end
-            break
+            if jexc ~= 0 then goto jtr_N71083 end
         end
+        ::jtr_N71083::
         if jexc ~= 0 and (jr_catch(jcid_Exception)) then
             local l_e: integer = jexc
             jexc = 0
@@ -205,7 +205,7 @@ function VectorAnimation__m_paintVectors_3__pOII(this: integer, p_graphics: inte
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function VectorAnimation__m_paintXY_3__pOII(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
+function VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: integer, p_graphics: integer, p_x: integer, p_y: integer): integer
     local l_graphics: integer = p_graphics
     local l_x: integer = p_x
     local l_y: integer = p_y
@@ -230,7 +230,7 @@ function VectorAnimation__m_getPoints_1__pI(this: integer, p_frame: integer): in
         do return jr_aget(VectorAnimation__uget_currentPoints(this), l_frame) end
     return 0
 end
-function VectorAnimation__m_setPoints_1__pA(this: integer, p_currentPoints: integer): integer
+function VectorAnimation__m_setPoints_1__pA__xintAAA(this: integer, p_currentPoints: integer): integer
     local l_currentPoints: integer = p_currentPoints
         VectorAnimation__uset_currentPoints(this, l_currentPoints)
         VectorAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(l_currentPoints)))

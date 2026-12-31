@@ -57,7 +57,7 @@ function RootCategoryPropertiesAbstract__m_setValue_1__pS(this: integer, p_value
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO(this: integer, p_value: integer): integer
+function RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath(this: integer, p_value: integer): integer
     local l_value: integer = p_value
         jthrow(RuntimeException__new_0())
         if jexc ~= 0 then do return 0 end end
@@ -84,13 +84,13 @@ function RootCategoryPropertiesAbstract__m_isRoot_0(this: integer): integer
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO(this: integer, p_categoryHierarchyInterface: integer): integer
+function RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface(this: integer, p_categoryHierarchyInterface: integer): integer
     local l_categoryHierarchyInterface: integer = p_categoryHierarchyInterface
         jthrow(Exception__new_1(jr_str("Not Root")))
         if jexc ~= 0 then do return 0 end end
     return 0
 end
-function RootCategoryPropertiesAbstract__m_getPath_1__pO(this: integer, p_categoryHierarchyInterface: integer): integer
+function RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface(this: integer, p_categoryHierarchyInterface: integer): integer
     local l_categoryHierarchyInterface: integer = p_categoryHierarchyInterface
         do return AbPath__s_createAbPath_0() end
     return 0
@@ -100,7 +100,7 @@ function RootCategoryPropertiesAbstract__m_getFileName_0(this: integer): integer
     return 0
 end
 function RootCategoryPropertiesAbstract__m_isValid_0(this: integer): integer
-        do return 1 end
+        do return Boolean__sget_TRUE() end
     return 0
 end
 function RootCategoryPropertiesAbstract__m_toHashMap_0(this: integer): integer
@@ -123,7 +123,7 @@ function RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0(this: integer):
         do return 0 end
     return 0
 end
-function RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO(this: integer, p_document: integer): integer
+function RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument(this: integer, p_document: integer): integer
     local l_document: integer = p_document
         do return 0 end
     return 0

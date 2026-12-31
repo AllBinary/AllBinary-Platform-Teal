@@ -53,7 +53,7 @@ function ABSystemWrapper__s_getInstance_0(): integer
         do return ABSystemWrapper__sget_instance() end
     return 0
 end
-function ABSystemWrapper__m_arraycopy_5__pOIOII(this: integer, p_src: integer, p_srcPos: integer, p_dest: integer, p_destPos: integer, p_length: integer): integer
+function ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int(this: integer, p_src: integer, p_srcPos: integer, p_dest: integer, p_destPos: integer, p_length: integer): integer
     local l_src: integer = p_src
     local l_srcPos: integer = p_srcPos
     local l_dest: integer = p_dest
